@@ -1,0 +1,46 @@
+{
+  "id": "izumisano-hanamaru-arara-20261112",
+  "organization": {
+    "name": "泉佐野市（はなまる連絡帳）",
+    "sector": "自治体"
+  },
+  "title": "学校で使う「はなまる連絡帳」のメール配信委託先アララへの不正アクセスで配信先のメールアドレスが流出",
+  "summary": "市内の複数の学校で導入している連絡システム「はなまる連絡帳」の運営会社サテライトがメール配信業務を委託していたアララのサービスが第三者による不正アクセスを受け、2024年1月～2026年10月に「はなまる連絡帳」から送ったメールの宛先メールアドレスが外部に流出したとの発表があった。氏名・子どもの情報・メール本文は流出していない。市内の件数は未記載。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "運営会社のメール配信委託先アララへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "市内の件数は未記載。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.izumisano.lg.jp/kakuka/kyoiku/kyoikusomu/menu/19420.html",
+      "type": "official",
+      "title": "【重要】「はなまる連絡帳」メール配信サービスへの不正アクセスによる情報漏えいに伴う注意喚起について／泉佐野市",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

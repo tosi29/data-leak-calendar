@@ -1,0 +1,49 @@
+{
+  "id": "nippon-shinyaku-comsbi-20261120",
+  "organization": {
+    "name": "日本新薬（公式LINEアカウント「WINZONE」）",
+    "sector": "企業・団体"
+  },
+  "title": "公式LINEアカウントの運用委託先が使う「COMSBI」への不正アクセスで最大40,921名のLINE表示名等が流出",
+  "summary": "公式LINEアカウント「WINZONE」の運用委託先assistが利用する、ソニックムーブ提供の「COMSBI（SaaS版）」への第三者による不正アクセスで、LINEの表示名・プロフィール画像（URL）・LINEユーザーID最大40,921名分と、性別最大10,145名分が流出した。クレジットカード情報は保持していない。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-16",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "運用委託先が利用する「COMSBI（SaaS版）」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 40921,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "LINEの表示名・プロフィール画像（URL）・LINEユーザーID。ほかに性別最大10,145名（重複を含む場合あり）。"
+    }
+  ],
+  "data_types": [
+    "LINEの表示名",
+    "プロフィール画像（URL）",
+    "LINEユーザーID",
+    "性別"
+  ],
+  "related_vendor": "株式会社ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.nippon-shinyaku.co.jp/news/news.php?id=3856",
+      "type": "official",
+      "title": "当社公式LINEアカウントで利用する外部サービスへの不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

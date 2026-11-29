@@ -9492,5 +9492,143 @@
       "https://www.release.tdnet.info/inbs/140120261126587182.pdf"
     ],
     "reason": "2026年11月26日の親会社の第2報で、一部の環境でのデータの外部流出と、氏名・連絡先・パスワードを含むアカウント情報などの流出のおそれが公表されたため掲載（infonet-infocms-20261122）。"
+  },
+  {
+    "candidate": {
+      "id": "nov10-nagakute-mynumber-arara-review",
+      "organization": "長久手市（マイナンバーカード交付予約システム）",
+      "reported_on": "2026-11-10",
+      "verification": "pending",
+      "reference_url": "https://www.city.nagakute.lg.jp/soshiki/somubu/shiminka/1/1/mynumber/28224.html",
+      "reviewed_on": "2026-11-26",
+      "checked_urls": [
+        "https://www.city.nagakute.lg.jp/soshiki/somubu/shiminka/1/1/mynumber/28224.html"
+      ],
+      "note": "2026年11月10日調査：検索結果ではマイナンバーカード交付予約システムのメールアドレス流出を告知するページとされるが、直接取得・取得ツールともアクセス制限で本文を確認できず、公表日・対象も未確認のため保留。 2026年11月13日再調査：公式ページは今回もアクセス制限（リダイレクト超過）で本文未確認。 2026年11月26日再調査：公式ページの本文を取得できた（TKC全体で最大2,230,812件のメールアドレス流出との報告）。ページには更新日（11月11日）のみで当初の公表日の記載がなく、市内の件数も未記載のため継続。"
+    },
+    "reviewed_on": "2026-11-29",
+    "resolution": "published",
+    "incident_ids": [
+      "nagakute-mynumber-arara-20261104"
+    ],
+    "source_urls": [
+      "https://www.city.nagakute.lg.jp/soshiki/somubu/shiminka/1/1/mynumber/28224.html"
+    ],
+    "reason": "2026年11月29日の再取得で公式本文を確認できたため掲載（nagakute-mynumber-arara-20261104）。"
+  },
+  {
+    "candidate": {
+      "id": "nov18-mbl-cloud-review",
+      "organization": "医学生物学研究所（委託先のクラウドサービス）",
+      "reported_on": "2026-11-16",
+      "verification": "pending",
+      "reference_url": "https://www.mbl.co.jp/company/info_list/20261116.html",
+      "reviewed_on": "2026-11-18",
+      "checked_urls": [
+        "https://www.mbl.co.jp/company/info_list/20261116.html"
+      ],
+      "note": "2026年11月18日調査：公表索引では委託先が運営するクラウドサービスの不正利用で氏名・勤務先・メールアドレスが取得された可能性とされるが、公式ページの本文を取得できず保留。"
+    },
+    "reviewed_on": "2026-11-29",
+    "resolution": "published",
+    "incident_ids": [
+      "mbl-vendor-cloud-20261116"
+    ],
+    "source_urls": [
+      "https://www.mbl.co.jp/company/info_list/20261116.html"
+    ],
+    "reason": "2026年11月29日の再取得で公式本文を確認できたため掲載（mbl-vendor-cloud-20261116）。"
+  },
+  {
+    "candidate": {
+      "id": "nov26-nippon-shinyaku-comsbi-review",
+      "organization": "日本新薬（WINZONE公式LINE、COMSBI）",
+      "reported_on": "2026-11-20",
+      "verification": "pending",
+      "reference_url": "https://www.nippon-shinyaku.co.jp/news/news.php?id=3856",
+      "reviewed_on": "2026-11-26",
+      "checked_urls": [
+        "https://www.nippon-shinyaku.co.jp/news/news.php?id=3856"
+      ],
+      "note": "2026年11月26日調査：公表索引では「COMSBI」への不正アクセスで最大40,921名のLINE表示名等が漏えいとされるが、公式ページが406で本文を確認できず保留。"
+    },
+    "reviewed_on": "2026-11-29",
+    "resolution": "published",
+    "incident_ids": [
+      "nippon-shinyaku-comsbi-20261120"
+    ],
+    "source_urls": [
+      "https://www.nippon-shinyaku.co.jp/news/news.php?id=3856"
+    ],
+    "reason": "2026年11月29日の再取得で公式本文を確認できたため掲載（nippon-shinyaku-comsbi-20261120）。"
+  },
+  {
+    "candidate": {
+      "id": "nov26-ncsol-pcs-review",
+      "organization": "日本カーソリューションズ（委託先プレステージ・コアソリューション）",
+      "reported_on": "2026-11-02",
+      "verification": "pending",
+      "reference_url": "https://www.ncsol.co.jp/cms/wp-content/uploads/2026/11/20261119_Itakusaki-unauthorized-access-jyouhouRouei_2nd.pdf",
+      "reviewed_on": "2026-11-26",
+      "checked_urls": [
+        "https://www.ncsol.co.jp/cms/wp-content/uploads/2026/11/20261119_Itakusaki-unauthorized-access-jyouhouRouei_2nd.pdf"
+      ],
+      "note": "2026年11月26日調査：公表索引では契約情報約48万件などが持ち出されたとされるが、公式PDFがTLS証明書の検証エラーで取得できず保留。"
+    },
+    "reviewed_on": "2026-11-29",
+    "resolution": "published",
+    "incident_ids": [
+      "ncsol-pcs-20261102"
+    ],
+    "source_urls": [
+      "https://www.ncsol.co.jp/cms/wp-content/uploads/2026/11/20261119_Itakusaki-unauthorized-access-jyouhouRouei_2nd.pdf"
+    ],
+    "reason": "2026年11月29日の再取得で公式本文を確認できたため掲載（ncsol-pcs-20261102）。"
+  },
+  {
+    "candidate": {
+      "id": "nov26b-a8abe224a4-review",
+      "organization": "Creema（KARTE不正アクセス）",
+      "reported_on": "2026-11-18",
+      "verification": "pending",
+      "reference_url": "https://www.creema.jp/news/1573/detail",
+      "reviewed_on": "2026-11-26",
+      "checked_urls": [
+        "https://www.creema.jp/news/1573/detail"
+      ],
+      "note": "2026年11月26日調査：11月分の公表索引の再照合で見つかった未収録行。公表索引では「サービス運営に利用するプレイドの「KARTE」のサーバーが脆弱性を悪用されて不正アクセスを受け、KARTE に連携していた情報が外部に読み出された。アプリのプッシュ通知・ポップアッ」、規模は「資料に明記なし」とされるが、公式ページを取得できず（アクセス拒否・空本文等）本文未確認のため保留。"
+    },
+    "reviewed_on": "2026-11-29",
+    "resolution": "published",
+    "incident_ids": [
+      "creema-karte-20261118"
+    ],
+    "source_urls": [
+      "https://www.creema.jp/news/1573/detail"
+    ],
+    "reason": "2026年11月29日の再取得で公式本文を確認できたため掲載（creema-karte-20261118）。"
+  },
+  {
+    "candidate": {
+      "id": "nov26b-6bc97429be-review",
+      "organization": "泉佐野市（教育総務課、サテライト「はなまる連絡帳」が利用する アララ メッセージへの不正アクセス）",
+      "reported_on": "2026-11-12",
+      "verification": "pending",
+      "reference_url": "https://www.city.izumisano.lg.jp/kakuka/kyoiku/kyoikusomu/menu/19420.html",
+      "reviewed_on": "2026-11-26",
+      "checked_urls": [
+        "https://www.city.izumisano.lg.jp/kakuka/kyoiku/kyoikusomu/menu/19420.html"
+      ],
+      "note": "2026年11月26日調査：11月分の公表索引の再照合で見つかった未収録行。公表索引では「「はなまる連絡帳」の運営会社サテライトがメール配信を委託していたアララのサービスが第三者の不正アクセスを受け、「はなまる連絡帳」からメールを送った宛先のメールアドレスが外部に流出し」、規模は「非公表（市内の件数の記載なし）」とされるが、公式ページを取得できず（アクセス拒否・空本文等）本文未確認のため保留。"
+    },
+    "reviewed_on": "2026-11-29",
+    "resolution": "published",
+    "incident_ids": [
+      "izumisano-hanamaru-arara-20261112"
+    ],
+    "source_urls": [
+      "https://www.city.izumisano.lg.jp/kakuka/kyoiku/kyoikusomu/menu/19420.html"
+    ],
+    "reason": "2026年11月29日の再取得で公式本文を確認できたため掲載（izumisano-hanamaru-arara-20261112）。"
   }
 ]

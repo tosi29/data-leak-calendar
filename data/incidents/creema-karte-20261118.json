@@ -1,0 +1,48 @@
+{
+  "id": "creema-karte-20261118",
+  "organization": {
+    "name": "Creema",
+    "sector": "企業・団体"
+  },
+  "title": "サービス運営に利用する「KARTE」への不正アクセスでユーザーID・都道府県情報などが漏えい",
+  "summary": "サービス運営の一部に利用するプレイドの「KARTE」で第三者による不正アクセスが発生し、ユーザーID、過去の取引で利用された都道府県名、メールマガジンの受信設定情報が外部に漏えいした。氏名、詳細な住所、メールアドレス、パスワード、クレジットカード情報等の漏えいは確認されていない。件数は未記載。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サービス運営に利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "未記載。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "都道府県",
+    "メールマガジンの受信設定"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.creema.jp/news/1573/detail",
+      "type": "official",
+      "title": "【重要】当社が利用するサービス「KARTE」への不正アクセスに伴うユーザー情報の一部漏えいに関するお知らせ（第一報）｜Creema(クリーマ) 国内最大のハンドメイドマーケットプレイス",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

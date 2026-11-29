@@ -1,0 +1,67 @@
+{
+  "id": "ncsol-pcs-20261102",
+  "organization": {
+    "name": "日本カーソリューションズ",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託先プレステージ・コアソリューションへの不正アクセスで契約情報約48万件などが流出",
+  "summary": "業務の一部を委託しているプレステージ・コアソリューションのシステムが第三者による不正アクセスを受け、顧客に関する情報の一部が外部に流出した（11月2日公表）。11月19日の第二報で、委託先に提供した契約者名・使用者名・車両登録番号などの契約情報約48万件、委託先が作成した契約者等の氏名のみの情報約11万件、ロードサービスの受付情報23件の流出を確認したと公表。連絡先・口座情報は含まれない。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "業務委託先のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 480000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "委託先に提供した契約情報（契約者名・使用者名・車両情報等。項目は契約によって異なる）。"
+    },
+    {
+      "count": 110000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "委託先が作成した契約者・入電者の氏名のみの情報。"
+    },
+    {
+      "count": 23,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "中国地方を中心としたロードサービスの故障受付情報。"
+    }
+  ],
+  "data_types": [
+    "契約者名",
+    "使用者名",
+    "車両登録番号",
+    "委託整備工場名"
+  ],
+  "related_vendor": "プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.ncsol.co.jp/cms/wp-content/uploads/2026/11/20261119_Itakusaki-unauthorized-access-jyouhouRouei_2nd.pdf",
+      "type": "official",
+      "title": "当社委託先への不正アクセスによる情報漏えいについて（第二報）",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-19",
+      "summary": "第二報で、契約情報約48万件、氏名のみの情報約11万件、ロードサービスの受付情報23件の流出を確認したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "11月2日の初報の本文は未取得。初報日は第二報の記載による。"
+}

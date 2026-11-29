@@ -1,0 +1,45 @@
+{
+  "checked_on": "2026-11-29",
+  "checked_at": "2026-11-29T17:00:00+09:00",
+  "scope": "確認待ち候補162件の全件再調査",
+  "stats": {
+    "baseline_incidents": 3351,
+    "added_incidents": 6,
+    "total_incidents": 3357,
+    "baseline_candidates": 162,
+    "resolved_candidates": 6,
+    "pending_candidates": 156,
+    "rechecked_urls": 211
+  },
+  "added_incident_ids": [
+    "nagakute-mynumber-arara-20261104",
+    "mbl-vendor-cloud-20261116",
+    "nippon-shinyaku-comsbi-20261120",
+    "ncsol-pcs-20261102",
+    "creema-karte-20261118",
+    "izumisano-hanamaru-arara-20261112"
+  ],
+  "resolved_candidate_ids": [
+    "nov10-nagakute-mynumber-arara-review",
+    "nov18-mbl-cloud-review",
+    "nov26-nippon-shinyaku-comsbi-review",
+    "nov26-ncsol-pcs-review",
+    "nov26b-a8abe224a4-review",
+    "nov26b-6bc97429be-review"
+  ],
+  "method": [
+    "確認待ち162件の参照URLとchecked_urlsの計211 URLを再取得し、HTML・PDFの本文を抽出した。",
+    "JSON形式の2索引の全行を候補の組織名で照合し、前回確認日以降に公表・更新された行を個別に確認した。",
+    "以前は取得できなかった参照先のうち本文を取得できたものを読み、公表日・対象情報・件数を確認できた候補を掲載へ移した。候補の参照URLと既存の掲載の出典URLの重複も確認した。"
+  ],
+  "limitations": [
+    "アクセス拒否のページは通常の取得のみで、ヘッドレスブラウザーでの再取得は行っていない。",
+    "継続とした候補は、再取得した本文と索引の照合までで、新たな検索による別資料の探索はしていない。掲載なしは発生なしを意味しない。"
+  ],
+  "search_result_urls": [
+    "https://incidents.seory.co.jp/incidents.json",
+    "https://jouhourouei.clipmaster.jp/data/incidents.json"
+  ],
+  "report": "docs/research-2026-11-29-pending-review.md",
+  "audit": "data/research-2026-11-29-pending-review.json"
+}

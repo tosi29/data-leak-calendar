@@ -1,0 +1,52 @@
+{
+  "id": "nagakute-mynumber-arara-20261104",
+  "organization": {
+    "name": "長久手市（マイナンバーカード交付予約システム）",
+    "sector": "自治体"
+  },
+  "title": "交付予約システムのメール配信に使うアララメッセージへの不正アクセスで予約者のメールアドレス591件が流出",
+  "summary": "マイナンバーカードの受取予約に使う株式会社TKCの「マイナンバーカード交付予約システム」が予約完了メールの配信に利用するアララの「アララメッセージ」への不正アクセスで、メールアドレスが外部に流出したとの報告を受けた。11月27日の更新で、7月1日～10月31日に市の予約システムで登録されたメールアドレス591件が流出したと公表。個人番号の流出はない。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "予約システムが利用するメール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 591,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "7月1日～10月31日に市の予約システムで登録されたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.nagakute.lg.jp/soshiki/somubu/shiminka/1/1/mynumber/28224.html",
+      "type": "official",
+      "title": "不正アクセスによる「マイナンバーカード交付予約システム」のメールアドレスの流出について／長久手市",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "更新で、市の予約システムで登録されたメールアドレス591件の流出が判明したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "出典ページは2026年11月27日更新の版を確認。初報の公表日はページ内の「令和8年11月4日の公表」の記載による。"
+}
