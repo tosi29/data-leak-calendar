@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 36416,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "非公表（調査中）。"
+      "qualifier": "exact",
+      "description": "au PAY カードとau PAY スマートローンの顧客情報。重複を含む可能性。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "当社が利用する外部システム「KARTE」への 不正アクセスによる個人情報漏えいの可能性について｜au PAY カード",
       "published_on": "2026-11-18",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.kddi-fs.com/contents/important/1038.html",
+      "type": "official",
+      "title": "当社が利用する外部サービス「KARTE」への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ（第二報）｜au PAY カード",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "第二報で、au PAY カードとau PAY スマートローンの顧客の生年月日・年収帯・利用限度額などの情報36,416件が漏えいしたと公表。重複を含む可能性があり、カード番号・氏名は含まれない。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

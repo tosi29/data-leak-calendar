@@ -1,0 +1,52 @@
+{
+  "id": "felissimo-system-20261128",
+  "organization": {
+    "name": "フェリシモ",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信と過去のウェブサービスに関連するシステムへの不正アクセスでメールアドレス最大1,662,210件などが漏えいしたおそれ",
+  "summary": "メール配信と過去に実施していたウェブサービスに関連するシステムに第三者による不正アクセスがあり、11月17～30日のメール配信対象者のメールアドレス最大1,662,210件のほか、旧サービス利用者の氏名・住所・有効期限切れのクレジットカード情報、従業員の氏名などが漏えいしたおそれがある。現在のサイトのカード情報は対象外。",
+  "published_on": "2026-11-28",
+  "first_published_on": "2026-11-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 1662210,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "メール配信対象者のメールアドレス。旧サービス「@Bookport」最大6,818件、旧ギフトサービス最大660件など、旧サービス利用者の件数は別に記載。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "クレジットカード情報（有効期限切れ）",
+    "従業員の氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ｜FELISSIMO COMPANY [フェリシモ カンパニー]",
+      "published_on": "2026-11-28",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

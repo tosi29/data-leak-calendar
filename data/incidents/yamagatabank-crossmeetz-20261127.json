@@ -1,0 +1,48 @@
+{
+  "id": "yamagatabank-crossmeetz-20261127",
+  "organization": {
+    "name": "山形銀行（外為WEBサービス）",
+    "sector": "企業・団体"
+  },
+  "title": "外為WEBサービスで使うクラウドサービス「CrossMeetz」への脆弱性を突いた不正アクセスで外国送金依頼22件の情報が漏えい",
+  "summary": "外為WEBサービスで使う日鉄ソリューションズのクラウドサービス「CrossMeetz」がログイン画面のPDF表示機能の脆弱性を突いた不正アクセスを受け、法人顧客10先の外国送金依頼22件の依頼人・受取人情報や口座番号などが漏えいした。不正送金は確認されていない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "クラウドサービスのログイン画面のPDF表示機能の脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 22,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "外国送金依頼。法人顧客10先。"
+    }
+  ],
+  "data_types": [
+    "依頼人情報",
+    "受取人情報",
+    "口座番号"
+  ],
+  "related_vendor": "日鉄ソリューションズ",
+  "sources": [
+    {
+      "url": "https://www.yamagatabank.co.jp/release/pdf/3470.pdf",
+      "type": "official",
+      "title": "委託先サービスへの不正アクセスに起因するお客さま情報の漏えいについてのお知らせ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

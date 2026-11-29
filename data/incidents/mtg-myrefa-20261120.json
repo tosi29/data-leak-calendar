@@ -1,0 +1,49 @@
+{
+  "id": "mtg-myrefa-20261120",
+  "organization": {
+    "name": "MTG（ReFa公式アプリ「My ReFa」）",
+    "sector": "企業・団体"
+  },
+  "title": "ReFa公式アプリへの偽アカウントからの不正アクセスで会員5,120名の会員ID・保証書画像などが閲覧・取得",
+  "summary": "ReFa公式アプリ「My ReFa」で11月18日、第三者が作成した偽アカウントから不正なアクセスが行われ、5,120名（製品登録5,974件）の会員ID・購入日・保証書やレシートの画像などが閲覧・取得され、一部のデータが書き換えられた。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-18",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者が作成した偽アカウントからの不正なアクセス。"
+  },
+  "impact": [
+    {
+      "count": 5120,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "製品登録5,974件。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "購入日",
+    "保証書の画像",
+    "レシートの画像"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2690.html",
+      "type": "official",
+      "title": "「My ReFa」アプリにおける不正アクセスの発生について（2026年11月26日修正） | MTG News | 株式会社MTG",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

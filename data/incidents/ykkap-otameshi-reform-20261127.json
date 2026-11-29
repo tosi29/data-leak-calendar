@@ -1,0 +1,49 @@
+{
+  "id": "ykkap-otameshi-reform-20261127",
+  "organization": {
+    "name": "YKK AP（お試しリフォーム）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリ「お試しリフォーム」の保守運用委託先への不正アクセスで登録者489名の氏名・連絡先等が漏えいしたおそれ",
+  "summary": "スマートフォンアプリ「お試しリフォーム」の保守運用の委託先JP東京・アンド・カンパニーが第三者による不正アクセスを受け、登録者489名（顧客・取引先368名、従業員121名）の氏名・メールアドレス・電話番号・住所が漏えいしたおそれがある。アプリのサーバーは11月20日に停止。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "保守運用の委託先への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 489,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客・取引先368名、従業員121名。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": "JP東京・アンド・カンパニー",
+  "sources": [
+    {
+      "url": "https://www.ykkapglobal.com/ja/newsroom/important-notice/20261127",
+      "type": "official",
+      "title": "YKK AP「お試しリフォーム」アプリへの不正アクセスによる個人情報漏えいのおそれとサービス一時停止について | YKK AP グローバルウェブサイト",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "eikoh-teket-20261126",
+  "organization": {
+    "name": "栄光（栄光ゼミナール×RIDDLER ナゾトキ教室）",
+    "sector": "企業・団体"
+  },
+  "title": "イベントの申込受付を委託したteketの電子チケットサービスへの不正アクセスで申込者の情報最大90件が流出した可能性",
+  "summary": "イベント「栄光ゼミナール×RIDDLER ナゾトキ教室」の申込受付とチケット販売を委託したteketの電子チケットサービスへの不正アクセスで、申込者の氏名・メールアドレス・電話番号・住所・生年月日など最大90件が流出した可能性がある。クレジットカード情報は含まれない。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "申込受付を委託した電子チケットサービスteketへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 90,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "イベント申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.eikoh.co.jp/news/news-2/p224088/",
+      "type": "official",
+      "title": "電子チケット販売サービス「teket（テケト）」への不正アクセスについて | 栄光ゼミナール公式サイト",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

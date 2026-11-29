@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 5399986,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "日経電子版利用者の情報。元のデータに戻せない処理をしていた。件数は未公表。"
+      "qualifier": "exact",
+      "description": "日経IDサービス利用者。"
     }
   ],
   "data_types": [
@@ -42,8 +42,21 @@
       "title": "委託先外部サービスへの不正アクセスに伴う個人情報漏洩の可能性について",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1590.html",
+      "type": "official",
+      "title": "委託先外部サービスへの不正アクセスに伴う個人情報漏洩について（第2報） : 最新情報 | 日本経済新聞社",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "第2報で、日経IDサービス利用者の個人情報539万9,986件（別の文字列に変換したメールアドレス・電話番号、性別、生年月）が外部に漏洩したことを確認したと公表。メールアドレスや電話番号そのものは漏洩していない。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

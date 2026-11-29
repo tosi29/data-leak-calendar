@@ -1,0 +1,48 @@
+{
+  "id": "daimaru-matsuzakaya-addressbook-20261127",
+  "organization": {
+    "name": "大丸松坂屋百貨店（大丸松坂屋オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインストアのアドレス帳ダウンロード機能への不正アクセスで依頼主・届け先の情報882,519件が漏えい",
+  "summary": "大丸松坂屋オンラインストアのアドレス帳ダウンロード機能に第三者による不正アクセスがあり、アドレス帳に登録された依頼主と届け先の氏名・住所・電話番号など882,519件が漏えいした。会員情報・パスワード・カード情報は対象外。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アドレス帳ダウンロード機能への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 882519,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アドレス帳に登録された依頼主と届け先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

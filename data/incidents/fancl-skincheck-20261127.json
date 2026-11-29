@@ -1,0 +1,48 @@
+{
+  "id": "fancl-skincheck-20261127",
+  "organization": {
+    "name": "ファンケル（スキンチェックスコープ）",
+    "sector": "企業・団体"
+  },
+  "title": "直営店舗の「スキンチェックスコープ」のデータを格納する委託先データベースへの不正アクセスで測定データ148,393件が漏えい",
+  "summary": "直営店舗で提供する「スキンチェックスコープ」のカウンセリングデータを格納する委託先データベースが第三者による不正アクセスを受け、シーケンスID・問診データ・肌の測定値など測定データ148,393件（会員88,477名）が漏えいした。氏名・連絡先は対象外。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "カウンセリングデータを格納する委託先データベースへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 148393,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "測定データ。会員88,477名分。"
+    }
+  ],
+  "data_types": [
+    "シーケンスID",
+    "問診データ",
+    "肌の測定値"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fancl.jp/news/pdf/20261127_1.pdf",
+      "type": "official",
+      "title": "当社「スキンチェックスコープ」データベースへの不正アクセスによる",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

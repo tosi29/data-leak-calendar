@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-12",
+  "updated_on": "2026-11-27",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 149892,
+      "count": 76508,
       "unit": "records",
-      "qualifier": "maximum",
-      "description": "メールマガジン登録者のメールアドレス。"
+      "qualifier": "exact",
+      "description": "メールマガジン購読者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "メール配信サービス提供事業者への不正アクセスによるお客様メールアドレス流出に関するお詫びとお知らせ",
       "published_on": "2026-11-12",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.fujiya-peko.co.jp/assets/pdf/release20261127_1.pdf",
+      "type": "official",
+      "title": "メール配信サービス提供事業者への不正アクセスによる",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "第二報で、流出したメールアドレスは第一報の最大149,892件から76,508件に確定したと公表。流出したのはメールアドレスのみ。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

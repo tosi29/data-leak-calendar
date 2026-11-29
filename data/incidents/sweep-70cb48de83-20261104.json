@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-02",
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2295,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "予約者のメールアドレス最大延べ4,700件。"
+      "qualifier": "exact",
+      "description": "7月1日～10月31日に登録された予約者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "マイナンバーカード交付予約・管理システムにおける予約者情報の漏えいの",
       "published_on": "2026-11-04",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1029/1/20778.html",
+      "type": "official",
+      "title": "【重要】マイナンバーカード交付予約・管理システムにおけるメールアドレスの漏えいに関するお詫び／福島市公式ホームページ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "更新で、7月1日から10月31日に登録された予約者のメールアドレス2,295件が漏えいしたことを11月26日に確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

@@ -1,0 +1,53 @@
+{
+  "id": "tohoku-epco-karte-20261125",
+  "organization": {
+    "name": "東北電力（問合せチャット・よりそうeねっと）",
+    "sector": "企業・団体"
+  },
+  "title": "問合せチャットなどに使う「KARTE」への不正アクセスでチャットメッセージ最大4件と会員の内部管理ID最大50件が漏えい",
+  "summary": "問合せチャットなどに利用するプレイドの「KARTE」への不正アクセスで、問合せチャットのメッセージ最大4件と、会員制サービス「よりそうeねっと」会員の内部管理ID最大50件が漏えいしたことを確認した。どの顧客の情報かは特定できない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "問合せチャットなどで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "問合せチャットのメッセージ（対象となる可能性のある客は8,527件のうちの4件）。"
+    },
+    {
+      "count": 50,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "「よりそうeねっと」会員の内部管理ID（2,533件のうちの50件）。"
+    }
+  ],
+  "data_types": [
+    "チャットメッセージ",
+    "内部管理ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.tohoku-epco.co.jp/news/normal/__icsFiles/afieldfile/2026/11/25/1249387.pdf",
+      "type": "official",
+      "title": "当社が利用する外部サービスへの不正アクセスによる",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

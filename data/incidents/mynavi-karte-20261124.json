@@ -1,0 +1,50 @@
+{
+  "id": "mynavi-karte-20261124",
+  "organization": {
+    "name": "マイナビ（マイナビウエディングなど5サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスに関連し、5サービスで扱う氏名・メールアドレス・電話番号などに漏洩の可能性",
+  "summary": "プレイドの「KARTE」への不正アクセスに関連し、マイナビ看護学生・マイナビバイト・マイナビウエディング・マイナビ学生の窓口・MATCHBOXで扱う氏名・メールアドレス・電話番号などの個人情報に漏洩の可能性がある。カード情報・マイナンバーは含まれない。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "各サービスで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "サービス別のみ公表。マイナビウエディング147,185件、MATCHBOX 122,685件、マイナビ学生の窓口6,871件、マイナビ看護学生4,643件、マイナビバイト66件（いずれも最大）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "学校名",
+    "企業担当者名"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.mynavi.jp/topics/post_55321.html",
+      "type": "official",
+      "title": "株式会社プレイドで発生した不正アクセスに伴う情報漏洩の可能性について | 株式会社マイナビ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

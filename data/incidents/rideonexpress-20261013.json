@@ -10,17 +10,17 @@
   "publication_kind": "followup",
   "occurred_on": null,
   "detected_on": "2026-10-05",
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-26",
   "verification": "official",
   "incident_type": "attack",
   "leak_status": "suspected",
   "summary": "公式サイト・アプリの登録情報を保管するサーバーへの攻撃を受け、漏えいの可能性を公表。",
   "impact": [
     {
-      "count": 6500000,
+      "count": 2100000,
       "unit": "records",
       "qualifier": "maximum_approximate",
-      "description": "漏えいした可能性のある登録情報の総件数"
+      "description": "氏名・電話番号・メールアドレス・生年月日。"
     }
   ],
   "data_types": [
@@ -54,6 +54,13 @@
       "title": "29日公表：システム障害による通期業績への影響を合理的に見積もれず、業績予想を取り下げ未定に変更。公式サイト・アプリ停止の一方、電話等で受注を継続。",
       "published_on": "2026-10-29",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://www.rideonexpresshd.co.jp/news/2026/11/4-51.html",
+      "type": "official",
+      "title": "「銀のさら」公式サイトの再開および個人情報漏えいの可能性の対象範囲修正のお知らせ（第4報）｜ニュースリリース&トピックス｜ニュース｜ライドオンエクスプレスホールディングス",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
     }
   ],
   "notes": "第3報を掲載。先行する障害告知の初報日は未確定。10月13日時点で漏えいの事実・範囲は未特定。家族や配送先の情報を含む可能性がある。サーバー運営会社は本文で社名を確認できずrelated_vendorは未設定。",
@@ -62,6 +69,11 @@
       "date": "2026-10-29",
       "summary": "29日公表：システム障害による通期業績への影響を合理的に見積もれず、業績予想を取り下げ未定に変更。公式サイト・アプリ停止の一方、電話等で受注を継続。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-26",
+      "summary": "第4報で、外部サーバーからデータが流出した事実はなかったとの報告を受け、漏えいの可能性のある対象を最大約650万件から最大約210万件（氏名・電話番号・メールアドレス・生年月日）に修正。",
+      "source_index": 2
     }
   ],
   "vendor_research": {
@@ -76,6 +88,10 @@
       {
         "source_index": 1,
         "status": "reviewed"
+      },
+      {
+        "source_index": 2,
+        "status": "partial"
       }
     ]
   }

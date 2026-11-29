@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 8522,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "事業申請者のメールアドレス。漏えいの有無と件数は確認中。"
+      "qualifier": "exact",
+      "description": "事業申請者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "「大阪府子ども・大学生等への食費支援事業」での情報漏えいのおそれについて／大阪府（おおさかふ）ホームページ [Osaka Prefectural Government]",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o090010/prs_51053.html",
+      "type": "official",
+      "title": "「大阪府子ども・大学生等への食費支援事業」での情報漏えいについて／大阪府（おおさかふ）ホームページ [Osaka Prefectural Government]",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "漏えいした事業申請者のメールアドレスは8,522件との報告を委託事業者から受けたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

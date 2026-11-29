@@ -1,0 +1,64 @@
+{
+  "id": "monogatari-forms-20261126",
+  "organization": {
+    "name": "物語コーポレーション（各ブランドサイトのお問い合わせフォームなど）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先が運用管理するシステムへの不正アクセスで各ブランドサイトのお問い合わせフォームの入力内容76,507件などが漏えい",
+  "summary": "委託先が運用管理する当社システムが第三者から不正アクセスを受け、各ブランドサイトのお問い合わせフォーム76,507件、SNS撮影の問い合わせフォーム302件、社内コンテスト応募フォーム2,990件の氏名・電話番号・メールアドレスなどが漏えいした。焼肉きんぐ公式アプリの事案とは別。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-11",
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先が運用管理するシステムへの第三者による断続的な攻撃。"
+  },
+  "impact": [
+    {
+      "count": 76507,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "各ブランドサイトのお問い合わせフォーム。"
+    },
+    {
+      "count": 302,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "SNS撮影に関するお問い合わせフォーム。"
+    },
+    {
+      "count": 2990,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "社内コンテスト用応募フォーム（従業員・内定者）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "お問い合わせ内容",
+    "会員番号",
+    "レシート画像",
+    "従業員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.monogatari.co.jp/news/261126_news/",
+      "type": "official",
+      "title": "委託先が運用管理する当社システムへの第三者からの不正アクセスによる個人情報漏えいに関するお詫び | NEWS | 物語コーポレーション",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

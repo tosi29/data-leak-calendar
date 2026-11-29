@@ -1,0 +1,47 @@
+{
+  "id": "nissan-sec-tradevision-20261127",
+  "organization": {
+    "name": "日産証券",
+    "sector": "企業・団体"
+  },
+  "title": "外部委託先の商品デリバティブ取引システムへの脆弱性を突いた不正アクセスで対面取引の顧客93名の氏名と注文情報が漏洩",
+  "summary": "子会社の日産証券の外部委託先トレードビジョンの商品デリバティブ取引システムで、アプリや管理者用プログラムの脆弱性を突いた不正アクセスがあり、対面取引の顧客93名の氏名と注文情報が漏洩した。住所・電話番号などを取得された痕跡は確認されていない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "外部委託先の取引システムのアプリや管理者用プログラムの脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 93,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対面取引の顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "注文情報"
+  ],
+  "related_vendor": "トレードビジョン",
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261127587800.pdf",
+      "type": "official",
+      "title": "外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第一報）",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "smaregi-ec-token-20261127",
+  "organization": {
+    "name": "スマレジ（スマレジEC）",
+    "sector": "企業・団体"
+  },
+  "title": "アクセストークン発行時の認証処理の不備を突いた不正アクセスで、スマレジECの顧客・販売代理店の担当者情報が閲覧・取得されたおそれ",
+  "summary": "アクセストークンの発行時の認証処理に不備があり、正規の認証手順を経ずにトークンを取得できる状態だったことから、11月6日8時25分から11月24日2時40分まで不正アクセスがあった。スマレジECの申し込み等で預かる顧客情報（販売代理店・販売店を含む会社名・店舗名、担当者の氏名・住所・電話番号・メールアドレス、契約・問い合わせ内容等）が閲覧または取得されたおそれがある。対象の範囲と項目は調査中。2026年9月公表の利用企業環境の事案とは別。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アクセストークン発行時の認証処理の不備。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "調査中。"
+    }
+  ],
+  "data_types": [
+    "会社名・店舗名",
+    "担当者の氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "契約・お問い合わせの内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ec.smaregi.jp/repeat/news/20261127-3/",
+      "type": "official",
+      "title": "スマレジECのお客様情報を管理する当社システムへの不正アクセスについて ｜ D2CならスマレジEC・リピート（旧：楽楽リピート）",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ktk-sol-server-20261106",
+  "organization": {
+    "name": "ケイティケイソリューションズ",
+    "sector": "企業・団体"
+  },
+  "title": "管理・運営するサーバー環境への不正アクセスで一部のメールサービス等の個人情報を含むデータが不正に取得・送信",
+  "summary": "2026年10月14日に管理・運営するサーバー環境への第三者による不正アクセスを検知し、一部のメールサービス等で個人情報を含むデータが不正に取得・送信されたことが判明した。11月27日の続報で件数を公表した。医療機関向け診療予約システム等は調査中。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-14",
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 37816,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "11月27日の続報で公表。"
+    }
+  ],
+  "data_types": [
+    "個人情報を含むデータ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ktk-sol.co.jp/news/19392.html",
+      "type": "official",
+      "title": "当社システムへの不正なアクセスに関するご報告（第一報） | メール誤送信防止、添付ファイル保護、なりすましメール対策、メール認証強化 DMARC/BIMI, S/MIME電子署名ならケイティケイソリューションズ",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.ktk-sol.co.jp/news/19439.html",
+      "type": "official",
+      "title": "当社システムへの不正なアクセスに関するご報告（第二報）追記 | メール誤送信防止、添付ファイル保護、なりすましメール対策、メール認証強化 DMARC/BIMI, S/MIME電子署名ならケイティケイソリューションズ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "続報で、個人情報を含むデータ37,816件が不正に取得・送信されたと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "minkabu-media-20261127",
+  "organization": {
+    "name": "ミンカブ・ジ・インフォノイド（MINKABU・みんかぶアセットプランナー）",
+    "sector": "企業・団体"
+  },
+  "title": "資産形成情報メディアと資産管理サービスのシステムへの不正アクセスでメールアドレス約15万3,000件等が漏洩した可能性",
+  "summary": "資産形成情報メディア「MINKABU」と資産管理サービス「みんかぶアセットプランナー」のシステムに第三者による不正アクセスがあり、メールアドレス約15万3,000件と、口座連携先・金額とみられる情報約1万9,000件が漏洩した可能性がある。パスワードの漏洩を示す痕跡は確認されていない。11月6日公表のメール配信サービスの事案とは別。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 153000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "メールアドレス。ほかに口座連携先・金額とみられる情報約1万9,000件。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "口座連携先",
+    "金額情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261127587952.pdf",
+      "type": "official",
+      "title": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩可能性に関するお知らせ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

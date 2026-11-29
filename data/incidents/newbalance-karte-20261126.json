@@ -1,0 +1,50 @@
+{
+  "id": "newbalance-karte-20261126",
+  "organization": {
+    "name": "ニューバランスジャパン（公式オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託先プレイドの「KARTE」への不正アクセスで会員の顧客番号・性別・生年月日など最大約374万件が影響",
+  "summary": "業務委託先プレイドの「KARTE」への第三者による不正アクセスで、公式オンラインストア会員の顧客番号・性別・生年月日・最終購入商品名最大約374万件と、ハッシュ化したメールアドレス約12万件が影響を受けた。氏名、電話番号、カード情報、パスワードは含まれない。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "公式オンラインストアで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3740000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "顧客番号・性別・生年月日・最終購入商品名。ほかにハッシュ化したメールアドレス約12万件。"
+    }
+  ],
+  "data_types": [
+    "顧客番号",
+    "性別",
+    "生年月日",
+    "最終購入商品名",
+    "ハッシュ化したメールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://company.newbalance.jp/press/2026/p-74134",
+      "type": "official",
+      "title": "NB公式 - ニュースリリース - 外部サービスにおける不正アクセスによる個人情報漏えいに関するお詫びとお知らせ New Balance【公式通販】",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

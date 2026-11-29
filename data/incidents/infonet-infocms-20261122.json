@@ -1,0 +1,74 @@
+{
+  "id": "infonet-infocms-20261122",
+  "organization": {
+    "name": "インフォネット（infoCMS共用サーバー）",
+    "sector": "企業・団体"
+  },
+  "title": "CMS「infoCMS」の共用サーバーへの不正アクセスで一部環境のデータ流出を確認、アカウント情報などが流出したおそれ",
+  "summary": "運用するコンテンツ管理システム「infoCMS」の共用サーバーの一部で第三者による不正アクセスの痕跡を確認し、顧客のWebサイトの公開を一時停止した。11月26日の第2報で、一部の環境でデータが外部に流出したことを示す記録を確認し、氏名や連絡先、パスワードを含むアカウント情報などが流出したおそれがあるとした。",
+  "published_on": "2026-11-22",
+  "first_published_on": "2026-11-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "非公表。調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "連絡先",
+    "アカウント情報",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.e-infonet.jp/news/detail.html?itemid=1067&dispmid=594",
+      "type": "official",
+      "title": "インフォネット（infoCMS共用サーバー）のお知らせ",
+      "published_on": "2026-11-22",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261124584682.pdf",
+      "type": "official",
+      "title": "当社子会社が運用するinfoCMSへの不正アクセスについて（インフォネットグループ適時開示）",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261126587182.pdf",
+      "type": "official",
+      "title": "当社子会社が運用する infoCMS への不正アクセスに関するお知らせ（第２報）",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-24",
+      "summary": "親会社インフォネットグループが適時開示で公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-11-26",
+      "summary": "第2報で一部の環境でデータが外部に流出したことを示す記録を確認し、氏名や連絡先、パスワードを含むアカウント情報などが流出したおそれがあるとした。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "valuehr-kenshin-20261125",
+  "organization": {
+    "name": "バリューHR（健診予約システム管理者版）",
+    "sector": "企業・団体"
+  },
+  "title": "バリューカフェテリアシステムの健診予約システム管理者版への不正アクセスで健診予約情報が閲覧・取得された可能性",
+  "summary": "バリューカフェテリアシステムの健診予約システム管理者版が11月21日に外部の第三者による不正アクセスを受け、個人情報を含む健診予約情報が閲覧または取得された可能性がある。健診結果などの要配慮個人情報の漏えいは確認していない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-21",
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "調査中。"
+    }
+  ],
+  "data_types": [
+    "健診予約情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.valuehr.com/news/news_20261125.html",
+      "type": "official",
+      "title": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

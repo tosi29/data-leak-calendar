@@ -1,0 +1,51 @@
+{
+  "id": "mec-karte-20261126",
+  "organization": {
+    "name": "三菱地所（NEW PORTデリバリープラットフォームなど8サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "利用する「KARTE」への不正アクセスで8サービスの利用者の内部ID・氏名・メールアドレス・生年月日などが漏えい",
+  "summary": "利用しているプレイドの「KARTE」が第三者による不正アクセスを受け、NEW PORTデリバリープラットフォームやみなとみらいポイントアプリなど8サービスの利用者の内部ID・氏名・メールアドレス・生年月日などが漏えいしたとの連絡を受けた。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "各サービスで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "サービス別のみ公表。update!MARUNOUCHI for workers 22,798件、NEW PORTデリバリープラットフォーム15,548件、三菱地所オフィス情報305件、みなとみらいポイントアプリ60,000件、ザクラブ・ロイヤルパークホテルズ3,554件など。"
+    }
+  ],
+  "data_types": [
+    "内部ID",
+    "氏名",
+    "メールアドレス",
+    "性別",
+    "生年月日",
+    "年齢"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.mec.co.jp/news/notice_detail/mec/261126.pdf",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

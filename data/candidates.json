@@ -1705,18 +1705,6 @@
     "note": "2026年11月26日調査：公表索引では各店舗がGoQSystemへの不正アクセスによる注文情報の漏えいを公表したとされるが、楽天市場の店舗ページがアクセス拒否で本文を確認できず保留。"
   },
   {
-    "id": "nov26-infonet-infocms-review",
-    "organization": "インフォネット（infoCMS共用サーバー）",
-    "reported_on": "2026-11-22",
-    "verification": "pending",
-    "reference_url": "https://www.e-infonet.jp/news/detail.html?itemid=1067&dispmid=594",
-    "reviewed_on": "2026-11-26",
-    "checked_urls": [
-      "https://www.e-infonet.jp/news/detail.html?itemid=1067&dispmid=594"
-    ],
-    "note": "2026年11月26日調査：共用サーバーへの不正アクセスの痕跡と顧客サイトの公開停止を公表。個人情報への影響は調査中で記載がないため保留。"
-  },
-  {
     "id": "nov26-culture-ex-datacenter-review",
     "organization": "カルチュア・エクスペリエンス（データセンター）",
     "reported_on": "2026-11-20",
@@ -1915,11 +1903,12 @@
     "reported_on": "2026-11-17",
     "verification": "pending",
     "reference_url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf",
-    "reviewed_on": "2026-11-26",
+    "reviewed_on": "2026-11-29",
     "checked_urls": [
-      "https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf"
+      "https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf",
+      "https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf"
     ],
-    "note": "2026年11月26日調査：公表索引では「KARTE」への不正アクセスで公式アプリ・オンラインストア会員の生年月日・性別・都道府県・郵便番号約700万件と、家族の子の生年月約5万件が外部へ漏えいしたとされるが、公式PDFが403で本文を確認できず保留。"
+    "note": "2026年11月26日調査：公表索引では「KARTE」への不正アクセスで公式アプリ・オンラインストア会員の生年月日・性別・都道府県・郵便番号約700万件と、家族の子の生年月約5万件が外部へ漏えいしたとされるが、公式PDFが403で本文を確認できず保留。 2026年11月29日再調査：11月27日の第二報（索引では約700万件の漏えいと調査完了）もアクセス拒否（403）で本文を確認できず継続。"
   },
   {
     "id": "nov26b-cd20d7cc20-review",
@@ -1956,5 +1945,53 @@
       "https://www.oricon.jp/news/notice/11124/"
     ],
     "note": "2026年11月26日調査：公表索引ではオーディション情報サイト「Deview」への不正アクセスで会員26名の応募画像58ファイルに不審なアクセスがあったとされるが、公式ページがアクセス拒否で本文を確認できず保留。"
+  },
+  {
+    "id": "nov29-biccamera-system-review",
+    "organization": "ビックカメラ（コジマ・ソフマップと連名）",
+    "reported_on": "2026-11-27",
+    "verification": "pending",
+    "reference_url": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf",
+    "reviewed_on": "2026-11-29",
+    "checked_urls": [
+      "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf"
+    ],
+    "note": "2026年11月29日調査：公表索引では一部システムへの不正アクセスで配送情報1,160件と法人顧客担当者のメールアドレス・氏名152,874件が閲覧または取得されたおそれとされるが、公式PDFの取得が通信エラーで失敗し本文を確認できず保留。11月2日・6日・10日公表の事案とは別とされる。"
+  },
+  {
+    "id": "nov29-peach-karte-review",
+    "organization": "Peach Aviation（KARTE）",
+    "reported_on": "2026-11-26",
+    "verification": "pending",
+    "reference_url": "https://www.flypeach.com/application/files/3617/9568/1472/20261126_INFO_JP.pdf",
+    "reviewed_on": "2026-11-29",
+    "checked_urls": [
+      "https://www.flypeach.com/application/files/3617/9568/1472/20261126_INFO_JP.pdf"
+    ],
+    "note": "2026年11月29日調査：公表索引では2025年8月まで利用していた「KARTE」への不正アクセスで氏名・生年月日・住所等が最大約944万件（のべ）漏えいとされるが、公式PDFの取得が通信エラーで失敗し本文を確認できず保留。11月20日のCuenote FCの候補とは別。"
+  },
+  {
+    "id": "nov29-mizuho-karte-review",
+    "organization": "みずほ銀行（KARTE）",
+    "reported_on": "2026-11-26",
+    "verification": "pending",
+    "reference_url": "https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf",
+    "reviewed_on": "2026-11-29",
+    "checked_urls": [
+      "https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf"
+    ],
+    "note": "2026年11月29日調査：公表索引では「KARTE」への不正アクセスで行内システム用の顧客管理番号最大33,224件の外部漏えいを確認とされるが、公式PDFがアクセス拒否（403）で本文を確認できず保留。"
+  },
+  {
+    "id": "nov29-cydas-cloudstorage-review",
+    "organization": "サイダス（WHI Holdings子会社）",
+    "reported_on": "2026-11-25",
+    "verification": "pending",
+    "reference_url": "https://www.whi-holdings.co.jp/ja/news/news-20261125.html",
+    "reviewed_on": "2026-11-29",
+    "checked_urls": [
+      "https://www.whi-holdings.co.jp/ja/news/news-20261125.html"
+    ],
+    "note": "2026年11月29日調査：導入業務で利用するクラウドストレージのアカウントが不正利用され導入業務に関する情報の一部が外部に漏洩したと公表。個人情報が含まれるかは本文に記載がなく保留。"
   }
 ]

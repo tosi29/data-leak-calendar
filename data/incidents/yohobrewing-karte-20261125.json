@@ -1,0 +1,60 @@
+{
+  "id": "yohobrewing-karte-20261125",
+  "organization": {
+    "name": "ヤッホーブルーイング（よなよなの里）",
+    "sector": "企業・団体"
+  },
+  "title": "2023年に利用していた「KARTE Signals」への不正アクセスで通販サイトの顧客情報最大2,994件が流出した可能性",
+  "summary": "2023年に利用していたプレイドの「KARTE Signals」への第三者による不正アクセスで、契約終了後も残っていた通販サイト「よなよなの里」の顧客情報最大2,994件が流出した可能性がある。住所、電話番号、カード情報等は含まれない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "過去に通販サイトで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2994,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "第二報で確定。うちメールアドレスを含むもの525件、残りはハッシュ化された情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://yohobrewing.com/press_room/event/karte01/",
+      "type": "official",
+      "title": "【重要】過去に利用していた外部サービス（KARTE）への不正アクセスに伴うお客様情報流出の可能性について（2026/11/25 12:00更新）｜ヤッホーブルーイング",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://yohobrewing.com/press_room/event/karte02/",
+      "type": "official",
+      "title": "【第二報】過去に利用していた外部サービス（KARTE）への不正アクセスに伴うお客様情報流出の可能性について（調査結果および対象確定のご報告）2026/11/26 12:30更新｜ヤッホーブルーイング",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-26",
+      "summary": "第二報で対象件数を2,994件に確定。氏名は含まれず、メールアドレスを含むものは525件。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

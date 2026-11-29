@@ -1,0 +1,47 @@
+{
+  "id": "aspit-notion-fireworks-20261127",
+  "organization": {
+    "name": "アスピット",
+    "sector": "企業・団体"
+  },
+  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで、AIとの対話内容に含まれる87名分の個人情報が漏えい",
+  "summary": "利用しているNotionの提供元の委託先Fireworks AIへの第三者による不正アクセスで、従業員とNotion AIの対話内容の一部が漏えいし、顧客・取引先と従業員の氏名など87名分の個人情報が含まれていた。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理委託先Fireworks AIへの第三者による不正アクセス。自社システムへの不正アクセスではない。"
+  },
+  "impact": [
+    {
+      "count": 87,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客・取引先と従業員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "Notion AIとの対話内容"
+  ],
+  "related_vendor": "Fireworks AI",
+  "sources": [
+    {
+      "url": "https://aspit.jp/news/news20261127/",
+      "type": "official",
+      "title": "外部クラウドツールの委託先への不正アクセスによる情報漏えいに関するお詫びとお知らせ | 業務効率UP・人手不足対策に | 飲食店向け一元管理システムASPIT",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

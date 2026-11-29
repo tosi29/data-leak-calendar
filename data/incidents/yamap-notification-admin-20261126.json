@@ -1,0 +1,49 @@
+{
+  "id": "yamap-notification-admin-20261126",
+  "organization": {
+    "name": "ヤマップ",
+    "sector": "企業・団体"
+  },
+  "title": "メールや通知の処理状況を確認するシステム画面への不正アクセスで延べ最大722人分の情報が閲覧された可能性",
+  "summary": "2026年11月25日にメールや通知の処理状況を確認するシステム画面へ第三者による不正アクセスがあり、通知先のメールアドレスやYAMAP STOREの顧客の氏名・電話番号・住所など延べ最大722人分の情報が閲覧された可能性がある。読み取られた情報で社員3名のアカウントに不正ログインされた。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 722,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "延べ人数。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corporate.yamap.co.jp/news/UgX5Wjfy",
+      "type": "official",
+      "title": "株式会社ヤマップ / YAMAP | 【お詫び】当社システムへの不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

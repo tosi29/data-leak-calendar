@@ -1,0 +1,47 @@
+{
+  "id": "sms-secure-samba-20261125",
+  "organization": {
+    "name": "エス・エム・エス（セキュアSAMBA）",
+    "sector": "企業・団体"
+  },
+  "title": "ファイル共有サービス「セキュアSAMBA」の設定不備などで顧客のユーザーID・パスワードなどが外部から閲覧できる状態",
+  "summary": "取引先とのファイル共有に利用するkubellストレージの「セキュアSAMBA」で、画面の公開範囲の設定不備などにより、顧客のユーザーID・パスワードなどのアカウント情報が外部から閲覧できる状態にあったと報告を受けた。対象範囲は調査中。KARTEの事案とは別。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "ファイル共有サービスの画面の公開範囲の設定不備など。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "調査中。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "パスワード"
+  ],
+  "related_vendor": "kubellストレージ",
+  "sources": [
+    {
+      "url": "https://www.bm-sms.co.jp/news-info/info_20261125/",
+      "type": "official",
+      "title": "当社が利用する外部サービス「セキュアSAMBA」における、情報漏えいのおそれに関するお詫びとお知らせ（第一報） | 株式会社エス・エム・エス",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

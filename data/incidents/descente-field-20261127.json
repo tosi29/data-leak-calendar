@@ -1,0 +1,48 @@
+{
+  "id": "descente-field-20261127",
+  "organization": {
+    "name": "デサント（DESCENTE Field）",
+    "sector": "企業・団体"
+  },
+  "title": "「DESCENTE Field」のシステムへのサイバー攻撃でユーザーの氏名・生年月日・プロフィール情報などが不正取得された可能性",
+  "summary": "DESCENTE Fieldのシステムに対するサイバー攻撃（不正アクセス）で、2026年11月22日時点のユーザーの氏名・生年月日・プロフィール情報などが不正取得された可能性がある。メールアドレスとログインパスワードは対象外。11月24日公表のDESCENTE STOREオンラインの事案とは別。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "非公表。2026年11月22日時点のユーザー。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "プロフィール情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.descente.co.jp/jp/important/261127imp/",
+      "type": "official",
+      "title": "【重要なお知らせ】不正アクセスによる情報取得の可能性およびシステムメンテナンスに関するお詫びとお知らせ - DESCENTE LTD.｜株式会社デサント",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

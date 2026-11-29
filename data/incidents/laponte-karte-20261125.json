@@ -1,0 +1,49 @@
+{
+  "id": "laponte-karte-20261125",
+  "organization": {
+    "name": "ラ・ポンテ（フィットちゃんランドセル）",
+    "sector": "企業・団体"
+  },
+  "title": "過去にマーケティングで利用した「KARTE」への不正アクセスでカタログ請求者33,222件の氏名・連絡先等が漏えい",
+  "summary": "マーケティングに利用していた外部委託先プレイドの「KARTE」への第三者による不正アクセスで、2023年にフィットちゃんランドセルのカタログを請求した33,222件の氏名・メールアドレス・電話番号・郵便番号などが漏えいした、またはその可能性がある。子どもの情報やカード情報は含まれない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "マーケティングで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 33222,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2023年のカタログ請求者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "郵便番号"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.fit-chan.com/support/news/info/2724/",
+      "type": "official",
+      "title": "【重要なお知らせとお詫び】当社の外部委託先である株式会社プレイド「KARTE」への不正アクセスに伴う、お客様情報の漏えいについて｜フィットちゃんランドセル 2027年度公式サイト",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

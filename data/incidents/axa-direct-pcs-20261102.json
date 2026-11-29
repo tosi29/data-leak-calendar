@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "流出の有無・影響範囲は確認できていない。"
+      "count": 494000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "うち2,697件は銀行口座情報を含む。"
     }
   ],
   "data_types": [],
@@ -44,6 +44,13 @@
       "title": "当社のお客さま専用マイページ「MyAXA」およびロードサービス委託先への不正アクセスに伴うお客さまの情報漏洩に関するお詫びとお知らせ（第2報）",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://www.axa-direct.co.jp/company/official_info/announce/2026/261127.html",
+      "type": "official",
+      "title": "当社のお客さま専用マイページ「My AXA」およびロードサービス委託先への不正アクセスに伴うお客さまの情報漏洩に関するお詫びとお知らせ（第3報） ｜自動車保険・バイク保険ならアクサ損害保険",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
   "updates": [
@@ -51,6 +58,11 @@
       "date": "2026-11-13",
       "summary": "第2報。プレステージ社が保有する当社顧客情報の一部が外部へ持ち出されたと11月2日に報告を受けたと公表。範囲と内容は調査中。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-27",
+      "summary": "第3報で、ロードサービス委託先の事案について、約49万4千件の氏名・住所・電話番号・車両情報など（うち2,697件は銀行口座情報を含む）が漏洩した可能性があると公表。",
+      "source_index": 2
     }
   ],
   "notes": "委託先のシステムに同社顧客の情報が含まれる。11月4日にページを更新（最終更新日表示）。委託先の最大約550万件とは合算しない。"

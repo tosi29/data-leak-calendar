@@ -1,0 +1,69 @@
+{
+  "id": "zozo-dev-env-20261127",
+  "organization": {
+    "name": "ZOZO（ZOZOTOWN開発環境等）",
+    "sector": "企業・団体"
+  },
+  "title": "ZOZOTOWNの開発環境・本番環境の一部とWEARの検証環境への不正アクセスで1人の漏えいを確認、最大約594万人分が漏えいしたおそれ",
+  "summary": "ZOZOTOWNの開発環境・本番環境の一部とWEAR by ZOZOの検証環境が第三者による不正アクセスを受け、1人の情報の漏えいを確認したほか、本番環境の最大約45.6万人、開発環境の最大約594万人、WEAR検証環境の最大2,020人の情報が漏えいしたおそれがある。カード情報・パスワードは含まれない。KARTEの事案とは別。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認。ログイン名、メールアドレス、郵便番号、電話番号など。"
+    },
+    {
+      "count": 456000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいしたおそれ（ZOZOTOWN本番環境）。"
+    },
+    {
+      "count": 5940000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいしたおそれ（ZOZOTOWN開発環境。退会者を含む）。"
+    },
+    {
+      "count": 2020,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "漏えいしたおそれ（WEAR by ZOZO検証環境）。"
+    }
+  ],
+  "data_types": [
+    "ログイン名",
+    "メールアドレス",
+    "郵便番号",
+    "電話番号",
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.zozo.com/information/20261127-029115/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ - 株式会社ZOZO",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

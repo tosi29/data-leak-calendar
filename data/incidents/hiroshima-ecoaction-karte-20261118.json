@@ -1,0 +1,52 @@
+{
+  "id": "hiroshima-ecoaction-karte-20261118",
+  "organization": {
+    "name": "広島県（広島みんなでエコアクション！キャンペーン）",
+    "sector": "自治体"
+  },
+  "title": "キャンペーンの委託事業者が使う「KARTE」への不正アクセスで利用者の内部管理用の番号が漏えい",
+  "summary": "「広島みんなでエコアクション！キャンペーン」の委託事業者モアクトが利用するプレイドの「KARTE」への不正アクセスで、参加者を含む一部の利用者の内部管理用の番号（英数字の識別子）の漏えいが確認された。氏名やメールアドレスなど本人を直接特定できる情報の漏えいはなかった。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託事業者が利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "非公表。"
+    }
+  ],
+  "data_types": [
+    "内部管理用の番号"
+  ],
+  "related_vendor": "モアクト／株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html",
+      "type": "official",
+      "title": "「広島みんなでエコアクション！キャンペーン」で利用する外部サービスへの不正アクセスに関する御報告 | 広島県",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "内部管理用の番号の漏えいを確認し、本人を直接特定できる情報の漏えいはなかったと更新。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mrmax-karte-20261125",
+  "organization": {
+    "name": "ミスターマックス（MrMaxアプリ・オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先プレイドの「KARTE」への不正アクセスで会員の会員ID・氏名・連絡先など最大1,806,330件が流出した可能性",
+  "summary": "グループのミスターマックスの委託先であるプレイドの「KARTE」が第三者による不正アクセスを受け、MrMaxアプリとオンラインストアの会員の会員ID・氏名・メールアドレス・電話番号・住所が最大1,806,330件流出した可能性がある。カード情報とパスワードは流出していない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アプリ・オンラインストアで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1806330,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "アプリとオンラインストアの会員。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.mrmaxhd.co.jp/release/upload/20261125_release.pdf",
+      "type": "official",
+      "title": "当社が利用する外部サービス「KARTE」への不正アクセスに伴う",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

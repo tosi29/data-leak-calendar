@@ -1,0 +1,48 @@
+{
+  "id": "palsystem-sagawa-20261126",
+  "organization": {
+    "name": "パルシステム（佐川急便の配送分）",
+    "sector": "企業・団体"
+  },
+  "title": "配送委託先の佐川急便「お荷物問い合わせサービス」への不正アクセスで組合員のお届け先情報が流出した可能性",
+  "summary": "配送委託先の佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセスで、カタログ「くらしと生協」の商品を2026年6月21日～9月30日に佐川急便で受け取った組合員のお届け先の氏名・住所・電話番号が流出した可能性がある。対象者数118,806人はのべ利用者数。KARTEの事案とは別。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "配送委託先の荷物問い合わせサービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 118806,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "のべ利用者数。流出が確認された人数ではない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://information.pal-system.co.jp/press/20261126-incident/",
+      "type": "official",
+      "title": "「くらしと生協」配送委託先（佐川急便）への不正アクセスに伴う個人情報流出の可能性について | お知らせ | 生協の宅配パルシステム",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

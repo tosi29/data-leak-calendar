@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": "2026-11-13",
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-26",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 707852,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "調査中。"
+      "qualifier": "exact",
+      "description": "ジャンプキャラクターズストア会員の生年月日（性別は707,681件）。ほかに3サービスの顧客の管理用符号が最大で計64,686件。"
     }
   ],
   "data_types": [
@@ -46,8 +46,21 @@
       "title": "メールマガジン等の一時配信停止のお知らせ | web Sportiva (スポルティーバ)",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.shueisha.co.jp/wp-content/uploads/2026/11/20261126.pdf",
+      "type": "official",
+      "title": "株式会社プレイド提供「KARTE」への不正アクセスによる",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-26",
+      "summary": "続報で、ジャンプキャラクターズストアの会員の生年月日707,852件・性別707,681件と、3サービスの顧客の管理用符号（最大で計64,686件）が漏洩したと公表。氏名・住所・メールアドレス・パスワード・カード情報は含まれない。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

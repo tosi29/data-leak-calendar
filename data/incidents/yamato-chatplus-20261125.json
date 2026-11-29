@@ -1,0 +1,48 @@
+{
+  "id": "yamato-chatplus-20261125",
+  "organization": {
+    "name": "ヤマトホールディングス（外国語チャット）",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせ対応に使うチャットプラスのサーバーへの不正アクセスで外国語チャット利用者の氏名・住所・電話番号が漏洩した可能性",
+  "summary": "問い合わせ対応に利用するチャットプラスのチャットサービスの一部サーバーが第三者による不正アクセスを受け、外国語での依頼を受け付けるチャットの利用者の氏名・住所・電話番号が漏洩した可能性がある。チャットでの問い合わせ受付を停止している。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "チャットサービス提供元の一部サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "非公表。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "チャットプラス",
+  "sources": [
+    {
+      "url": "https://www.yamato-hd.co.jp/important/info_261125_1.html",
+      "type": "official",
+      "title": "当社サービスでお問い合わせ対応に利用しているチャットサービスへの不正アクセスに伴う個人情報漏洩の可能性について（2026年11月25日 11:30時点） | ヤマトホールディングス株式会社",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

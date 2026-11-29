@@ -1,0 +1,53 @@
+{
+  "id": "yamagatabank-mikatano-karte-20261124",
+  "organization": {
+    "name": "山形銀行（Mikatano）",
+    "sector": "企業・団体"
+  },
+  "title": "マネーフォワードエックスの「Mikatano」が使う「KARTE」への不正アクセスでメールアドレス87件と固有識別子109件が漏えい",
+  "summary": "資金管理サービスなど「Mikatanoシリーズ」を提供するマネーフォワードエックスが利用するプレイドの「KARTE」への不正アクセスで、登録されたメールアドレス87件と固有識別子109件が漏えいしたとの報告を受けた。氏名・口座情報・ログインパスワード等は含まれない。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Mikatanoシリーズで利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 109,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "固有識別子。"
+    },
+    {
+      "count": 87,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "固有識別子"
+  ],
+  "related_vendor": "マネーフォワードエックス／株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.yamagatabank.co.jp/release/pdf/3456.pdf",
+      "type": "official",
+      "title": "「Mikatano シリーズ」で利用する外部サービスにおける情報漏えいについてのお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

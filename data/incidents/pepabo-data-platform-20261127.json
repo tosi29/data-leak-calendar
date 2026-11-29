@@ -1,0 +1,51 @@
+{
+  "id": "pepabo-data-platform-20261127",
+  "organization": {
+    "name": "GMOペパボ（ロリポップ!レンタルサーバーなど4サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "内部システムへの不正アクセスでデータ分析基盤を経由して4サービスの顧客情報516,564件が外部に持ち出された",
+  "summary": "内部システムへの不正アクセスで、データ分析基盤を経由して「ロリポップ!レンタルサーバー」など4サービスの顧客情報516,564件（氏名・郵便番号・都道府県・メールアドレスなど）が外部に持ち出された。一部顧客の仮設定の初期パスワードやBasic認証のID・パスワードも含まれ、変更（無効化）を完了した。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 516564,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "4サービスの顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "郵便番号",
+    "都道府県",
+    "メールアドレス",
+    "初期パスワード",
+    "Basic認証のID・パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://pepabo.com/news/information/202611271430/",
+      "type": "official",
+      "title": "当社サービスに対する不正アクセスによるお客様情報の漏えいについて | GMOペパボ株式会社",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

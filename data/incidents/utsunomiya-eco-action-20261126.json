@@ -1,0 +1,50 @@
+{
+  "id": "utsunomiya-eco-action-20261126",
+  "organization": {
+    "name": "宇都宮市（エコ・アクション・ポイント）",
+    "sector": "自治体"
+  },
+  "title": "市が利用する「エコ・アクション・ポイント」のシステムへの不正アクセスで市の登録者6,257人の情報が漏えいした可能性",
+  "summary": "市が利用する「エコ・アクション・ポイント」のシステムで不正アクセスがあったと運営事業者から報告を受けた。氏名・メールアドレス・生年月日・住所・電話番号などが漏えいした可能性があり、対象は会員最大9.8万人、うち市の登録者は6,257人。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "運営事業者のシステムへの第三者による攻撃。"
+  },
+  "impact": [
+    {
+      "count": 6257,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "市の登録者。サービス全体では最大9.8万人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ティーエムエルデ",
+  "sources": [
+    {
+      "url": "https://www.city.utsunomiya.lg.jp/kurashi/kankyo/1034538/ondanka/1050192.html",
+      "type": "official",
+      "title": "エコ・アクション・ポイントシステムへの不正アクセスによる個人情報漏えいのおそれについて｜宇都宮市公式Webサイト",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cinca-internal-server-20261126",
+  "organization": {
+    "name": "シンカ",
+    "sector": "企業・団体"
+  },
+  "title": "社内業務システムのサーバーへの不正アクセスで「カイクラ」契約企業の請求先データなど5,286件が漏えい",
+  "summary": "社内業務システムのサーバーが第三者による不正アクセスを受け、「カイクラ」契約企業の請求先データや代理店・パートナー企業の情報など5,286件が読み出され漏えいしたことを確認した。「カイクラ」への不正アクセスは確認されていない。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 5286,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "契約企業の請求先データ、代理店・パートナー企業の情報など。"
+    }
+  ],
+  "data_types": [
+    "請求先情報",
+    "取引先担当者情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261126586941.pdf",
+      "type": "official",
+      "title": "弊社社内業務システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "osaka-u-anpic-arara-20261127",
+  "organization": {
+    "name": "大阪大学（安否確認システムANPIC）",
+    "sector": "教育・研究"
+  },
+  "title": "安否確認システムのメール配信委託先アララへの不正アクセスで学生・教職員のメールアドレス51,891件が漏えい",
+  "summary": "安否確認システム「ANPIC」のメール配信委託先アララへの2026年10月28日の不正アクセスで、学生32,112件と教職員19,779件の登録メールアドレス計51,891件が外部に漏えいした。氏名などその他の情報の漏えいは確認されていない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信委託先アララへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 51891,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "学生32,112件、教職員19,779件。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.osaka-u.ac.jp/ja/news/topics/2026/11/27001",
+      "type": "official",
+      "title": "委託事業者における個人情報漏えいについて － 大阪大学",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

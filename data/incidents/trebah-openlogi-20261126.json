@@ -1,0 +1,48 @@
+{
+  "id": "trebah-openlogi-20261126",
+  "organization": {
+    "name": "トレバ（サイバーステップホールディングス子会社）",
+    "sector": "企業・団体"
+  },
+  "title": "景品の配送委託先オープンロジへの不正アクセスで2019～2020年のお届け先情報31,730件が漏えい",
+  "summary": "子会社トレバが景品の配送業務を委託していたオープンロジのシステムが第三者による不正アクセスを受け、2019年8月～2020年8月の委託分のお届け先の氏名・住所・電話番号31,730件が漏えいしたとの報告を受けた。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "配送委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 31730,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2019年8月～2020年8月の委託分のお届け先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261126586608.pdf",
+      "type": "official",
+      "title": "業務委託企業への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-11-29"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

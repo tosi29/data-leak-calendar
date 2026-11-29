@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2105,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "事業申請者のメールアドレス。漏えいの有無・件数は大阪府が調査中。申請システムから漏えいした本人確認書類画像12名分に堺市民は含まれない。"
+      "qualifier": "exact",
+      "description": "堺市民の申請者のメールアドレス。事業全体では8,522件。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "「大阪府子ども・大学生等への食費支援事業」における情報漏えいのおそれについて",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r811/081127_02.files/1127_02.pdf",
+      "type": "official",
+      "title": "メール配信サービス等に対する不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-11-29"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "事業全体で申請者のメールアドレス8,522件（うち堺市民2,105件）が漏えいしたと大阪府から報告があったと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }
