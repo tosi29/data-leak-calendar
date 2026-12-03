@@ -1,0 +1,56 @@
+{
+  "id": "nikkanren-system-20261127",
+  "organization": {
+    "name": "日本マンション管理士会連合会",
+    "sector": "企業・団体"
+  },
+  "title": "管理運営するシステムへの不正アクセスで登録マンション管理士等2,626名分と診断3,699案件の情報に漏えいのおそれ",
+  "summary": "管理運営するシステムが11月2日に不正アクセスを受け、Webサイトの脆弱性が悪用された可能性がある。登録マンション管理士等2,626名分（うち銀行口座情報739名分）とマンション管理適正化診断サービスの3,699案件の情報が漏えいしたおそれがある。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-02",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "Webサイトの脆弱性が悪用された可能性。"
+  },
+  "impact": [
+    {
+      "count": 2626,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "登録マンション管理士等（うち銀行口座情報739名分）。"
+    },
+    {
+      "count": 3699,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "診断サービスの案件情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "銀行口座情報",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nikkanren.org/info/20261127/",
+      "type": "official",
+      "title": "当会が管理運営するシステムへの不正アクセスによる情報漏えいのおそれについて - 日本マンション管理士会連合会",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

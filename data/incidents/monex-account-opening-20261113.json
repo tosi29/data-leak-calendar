@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,16 +22,16 @@
   },
   "impact": [
     {
-      "count": 1130000,
+      "count": 1125501,
       "unit": "records",
-      "qualifier": "maximum",
-      "description": "2019年10月16日以降にオンライン口座開設申込で登録されたメールアドレス（重複・未完了を含む）。"
+      "qualifier": "exact",
+      "description": "口座開設申込時に登録されたメールアドレス。"
     },
     {
       "count": 1592,
       "unit": "images",
       "qualifier": "exact",
-      "description": "本人確認書類の画像データ。"
+      "description": "本人確認書類の画像データ（462名分）。"
     }
   ],
   "data_types": [
@@ -46,8 +46,21 @@
       "title": "外部委託先が運営・管理する一部の口座開設システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000596.000005159.html",
+      "type": "official",
+      "title": "外部委託先が運営・管理する一部の口座開設システムへの不正アクセスに関する調査結果およびお客様対応について（第2報） | マネックス証券株式会社のプレスリリース",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "続報で、メールアドレス1,125,501件と本人確認書類の画像データ1,592件（462名分）の外部への漏えいを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "10月20日に口座開設受付の停止を公表していた（公式ページはアクセス拒否で本文未確認）。口座番号・パスワードは漏えいしていない。"
 }

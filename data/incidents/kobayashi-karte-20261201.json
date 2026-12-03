@@ -1,0 +1,47 @@
+{
+  "id": "kobayashi-karte-20261201",
+  "organization": {
+    "name": "小林製薬（終了した通信販売事業）",
+    "sector": "企業・団体"
+  },
+  "title": "終了した通販事業で使っていた「KARTE」への不正アクセスで顧客の「お客様番号」と「年齢」6万件が漏えい",
+  "summary": "2025年12月に終了した通信販売事業で利用していたプレイドの「KARTE」への不正アクセスで、契約終了後も同社システムに残っていた顧客の「お客様番号」と「年齢」6万件が漏えいした。氏名・連絡先・カード情報・パスワードは含まれない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 60000,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "お客様番号と年齢。"
+    }
+  ],
+  "data_types": [
+    "お客様番号",
+    "年齢"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.kobayashi.co.jp/newsrelease/2026/20261201_02/",
+      "type": "official",
+      "title": "外部サービス（KARTE）への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ | ニュースリリース | 小林製薬株式会社",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

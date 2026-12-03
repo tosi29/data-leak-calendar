@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": "2026-08-01",
   "detected_on": null,
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-12-01",
   "incident_type": "attack",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "impact": [
     {
       "count": null,
@@ -42,6 +42,13 @@
       "title": "不正アクセスおよび情報流出の可能性に関するお知らせ（第2報）",
       "published_on": "2026-08-17",
       "checked_on": "2026-10-18"
+    },
+    {
+      "url": "https://www.daisen.co.jp/news/000239.html",
+      "type": "official",
+      "title": "不正アクセスに関するご報告（第3 報）｜株式会社大仙",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
     }
   ],
   "notes": "8月3日は初報日、8月17日は第2報。個人情報を含む影響範囲を調査中であり、ネット掲載を個人情報の流出確認とは扱わない。",
@@ -50,6 +57,11 @@
       "date": "2026-08-17",
       "summary": "関連する可能性のある情報のネット掲載を確認。自社からの流出か、対象者・情報項目・件数は未確認。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "第3報で、サーバーに保存されていた情報の一部が外部に漏えいしたことを確認し、対象者へ書面で通知したと公表。外部接続環境を経由した不正アクセスが主な原因と判明した。",
+      "source_index": 2
     }
   ],
   "verification": "official",

@@ -1,0 +1,49 @@
+{
+  "id": "yamaguchi-kirara-bizmanager-20261202",
+  "organization": {
+    "name": "山口県（山口きらら博記念公園）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者の「BIZ MANAGER」への不正アクセスで公園利用者の情報30件が漏えい",
+  "summary": "山口きらら博記念公園の指定管理者きらら未来創発パートナーズが運用する施設運営管理システム「BIZ MANAGER」に第三者の不正アクセスがあり、利用者情報30件が外部へ漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "指定管理者が運用する「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "施設利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ミズノ株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.yamaguchi.lg.jp/press/372270.html",
+      "type": "official",
+      "title": "山口きらら博記念公園における個人情報の漏えいについて - 山口県ホームページ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "ミズノの公表と対象が重複する。"
+}

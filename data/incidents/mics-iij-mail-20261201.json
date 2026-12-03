@@ -1,0 +1,47 @@
+{
+  "id": "mics-iij-mail-20261201",
+  "organization": {
+    "name": "ミクスネットワーク（メールサービス）",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託先IIJのサーバーへの不正アクセスでメールサービス利用者のメールアドレスとパスワードに流出の可能性",
+  "summary": "業務委託先のインターネットイニシアティブ（IIJ）でメールアドレスとパスワードなどを保管していたサーバーへの不正アクセスが確認され、メールサービスの顧客のメールアドレスとパスワードが外部へ流出した可能性がある。対象範囲はIIJが調査中で、全利用者にパスワード変更を求めている。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "業務委託先IIJのサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "メールサービスの利用者。範囲は調査中。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "メールパスワード"
+  ],
+  "related_vendor": "株式会社インターネットイニシアティブ",
+  "sources": [
+    {
+      "url": "https://www.catvmics.ne.jp/info/incident_mail/",
+      "type": "official",
+      "title": "当社業務委託先への不正アクセスによる 情報流出の可能性に関するお知らせ | ミクスネットワーク",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "IIJのISP向けMailSaaSソリューションの事案の利用事業者の公表。IIJの公表と対象が重複する可能性がある。"
+}

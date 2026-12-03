@@ -1,0 +1,51 @@
+{
+  "id": "tabechoku-server-20261130",
+  "organization": {
+    "name": "ビビッドガーデン（食べチョク）",
+    "sector": "企業・団体"
+  },
+  "title": "産直通販サイト「食べチョク」のサーバーへの脆弱性を突いた不正アクセスで購入者・生産者などの情報が漏えい",
+  "summary": "産直通販サイト「食べチョク」のサーバーが11月27日にソフトウェアの脆弱性を突いた不正アクセスを受け、購入者・生産者・ふるさと納税利用者の氏名・住所・電話番号・メールアドレス、変換後のパスワード、生産者の口座情報などが漏えいした。対象人数は精査中。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-27",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サーバーのソフトウェアの脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "購入者・生産者・ふるさと納税利用者。人数は精査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "変換後のパスワード",
+    "生産者の口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://vivid-garden.co.jp/news/20261130-security-incident",
+      "type": "official",
+      "title": "株式会社ビビッドガーデン｜不正アクセスによる個人情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "ふるさと納税などで利用する自治体（新潟県、富山県、埼玉県など）の公表と対象が重複する。"
+}

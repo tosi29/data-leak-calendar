@@ -1,0 +1,59 @@
+{
+  "id": "numazu-gym-bizmanager-20261127",
+  "organization": {
+    "name": "沼津市（沼津市総合体育館）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者の施設運営管理システムへの不正ログインで総合体育館の個人登録者8,202件の個人情報が漏洩",
+  "summary": "沼津市総合体育館の指定管理者が運用する施設運営管理システム「BIZ MANAGER」の管理画面に第三者が不正ログインし、個人登録者全件8,202件の情報が閲覧・ダウンロードされた。12月2日の第二報で、団体等の情報2,730件の閲覧も判明した。",
+  "published_on": "2026-11-27",
+  "first_published_on": null,
+  "publication_kind": "unknown",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "指定管理者の構成企業ミズノが運用する「BIZ MANAGER」の管理画面への不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 8202,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人登録者全件。"
+    },
+    {
+      "count": 2730,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "新たに閲覧が確認された団体1,817件・個人913件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴"
+  ],
+  "related_vendor": "ミズノ株式会社",
+  "sources": [
+    {
+      "url": "https://city.numazu.shizuoka.jp/kurashi/sports/sports/topics/1127/index.htm",
+      "type": "official",
+      "title": "沼津市総合体育館における個人情報の漏洩について（第二報）／沼津市",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "カレンダー日は取得できた第二報の更新日。初報は11月27日（索引による）。ミズノの公表と対象が重複する。"
+}

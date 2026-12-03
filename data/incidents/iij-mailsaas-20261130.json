@@ -1,0 +1,47 @@
+{
+  "id": "iij-mailsaas-20261130",
+  "organization": {
+    "name": "インターネットイニシアティブ（ISP向けMailSaaSソリューション）",
+    "sector": "企業・団体"
+  },
+  "title": "ISP向けメールサービスのサーバへの不正アクセスで最大13事業者のメールアドレスとパスワード最大309,342件に漏えいの可能性",
+  "summary": "ISP・ケーブルテレビ事業者向けの「ISP向けMailSaaSソリューション」のサーバ1台が不正アクセスを受け、最大13事業者のメールアドレスとメールパスワード情報最大309,342件が漏えいした可能性がある。IIJmioなど個人向けサービスでは被害は確認されていない。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-19",
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メールサービスのサーバへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 309342,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "メールアドレスとメールパスワード情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "メールパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
+      "type": "official",
+      "title": "「ISP向けMailSaaSソリューション」への不正アクセスについて | IIJについて | IIJ",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "利用事業者（ミクスネットワークなど）の公表と対象が重複する。11月4日公表の「アララメッセージ」の事案とは別に記録する。"
+}

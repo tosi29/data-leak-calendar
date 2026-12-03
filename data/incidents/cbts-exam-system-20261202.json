@@ -1,0 +1,54 @@
+{
+  "id": "cbts-exam-system-20261202",
+  "organization": {
+    "name": "シー・ビー・ティ・ソリューションズ（試験運営システム）",
+    "sector": "企業・団体"
+  },
+  "title": "試験運営システムへの不正なリクエストで9試験の受験者のログインID・パスワードが改ざん、マイページの閲覧も確認",
+  "summary": "運営する試験申込・受験システムに11月28日に不正なリクエストが送信され、9つの試験の受験者のログインID・パスワードが改ざんされた。ニュース時事能力検定（約53万件）ではマイページの閲覧も確認し、他の8試験（約68万件）は改ざんのみとしている。決済情報と試験問題の流出はない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "試験運営システムへの第三者による不正なリクエスト。"
+  },
+  "impact": [
+    {
+      "count": 530000,
+      "unit": "accounts",
+      "qualifier": "approximate",
+      "description": "マイページの閲覧も確認されたニュース時事能力検定の受験者アカウント。"
+    },
+    {
+      "count": 680000,
+      "unit": "accounts",
+      "qualifier": "approximate",
+      "description": "ログインID・パスワードの改ざんのみが確認された8試験の受験者アカウント。"
+    }
+  ],
+  "data_types": [
+    "ログインID",
+    "パスワード",
+    "マイページの登録情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cbt-s.com/examinee/news/detail/9474.html",
+      "type": "official",
+      "title": "試験運営システムへの不正アクセスに関するお詫びとお知らせ | CBT-Solutions CBT/PBT試験 受験者ポータルサイト",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

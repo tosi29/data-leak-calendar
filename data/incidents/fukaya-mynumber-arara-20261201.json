@@ -1,0 +1,46 @@
+{
+  "id": "fukaya-mynumber-arara-20261201",
+  "organization": {
+    "name": "深谷市（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "交付予約システムの提供事業者TKCが使う「アララメッセージ」への不正アクセスで予約登録者のメールアドレス1,680件が漏えい",
+  "summary": "マイナンバーカード交付予約・管理システムの提供事業者TKCが利用するアララの「アララメッセージ」への不正アクセスで、予約システムに登録した人のメールアドレス1,680件が漏えいしたとの報告を受けた。住所・氏名・マイナンバーの流出はない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "TKCが利用するアララの「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1680,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "予約システム登録者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.fukaya.saitama.jp/kurashi/tetsuzuki/jukicard/21013.html",
+      "type": "official",
+      "title": "マイナンバーカード交付予約・管理システムで使用しているメール配信サービスへの不正アクセスによる影響について／深谷市ホームページ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "walkey-app-20261130",
+  "organization": {
+    "name": "walkey（walkeyアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "トレーニング動画配信サイトのトレーナー用アカウントへの不正ログインで氏名・既往歴などが閲覧・取得された可能性",
+  "summary": "walkeyアプリ（walkey Labのトレーニング動画配信サイト）に第三者の不正アクセスがあり、氏名・生年月日・メールアドレス・身長・体重・既往歴・運動履歴などが閲覧・取得された可能性がある。推測されたテスト用アカウントと同じパスワードのトレーナー用アカウントに不正ログインされた可能性が高い。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "推測されたパスワードによるトレーナー用アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "利用者。人数は本文に記載なし。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "メールアドレス",
+    "身長・体重",
+    "既往歴",
+    "運動履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://walkey.co.jp/personal/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD/",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ｜お知らせ｜walkey - 100年歩ける人生を",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "nttdata-loan-platform-20261202",
+  "organization": {
+    "name": "NTTデータ（ローンデジタルプラットフォーム）",
+    "sector": "企業・団体"
+  },
+  "title": "京都銀行に提供する個人ローン申込受付サイトへの不正アクセスで利用者10,638名の情報が漏えい",
+  "summary": "京都銀行に提供する「ローンデジタルプラットフォーム」の個人ローン申込受付サイトで第三者の不正アクセスがあり、利用者10,638名の氏名・住所・電話番号・申込に関する情報と、26名の本人確認書類の画像データが漏えいした。同基盤を使う他の金融機関では漏えいは確認されていない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-30",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "個人ローン申込受付サイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10638,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "申込受付サイトの利用者。"
+    },
+    {
+      "count": 26,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "本人確認書類の画像データの対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "申込に関する情報",
+    "本人確認書類の画像"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nttdata.com/global/ja/news/release/2026/120200/",
+      "type": "official",
+      "title": "ローンデジタルプラットフォームにおける個人情報漏えいについて | NTTデータグループ - NTT DATA GROUP",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "京都銀行の公表と対象が重複する。"
+}

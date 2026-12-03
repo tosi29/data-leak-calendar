@@ -1,0 +1,46 @@
+{
+  "id": "chibabank-jcb-karte-20261127",
+  "organization": {
+    "name": "千葉銀行（JCBカード）",
+    "sector": "企業・団体"
+  },
+  "title": "JCBが利用する「KARTE」への不正アクセスで千葉銀行取扱いのJCBカード会員の管理コード値約1,031件が漏えい",
+  "summary": "千葉銀行が取り扱うJCBカードに関連し、JCBが利用するプレイドの「KARTE」への不正アクセスで、案内の識別に使うJCB社内の管理コード値約1,031件が漏えいした。カード番号・氏名・連絡先は含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "JCBが利用するプレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1031,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "JCB社内で利用する管理コード値。"
+    }
+  ],
+  "data_types": [
+    "管理コード値"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.chibabank.co.jp/news/news20261127_02",
+      "type": "official",
+      "title": "株式会社千葉銀行 株式会社ジェーシービーが利用する「KARTE」への不正アクセスによる 情報漏えいについて 株式会社千葉銀行（取締役頭取 米本 努、以下「当行」）が取り扱う JCB カードに関連し て、株式会社ジェーシービー（以下「JCB ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "JCBの公表と対象が重複する可能性がある。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cydas-cloudstorage-20261125",
+  "organization": {
+    "name": "サイダス（WHI Holdings子会社）",
+    "sector": "企業・団体"
+  },
+  "title": "導入業務で使うクラウドストレージへの不正ログインで顧客10社の2,222ファイルがダウンロードされ、一部が攻撃者のサイトに掲載",
+  "summary": "子会社サイダスがCOMPANY Talent Management 2.0の導入業務で利用するクラウドストレージで、11月15日に従業員1名のアカウントへ海外から不正ログインがあり、顧客10社の計2,222ファイルがダウンロードされた。要配慮個人情報を含む従業員情報などが含まれ、一部は攻撃者のサイトに掲載された。影響人数は不明。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-15",
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員アカウントへの海外からの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 2222,
+      "unit": "documents",
+      "qualifier": "exact",
+      "description": "顧客10社のファイル。影響人数は不明。"
+    }
+  ],
+  "data_types": [
+    "顧客企業の従業員情報（要配慮個人情報を含む）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.whi-holdings.co.jp/ja/news/news-20261125.html",
+      "type": "official",
+      "title": "不正アクセスによる情報漏洩に関するお知らせ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html",
+      "type": "official",
+      "title": "不正アクセスによる情報漏洩に関するお知らせ（第2報） | ニュースリリース | 株式会社WHI Holdings",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "summary": "第2報で、顧客10社の計2,222ファイルのダウンロードと、要配慮個人情報を含む従業員情報が含まれること、一部が攻撃者のサイトに掲載されたことを公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

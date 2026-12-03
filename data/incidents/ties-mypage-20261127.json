@@ -1,0 +1,47 @@
+{
+  "id": "ties-mypage-20261127",
+  "organization": {
+    "name": "タイズ（求職者向けマイページ）",
+    "sector": "企業・団体"
+  },
+  "title": "求職者向けマイページへの不正アクセスでメッセージ119件のやりとりと電話番号が閲覧された可能性",
+  "summary": "求職者向けマイページが11月20日から22日に第三者の不正アクセスを受け、利用認証とデータベースの設定の不備により、メッセージ機能を利用した119件のやりとりの内容や電話番号が閲覧された可能性がある。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-20",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "利用認証とデータベースの設定の不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 119,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メッセージ機能のやりとり。"
+    }
+  ],
+  "data_types": [
+    "メッセージの内容",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ee-ties.com/news/435173/",
+      "type": "official",
+      "title": "【お詫びとお知らせ】当社マイページへの不正アクセスによる個人情報漏えいの可能性について｜お知らせ｜メーカー転職エージェント「タイズ」",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

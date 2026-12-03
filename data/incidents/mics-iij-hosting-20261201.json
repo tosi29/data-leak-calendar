@@ -1,0 +1,47 @@
+{
+  "id": "mics-iij-hosting-20261201",
+  "organization": {
+    "name": "ミクスネットワーク（Webホスティング）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先IIJが運用するWebホスティングサーバーへの不正アクセスでFTP・ホームページアカウントのパスワードに流出の可能性",
+  "summary": "業務委託先のIIJが運用するサーバーへの不正アクセスでWebホスティングサービスを停止した。FTP/ホームページアカウントのユーザー名・パスワードが流出した可能性があり、不正なプログラムの実行も確認したため、サーバー上の顧客のWebサイトデータを削除しCGIサービスを終了する。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "業務委託先IIJが運用するサーバーへの第三者による不正アクセスと不正なプログラムの実行。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "Webホスティングの利用者アカウント。件数は非公表。"
+    }
+  ],
+  "data_types": [
+    "FTP/ホームページアカウントのユーザー名",
+    "パスワード"
+  ],
+  "related_vendor": "株式会社インターネットイニシアティブ",
+  "sources": [
+    {
+      "url": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "type": "official",
+      "title": "当社業務委託先への不正アクセスに伴う Webホスティングサービスの停止および データ削除に関するお知らせ | ミクスネットワーク",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

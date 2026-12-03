@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-12-01",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "調査中。"
+      "count": 45,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "不正にダウンロードされた健診予約情報。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "＜第一報＞健診予約システムへの不正アクセスに関するお知らせとお詫び",
       "published_on": "2026-11-26",
       "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://corporate.resocia.jp/info/news/20261201_info",
+      "type": "official",
+      "title": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "summary": "第二報で、45名の健診予約情報（氏名・生年月日・住所・電話番号・保険証記号・番号など）が不正にダウンロードされたことを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

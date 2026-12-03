@@ -1,0 +1,48 @@
+{
+  "id": "mbs-mbsflight-20261201",
+  "organization": {
+    "name": "MBS（MBSFLight）",
+    "sector": "企業・団体"
+  },
+  "title": "素材搬入システム「MBSFLight」への不正アクセスで放送業務関係者の情報約1,100件が閲覧・取得された可能性",
+  "summary": "番組制作の映像素材の受け渡しに使う素材搬入システム「MBSFLight」が第三者の不正アクセスを受け、システム利用者（放送業務関係者）の氏名・連絡先・アカウント情報等およそ1,100件が閲覧・取得された可能性がある。番組データ等は調査中。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "素材搬入システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1100,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "システム利用者（放送業務関係者）の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "連絡先",
+    "アカウント情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mbs.jp/kouhou/log/9f38f737e042ab50334a23b0ceec6a79df12147d.pdf",
+      "type": "official",
+      "title": "素材搬入システムへの不正アクセスについて",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

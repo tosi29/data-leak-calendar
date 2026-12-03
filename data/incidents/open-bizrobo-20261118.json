@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 1000,
-      "unit": "accounts",
-      "qualifier": "approximate",
-      "description": "BizRobo!mini利用顧客（約560社）の認証IDとパスワード。他サーバーの影響は調査中。"
+      "count": 8868,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "流出が確認された個人情報及び法人情報（メールアドレス数ベース）。"
     }
   ],
   "data_types": [
@@ -40,8 +40,21 @@
       "title": "当社連結子会社のクラウド環境への不正アクセスに関するお知らせ",
       "published_on": "2026-11-18",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261203591308.pdf",
+      "type": "official",
+      "title": "オープングループ 適時開示資料（第二報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-03"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "第二報で、11月12日から14日に第三者がクラウド環境上のデータを外部に送信していたことが判明し、個人情報及び法人情報（メールアドレス数ベースで最大8,868件）の流出を確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "親会社オープングループの11月18日の適時開示。オープン社は個人情報保護委員会へ報告。"
 }

@@ -1,0 +1,51 @@
+{
+  "id": "qvc-karte-20261127",
+  "organization": {
+    "name": "QVCジャパン",
+    "sector": "企業・団体"
+  },
+  "title": "マーケティングツール「KARTE」への不正アクセスで顧客情報57,595件が流出",
+  "summary": "利用するマーケティングツール「KARTE」の提供元プレイドへの不正アクセスで、氏名・生年月日・年齢・性別・都道府県・暗号化された内部識別番号を含む顧客情報57,595件が流出したとの通知を受けた。住所の詳細・電話番号・メールアドレス・パスワードは含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 57595,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名等を含む顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "年齢",
+    "性別",
+    "都道府県",
+    "暗号化された内部識別番号"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://corporate.qvc.jp/newsroom/pressrelease/20261127/",
+      "type": "official",
+      "title": "当社利用サービス提供事業者への不正アクセスに伴う影響調査について (2026年11月27日) - QVC Japan",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

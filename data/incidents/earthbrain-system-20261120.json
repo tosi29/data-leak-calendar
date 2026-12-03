@@ -1,0 +1,50 @@
+{
+  "id": "earthbrain-system-20261120",
+  "organization": {
+    "name": "EARTHBRAIN（Smart Construction）",
+    "sector": "企業・団体"
+  },
+  "title": "管理するシステムへの不正アクセスでサービスを停止、企業名・住所・電話番号や関係者の連絡先などが持ち出された",
+  "summary": "11月20日夕方に管理するシステムが外部から不正アクセスを受けてSmart Constructionのサービスを緊急停止した。11月27日の公表で、過去のメンテナンス時に作成された企業名・住所・電話番号のファイル（企業名の欄に個人の氏名が記載されたデータを含む）やシステム開発者など関係者のメールアドレス・電話番号の情報が持ち出されたとした。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "followup",
+  "occurred_on": "2026-11-20",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "管理するシステムへの外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "企業名の欄に個人の氏名が記載されたデータを含むファイル。件数は本文に記載なし。"
+    }
+  ],
+  "data_types": [
+    "企業名",
+    "住所",
+    "電話番号",
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.earthbrain.com/news-20261127-515/",
+      "type": "official",
+      "title": "サービス停止に関するお詫びとお知らせ | 株式会社EARTHBRAIN",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "初報（11月20日）のサポートサイトはアクセス拒否で本文を確認できず、カレンダー日は確認できた11月27日の公表日。"
+}

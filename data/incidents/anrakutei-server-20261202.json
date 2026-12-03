@@ -1,0 +1,48 @@
+{
+  "id": "anrakutei-server-20261202",
+  "organization": {
+    "name": "安楽亭",
+    "sector": "企業・団体"
+  },
+  "title": "システムのサーバーへの不正アクセスで個人情報約56万件が外部へ持ち出された",
+  "summary": "運用するシステムのサーバーが11月27日に第三者の不正アクセスを受け、保存されていたアプリ会員・予約客・テイクアウト購入客・グループ従業員などの個人情報約56万件が外部へ持ち出されたことが判明した。銀行口座・カード情報の漏えいはない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-27",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 560000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "アプリ会員・予約客・テイクアウト購入客・従業員などの個人情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf",
+      "type": "official",
+      "title": "安楽亭 適時開示資料",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

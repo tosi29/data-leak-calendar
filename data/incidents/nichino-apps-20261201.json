@@ -1,0 +1,49 @@
+{
+  "id": "nichino-apps-20261201",
+  "organization": {
+    "name": "日本農薬（病害虫雑草診断アプリなど）",
+    "sector": "企業・団体"
+  },
+  "title": "診断アプリ「レイミー」と「AcroSeeker」の管理サーバーへの不正アクセスで登録ユーザーの情報1,833件が取得された",
+  "summary": "病害虫雑草診断アプリ「レイミーのAI病害虫雑草診断」と「AcroSeeker」の管理サーバーが不正アクセスを受け、登録ユーザーのメールアドレス・アンケート回答・位置情報など1,833件（うち調査中320件）が外部から取得された。パスワードはハッシュ化されていた。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アプリの管理サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1833,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録ユーザーの情報（うち320件は調査中）。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "アンケート回答",
+    "位置情報",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nichino.co.jp/contents/000037016.pdf",
+      "type": "official",
+      "title": "当社アプリの管理サーバーへの不正アクセスについて",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

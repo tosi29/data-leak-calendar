@@ -1,0 +1,55 @@
+{
+  "id": "netkeiba-system-20261127",
+  "organization": {
+    "name": "ネットドリーマーズ（netkeiba）",
+    "sector": "企業・団体"
+  },
+  "title": "「netkeiba」のシステムへの不正アクセスで会員情報46,738件などが外部に取得された形跡",
+  "summary": "「netkeiba」のシステムの一部に11月25日に第三者の不正アクセスがあり、会員情報46,738件（ユーザーID・メールアドレス・ハッシュ化されたパスワードなど）と「ウマい馬券」の利用情報49,361件が外部に取得された形跡を確認した。61件はパスワードがハッシュ化されていなかった。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "システムの一部への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 46738,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員情報。"
+    },
+    {
+      "count": 49361,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「ウマい馬券」の利用情報。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "メールアドレス",
+    "ハッシュ化されたパスワード",
+    "ウマい馬券の利用情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://info.netkeiba.com/?pid=info_detail&id=1732",
+      "type": "official",
+      "title": "【重要】「netkeiba」への不正アクセスに伴う個人情報漏えいのおそれに関するお詫びとお知らせ | お知らせ - netkeiba",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "11月2日公表の競馬新聞デイリー馬三郎の事案とは別に記録する。"
+}

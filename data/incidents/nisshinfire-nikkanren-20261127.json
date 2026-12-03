@@ -1,0 +1,49 @@
+{
+  "id": "nisshinfire-nikkanren-20261127",
+  "organization": {
+    "name": "日新火災海上保険（マンションドクター火災保険）",
+    "sector": "企業・団体"
+  },
+  "title": "提携先の日本マンション管理士会連合会のシステムへの不正アクセスで診断案件情報3,699件に漏えいのおそれ",
+  "summary": "マンションドクター火災保険に関して提携する日本マンション管理士会連合会のシステムが不正アクセスを受け、同会のマンション管理適正化診断サービスの診断案件情報3,699件（理事長・連絡担当者・代理店担当者の氏名や連絡先など）が漏えいしたおそれがあるとの連絡を受けた。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "提携先のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3699,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "診断案件情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "一般社団法人日本マンション管理士会連合会",
+  "sources": [
+    {
+      "url": "https://www.nisshinfire.co.jp/news_release/pdf/news261127.pdf",
+      "type": "official",
+      "title": "提携先における不正アクセスについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "日本マンション管理士会連合会の公表と対象が重複する。"
+}

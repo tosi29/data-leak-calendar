@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-30",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 19184,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "通信教育部サイト改ざん期間（11月5日～10日）のログイン認証情報、フォーム入力データ等。件数は調査中。"
+      "qualifier": "exact",
+      "description": "閲覧されたおそれのある非公開データ（重複含む）。"
+    },
+    {
+      "count": 310,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "Web管理アカウントの教職員。"
     }
   ],
   "data_types": [
@@ -41,8 +47,21 @@
       "title": "不正アクセスによるWebサイト改ざん及び個人情報漏えいのおそれに関するおわびと御報告（第一報）",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://www.nihon-u.ac.jp/hojin_news/others/20261130-327.html",
+      "type": "official",
+      "title": "不正アクセスによるWebサイト改ざん及び個人情報漏えいのおそれに関するおわびと御報告（第二報） | 日本大学",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "第二報で、教職員310名の氏名・メールアドレスと、フォームの送信データなど19,184件（重複含む）が閲覧されたおそれがあると公表。学生・受講生の認証情報は漏えいの対象外だった。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-09",
-  "updated_on": "2026-10-23",
+  "updated_on": "2026-12-01",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -39,8 +39,21 @@
       "title": "当社への不正アクセスに関するお知らせとお詫び",
       "published_on": "2026-10-21",
       "checked_on": "2026-10-23"
+    },
+    {
+      "url": "https://www.daj.jp/webtopics/1367/",
+      "type": "official",
+      "title": "当社への不正アクセスに関する調査結果および個人情報保護委員会への確報提出について｜デジタルアーツ株式会社",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "summary": "調査結果で、クラウドサービスの運用環境に保存されていた顧客のログ・設定情報が第三者に閲覧され得る状態にあったとし、メールアドレス等を漏えい等のおそれとして11月16日に個人情報保護委員会へ確報したと公表。実際の閲覧・持ち出しは確認されていない。",
+      "source_index": 1
+    }
+  ],
   "notes": "10月9日の点検で発見。2025年7月頃に遡る痕跡を含む。クラウド6サービスが対象でソフトウェア版は対象外。パスワード変更要請をパスワード流出確認と解釈しない。"
 }

@@ -1,0 +1,49 @@
+{
+  "id": "yamaguchi-budokan-bizmanager-20261202",
+  "organization": {
+    "name": "山口県（山口県立下関武道館）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者の「Biz Manager」への不正アクセスで武道館利用者の情報18件が漏えい",
+  "summary": "山口県立下関武道館の指定管理者ミズノスポーツサービスの施設運営管理システム「Biz Manager」への第三者の不正アクセスで、利用者情報18件が外部へ漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "指定管理者が運用する「Biz Manager」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 18,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "施設利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.yamaguchi.lg.jp/press/372293.html",
+      "type": "official",
+      "title": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "ミズノの公表と対象が重複する。"
+}

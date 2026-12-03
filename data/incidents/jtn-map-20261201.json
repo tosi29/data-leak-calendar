@@ -1,0 +1,58 @@
+{
+  "id": "jtn-map-20261201",
+  "organization": {
+    "name": "情報通信ネットワーク・登記簿図書館（JTNマップ）",
+    "sector": "企業・団体"
+  },
+  "title": "JTNマップのサーバへの不正アクセスで登録者のログインID・パスワード・銀行口座などに持ち出しのおそれ",
+  "summary": "JTNマップのサーバが11月20日から第三者の不正アクセスを受け、JTNマップと登記簿図書館の登録者のログインID・パスワード・銀行口座などが外部に持ち出されたおそれがある。対象は利用者情報約18万件、契約者情報約10万件。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-20",
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サーバへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 180000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "利用者情報。"
+    },
+    {
+      "count": 100000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "契約者情報。"
+    }
+  ],
+  "data_types": [
+    "ログインID",
+    "パスワード",
+    "銀行口座",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "type": "official",
+      "title": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

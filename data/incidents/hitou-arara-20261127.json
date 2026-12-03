@@ -1,0 +1,46 @@
+{
+  "id": "hitou-arara-20261127",
+  "organization": {
+    "name": "日本秘湯を守る会",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンメールの配信に使っていた「アララメッセージ」への不正アクセスでメールアドレス182,361件が漏洩",
+  "summary": "キャンペーンメールの配信に利用していたアララの配信サービスが不正アクセスを受け、2026年7月24日または8月28日の配信先のメールアドレス182,361件が外部に漏洩したことを確認した。予約通知などのメール情報は対象外。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アララのメール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 182361,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "キャンペーンメールの配信先メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.hitou.or.jp/static/security_incident_20261127",
+      "type": "official",
+      "title": "【重要】アララ株式会社への不正アクセスに伴うメールアドレス漏洩に関するお詫びとお知らせ - 日本秘湯を守る会 公式Webサイト",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

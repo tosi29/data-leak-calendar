@@ -1,0 +1,50 @@
+{
+  "id": "ogb-m365-20261127",
+  "organization": {
+    "name": "沖縄総合事務局",
+    "sector": "国・公的機関"
+  },
+  "title": "Microsoft 365の認証情報の不正利用でメールボックスに不正アクセス、15アカウントのメールに含まれる個人情報に漏えいのおそれ",
+  "summary": "クラウドで利用するMicrosoft 365の認証情報が第三者に不正利用され、2024年6月から2026年7月に15アカウントで送受信された68,091件のメールに含まれる氏名7,900件・メールアドレス9,567件などが漏えいしたおそれがある。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "Microsoft 365の認証情報の第三者による不正利用。"
+  },
+  "impact": [
+    {
+      "count": 9567,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス（氏名7,900件、電話番号1,343件など）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属・役職",
+    "メールアドレス",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mizuno-bizmanager-20261127",
+  "organization": {
+    "name": "ミズノ（BIZ MANAGER）",
+    "sector": "企業・団体"
+  },
+  "title": "施設運営管理システム「BIZ MANAGER」への不正ログインで80施設・約5万5千件の会員情報が漏えいまたは漏えいした可能性",
+  "summary": "ミズノとミズノスポーツサービスが運営するスポーツ施設で使う「BIZ MANAGER」の管理画面に第三者が不正ログインし、会員情報の閲覧とCSVのダウンロードが行われた。11月27日は2施設21,217人と公表し、12月2日の第二報で対象を80施設・約5万5千件に拡大した。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "管理画面への第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 55000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいまたは漏えいした可能性のある80施設の対象のお客さま（第二報）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "住所",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.mizuno.com/jp/news/20261127",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ｜ミズノ株式会社",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://corp.mizuno.com/jp/news/20261202",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "第二報で、調査範囲を広げた結果、漏えいまたは漏えいした可能性のある施設は80施設、対象は約5万5千件と公表。11月27日公表の人数も見直した。",
+      "source_index": 1
+    }
+  ],
+  "notes": "指定管理施設の自治体・運営者による公表（栃木県総合運動公園東エリア、沼津市、滋賀県、山口県など）と対象が重複する。"
+}

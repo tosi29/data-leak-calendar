@@ -1,0 +1,51 @@
+{
+  "id": "samantha-login-20261202",
+  "organization": {
+    "name": "サマンサタバサジャパンリミテッド（公式オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "公式オンラインショップへの不正ログインで一部会員の個人情報が閲覧された可能性",
+  "summary": "公式オンラインショップで11月26日に、第三者が何らかの方法で取得した認証情報を使った可能性が高い不正ログインがあり、一部会員の氏名・住所・電話番号・メールアドレス・生年月日・注文履歴などが閲覧された可能性がある。件数は調査中。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "外部で取得された可能性が高い認証情報による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "不正ログインを受けた会員アカウント。件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "注文履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.samantha.co.jp/company/topics_choice/detaile/22",
+      "type": "official",
+      "title": "Samantha Thavasa Japan Limited | 当社公式オンラインショップにおける不正ログイン、意図しないメール送信に関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

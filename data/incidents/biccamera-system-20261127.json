@@ -1,0 +1,56 @@
+{
+  "id": "biccamera-system-20261127",
+  "organization": {
+    "name": "ビックカメラ（一部システム・グループ3社）",
+    "sector": "企業・団体"
+  },
+  "title": "一部システムへの不正アクセスで配送情報と法人顧客情報に漏えいのおそれ",
+  "summary": "ビックカメラの一部システムで個人・法人の顧客情報を保管するデータ領域への侵入の形跡を確認した。持ち出しの形跡はないが閲覧・取得の可能性を否定できない。配送情報はビックカメラ921件・コジマ199件・ソフマップ40件、法人顧客情報はそれぞれ87,851件・42,838件・22,185件。業務委託先（アララ）の事案とは別。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による一部システムへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1160,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "配送に関する情報（ビックカメラ921件・コジマ199件・ソフマップ40件の合計）。"
+    },
+    {
+      "count": 152874,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "法人顧客の担当者情報（ビックカメラ87,851件・コジマ42,838件・ソフマップ22,185件の合計）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "配送商品",
+    "法人担当者のメールアドレス・氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sofmap.co.jp/media/2725",
+      "type": "official",
+      "title": "株式会社ビックカメラ 株式会社コジマ 株式会社ソフマップ 株式会社ビックカメラの一部システムへの不正アクセスによる お客様情報の漏えいの可能性に関するお詫びとお知らせ このたび、ビックカメラの一部システムにおいて第三者による不正アクセスがあ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "グループ3社の連名公表。件数は公表された社別件数を合計した。"
+}

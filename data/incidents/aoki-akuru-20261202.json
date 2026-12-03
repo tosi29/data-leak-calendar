@@ -1,0 +1,50 @@
+{
+  "id": "aoki-akuru-20261202",
+  "organization": {
+    "name": "AOKI（AOKI・ORIHICA公式オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "公式オンラインショップで導入する再委託先アクルのシステムへの不正アクセスで会員情報に漏えいの可能性",
+  "summary": "子会社AOKIのAOKI・ORIHICA公式オンラインショップで導入している再委託先アクルのシステムが不正アクセスを受け、会員ID・氏名・住所・電話番号などが漏えいした可能性がある。持ち出しの事実・痕跡は確認されておらず、件数は調査中。カード情報は含まれない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "再委託先アクルのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "会員。件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アクル",
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261202590494.pdf",
+      "type": "official",
+      "title": "AOKIホールディングス 適時開示資料",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

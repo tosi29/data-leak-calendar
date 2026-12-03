@@ -1,0 +1,50 @@
+{
+  "id": "kumamoto-furusato-chat-20261202",
+  "organization": {
+    "name": "熊本県（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税の受託業者が使うビジネスチャットへのフィッシングによる不正アクセスで寄附者情報が閲覧可能に",
+  "summary": "ふるさとくまもと応援寄附金の受託業者サイバーレコードが利用するビジネスチャットサービスにフィッシングによる不正アクセスがあり、チャットで共有していた寄附者の氏名・住所・電話番号・メールアドレス・生年月日等を第三者が閲覧できる状態となった。県の情報も含まれていた。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "受託業者のビジネスチャットサービスへのフィッシングによる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "寄附者等。件数は本文に記載なし。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.pref.kumamoto.jp/soshiki/16/285751.html",
+      "type": "official",
+      "title": "【注意喚起】ふるさと納税における不正アクセスについて - 熊本県ホームページ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

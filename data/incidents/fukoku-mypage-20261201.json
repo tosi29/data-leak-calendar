@@ -1,0 +1,63 @@
+{
+  "id": "fukoku-mypage-20261201",
+  "organization": {
+    "name": "富国生命保険（お客さまマイページ）",
+    "sector": "企業・団体"
+  },
+  "title": "「お客さまマイページ」への不正アクセスで顧客の個人情報が漏えい、対象は約52万人の可能性",
+  "summary": "12月1日に自社システムへの不正アクセスを検知して「お客さまマイページ」を停止し、12月2日に同マイページへの不正アクセスで顧客の個人情報が漏えいしたことを確認したと公表した。マイページ未利用の顧客も対象となる可能性があり、約52万人の氏名・生年月日・住所・電話番号・口座情報などが対象となり得る。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「お客さまマイページ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 520000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "対象となる可能性がある顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fukoku-life.co.jp/about/information/upload/2026120103.pdf",
+      "type": "official",
+      "title": "フコク生命お客さまマイページの停止について",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "type": "official",
+      "title": "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "マイページへの不正アクセスで個人情報の漏えいを確認したと公表。対象となる可能性がある顧客は約52万人。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

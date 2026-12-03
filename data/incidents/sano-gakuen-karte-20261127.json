@@ -1,0 +1,47 @@
+{
+  "id": "sano-gakuen-karte-20261127",
+  "organization": {
+    "name": "学校法人佐野学園（神田外語大学）",
+    "sector": "教育・研究"
+  },
+  "title": "ウェブサイト運営に使う「KARTE」への不正アクセスで計37名の個人情報が閲覧・取得されたおそれ",
+  "summary": "ウェブサイト運営に利用していたプレイドの「KARTE」への第三者による不正アクセスで、同ツールに預けていた個人情報の一部が閲覧・取得されたおそれがある。対象は両環境の重複を除き計37名。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 37,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ウェブ連携情報と管理画面情報の重複を除いた人数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.kandagaigo.ac.jp/kuis/news/993286/",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う 個人情報漏えいのおそれについて - ニュース | 神田外語大学",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

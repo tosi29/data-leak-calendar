@@ -1,0 +1,56 @@
+{
+  "id": "kyotobank-loan-20261202",
+  "organization": {
+    "name": "京都銀行（消費者ローンWEB申込）",
+    "sector": "企業・団体"
+  },
+  "title": "消費者ローンのWEB申込に使うNTTデータの基盤への不正アクセスで申込者10,638名の情報が漏えい",
+  "summary": "消費者ローンのWEB申込に利用するNTTデータの「ローンデジタルプラットフォーム」への不正アクセスで、2026年6月1日以降のWEB申込者のうちメッセージボックスでやり取りした10,638名の氏名・住所・電話番号・申込に関する情報と、26名の本人確認書類の画像データの漏えいを確認した。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NTTデータの「ローンデジタルプラットフォーム」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10638,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "WEB申込者。"
+    },
+    {
+      "count": 26,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "本人確認書類の画像データの対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "申込に関する情報",
+    "本人確認書類の画像"
+  ],
+  "related_vendor": "株式会社NTTデータ",
+  "sources": [
+    {
+      "url": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf",
+      "type": "official",
+      "title": "各   位 株式会社 京 都 銀 行 弊行が利用する外部システムへの不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ 株式会社 京都銀行（頭取 安井 幹也）が消費者ローンのお申し込みを WEB で受付する ために利用しております、",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "NTTデータの公表と対象が重複する。"
+}

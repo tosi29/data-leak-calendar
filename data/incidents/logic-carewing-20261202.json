@@ -1,0 +1,51 @@
+{
+  "id": "logic-carewing-20261202",
+  "organization": {
+    "name": "ロジック（Care-wing）",
+    "sector": "企業・団体"
+  },
+  "title": "介護事業所向けサービス「Care-wing」への脆弱性を突いた不正アクセスで利用者の氏名・住所などが漏えい",
+  "summary": "介護事業所向けサービス「Care-wing」のシステムに第三者が脆弱性を利用して不正にアクセスし、一部の利用者の利用者ID・氏名・性別・生年月日・電話番号・住所などが漏えいした。病歴・要介護状態区分・介護記録の漏えいは確認されておらず、対象人数は精査中。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性を利用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "一部の利用者。人数は精査中。"
+    }
+  ],
+  "data_types": [
+    "利用者ID",
+    "氏名",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://logic-is.co.jp/news/detail/441/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | 株式会社ロジック",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

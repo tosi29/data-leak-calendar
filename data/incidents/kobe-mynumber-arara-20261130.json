@@ -1,0 +1,46 @@
+{
+  "id": "kobe-mynumber-arara-20261130",
+  "organization": {
+    "name": "神戸市（窓口予約・管理システム）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付の窓口予約・管理システムが使う「アララメッセージ」への不正アクセスでメールアドレス8,566件が漏えい",
+  "summary": "マイナンバーカード交付の窓口予約・管理システムで利用していた外部配信サービス「アララメッセージ」への不正アクセスで、利用者のメールアドレス8,566件が漏えいした。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "外部配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8566,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "窓口予約・管理システムの利用者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kobe.lg.jp/a53715/140995057409.html",
+      "type": "official",
+      "title": "神戸市：窓口予約・管理システムが利用するメール送信サービスにおける情報漏えい",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "BE KOBE学生ナビ、e-KOBEの事案とは別に記録する。"
+}

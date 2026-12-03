@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-11-30",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "非公表。調査中。"
+      "count": 96663,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "影響を受けた可能性のある延べ人数（顧客11者）。"
     }
   ],
   "data_types": [
@@ -56,6 +56,20 @@
       "title": "当社子会社が運用する infoCMS への不正アクセスに関するお知らせ（第２報）",
       "published_on": "2026-11-26",
       "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.e-infonet.jp/news/detail.html?itemid=1068&dispmid=594",
+      "type": "official",
+      "title": "【第2報】当社運用サーバーへの不正アクセスおよびお客様Webサイトの一時停止に関する経過報告 ｜NEWS&TOPICS｜株式会社インフォネット",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261130588907.pdf",
+      "type": "official",
+      "title": "インフォネットグループ 適時開示資料（第3報）",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
     }
   ],
   "updates": [
@@ -68,6 +82,11 @@
       "date": "2026-11-26",
       "summary": "第2報で一部の環境でデータが外部に流出したことを示す記録を確認し、氏名や連絡先、パスワードを含むアカウント情報などが流出したおそれがあるとした。",
       "source_index": 2
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "親会社の第3報で、個人データの外部流出のおそれが確認された顧客（企業・団体）は11者、影響を受けた可能性のある人は延べ96,663名と公表。一部の環境でパスワード欄を含むCMSアカウント情報の取得を示す記録も確認した。",
+      "source_index": 4
     }
   ],
   "notes": ""

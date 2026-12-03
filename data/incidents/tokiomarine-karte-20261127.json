@@ -1,0 +1,46 @@
+{
+  "id": "tokiomarine-karte-20261127",
+  "organization": {
+    "name": "東京海上日動火災保険・東京海上日動あんしん生命保険",
+    "sector": "企業・団体"
+  },
+  "title": "委託先の「KARTE」への不正アクセスで顧客の内部管理用ユーザー識別IDが漏えい",
+  "summary": "Webサイトの利用状況分析などを委託するプレイドの「KARTE」への不正アクセスで、両社の一部顧客の内部管理用ユーザー識別IDが漏えいした。ID単体から個人は特定できないとしている。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2472,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "内部管理用ユーザー識別ID（両社合計、内訳は不明）。"
+    }
+  ],
+  "data_types": [
+    "内部管理用ユーザー識別ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261127_01.pdf",
+      "type": "official",
+      "title": "委託先における不正アクセスによる情報漏えいについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

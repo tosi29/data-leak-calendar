@@ -1,0 +1,49 @@
+{
+  "id": "aioi-agent-system-20261130",
+  "organization": {
+    "name": "あいおいニッセイ同和損害保険（募集人情報管理システム）",
+    "sector": "企業・団体"
+  },
+  "title": "募集人情報管理システムへの不正アクセスの影響調査で募集人などの情報1,788件の漏えいが判明",
+  "summary": "10月28日に検知した「募集人情報管理システム」への不正アクセスの影響調査で、IPA社員として在籍していた人と代理店の募集人の氏名・生年月日・募集人IDなど1,788件（うちメールアドレス2件）が漏えいしたことが判明した。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-28",
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "募集人情報管理システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1788,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "募集人などの情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "募集人ID",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026113001536.pdf",
+      "type": "official",
+      "title": "当社「募集人情報管理システム」への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

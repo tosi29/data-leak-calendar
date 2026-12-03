@@ -9,7 +9,7 @@
   "published_on": "2026-09-29",
   "occurred_on": null,
   "detected_on": "2026-09-28",
-  "updated_on": "2026-11-11",
+  "updated_on": "2026-12-02",
   "first_published_on": "2026-09-29",
   "publication_kind": "initial",
   "verification": "official",
@@ -49,6 +49,13 @@
       "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
       "published_on": "2026-11-11",
       "checked_on": "2026-11-12"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf",
+      "type": "official",
+      "title": "ユニリタ 適時開示資料（続報）",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
     }
   ],
   "notes": "システムからの情報窃取は確認されているが、個人情報の範囲が確定していないため「可能性」として掲載。",
@@ -57,6 +64,11 @@
       "date": "2026-11-11",
       "summary": "続報。外部専門家の調査で、客の従業員・社外関係者の個人情報約51,000件（氏名・所属組織・メールアドレス）と契約情報約6,100件の漏えいを確認。窃取情報はリークサイトから削除済み。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "続報で、11月30日にファイル共有サービス上の別URLで窃取されたとみられる情報が再び公開されていることを確認し、削除を要請したと公表。公開された情報は既に把握している窃取情報の一部。",
+      "source_index": 2
     }
   ],
   "incident_type": "attack",
@@ -71,6 +83,10 @@
       },
       {
         "source_index": 1,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 2,
         "status": "reviewed"
       }
     ]

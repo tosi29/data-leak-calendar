@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-13",
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-12-02",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2890,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "受託事業者が対象者を特定中。"
+      "qualifier": "exact",
+      "description": "交付予約サイトで受取予約をした人のメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "不正アクセスに伴うメールアドレス漏えいの可能性について（2026年11月20日）",
       "published_on": "2026-11-20",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.city.suginami.tokyo.jp/news/30523.html",
+      "type": "official",
+      "title": "【第2報】不正アクセスに伴うメールアドレス漏えいの可能性について（2026年12月2日）｜杉並区公式ホームページ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "第2報で、TKCの調査の結果、2,890件のメールアドレスの漏えいを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

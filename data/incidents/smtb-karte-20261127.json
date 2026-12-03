@@ -1,0 +1,47 @@
+{
+  "id": "smtb-karte-20261127",
+  "organization": {
+    "name": "三井住友信託銀行（Smart Life Designer）",
+    "sector": "企業・団体"
+  },
+  "title": "お知らせ表示に使う「KARTE」への不正アクセスで家計簿アプリのアプリIDと閲覧履歴等1,823件が漏えい",
+  "summary": "Webサイト・アプリのお知らせ表示などに利用する「KARTE」の提供元プレイドへの不正アクセスで、家計簿アプリ「Smart Life Designer」のアプリID（内部識別子）と閲覧履歴等1,823件が漏えいした。氏名・連絡先・口座情報は含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1823,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アプリIDと閲覧履歴等。"
+    }
+  ],
+  "data_types": [
+    "アプリID（内部識別子）",
+    "閲覧履歴等"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261127.pdf",
+      "type": "official",
+      "title": "当社委託先が提供するサービスへの不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tochigi-gsz-bizmanager-20261127",
+  "organization": {
+    "name": "栃木県総合運動公園東エリア（日環アリーナ栃木）",
+    "sector": "企業・団体"
+  },
+  "title": "「BIZ MANAGER」への不正ログインで日環アリーナ栃木の利用者登録13,015人の個人情報が流出",
+  "summary": "運営者のミズノなどが使う施設運営管理システム「BIZ MANAGER」の管理画面に第三者が不正ログインし、日環アリーナ栃木に利用者登録（個人）した13,015人の氏名・生年月日・住所などが流出した。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "「BIZ MANAGER」の管理画面への第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 13015,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "日環アリーナ栃木の利用者登録（個人）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "住所",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴"
+  ],
+  "related_vendor": "ミズノ株式会社",
+  "sources": [
+    {
+      "url": "https://www.gsz-eastarea.com/news/574",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ｜栃木県総合運動公園東エリア",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "ミズノの公表と対象が重複する。"
+}

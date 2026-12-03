@@ -1,0 +1,48 @@
+{
+  "id": "nssol-crossmeetz-20261127",
+  "organization": {
+    "name": "日鉄ソリューションズ（CrossMeetz）",
+    "sector": "企業・団体"
+  },
+  "title": "外為サービス「CrossMeetz」を利用する金融機関1行の環境への不正アクセスで法人顧客の外国送金依頼22件の情報が漏えい",
+  "summary": "金融機関向け外為サービス「CrossMeetz」を利用する金融機関1行の環境で、アプリケーションの脆弱性を悪用した第三者の不正アクセスがあり、法人顧客の外国送金依頼22件の依頼人・受取人の名前・住所・口座番号などが漏えいした。他の金融機関の環境への不正アクセスは確認されていない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-24",
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "CrossMeetzのアプリケーションの脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 22,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "法人顧客の外国送金依頼情報。"
+    }
+  ],
+  "data_types": [
+    "依頼人・受取人の名前",
+    "住所",
+    "口座番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html",
+      "type": "official",
+      "title": "当社サービスをご利用の金融機関1行の環境への不正アクセスによる情報漏えいについて｜プレスルーム｜日鉄ソリューションズ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "同じ事案に関する利用金融機関の公表（山形銀行など）と対象が重複する可能性がある。"
+}

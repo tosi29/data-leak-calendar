@@ -1,0 +1,52 @@
+{
+  "id": "shiga-arena-bizmanager-20261202",
+  "organization": {
+    "name": "滋賀県（滋賀ダイハツアリーナ）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者ミズノの「BIZ MANAGER」への不正ログインで施設利用者の情報1,433件が漏えい",
+  "summary": "滋賀ダイハツアリーナの指定管理者ミズノが運用する施設運営管理システム「BIZ MANAGER」に第三者の不正ログインがあり、登録された個人の情報1,433件が漏えいした。決済情報は含まれない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "指定管理者が運用する「BIZ MANAGER」への第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 1433,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "システムに登録された個人の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名"
+  ],
+  "related_vendor": "ミズノ株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.shiga.lg.jp/se00/press-release/35410.html",
+      "type": "official",
+      "title": "滋賀ダイハツアリーナにおける個人情報の漏えいについて｜滋賀県",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": "ミズノの公表と対象が重複する。"
+}

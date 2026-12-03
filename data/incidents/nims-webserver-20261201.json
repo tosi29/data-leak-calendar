@@ -1,0 +1,46 @@
+{
+  "id": "nims-webserver-20261201",
+  "organization": {
+    "name": "物質・材料研究機構",
+    "sector": "教育・研究"
+  },
+  "title": "研究会の参加受付などに使うWebサーバへの不正アクセスの痕跡、参加者約1,300名分の個人情報の漏洩の有無を調査中",
+  "summary": "研究情報の公開や研究会等の参加受付に使う複数のWebサーバで、11月20日に第三者による不正アクセスの痕跡を確認した。サーバの一部に研究会等の参加者約1,300名分の個人情報が保存されており、漏洩の有無を調査中。現時点で漏洩は確認されていない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-20",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "複数のWebサーバへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1300,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "サーバに保存されていた研究会等の参加者。漏洩は未確認。"
+    }
+  ],
+  "data_types": [
+    "研究会等の参加者の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nims.go.jp/info/2026/202612011.html",
+      "type": "official",
+      "title": "当機構Webサーバへの不正アクセスの発生について (第1報) | NIMS",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

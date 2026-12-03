@@ -1,0 +1,62 @@
+{
+  "id": "runnet-community-20261129",
+  "organization": {
+    "name": "アールビーズ（RUNNET）",
+    "sector": "企業・団体"
+  },
+  "title": "「RUNNET」のコミュニティ機能への不正アクセスで会員最大14,097名の情報に漏えいの可能性",
+  "summary": "「RUNNET」のコミュニティ機能（ダイアリー・友達機能）が11月26日から27日に不正アクセスを受け、最大14,097名の会員のメールアドレス・氏名・電話番号・生年月日などが漏えいした可能性がある。カード情報の漏えいはない。11月30日から一部機能を制限して再開した。",
+  "published_on": "2026-11-29",
+  "first_published_on": "2026-11-29",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "コミュニティ機能への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14097,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "会員。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf",
+      "type": "official",
+      "title": "RUNNETへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-29",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://runnet.jp/form12/pub/runnet/info261201",
+      "type": "official",
+      "title": "RUNNETへの不正アクセスによる個人情報漏えいに関するお詫びと、サービス再開状況のお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "summary": "続報で、11月30日から一部機能を制限してサービスを再開したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "大会主催の自治体（深谷市、港区、白石町など）の公表と対象が重複する可能性がある。"
+}

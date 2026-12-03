@@ -1,0 +1,48 @@
+{
+  "id": "fda-akuru-20261130",
+  "organization": {
+    "name": "フジドリームエアラインズ（FDAメンバーズ）",
+    "sector": "企業・団体"
+  },
+  "title": "外部サービスの提供元アクルのシステムへの不正アクセスで「FDAメンバーズ」の会員ID・メールアドレスに漏えいのおそれ",
+  "summary": "利用する外部サービスの提供元アクルのシステムへの不正アクセスで、「FDAメンバーズ」の会員ID・メールアドレス・IPアドレスが漏えいしたおそれがある。持ち出しの事実や痕跡は確認されていないが漏えいを否定できず、対象範囲・人数は確認中。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "外部サービス提供元アクルのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "FDAメンバーズの会員。人数は確認中。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "メールアドレス",
+    "IPアドレス"
+  ],
+  "related_vendor": "株式会社アクル",
+  "sources": [
+    {
+      "url": "https://www.fujidream.co.jp/special_notice/20261130/",
+      "type": "official",
+      "title": "【重要】お客さま情報の漏えいのおそれに関するお詫びとお知らせ - 航空券予約・購入はフジドリームエアラインズ（FDA）",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
