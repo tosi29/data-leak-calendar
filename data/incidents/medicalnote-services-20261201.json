@@ -1,0 +1,70 @@
+{
+  "id": "medicalnote-services-20261201",
+  "organization": {
+    "name": "メディカルノート（Hospital Manager・Medical Note IDなど）",
+    "sector": "企業・団体"
+  },
+  "title": "自社サービスへの不正アクセスで医療機関向け予約システムの予約者情報12,428件や会員サービスのメールアドレス約57.7万件などが漏洩",
+  "summary": "11月25日から26日にかけて第三者が自社サービスのシステムに不正にアクセスし情報を取得した。医療機関向け予約システム「Hospital Manager」の予約者の氏名・連絡先・予約内容12,428件、医療相談の非公開の相談内容5,858件（3,684名）、会員サービス「Medical Note ID」の主にメールアドレス約57.7万件、同社宛ての受信メール14,624通などが漏洩した（漏洩の恐れを含む）。Medical Note IDの一部アカウントではパスワードの不正な変更も確認した。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "自社サービスのシステムと会員サービス「Medical Note ID」への第三者による不正アクセス。侵入手口は未公表。"
+  },
+  "impact": [
+    {
+      "count": 12428,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "Hospital Manager（医療機関向け予約システム）の予約者の氏名・連絡先・予約内容。"
+    },
+    {
+      "count": 3684,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メディカルノート医療相談の非公開の相談内容（5,858件）。氏名・連絡先は含まない。"
+    },
+    {
+      "count": 577000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "Medical Note ID（会員サービス）の主にメールアドレスと任意入力のプロフィール。"
+    },
+    {
+      "count": 14624,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "同社宛ての受信メール（送信者の氏名・連絡先・本文等）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "連絡先",
+    "予約内容",
+    "医療相談の内容",
+    "メールアドレス",
+    "プロフィール",
+    "受信メールの本文"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://medicalnote.co.jp/posts/klyniEA8",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "件数は11月30日時点で、サービス間の重複があるため合算しない。予約時の添付画像（健康保険証など）は漏洩していないと12月2日に追記。利用医療機関による公表（厚木市立病院など）は別記録。"
+}

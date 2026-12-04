@@ -1,0 +1,46 @@
+{
+  "id": "shibata-koji-ransom-20261120",
+  "organization": {
+    "name": "柴田工事調査",
+    "sector": "企業・団体"
+  },
+  "title": "VPN装置経由の不正アクセスによるランサムウェア被害で個人情報3,800人分を含む資料が外部に漏えいした可能性",
+  "summary": "社外接続用のネットワーク機器（VPN装置）の管理画面がインターネット側から接続できる状態にあり、攻撃者が管理者権限を取得して不正な接続用アカウントを作成し、社内ネットワークに侵入した。9月20日未明にサーバーでランサムウェアが実行され、個人情報3,800人分を含む資料が外部に漏えいした可能性が判明した。情報の公開や悪用は確認されていない。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-09-24",
+  "publication_kind": "followup",
+  "occurred_on": "2026-09-20",
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "インターネット側から管理画面に接続できる状態だったVPN装置を悪用され、管理者権限の取得と不正アカウントの作成を経て侵入された。"
+  },
+  "impact": [
+    {
+      "count": 3800,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "個人情報を含む資料。"
+    }
+  ],
+  "data_types": [
+    "個人情報（項目は未公表）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.shibata-k.co.jp/%e3%80%90%e7%ac%ac%e4%b8%89%e5%a0%b1%e3%80%91%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e9%9a%9c%e5%ae%b3%e7%99%ba%e7%94%9f%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+      "type": "official",
+      "title": "【第三報】システム障害発生について",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "9月24日の第一報・10月2日の第二報はシステム障害の公表。個人情報の漏えいの可能性は11月20日の第三報で公表された。本文は画像のためブラウザで確認。発注元の自治体による公表（湯沢市・横手市・由利本荘市・大仙市など）は別記録。"
+}

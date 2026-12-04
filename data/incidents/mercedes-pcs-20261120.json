@@ -1,0 +1,50 @@
+{
+  "id": "mercedes-pcs-20261120",
+  "organization": {
+    "name": "メルセデス・ベンツ日本（24時間ツーリングサポート）",
+    "sector": "企業・団体"
+  },
+  "title": "24時間ツーリングサポートの委託先プレステージ・コアソリューションへの不正アクセスで利用者約18,000人の氏名・住所・車台番号などが流出",
+  "summary": "24時間ツーリングサポートを委託するプレステージ・コアソリューションの業務システムが不正アクセスを受け、2025年12月10日から2026年10月30日までにサービスを利用した約18,000人の氏名・住所・車台番号・自動車登録番号・受付番号が外部に流出した。業務システムのWebアプリケーションのアクセス制御と認証情報の管理の不備が悪用されたとみられる。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "suspected",
+    "detail": "委託先の業務システムのWebアプリケーションにおけるアクセス制御と認証情報の管理の不備が悪用されたとみられる。"
+  },
+  "impact": [
+    {
+      "count": 18000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "24時間ツーリングサポートの利用者（11月17日現在）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "車台番号",
+    "自動車登録番号",
+    "受付番号"
+  ],
+  "related_vendor": "株式会社プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.mercedes-benz.co.jp/passengercars/brand/notification/261120-information.html",
+      "type": "official",
+      "title": "業務委託先における個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

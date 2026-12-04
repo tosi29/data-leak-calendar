@@ -1,0 +1,53 @@
+{
+  "id": "jaccs-pcs-20261104",
+  "organization": {
+    "name": "ジャックス（クレジットカード付帯ロードサービス）",
+    "sector": "企業・団体"
+  },
+  "title": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスでCLUB AJカード会員のカード番号などが漏えい",
+  "summary": "クレジットカードの付帯サービスとしてのロードサービスを委託するプレステージ・コアソリューションのシステムが不正アクセスを受け、委託業務に関わる顧客の個人情報が外部に漏えいした。11月9日の更新で、漏えい対象のカード番号にCLUB AJカードが含まれていたと公表した。対象者の特定と個別連絡は完了。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ロードサービス業務の委託先プレステージ・コアソリューションのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "ロードサービスの委託業務に関わる顧客。件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "個人情報",
+    "クレジットカード番号"
+  ],
+  "related_vendor": "株式会社プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.jaccs.co.jp/information/emerge/page_01196.html",
+      "type": "official",
+      "title": "ロードサービスに関する業務委託先における個人情報の漏えいについて（更新）",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-09",
+      "summary": "委託先親会社の第2報でカード番号が含まれていたことが公表され、対象にCLUB AJカードが含まれることを確認したと更新。",
+      "source_index": 0
+    }
+  ],
+  "notes": "2りんかんジャックスカードの委託元は加盟店（2りんかんの記録は別）。"
+}

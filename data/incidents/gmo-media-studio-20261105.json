@@ -1,0 +1,52 @@
+{
+  "id": "gmo-media-studio-20261105",
+  "organization": {
+    "name": "GMOメディア（Studio）",
+    "sector": "企業・団体"
+  },
+  "title": "Webサイトに使うクラウドサービス「Studio」への不正アクセスで4サービスの問い合わせフォームの情報が流出した可能性",
+  "summary": "Webサイトの運営に利用するクラウドサービス「Studio」の提供元で一部機能の脆弱性を悪用した不正アクセスがあり、GMOリピータス、ギフコ、コエテコEXPO、KIKKAKEの問い合わせフォームに入力された氏名・会社名・メールアドレス・電話番号などが流出した可能性がある。実際の取得は確認されていない。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studio社のサービスの一部機能の脆弱性を悪用した不正アクセス（9月30日～10月1日）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "4サービスの問い合わせフォームの入力情報。件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "役職",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.gmo.media/archives/8695/",
+      "type": "official",
+      "title": "ノーコードWebサイトプラットフォーム「Studio」への不正アクセスに伴う、情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "同社のポイントタウン（Cuenote FC）の事案とは別記録。"
+}

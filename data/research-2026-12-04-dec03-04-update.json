@@ -5,13 +5,13 @@
   "coverage_end": "2026-12-04",
   "stats": {
     "baseline_incidents": 3423,
-    "added_incidents": 23,
-    "total_incidents": 3446,
-    "updated_incidents": 11,
+    "added_incidents": 28,
+    "total_incidents": 3451,
+    "updated_incidents": 13,
     "baseline_candidates": 172,
     "new_candidates": 3,
-    "resolved_candidates": 1,
-    "pending_candidates": 174
+    "resolved_candidates": 6,
+    "pending_candidates": 169
   },
   "added_incident_ids": [
     "akuru-data-analysis-20261203",
@@ -20,19 +20,24 @@
     "culture-ent-discas-20261203",
     "cyber-records-chatwork-20261202",
     "dentsu-east-studio-20261201",
+    "gmo-media-studio-20261105",
     "harada-earthmeat-arara-20261125",
     "hokkoku-lease-pcs-20261203",
     "hokkokubank-reservation-20261203",
     "iid-marble-asp-20261202",
+    "jaccs-pcs-20261104",
     "jfpa-manaable-20261203",
     "jsme-tokai-reception-20261130",
     "manaable-platform-20261202",
     "matsue-tax-record-20261130",
+    "medicalnote-services-20261201",
+    "mercedes-pcs-20261120",
     "mhlw-labour-files-loss-20261130",
     "mhlw-tomoiku-20261203",
     "niigata-cn-network-20261201",
     "onecareer-karte-20261201",
     "proto-livepass-20261130",
+    "shibata-koji-ransom-20261120",
     "tripla-link-channel-manager-20261203",
     "tsumura-chatplus-20261201",
     "tsumura-karte-20261201",
@@ -40,6 +45,8 @@
   ],
   "updated_incident_ids": [
     "alpine-marketing-server-20261130",
+    "biccamera-group-arara-20261102",
+    "earthbrain-system-20261120",
     "gdo-list-attack-20261125",
     "minkabu-media-20261127",
     "nikkei-m365-20261004",
@@ -57,7 +64,12 @@
     "dec04-ryobi-rikisha-review"
   ],
   "resolved_candidate_ids": [
-    "nov26-culture-ex-datacenter-review"
+    "nov26-culture-ex-datacenter-review",
+    "dec03-medicalnote-review",
+    "dec03-shibata-koji-review",
+    "nov04-jaccs-pcs-review",
+    "nov26-mercedes-pcs-review",
+    "nov13-sweep-t164"
   ],
   "excluded": [
     {
@@ -79,11 +91,12 @@
   "method": [
     "前回調査（12月3日）以降を対象に、JSON形式の2索引で11月27日以降に公表・更新された行（約200行）から一次情報URLを抽出し、既存の掲載JSON・確認待ち・照合記録・調査文書の全URLと照合した。片方の索引は各行の個別ページ（171件）から出典URLを取得した。",
     "URLが一致しない69行は組織名と経由サービス・公表日で既存の掲載と突き合わせ、続報か別事案かを判定した（北國銀行の来店予約システム、ワンキャリアのKARTE、ツムラのKARTEとChatPlusは既存の掲載と別事案。カルチュア・エクスペリエンスの第2報は委託元カルチュア・エンタテインメントの事案として掲載）。",
-    "未照合の公式HTML・PDF約90件を取得して本文を読み、件数・対象情報を確認した。原田産業のニュース一覧の確認中に、索引に載っていない「earthmeat LIKE CHICKEN!?」公式オンラインショップのアララ経由の事案を見つけ掲載した。"
+    "未照合の公式HTML・PDF約90件を取得して本文を読み、件数・対象情報を確認した。原田産業のニュース一覧の確認中に、索引に載っていない「earthmeat LIKE CHICKEN!?」公式オンラインショップのアララ経由の事案を見つけ掲載した。",
+    "直接取得できなかったページ（アクセス拒否・スクリプト描画・画像の本文）をブラウザで再取得し、読めたものを反映した（ビックカメラのアララ事案の第3報、EARTHBRAINの11月25日付報告、メディカルノート、柴田工事調査の第三報、ジャックス、メルセデス・ベンツ日本、GMOメディア）。"
   ],
   "limitations": [
     "12月3～4日分は索引への反映途中で網羅性が低い。",
-    "アクセス拒否（403）、接続失敗、期限切れのPDF（TDnetの古い開示）で本文を取得できないものは未反映。スマートコンストラクション（EARTHBRAIN）とビックカメラの続報、マネックス証券の11月27日PDF、幼児活動研究会・池上通信機・ユニリタの過去の開示が該当する。",
+    "ブラウザでの再取得は、今回の索引で本文を取得できなかったページと、関連する確認待ち5件に限った。他の確認待ち候補のうち、アクセス拒否やスクリプト描画で保留したものはブラウザで再確認していない。マネックス証券の11月27日PDFは既存の掲載に反映済みのため再取得していない。",
     "松戸市（第三報）、花キューピット、エディオン、武蔵野大学、原田産業「ビールの縁側」の索引上の続報は報道・二次資料のみで、公式本文を確認できず未反映。",
     "新規掲載は本文の取得と件数の確認までで、全文の詳細な通読はしていない。既存の確認待ち候補は、今回の索引に続報が載ったもの以外は再調査していない。掲載なしは発生なしを意味しない。"
   ],
