@@ -4,16 +4,16 @@
     "name": "大阪市",
     "sector": "自治体"
   },
-  "title": "行政オンラインシステムが使うアララのメール配信サービスへの不正アクセスで利用者のメールアドレスに漏えいの可能性",
-  "summary": "行政オンラインシステムが使うアララのメール配信サービスへの不正アクセスで利用者のメールアドレスに漏えいの可能性。",
+  "title": "行政オンラインシステムが使うメール配信サービスへの不正アクセスで利用者のメールアドレス1,078,713件が漏えい",
+  "summary": "行政オンラインシステムの提供事業者TKCが利用するアララのメール配信サービスへの不正アクセスで、2026年7月1日～10月31日にシステムからメールを受信した利用者のメールアドレス1,078,713件の漏えいを確認した。",
   "published_on": "2026-11-03",
   "first_published_on": "2026-11-03",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-02",
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 1078713,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "市の利用者分が含まれるかは確認中。"
+      "qualifier": "exact",
+      "description": "2026年7月1日～10月31日に本システムから送信したメールの宛先メールアドレス。9月16日の一斉送信により件数が多い。"
     }
   ],
   "data_types": [
@@ -46,6 +46,13 @@
       "title": "同（第2報）",
       "published_on": "2026-11-04",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.city.osaka.lg.jp/ictsenryakushitsu/page/0000691479.html",
+      "type": "official",
+      "title": "【大阪市行政オンラインシステム】メール配信サービスへの不正アクセスによるメールアドレスの情報漏えいについて（お詫び）",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-05"
     }
   ],
   "updates": [
@@ -53,6 +60,11 @@
       "date": "2026-11-04",
       "summary": "第2報。漏えいの可能性がある情報はメールアドレスのみで、メール本文・マイナンバー・申請情報は漏えいしていないと報告。市の利用者分が含まれるかは確認中。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-27",
+      "summary": "2026年7月1日～10月31日に本システムからメールを受信した利用者のメールアドレス1,078,713件の漏えいを確認したと公表し、対象者へのお詫びメールを開始。",
+      "source_index": 2
     }
   ],
   "notes": "第1報はメールアドレス・氏名等の可能性としていた。"

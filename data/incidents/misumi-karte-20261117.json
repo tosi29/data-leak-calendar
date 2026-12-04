@@ -1,0 +1,48 @@
+{
+  "id": "misumi-karte-20261117",
+  "organization": {
+    "name": "ミスミグループ本社（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "Webサイトで利用するKARTEへの不正アクセスで顧客の氏名と所属の会社名・支店名約14万件が漏えい",
+  "summary": "Webサイトでの情報案内に利用するプレイドの「KARTE」が不正アクセスを受け、11月15日にプレイドから顧客情報の漏えいの報告を受けた。漏えいしたのは顧客の氏名と所属の会社名・支店名で約14万件。メールアドレス・電話番号・住所はKARTEに提供していない。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": "2026-11-15",
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドが提供するKARTEへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 140000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "KARTEで利用していた顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属会社名",
+    "支店名"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.misumi.co.jp/news/news_261117",
+      "type": "official",
+      "title": "【お詫びとお知らせ】当社が利用するWebサービス「KARTE」への不正アクセスによるお客さま情報の漏えいについて",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

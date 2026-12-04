@@ -1,0 +1,50 @@
+{
+  "id": "sagawa-tebura-20261120",
+  "organization": {
+    "name": "佐川急便（手荷物一時預かりのWeb事前予約）",
+    "sector": "企業・団体"
+  },
+  "title": "「手荷物一時預かりのWeb事前予約」への不正アクセスで予約13,059件の氏名・電話番号・メールアドレスなどが流出した可能性",
+  "summary": "9月の「お荷物問い合わせサービス」事案を受けた全システムの確認の過程で、「SAGAWA手ぶらサービス」の手荷物一時預かりのWeb事前予約に11月14日の不正アクセスがあったことが11月16日に判明した。4月1日から11月14日までの予約13,059件の予約番号・氏名・電話番号・メールアドレスと、うち36件のクレジットカード番号下4桁が流出した可能性がある。9月の事案とは別のシステム・手法。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-14",
+  "detected_on": "2026-11-16",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "手荷物一時預かりのWeb事前予約システムへの第三者による不正アクセス。9月の事案とは異なる手法で、詳細は調査中。"
+  },
+  "impact": [
+    {
+      "count": 13059,
+      "unit": "bookings",
+      "qualifier": "exact",
+      "description": "2026年4月1日～11月14日の予約。うち36件はクレジットカード番号の下4桁を含む。"
+    }
+  ],
+  "data_types": [
+    "予約番号",
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "クレジットカード番号の下4桁"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www2.sagawa-exp.co.jp/information/detail/438/",
+      "type": "official",
+      "title": "「手荷物一時預かりのWeb事前予約」への不正アクセスによる個人情報流出の可能性について（第7報）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "「第7報」は9月からの一連のお知らせの通し番号。住所は対象外。お荷物問い合わせサービスの事案（sagawa-20261001）とは別記録。"
+}

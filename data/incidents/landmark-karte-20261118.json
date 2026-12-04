@@ -1,0 +1,49 @@
+{
+  "id": "landmark-karte-20261118",
+  "organization": {
+    "name": "ランドマーク（ユニフォームタウン、KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "利用するKARTEへの不正アクセスで、ユニフォームタウンの顧客の氏名・住所・電話番号・メールアドレス4,067レコードが漏えい",
+  "summary": "ユニフォーム通販「ユニフォームタウン」が利用するプレイドの「KARTE」への不正アクセスで、KARTEに連携していた顧客情報4,067レコード（メールアドレス・氏名・電話番号・住所）が漏えいしたとの報告を受けた。クレジットカード情報とログインパスワードは含まれない。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドが提供するKARTEへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4067,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "KARTEに連携していた顧客情報（11月18日時点）。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.l-m.co.jp/karte_202611/",
+      "type": "official",
+      "title": "当社利用の「KARTE」への不正アクセスによる情報漏えいのお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

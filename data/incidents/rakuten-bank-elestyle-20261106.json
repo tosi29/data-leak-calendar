@@ -1,0 +1,47 @@
+{
+  "id": "rakuten-bank-elestyle-20261106",
+  "organization": {
+    "name": "楽天銀行（インバウンド決済サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "インバウンド決済サービスの委託先ELESTYLEへの不正アクセスで加盟店最大907件のユーザー名とメールアドレスが漏えいした可能性",
+  "summary": "「楽天銀行インバウンド決済サービス」のシステム委託先ELESTYLEで10月25日に第三者による不正アクセスが発生し、加盟店登録している個人事業主・法人最大907件のユーザー名とメールアドレスが外部に持ち出された可能性がある。原因は委託先のシステム管理の不備で、決済情報は含まれない。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-25",
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "委託先のシステム管理における不備。"
+  },
+  "impact": [
+    {
+      "count": 907,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "加盟店登録している個人事業主・法人。"
+    }
+  ],
+  "data_types": [
+    "ユーザー名",
+    "メールアドレス"
+  ],
+  "related_vendor": "ELESTYLE株式会社",
+  "sources": [
+    {
+      "url": "https://www.rakuten-bank.co.jp/info/2026/261106.html",
+      "type": "official",
+      "title": "委託先への不正アクセスによるメールアドレス等の漏えいの可能性について",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "ELESTYLE自身の公表（elestyle-oneqr-elepay-20261029）は別記録。"
+}

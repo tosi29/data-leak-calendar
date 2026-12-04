@@ -1,0 +1,50 @@
+{
+  "id": "ida-mybrands-20261030",
+  "organization": {
+    "name": "iDA（MyBRANDS）",
+    "sector": "企業・団体"
+  },
+  "title": "求人サイトMyBRANDSで委託先のクラウド管理用アクセスキーが悪用され、最大約13万5千アカウントの情報が漏えいしたおそれ",
+  "summary": "求人サイト「MyBRANDS」で、委託先が使っていたクラウドの管理用アクセスキーが10月21日～22日に第三者に不正に使われ、複製したデータベースから外部へデータが送られた記録が10月26日に判明した。送られた中身は確認できていないため、登録者（退会者を含む）の情報すべてを対象として公表した。暗号化していた氏名・連絡先等の復号鍵も取得されたおそれがある。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": "2026-10-26",
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先で使っていたクラウドの管理用アクセスキーが第三者に不正使用され、複製したデータベースからデータが外部へ送られた。"
+  },
+  "impact": [
+    {
+      "count": 135000,
+      "unit": "accounts",
+      "qualifier": "maximum_approximate",
+      "description": "求職者と企業担当者の登録アカウント（退会者を含む）。10月30日時点。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "プロフィール（職歴など）",
+    "パスワード（変換した値）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ida-mode.com/lp/news/unauthorized-access-2026-10/",
+      "type": "official",
+      "title": "MyBRANDS への不正アクセスによる個人情報漏えいのおそれについて（お詫びとお知らせ）",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

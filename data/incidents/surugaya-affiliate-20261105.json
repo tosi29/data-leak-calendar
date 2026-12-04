@@ -1,0 +1,56 @@
+{
+  "id": "surugaya-affiliate-20261105",
+  "organization": {
+    "name": "駿河屋（アフィリエイトシステム）",
+    "sector": "企業・団体"
+  },
+  "title": "アフィリエイトシステムへの不正アクセスで登録者約5,500名の登録情報が書き換えられ、口座情報などが流出した可能性",
+  "summary": "10月30日にアフィリエイトシステムへの第三者による不正アクセスを確認した。アフィリエイト登録者の氏名・メールアドレス・パスワード・住所・電話番号などが書き換えられたことを確認し、会社名・口座情報・サイトURLを含む登録情報が外部に流出した可能性がある。通販サイトの会員情報や注文への影響はない。",
+  "published_on": "2026-11-05",
+  "first_published_on": null,
+  "publication_kind": "unknown",
+  "occurred_on": "2026-10-30",
+  "detected_on": "2026-10-30",
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アフィリエイトシステムへの第三者による不正アクセス。手口は調査中。"
+  },
+  "impact": [
+    {
+      "count": 5500,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "アフィリエイト登録者（退会者を含め精査中）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "メールアドレス",
+    "パスワード",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "会社名",
+    "口座情報",
+    "サイトURL"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.suruga-ya.co.jp/ja/node/2544",
+      "type": "official",
+      "title": "【重要】アフィリエイトシステムへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは11月5日付の更新日のみ表示され、初出日は未確認。"
+}

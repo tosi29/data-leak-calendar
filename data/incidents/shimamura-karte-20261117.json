@@ -1,0 +1,56 @@
+{
+  "id": "shimamura-karte-20261117",
+  "organization": {
+    "name": "しまむら（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "お知らせ配信に使うKARTEへの不正アクセスで、会員の生年月日・性別・都道府県・郵便番号約700万件などが外部へ漏えい",
+  "summary": "会員へのお知らせ配信に利用するプレイドの「KARTE」が11月13日に不正アクセスを受け、公式アプリ・オンラインストア会員の生年月日・性別・都道府県・郵便番号約700万件と、会員が登録した子の生年月約5万件の外部への漏えいが確認された。11月17日時点で氏名・メールアドレス等の漏えいは判明していない。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドが提供するKARTEへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7000000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "会員の生年月日・性別・都道府県・郵便番号。"
+    },
+    {
+      "count": 50000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "会員が登録した家族（子）の生年月。"
+    }
+  ],
+  "data_types": [
+    "生年月日",
+    "性別",
+    "都道府県",
+    "郵便番号",
+    "子の生年月"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf",
+      "type": "official",
+      "title": "【重要】当社が利用する外部サービス「KARTE」への不正アクセスに伴う一部会員情報漏えいに関するお知らせ（第一報）",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "11月27日の第二報は未確認。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "toysrus-app-pointsystem-20261202",
+  "organization": {
+    "name": "オペレーションシェアードサービス（トイザらス・ベビーザらス公式アプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "公式アプリから接続するポイント残高照会システムへの不正アクセスで、会員番号・氏名・住所・子の情報などが漏えいしたおそれ",
+  "summary": "公式アプリから接続するポイント残高照会の顧客情報管理システムのサーバーに、11月14日から15日未明にかけて公式アプリ用の接続アカウントを使った不審なアクセスがあり、11月27日に外部からの攻撃の可能性が極めて高いと判明した。会員番号・氏名・メールアドレス・電話番号・住所・生年月日・子の名前などが漏えいしたおそれがある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-14",
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "アプリとシステムの接続に用いる認証情報が第三者に悪用されたとみられる。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "ポイント残高・有効期限",
+    "氏名",
+    "性別",
+    "メールアドレス",
+    "携帯電話番号",
+    "住所",
+    "生年月日",
+    "子の名前・生年月日・性別"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf",
+      "type": "official",
+      "title": "トイザらス・ベビーザらス公式アプリ不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "ログインパスワードとクレジットカード情報は対象外。"
+}

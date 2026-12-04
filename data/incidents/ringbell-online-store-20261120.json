@@ -1,0 +1,57 @@
+{
+  "id": "ringbell-online-store-20261120",
+  "organization": {
+    "name": "リンベル（公式オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "公式オンラインストアへの不正アクセスで、会員約72万人と非会員約177万人の氏名・住所・電話番号などが漏えいした可能性",
+  "summary": "「リンベル公式オンラインストア」で11月11日に不正アクセスが発生し、11月12日に確認した。調査の結果、会員（退会者を含む）約72万人の氏名・住所・電話番号・メールアドレス・性別・生年月日等と、非会員（購入者・お届け先）約177万人の氏名・住所・電話番号・メールアドレスが漏えいした可能性がある。クレジットカード情報は保持していない。",
+  "published_on": "2026-11-20",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": "2026-11-11",
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ECサイトへの第三者による不正アクセス。原因は調査中。"
+  },
+  "impact": [
+    {
+      "count": 720000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "会員（退会者を含む）。"
+    },
+    {
+      "count": 1770000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "非会員（購入者・お届け先）。お届け先のメールアドレスは除く。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "性別",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.catalog-gift.net/ringbell/rb-release.pdf",
+      "type": "official",
+      "title": "（第2報）「リンベル公式オンラインストア」への不正アクセスについて 個人情報漏えいの可能性と調査状況のご報告およびお詫び",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "確認できたのは11月20日の第2報。第1報は未確認。会員と非会員の人数は合算しない。"
+}

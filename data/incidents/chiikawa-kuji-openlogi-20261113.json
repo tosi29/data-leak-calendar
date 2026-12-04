@@ -1,0 +1,59 @@
+{
+  "id": "chiikawa-kuji-openlogi-20261113",
+  "organization": {
+    "name": "ちいかわマーケット ちいかわくじ",
+    "sector": "企業・団体"
+  },
+  "title": "物流委託先オープンロジへの不正アクセスで、ちいかわくじのお届け先の氏名・住所・電話番号などが持ち出された",
+  "summary": "物流サービスの提供事業者オープンロジのシステムが11月8日から9日にかけて不正アクセスを受け、出荷データに含まれるお届け先の氏名・住所・電話番号、注文番号、追跡番号などが外部に持ち出された。11月18日の追記で、対象期間に2017年10月27日～2024年11月25日と11月9日が加わった。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "物流委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "オープンロジへの出荷依頼データのお届け先情報。件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "購入元ストア名",
+    "商品の数量",
+    "注文番号",
+    "追跡番号",
+    "出荷日"
+  ],
+  "related_vendor": "オープンロジ",
+  "sources": [
+    {
+      "url": "https://online-kuji.chiikawamarket.jp/store/notification/92483fef-e205-427f-8b4d-8c26b0f6d1db",
+      "type": "official",
+      "title": "※11/19更新※【お詫びとご報告】物流事業者への不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-18",
+      "summary": "オープンロジの第2報を受け、対象期間に2017年10月27日～2024年11月25日と2026年11月9日の出荷依頼分を追加。",
+      "source_index": 0
+    }
+  ],
+  "notes": "クレジットカード番号は対象外。ちいかわの他の事案（日本チケット等）とは別記録。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "satofull-cuenote-20261027",
+  "organization": {
+    "name": "さとふる（Cuenote FC）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「Cuenote FC」への不正アクセスで、さとふるが保存していた利用者の情報の一部が漏えい",
+  "summary": "一部のメール配信に利用するユミルリンクの「Cuenote FC」のシステムが不正アクセスを受け、10月26日に、さとふるが同システムに保存していた利用者の情報の一部が漏えいしたと報告を受けた。項目・対象者・件数は確認中。決済情報は同システムで保管していない。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-16",
+  "detected_on": "2026-10-26",
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ユミルリンクが管理するシステムへの第三者による不正アクセス（10月16日確認）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "項目・対象者・件数は確認中。"
+    }
+  ],
+  "data_types": [
+    "利用者情報（項目は確認中）"
+  ],
+  "related_vendor": "ユミルリンク",
+  "sources": [
+    {
+      "url": "https://www.satofull.jp/static/information/images/20261027/satofull_20261027.pdf",
+      "type": "official",
+      "title": "メール配信サービス「Cuenote FC」のシステムへの不正アクセスについて",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "自治体による公表（志摩市など）は別記録。11月2日付の第2報は未確認。"
+}

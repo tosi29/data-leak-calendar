@@ -1,0 +1,46 @@
+{
+  "id": "kaizuka-mynumber-arara-20261105",
+  "organization": {
+    "name": "貝塚市（マイナンバーカード交付予約システム）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付予約システムのTKCが使うアララのメール配信サービスへの不正アクセスで予約者のメールアドレスが漏えいした可能性",
+  "summary": "マイナンバーカード交付予約システムの提供事業者TKCから、利用しているアララのメール配信サービスが不正アクセスを受け、カードの受取を予約した人のメールアドレスが漏えいした可能性があると11月2日に報告を受けた。予約システム本体とデータセンターへの不正アクセスは確認されていない。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-02",
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "TKCが利用するアララのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "予約システムを利用した人のメールアドレス。件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kaizuka.lg.jp/juyona_oshirase/yakumailteisi.html",
+      "type": "official",
+      "title": "マイナンバーカード交付予約システムにおいて利用するメール配信サービスでの情報漏えいの可能性について（第1報）",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "同市の「こ・あ・らメール」の配信停止（sweep-db5376e601-20261105）は別記録。"
+}

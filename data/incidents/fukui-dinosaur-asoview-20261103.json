@@ -1,0 +1,53 @@
+{
+  "id": "fukui-dinosaur-asoview-20261103",
+  "organization": {
+    "name": "福井県（県立恐竜博物館、アソビュー）",
+    "sector": "自治体"
+  },
+  "title": "チケット販売委託先アソビューが使うアララメッセージへの不正アクセスで、恐竜博物館チケット購入者の情報が流出",
+  "summary": "恐竜博物館のチケットを販売するアソビューから、メール配信に使うアララの「アララメッセージ」が10月27日～28日に不正アクセスを受け、アソビューで同館のチケットを購入した人の情報が流出したと連絡を受けた。メールアドレス、会員情報、連絡先、チケットの購入・利用情報が対象で、件数はアソビューの15,821,184件の内数として精査中。",
+  "published_on": "2026-11-03",
+  "first_published_on": "2026-11-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-27",
+  "detected_on": null,
+  "updated_on": "2026-11-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アソビューがメール配信に利用するアララメッセージへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "アソビューで同館のチケットを購入した人。アソビュー全体の15,821,184件の内数で精査中。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID・会員番号",
+    "氏名",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "郵便番号",
+    "チケット購入・利用情報"
+  ],
+  "related_vendor": "アソビュー／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://9a35b2b1.viewer.kintoneapp.com/public/6e133df0cc08a00aef428e6666f487d089e042a376168a0bb18ee201250b5952/detail/def50200bf24d663eda958f22780acc0f259a7fa280230be76c94395bc2dcc6518ce56e18ff2fec9c44e50dbf3102491344b16533161216060da3f6566ea7a88272016edbdb41f12c12caf33242dc423a9e2b1f0c9f8d1761450950abca1d866fd1922e060c8ccc52a9dd4d6556987822a32549afa088e5242fe8ba2df35fb1b4797ca216dabe6d0eac10409bfefd7245de86df958939ceab4",
+      "type": "official",
+      "title": "アソビュー株式会社が利用するメール配信システムへの不正アクセスについて",
+      "published_on": "2026-11-03",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "パスワードとクレジットカード情報は含まれない。情報の保有者はアソビュー。"
+}

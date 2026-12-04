@@ -1,0 +1,53 @@
+{
+  "id": "fusosha-spa-kuji-openlogi-20261113",
+  "organization": {
+    "name": "扶桑社（SPA!オンラインくじストア）",
+    "sector": "企業・団体"
+  },
+  "title": "運営委託先アカツキの再委託先オープンロジへの不正アクセスで、くじストアのお届け先情報が持ち出された",
+  "summary": "「SPA!オンラインくじストア」の運営を委託するアカツキが物流業務を再委託するオープンロジのシステムが11月8日から9日にかけて不正アクセスを受け、4月8日から11月8日までの出荷依頼データに含まれるお届け先の氏名・住所・電話番号、注文番号、追跡番号などが外部に持ち出された。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "物流の再委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "2026年4月8日～11月8日の出荷依頼データのお届け先情報。件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "購入元ストア名",
+    "商品の数量",
+    "注文番号",
+    "追跡番号",
+    "出荷日"
+  ],
+  "related_vendor": "アカツキ／オープンロジ",
+  "sources": [
+    {
+      "url": "https://spa-kuji.jp/store/notification/db05d652-3065-4bda-99e4-94b1fcadba80",
+      "type": "official",
+      "title": "【お詫びとご報告】物流事業者への不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "メールアドレスとクレジットカード番号は対象外。"
+}

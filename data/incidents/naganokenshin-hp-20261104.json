@@ -1,0 +1,46 @@
+{
+  "id": "naganokenshin-hp-20261104",
+  "organization": {
+    "name": "長野県信用組合",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページ運用保守委託先のサーバー経由の不正アクセスで、入力フォームの登録情報2,923件が流出した可能性",
+  "summary": "ホームページの運用保守を委託する業者のサーバーが不正アクセスを受け、そこを経由してホームページシステムのデータを保存するデータセンターの領域へ不正アクセスされた。10月15日に申込があったフリーローンと、2022年以降の資料請求・問い合わせ等の入力フォームの情報が流出した可能性がある。預金等の取引システムへの影響はない。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-15",
+  "detected_on": "2026-10-26",
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ホームページ運用保守委託先のサーバーを経由した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2923,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "入力フォームの総件数。個人情報を含む件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "入力フォームの登録情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.naganokenshin.jp/ck/2/files/info_20261104.pdf",
+      "type": "official",
+      "title": "不正アクセスによる情報漏えいの可能性に関するお詫びとご報告",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

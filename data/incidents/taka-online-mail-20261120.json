@@ -1,0 +1,46 @@
+{
+  "id": "taka-online-mail-20261120",
+  "organization": {
+    "name": "多可町（オンライン申請システム）",
+    "sector": "自治体"
+  },
+  "title": "オンライン申請システムの不正アクセスによるメールアドレスの漏えいで、対象者へ個別にメールで通知",
+  "summary": "オンライン申請システムに関する個人情報漏えい事案について、個人情報保護法に基づき漏えいの対象となった人へ11月20日に個別にメールで通知すると公表した。漏えいしたのはメールアドレス。",
+  "published_on": "2026-11-20",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "オンライン申請システムに関する不正アクセス。町のページでは委託先や手口に触れていない。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "漏えいの対象となったメールアドレス。件数は町のページに記載なし。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.town.taka.lg.jp/information/detail/id=43585",
+      "type": "official",
+      "title": "【重要】不正アクセスに伴うメールアドレスの漏えいについて 【多可町からのお詫びとお知らせ】",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "確認できた町のページは対象者への通知の告知。公表索引ではTKCが利用するアララメッセージ経由の578件とされるが、町のページでは確認できていない。"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "oricon-deview-20261116",
+  "organization": {
+    "name": "oricon ME（Deview）",
+    "sector": "企業・団体"
+  },
+  "title": "オーディション情報サイト「Deview」で画像が認証なしで取得できる状態になっており、会員26名の応募画像58ファイルに不審なアクセス",
+  "summary": "オーディション情報サイト「Deview」への不正アクセスが11月3日にあり、会員26名の応募画像58ファイルで不審なアクセスログが検出された。画像は公開領域への保存と閲覧制限の不足により、URLから認証なしで閲覧・取得できる状態だった。画像の流出有無は調査中。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-03",
+  "detected_on": "2026-11-11",
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開領域への保存と閲覧制限が不足し、画像URLから認証なしで閲覧・取得できる状態だった。"
+  },
+  "impact": [
+    {
+      "count": 26,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "不審なアクセスログが検出された会員。"
+    },
+    {
+      "count": 58,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "応募画像ファイル。"
+    }
+  ],
+  "data_types": [
+    "応募画像"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.oricon.jp/news/notice/11124/",
+      "type": "official",
+      "title": "不正アクセスによる『Deview／デビュー』サイトの個人情報漏洩事故の発生とお詫び",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "不正アクセスの判明はサイト保守・運用を依頼している開発会社の報告による。"
+}

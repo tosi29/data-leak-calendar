@@ -1,0 +1,47 @@
+{
+  "id": "higobank-karte-20261118",
+  "organization": {
+    "name": "肥後銀行（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリのお知らせ配信に使うKARTEへの不正アクセスで、顧客管理番号と生年月日最大377,194件が外部に漏えい",
+  "summary": "肥後銀行アプリのお知らせ配信に利用するプレイドの「KARTE」が不正アクセスを受け、11月17日にアプリ利用者の「お客さま管理番号」と生年月日の外部への漏えいが確認された旨の報告を受けた。最大377,194件で、氏名・住所・連絡先・ログインID・口座番号などは含まれない。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": "2026-11-17",
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドが提供するKARTEへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 377194,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "アプリ利用者のお客さま管理番号と生年月日。正確な件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "お客さま管理番号",
+    "生年月日"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.higobank.co.jp/article/newsrelease/files/8fd2efd2f36acf7ffc3528883ab8c68ad28e69d4.pdf",
+      "type": "official",
+      "title": "お知らせ配信業務委託先への不正アクセスによる個人情報漏えいのお知らせとお詫び",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

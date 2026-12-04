@@ -1,0 +1,50 @@
+{
+  "id": "viewcard-viewsnet-20261202",
+  "organization": {
+    "name": "ビューカード（VIEW's NET）",
+    "sector": "企業・団体"
+  },
+  "title": "会員サイト「VIEW's NET」への不正アクセスで会員の氏名・生年月日・電話番号・住所4,838件が漏えい",
+  "summary": "会員サイト「VIEW's NET」に11月30日に外部から不正アクセスがあり、一部会員の氏名・性別・生年月日・電話番号・住所4,838件の漏えいが12月1日に判明した。クレジットカード番号の漏えいは確認されていない。VIEW's NETとビューカードアプリの利用を停止している。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-30",
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "会員サイトへの外部からの不正アクセス。原因は調査中。"
+  },
+  "impact": [
+    {
+      "count": 4838,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいが確認された会員情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jreast.co.jp/card/news/pdf/20261202.pdf",
+      "type": "official",
+      "title": "不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "10月の不審メール事案（viewcard-mail-20261009）とは別記録。"
+}

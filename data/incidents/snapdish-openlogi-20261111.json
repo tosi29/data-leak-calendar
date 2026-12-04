@@ -1,0 +1,58 @@
+{
+  "id": "snapdish-openlogi-20261111",
+  "organization": {
+    "name": "スナップディッシュ（モニター商品の発送）",
+    "sector": "企業・団体"
+  },
+  "title": "発送委託先オープンロジへの不正アクセスで、キャンペーンやモニター企画のお届け先の氏名・住所・電話番号などが外部に持ち出された",
+  "summary": "プレゼントやモニター商品の発送を委託するオープンロジが11月8日から9日にかけて不正アクセスを受け、お届け先の氏名・住所・電話番号・メールアドレス（登録がある場合）、商品や注文・配送の情報が外部に持ち出された。11月19日の第2報で、2017年10月27日～2024年11月25日の発送分と商品・配送情報が追加された。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "発送委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象期間に商品をお届けした人の一部。追加期間分の範囲と人数は委託先で調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "商品名・数量・金額",
+    "注文番号",
+    "追跡番号"
+  ],
+  "related_vendor": "オープンロジ",
+  "sources": [
+    {
+      "url": "https://corp.snapdish.jp/notice-20261119/",
+      "type": "official",
+      "title": "【第2報】配送委託先への不正アクセスによる個人情報漏えいについて（対象期間・情報項目の追加）",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-19",
+      "summary": "第2報で対象期間に2017年10月27日～2024年11月25日を追加し、商品・金額・注文・配送の情報も含まれると公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "11月11日の第1報は第2報の本文で確認。クレジットカード情報とログインパスワードは対象外。"
+}

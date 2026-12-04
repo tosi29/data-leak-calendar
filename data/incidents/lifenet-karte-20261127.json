@@ -1,0 +1,55 @@
+{
+  "id": "lifenet-karte-20261127",
+  "organization": {
+    "name": "ライフネット生命保険（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先プレイドのKARTEへの不正アクセスで、ユーザー識別子・生年月日・契約有無などが最大約111万件漏えい",
+  "summary": "Webサイト等での業務を委託するプレイドの「KARTE」が不正アクセスを受け、一部の顧客に関する情報が外部に漏えいした。ユーザー識別子・生年月日・契約の有無・架電可否の情報が最大約4万件、生年月日・契約の有無・架電可否の情報が最大約111万件。氏名・住所・連絡先・証券番号は含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドが提供するKARTEへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 40000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "ユーザー識別子・生年月日・契約有無・架電可否。"
+    },
+    {
+      "count": 1110000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "生年月日・契約有無・架電可否。"
+    }
+  ],
+  "data_types": [
+    "ユーザー識別子",
+    "生年月日",
+    "契約の有無",
+    "架電可否"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf",
+      "type": "official",
+      "title": "当社委託先が提供するサービスへの不正アクセスについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "updates": [],
+  "notes": "件数は漏えい対象となり得る最大件数。"
+}
