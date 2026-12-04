@@ -1658,18 +1658,6 @@
     "note": "2026年11月26日調査：公表索引では各店舗がGoQSystemへの不正アクセスによる注文情報の漏えいを公表したとされるが、楽天市場の店舗ページがアクセス拒否で本文を確認できず保留。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
   },
   {
-    "id": "nov26-culture-ex-datacenter-review",
-    "organization": "カルチュア・エクスペリエンス（データセンター）",
-    "reported_on": "2026-11-20",
-    "verification": "pending",
-    "reference_url": "https://cl-ex.co.jp/2026/11/20/2513/",
-    "reviewed_on": "2026-11-29",
-    "checked_urls": [
-      "https://cl-ex.co.jp/2026/11/20/2513/"
-    ],
-    "note": "2026年11月26日調査：データセンター内の一部システムへの不正アクセスで一部情報が漏えいした可能性を公表。TSUTAYAの一般顧客の個人情報は保持しておらず、個人情報への影響が記載されていないため保留。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
-  },
-  {
     "id": "nov26-daiei-blastmail-review",
     "organization": "大栄環境（ブラストメール）",
     "reported_on": "2026-10-22",
@@ -2014,11 +2002,11 @@
     "reported_on": "2026-09-24",
     "verification": "pending",
     "reference_url": "https://www.shibata-k.co.jp/",
-    "reviewed_on": "2026-12-03",
+    "reviewed_on": "2026-12-04",
     "checked_urls": [
       "https://www.shibata-k.co.jp/"
     ],
-    "note": "2026年12月3日調査：公表索引では第三報で漏えいの可能性がある人数363人とされるが、公式ページが接続リセットで取得できず、確認できたのは報道のみのため保留。"
+    "note": "2026年12月3日調査：公表索引では第三報で漏えいの可能性がある人数363人とされるが、公式ページが接続リセットで取得できず、確認できたのは報道のみのため保留。 2026年12月4日再調査：公式サイトの第一報～第三報のページは取得できたが、本文がHTML上になく（画像等）件数を確認できず継続。"
   },
   {
     "id": "dec03-kanken-review",
@@ -2026,12 +2014,13 @@
     "reported_on": "2026-12-01",
     "verification": "pending",
     "reference_url": "https://www.kanken.or.jp/topics/2026/120115865.html",
-    "reviewed_on": "2026-12-03",
+    "reviewed_on": "2026-12-04",
     "checked_urls": [
       "https://www.kanken.or.jp/topics/2026/120115865.html",
-      "https://www.kanken.or.jp/topics/2026/120215920.html"
+      "https://www.kanken.or.jp/topics/2026/120215920.html",
+      "https://www.kanken.or.jp/kanken/topics/2026/120415932.html"
     ],
-    "note": "2026年12月3日調査：ウェブサービスの一部で不正アクセスを確認しマイページ等を停止。12月2日の第2報でも個人情報への影響の有無は確認中で、影響が公表されていないため保留。"
+    "note": "2026年12月3日調査：ウェブサービスの一部で不正アクセスを確認しマイページ等を停止。12月2日の第2報でも個人情報への影響の有無は確認中で、影響が公表されていないため保留。 2026年12月4日再調査：12月4日の公表で、団体向けWeb書籍注文サイトの委託先（フライトソリューションズ）経由の不正アクセスにより団体の会場情報206,740件（会場名・所在地・電話番号等）の漏えいを確認したが、受検者の個人情報の漏えいは確認されていないとしており継続。"
   },
   {
     "id": "dec03-toyama-tabechoku-review",
@@ -2116,5 +2105,41 @@
       "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html"
     ],
     "note": "2026年12月3日調査：チケット販売を委託するカンフェティの不正アクセスと個人情報流出の発表を受け注意喚起。区の催しの購入者が対象に含まれるかは本文に記載がなく保留。"
+  },
+  {
+    "id": "dec04-neos-officebot-review",
+    "organization": "ネオス（OfficeAI社員・OfficeBot）",
+    "reported_on": "2026-12-02",
+    "verification": "pending",
+    "reference_url": "https://officebot.jp/info/261202/",
+    "reviewed_on": "2026-12-04",
+    "checked_urls": [
+      "https://officebot.jp/info/261202/"
+    ],
+    "note": "2026年12月4日調査：AIサービスの構成システムが攻撃されBOT識別情報が取得され、アクセス制限のない一部顧客のBOTで回答生成や資料のダウンロードが行われた形跡があると公表。顧客情報の外部流出の可能性はあるが、個人情報が含まれるかは本文に記載がなく保留。"
+  },
+  {
+    "id": "dec04-suzuka-anpic-review",
+    "organization": "鈴鹿医療科学大学（ANPIC・アララ）",
+    "reported_on": "2026-11-30",
+    "verification": "pending",
+    "reference_url": "https://www.suzuka-u.ac.jp/archives/26184",
+    "reviewed_on": "2026-12-04",
+    "checked_urls": [
+      "https://www.suzuka-u.ac.jp/archives/26184"
+    ],
+    "note": "2026年12月4日調査：安否確認システムANPICのメール配信に使うアララ メッセージへの不正アクセスについて注意喚起。本学における漏えいの有無や件数は未判明と記載されており保留。"
+  },
+  {
+    "id": "dec04-ryobi-rikisha-review",
+    "organization": "両備ツアーズ（Rikisha Easy REZ!）",
+    "reported_on": "2026-11-30",
+    "verification": "pending",
+    "reference_url": "https://www.ryobi-tours.jp/12151/",
+    "reviewed_on": "2026-12-04",
+    "checked_urls": [
+      "https://www.ryobi-tours.jp/12151/"
+    ],
+    "note": "2026年12月4日調査：予約手配システム「Rikisha Easy REZ!」の運営元アップルワールドへの不正アクセスについて公表。同社利用客の情報漏えいの有無・件数は運営元で確認中と記載されており保留。"
   }
 ]

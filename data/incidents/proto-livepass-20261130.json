@@ -1,0 +1,56 @@
+{
+  "id": "proto-livepass-20261130",
+  "organization": {
+    "name": "プロトコーポレーション（乗換提案動画サービス・DXハガキ）",
+    "sector": "企業・団体"
+  },
+  "title": "動画配信の委託先livepassへの不正アクセスで取引先担当者アカウント7,910件と取引先の顧客202件の情報が漏えい",
+  "summary": "パーソナライズ動画の配信業務を委託するlivepassの「livepass Catch」基盤「Graphy」が動画プレイヤー機能の脆弱性を悪用した不正アクセスを受け、取引先担当者の管理画面アカウント7,910件（氏名・ハッシュ化パスワード等）と、動画配信対象となった取引先の顧客202件（氏名・車種名・車両ナンバー等）の情報が漏えいした。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-16",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "委託先livepassの動画配信基盤「Graphy」の動画プレイヤー機能の脆弱性の悪用。窃取した認証情報で管理画面とクラウド環境にアクセスされた。"
+  },
+  "impact": [
+    {
+      "count": 7910,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "取引先担当者（サービス管理画面のアカウント）。"
+    },
+    {
+      "count": 202,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "動画配信の対象となった取引先の顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ハッシュ化されたパスワード",
+    "車種名",
+    "自動車登録番号",
+    "利用店舗名"
+  ],
+  "related_vendor": "livepass株式会社",
+  "sources": [
+    {
+      "url": "https://www.proto-g.co.jp/news/8644/",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "livepass自身の公表は別記録（livepass-graphy-20261120）。"
+}

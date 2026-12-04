@@ -4,28 +4,28 @@
     "name": "ゴルフダイジェスト・オンライン",
     "sector": "企業・団体"
   },
-  "title": "リスト型攻撃の可能性が高い不正ログインで会員1,001件の会員情報変更画面が閲覧された可能性",
-  "summary": "リスト型攻撃の可能性が高い不正ログインで会員1,001件の会員情報変更画面が閲覧された可能性。",
+  "title": "会員システムの脆弱性を利用した不正ログインで会員1,025件の会員情報変更画面が閲覧された",
+  "summary": "11月3日・4日・21日に会員システムの脆弱性を利用した不正ログインがあり、会員1,025件の会員情報変更画面（氏名・住所・電話番号・世帯年収など）が閲覧された。このうち1件はカード番号の先頭4桁・末尾4桁なども閲覧された。当初はリスト型攻撃としていたが、12月3日の第2報で訂正した。",
   "published_on": "2026-11-25",
   "first_published_on": "2026-11-25",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-25",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "credentials",
-    "certainty": "suspected",
-    "detail": "リスト型攻撃とみられる不正ログイン。"
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "会員システムの一部の脆弱性を利用した不正ログイン（当初はリスト型攻撃と公表）。12月2日に修正。"
   },
   "impact": [
     {
-      "count": 1001,
+      "count": 1025,
       "unit": "accounts",
       "qualifier": "exact",
-      "description": "氏名・住所・電話番号やカード番号の一部などが表示される画面。"
+      "description": "会員情報変更画面が閲覧されたアカウント（初報の1,001件に24件を追加）。"
     }
   ],
   "data_types": [
@@ -42,8 +42,21 @@
       "title": "不正ログインによるお客様情報の流出に関するお詫びとお知らせ",
       "published_on": "2026-11-25",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://company.golfdigest.co.jp/brand/news/2026120301.html",
+      "type": "official",
+      "title": "【第2報】不正ログインによるお客様情報の流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-04"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "第2報で、11月3日・4日にも同様の不正ログインがあり24件の会員情報が閲覧されていたことが判明し、対象は計1,025件と公表。攻撃手法はリスト型攻撃ではなく会員システムの脆弱性を利用したものと訂正し、12月2日に修正した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

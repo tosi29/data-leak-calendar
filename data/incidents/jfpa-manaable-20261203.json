@@ -1,0 +1,49 @@
+{
+  "id": "jfpa-manaable-20261203",
+  "organization": {
+    "name": "日本家族計画協会（研修申込サイト「manaable」）",
+    "sector": "企業・団体"
+  },
+  "title": "研修申込サイトに使う「manaable」への不正アクセスで会員の氏名・メールアドレス・生年月日などが漏えいした可能性",
+  "summary": "研修会の管理等に利用する研修プラットフォーム「manaable」の運営会社に不正アクセスがあり、同協会の会員の氏名・メールアドレス・生年月日・性別が漏えいした可能性があるとの報告を受けた。対象人数は精査中。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "研修プラットフォーム「manaable」の公開経路の内部処理の脆弱性を悪用した第三者による不正アクセス（運営会社の公表による）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "研修申込サイトに登録した会員。人数は精査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.jfpa.or.jp/wp-content/uploads/2026/12/20261203juyo-oshirase.pdf",
+      "type": "official",
+      "title": "本会研修申込サイト「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

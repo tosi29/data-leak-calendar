@@ -1,0 +1,52 @@
+{
+  "id": "hokkokubank-reservation-20261203",
+  "organization": {
+    "name": "北國銀行（来店予約システム）",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページの来店予約システムへの不正アクセスで予約者延べ10,368名の氏名・住所・口座番号などが漏えい",
+  "summary": "ホームページ内の来店予約システムに12月1日夜から2日朝にかけて外部から不審なアクセスがあり、2026年10月21日から2027年2月28日までを来店日とする予約をした延べ10,368名の氏名・住所・電話番号・メールアドレス・口座番号（入力があった場合）などが漏えいした。システムは12月2日に停止した。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-01",
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "来店予約システムへの外部からの不審なアクセス。発生原因は調査中。"
+  },
+  "impact": [
+    {
+      "count": 10368,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "来店予約をした顧客（延べ）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "来店予約日時",
+    "口座番号",
+    "手続き内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ccig.co.jp/news/20261203-2/",
+      "type": "official",
+      "title": "来店予約システムへの不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "同行のトチツーカ（KARTE）の事案とは別記録。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "tsumura-karte-20261201",
+  "organization": {
+    "name": "ツムラ（医療関係者向けサイト・KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "医療関係者向けサイトで使う「KARTE」への不正アクセスでシステムユニークID52,933件が漏えい、メールアドレス・閲覧履歴77件も漏えいのおそれ",
+  "summary": "医療関係者向けサイトで利用するプレイドの「KARTE」への不正アクセスで、利用者を識別するシステムユニークID52,933件が漏えいした。KARTEとのデータ連携に使っていた自社管理のクラウド環境の接続用認証情報も影響を受け、一部利用者のメールアドレスと閲覧履歴77件に漏えいのおそれがある。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。データ連携用の認証情報も影響を受けた。"
+  },
+  "impact": [
+    {
+      "count": 52933,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "システムユニークID（漏えいを確認）。"
+    },
+    {
+      "count": 77,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレスと閲覧履歴（漏えいのおそれ）。"
+    }
+  ],
+  "data_types": [
+    "システムユニークID",
+    "メールアドレス",
+    "閲覧履歴"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html",
+      "type": "official",
+      "title": "医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "同じお知らせで公表されたChatPlusの事案は別記録（tsumura-chatplus-20261201）。対象者・情報は一部重複する。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "akuru-data-analysis-20261203",
+  "organization": {
+    "name": "アクル（不正ログイン対策・転売防止サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "不正ログイン対策「ASUKA Account Protection」などのデータ分析システムへの不正アクセスで個人情報が漏えいしたおそれ",
+  "summary": "不正ログイン対策サービス「ASUKA Account Protection」と転売防止サービス「Chant」のデータ分析に利用するシステムに不正アクセスがあり、取り扱う個人情報（メールアドレスや氏名など）の漏えいのおそれがある。持ち出しの痕跡は確認されていないが、一部の保管領域でアクセスログを取得しておらず否定できないとしている。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-19",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "データ分析システムへの第三者による不正アクセス。侵入経路と根本原因は調査中。不正に作成されたアカウントを無効化した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "サービスに関連して取り扱う個人情報。件数・項目は利用サービスや契約形態により異なり未公表。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://akuru-inc.com/news/2026-12-3/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "アクルのサービスを利用する企業による公表（AOKI、FDAなど）は別記録。"
+}

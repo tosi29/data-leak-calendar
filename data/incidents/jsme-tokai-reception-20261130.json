@@ -1,0 +1,50 @@
+{
+  "id": "jsme-tokai-reception-20261130",
+  "organization": {
+    "name": "日本機械学会（東海支部の主催行事受付システム）",
+    "sector": "企業・団体"
+  },
+  "title": "東海支部の主催行事受付システムへの不正アクセスで参加登録者など7,000人以上の個人情報が漏えい",
+  "summary": "東海支部が講演会等の参加登録・講演申込に使う受付システムに11月24日、第三者による不正アクセスがあり、参加登録者と講演共著者など7,000人以上の氏名・生年月日・住所・電話番号・メールアドレスが漏えいした。システムの開発・保守を委託するこうなん技術サービスから報告を受けた。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-24",
+  "detected_on": "2026-11-28",
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "受付システムの一部のセキュリティ上の不備が原因とみられる不正アクセス。詳細は調査中。"
+  },
+  "impact": [
+    {
+      "count": 7000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "主催行事の参加登録者・講演共著者等。7,000人以上で詳細は調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "こうなん技術サービス合資会社",
+  "sources": [
+    {
+      "url": "https://www.jsme.or.jp/20261130-1/",
+      "type": "official",
+      "title": "本会東海支部の主催行事受付システムへの不正アクセスに伴う個人情報漏えいについて（お詫びとご報告）",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

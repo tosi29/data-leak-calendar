@@ -1,0 +1,46 @@
+{
+  "id": "asteria-contract-system-20261203",
+  "organization": {
+    "name": "アステリア（契約管理システム）",
+    "sector": "企業・団体"
+  },
+  "title": "契約管理システムへの不正アクセスで登録された一部の顧客の情報が読み取られた可能性",
+  "summary": "契約管理システムが外部から不正アクセスを受け、登録されている一部の顧客の情報が読み取られた可能性がある。予防措置として同システムの顧客のパスワード変更を求めている。被害の範囲と原因は調査中。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "契約管理システムへの外部からの不正アクセス。原因は調査中。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "契約管理システムに登録された一部の顧客。件数・項目は調査中。"
+    }
+  ],
+  "data_types": [
+    "契約管理システムの登録情報（項目は未公表）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jp.asteria.com/news/2026120346734/",
+      "type": "official",
+      "title": "不正アクセスの可能性に関するご報告",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

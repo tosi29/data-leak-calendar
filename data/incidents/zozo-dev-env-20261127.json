@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "ZOZOTOWNの開発環境・本番環境の一部とWEARの検証環境への不正アクセスで1人の漏えいを確認、最大約594万人分が漏えいしたおそれ",
-  "summary": "ZOZOTOWNの開発環境・本番環境の一部とWEAR by ZOZOの検証環境が第三者による不正アクセスを受け、1人の情報の漏えいを確認したほか、本番環境の最大約45.6万人、開発環境の最大約594万人、WEAR検証環境の最大2,020人の情報が漏えいしたおそれがある。カード情報・パスワードは含まれない。KARTEの事案とは別。",
+  "summary": "ZOZOTOWNの開発環境・本番環境の一部とWEAR by ZOZOの検証環境が第三者による不正アクセスを受け、1人の情報の漏えいを確認したほか、本番環境の最大約45.6万人、開発環境の最大約594万人、WEAR検証環境の最大2,020人の情報が漏えいしたおそれがある。12月4日の第二報で、開発環境から取引先3,324社の情報の漏えいを確認し、取引先担当者最大約2.8万人と従業員最大約3.8万人の情報も漏えいしたおそれがあると公表した。カード情報・パスワードは含まれない。KARTEの事案とは別。",
   "published_on": "2026-11-27",
   "first_published_on": "2026-11-27",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-12-04",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -44,6 +44,24 @@
       "unit": "people",
       "qualifier": "maximum",
       "description": "漏えいしたおそれ（WEAR by ZOZO検証環境）。"
+    },
+    {
+      "count": 3324,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "漏えいを確認した取引先（ZOZOTOWN開発環境。うち1,506社は支払先口座情報を含む）。"
+    },
+    {
+      "count": 28000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいしたおそれ（取引先の管理画面ユーザー名、ZOZOTOWN開発環境）。"
+    },
+    {
+      "count": 38000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいしたおそれ（従業員の氏名・社員番号、ZOZOTOWN開発環境）。"
     }
   ],
   "data_types": [
@@ -52,7 +70,10 @@
     "郵便番号",
     "電話番号",
     "氏名",
-    "住所"
+    "住所",
+    "取引先の会社名・住所・電話番号",
+    "支払先口座情報",
+    "社員番号"
   ],
   "related_vendor": null,
   "sources": [
@@ -62,8 +83,21 @@
       "title": "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ - 株式会社ZOZO",
       "published_on": "2026-11-27",
       "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://corp.zozo.com/information/20261204-742162/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第二報）",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-04"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "summary": "第二報で、ZOZOTOWN開発環境から取引先3,324社の会社名・住所・支払条件など（うち1,506社は支払先口座情報）の漏えいを確認したと公表。開発環境では取引先の管理画面ユーザー名最大約2.8万人と従業員の氏名・社員番号最大約3.8万人も漏えいしたおそれがある。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

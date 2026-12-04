@@ -1,0 +1,46 @@
+{
+  "id": "harada-earthmeat-arara-20261125",
+  "organization": {
+    "name": "原田産業（earthmeat LIKE CHICKEN!? 公式オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "公式オンラインショップのメール配信委託先アララへの不正アクセスで顧客のメールアドレスが流出",
+  "summary": "「earthmeat LIKE CHICKEN!?」公式オンラインショップがメールマガジン等の配信に利用するアララの「アララ メッセージ」が不正アクセスを受け、配信のために指定していた顧客のメールアドレスが外部に流出した。対象者は特定済みで個別に連絡している。件数は未公表。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信委託先アララの「アララ メッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "メール配信先に指定していた顧客。件数は未公表。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.haradacorp.co.jp/news/detail.php?id=378",
+      "type": "official",
+      "title": "【重要】「earthmeat LIKE CHICKEN!?」公式オンラインショップ メール配信サービスへの不正アクセスによる情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "同社の「ビールの縁側」の事案（beer-engawa-20260914）とは別記録。"
+}

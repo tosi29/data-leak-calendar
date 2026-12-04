@@ -1,0 +1,49 @@
+{
+  "id": "tsumura-chatplus-20261201",
+  "organization": {
+    "name": "ツムラ（医療関係者向けサイト・ChatPlus）",
+    "sector": "企業・団体"
+  },
+  "title": "医療関係者向けサイトのチャットで使う「ChatPlus」への不正アクセスで訪問者情報2,238件が影響を受けた可能性",
+  "summary": "医療関係者向けサイトのチャットサービス「K-Chat」で利用するチャットプラスの「ChatPlus」への不正アクセスで、システムユニークIDやIPアドレス、利用環境・利用履歴など訪問者情報2,238件が対象となっている可能性がある。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "チャットプラスの「ChatPlus」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2238,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "システムユニークID等の訪問者情報。"
+    }
+  ],
+  "data_types": [
+    "システムユニークID",
+    "IPアドレス",
+    "OS・ブラウザ情報",
+    "利用回数・最終利用日時"
+  ],
+  "related_vendor": "チャットプラス株式会社",
+  "sources": [
+    {
+      "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html",
+      "type": "official",
+      "title": "医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "同じお知らせで公表されたKARTEの事案は別記録（tsumura-karte-20261201）。"
+}

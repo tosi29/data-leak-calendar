@@ -4,14 +4,14 @@
     "name": "栃木県総合運動公園東エリア（日環アリーナ栃木）",
     "sector": "企業・団体"
   },
-  "title": "「BIZ MANAGER」への不正ログインで日環アリーナ栃木の利用者登録13,015人の個人情報が流出",
-  "summary": "運営者のミズノなどが使う施設運営管理システム「BIZ MANAGER」の管理画面に第三者が不正ログインし、日環アリーナ栃木に利用者登録（個人）した13,015人の氏名・生年月日・住所などが流出した。",
+  "title": "「BIZ MANAGER」への不正ログインで日環アリーナ栃木の施設利用者13,650件の個人情報が流出",
+  "summary": "運営者のミズノなどが使う施設運営管理システム「BIZ MANAGER」の管理画面に第三者が不正ログインし、日環アリーナ栃木の施設利用者13,650件の氏名・生年月日・住所などが閲覧された。初報の13,015人から、12月3日の栃木県の続報で修正された。",
   "published_on": "2026-11-27",
   "first_published_on": "2026-11-27",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-25",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-12-03",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 13015,
-      "unit": "people",
+      "count": 13650,
+      "unit": "records",
       "qualifier": "exact",
-      "description": "日環アリーナ栃木の利用者登録（個人）。"
+      "description": "日環アリーナ栃木の施設利用者（個人）の情報。11月27日の初報では13,015人。"
     }
   ],
   "data_types": [
@@ -36,7 +36,11 @@
     "メールアドレス",
     "保護者氏名",
     "学校名",
-    "施設利用履歴"
+    "施設利用履歴",
+    "ふりがな",
+    "性別",
+    "団体の代表者情報",
+    "イベント申込情報"
   ],
   "related_vendor": "ミズノ株式会社",
   "sources": [
@@ -46,8 +50,28 @@
       "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ｜栃木県総合運動公園東エリア",
       "published_on": "2026-11-27",
       "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarena.html",
+      "type": "official",
+      "title": "日環アリーナ栃木における個人情報の漏えいについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarenadainihou.html",
+      "type": "official",
+      "title": "日環アリーナ栃木における個人情報の漏えいについて（続報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-04"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "栃木県の続報で、ミズノの調査により漏えい件数を13,650件（前回13,015人）に修正し、ふりがな・性別・団体の代表者情報・イベント申込情報が対象に加わったと公表。CSVデータのダウンロードとしていた点は閲覧に修正。",
+      "source_index": 2
+    }
+  ],
   "notes": "ミズノの公表と対象が重複する。"
 }

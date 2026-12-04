@@ -1,0 +1,96 @@
+{
+  "checked_on": "2026-12-04",
+  "checked_at": "2026-12-04T23:30:00+09:00",
+  "coverage_start": "2026-11-27",
+  "coverage_end": "2026-12-04",
+  "stats": {
+    "baseline_incidents": 3423,
+    "added_incidents": 23,
+    "total_incidents": 3446,
+    "updated_incidents": 11,
+    "baseline_candidates": 172,
+    "new_candidates": 3,
+    "resolved_candidates": 1,
+    "pending_candidates": 174
+  },
+  "added_incident_ids": [
+    "akuru-data-analysis-20261203",
+    "asteria-contract-system-20261203",
+    "atsugi-hospital-hosman-20261130",
+    "culture-ent-discas-20261203",
+    "cyber-records-chatwork-20261202",
+    "dentsu-east-studio-20261201",
+    "harada-earthmeat-arara-20261125",
+    "hokkoku-lease-pcs-20261203",
+    "hokkokubank-reservation-20261203",
+    "iid-marble-asp-20261202",
+    "jfpa-manaable-20261203",
+    "jsme-tokai-reception-20261130",
+    "manaable-platform-20261202",
+    "matsue-tax-record-20261130",
+    "mhlw-labour-files-loss-20261130",
+    "mhlw-tomoiku-20261203",
+    "niigata-cn-network-20261201",
+    "onecareer-karte-20261201",
+    "proto-livepass-20261130",
+    "tripla-link-channel-manager-20261203",
+    "tsumura-chatplus-20261201",
+    "tsumura-karte-20261201",
+    "uniaim-cashier-20261202"
+  ],
+  "updated_incident_ids": [
+    "alpine-marketing-server-20261130",
+    "gdo-list-attack-20261125",
+    "minkabu-media-20261127",
+    "nikkei-m365-20261004",
+    "nulab-cacoo-20261116",
+    "rakuten-sec-test-env-20261117",
+    "review-20261023-dd85b329f360",
+    "smaregi-ec-token-20261127",
+    "tochigi-gsz-bizmanager-20261127",
+    "valuehr-kenshin-20261125",
+    "zozo-dev-env-20261127"
+  ],
+  "new_candidate_ids": [
+    "dec04-neos-officebot-review",
+    "dec04-suzuka-anpic-review",
+    "dec04-ryobi-rikisha-review"
+  ],
+  "resolved_candidate_ids": [
+    "nov26-culture-ex-datacenter-review"
+  ],
+  "excluded": [
+    {
+      "organization": "大和アセットマネジメント",
+      "reason": "ウェブサイトへの不正アクセスで10月30日からサイトを停止。登録メールアドレスを含め個人情報の外部流出は確認されていないと公表（12月3日更新）。",
+      "url": "https://www.daiwa-am.co.jp/"
+    },
+    {
+      "organization": "ロフト",
+      "reason": "索引に再掲されたが、11月27日17時時点で顧客情報の閲覧・持ち出しの事実は発見されていないとの公表から変更なし（前回も対象外）。",
+      "url": "https://www.loft.co.jp/category/news_important/"
+    },
+    {
+      "organization": "日本臨床腫瘍学会",
+      "reason": "索引に再掲されたが、システムへの侵入は確認されていないとの公表から変更なし（前回も対象外）。",
+      "url": "https://www.jsmo.or.jp/post-13042/"
+    }
+  ],
+  "method": [
+    "前回調査（12月3日）以降を対象に、JSON形式の2索引で11月27日以降に公表・更新された行（約200行）から一次情報URLを抽出し、既存の掲載JSON・確認待ち・照合記録・調査文書の全URLと照合した。片方の索引は各行の個別ページ（171件）から出典URLを取得した。",
+    "URLが一致しない69行は組織名と経由サービス・公表日で既存の掲載と突き合わせ、続報か別事案かを判定した（北國銀行の来店予約システム、ワンキャリアのKARTE、ツムラのKARTEとChatPlusは既存の掲載と別事案。カルチュア・エクスペリエンスの第2報は委託元カルチュア・エンタテインメントの事案として掲載）。",
+    "未照合の公式HTML・PDF約90件を取得して本文を読み、件数・対象情報を確認した。原田産業のニュース一覧の確認中に、索引に載っていない「earthmeat LIKE CHICKEN!?」公式オンラインショップのアララ経由の事案を見つけ掲載した。"
+  ],
+  "limitations": [
+    "12月3～4日分は索引への反映途中で網羅性が低い。",
+    "アクセス拒否（403）、接続失敗、期限切れのPDF（TDnetの古い開示）で本文を取得できないものは未反映。スマートコンストラクション（EARTHBRAIN）とビックカメラの続報、マネックス証券の11月27日PDF、幼児活動研究会・池上通信機・ユニリタの過去の開示が該当する。",
+    "松戸市（第三報）、花キューピット、エディオン、武蔵野大学、原田産業「ビールの縁側」の索引上の続報は報道・二次資料のみで、公式本文を確認できず未反映。",
+    "新規掲載は本文の取得と件数の確認までで、全文の詳細な通読はしていない。既存の確認待ち候補は、今回の索引に続報が載ったもの以外は再調査していない。掲載なしは発生なしを意味しない。"
+  ],
+  "search_result_urls": [
+    "https://incidents.seory.co.jp/incidents.json",
+    "https://jouhourouei.clipmaster.jp/data/incidents.json"
+  ],
+  "report": "docs/research-2026-12-04-dec03-04-update.md",
+  "audit": "data/research-2026-12-04-dec03-04-update.json"
+}

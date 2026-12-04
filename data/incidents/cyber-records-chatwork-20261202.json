@@ -1,0 +1,52 @@
+{
+  "id": "cyber-records-chatwork-20261202",
+  "organization": {
+    "name": "サイバーレコード（ふるさと納税受託業務）",
+    "sector": "企業・団体"
+  },
+  "title": "従業員のChatworkアカウントへのフィッシングによる不正アクセスでふるさと納税の寄附者情報が閲覧可能な状態に",
+  "summary": "従業員1名のChatworkアカウントが偽のログイン画面への入力により乗っ取られ、11月17日から18日まで第三者が利用できる状態だった。自治体から受託するふるさと納税業務のチャットに記載・添付された寄附者の氏名・住所・電話番号・寄附金額などが閲覧できる状態にあった。対象人数は調査中で、熊本県が公表した38,319人分を含む。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-17",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "取引先を名乗るChatworkのメッセージから偽のログイン画面に誘導され、認証情報を入力したフィッシング。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "ふるさと納税の寄附者など。熊本県公表の38,319人分を含み、全体は調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "寄附金額",
+    "返礼品"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.cyber-records.co.jp/news/announcement20261202/",
+      "type": "official",
+      "title": "弊社従業員のChatworkアカウントへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "委託元の熊本県による公表は別記録（kumamoto-furusato-chat-20261202）。"
+}

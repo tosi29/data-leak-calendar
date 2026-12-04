@@ -1,0 +1,49 @@
+{
+  "id": "uniaim-cashier-20261202",
+  "organization": {
+    "name": "ユニエイム（POSレジ「CASHIER」）",
+    "sector": "企業・団体"
+  },
+  "title": "POSレジ「CASHIER」の管理画面への不正ログインで契約者約3,800アカウントの担当者氏名・メールアドレス・電話番号が漏えい",
+  "summary": "提供するPOSレジ「CASHIER」の管理画面に11月24日、第三者が不正にログインし、契約者一覧の全件をExcelファイルで11回出力していた。契約者とその担当者の氏名・メールアドレス・電話番号・契約情報など約3,800アカウント分が外部に漏えいした。カード情報は含まれない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-24",
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "管理画面への第三者による不正ログイン。原因となった箇所は12月1日に修正済みだが、手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 3800,
+      "unit": "accounts",
+      "qualifier": "approximate",
+      "description": "契約者とその担当者（電話番号は3,772件）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "契約種別・契約状態・手数料率"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cashier-pos.com/news/unauthorized-access",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

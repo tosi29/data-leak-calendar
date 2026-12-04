@@ -4,32 +4,40 @@
     "name": "バリューHR（健診予約システム管理者版）",
     "sector": "企業・団体"
   },
-  "title": "バリューカフェテリアシステムの健診予約システム管理者版への不正アクセスで健診予約情報が閲覧・取得された可能性",
-  "summary": "バリューカフェテリアシステムの健診予約システム管理者版が11月21日に外部の第三者による不正アクセスを受け、個人情報を含む健診予約情報が閲覧または取得された可能性がある。健診結果などの要配慮個人情報の漏えいは確認していない。",
+  "title": "バリューカフェテリアシステムの健診予約システム管理者版への不正アクセスで128,926名の健診予約情報が漏えい",
+  "summary": "バリューカフェテリアシステムの健診予約システム管理者版が11月21日に一部機能の脆弱性を利用した不正アクセスを受け、128,926名の健診予約情報（氏名・生年月日・住所・保険証記号・番号、受診予定日など）が漏えいした。健診結果などの要配慮個人情報の漏えいは確認していない。",
   "published_on": "2026-11-25",
   "first_published_on": "2026-11-25",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-21",
-  "updated_on": "2026-11-25",
+  "updated_on": "2026-12-04",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
-    "certainty": "unknown",
-    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "健診予約システム管理者版の一部機能の脆弱性を利用した不正アクセス。"
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "調査中。"
+      "count": 128926,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "健診予約情報が漏えいした対象者。"
     }
   ],
   "data_types": [
-    "健診予約情報"
+    "健診予約情報",
+    "従業員番号",
+    "保険証記号・番号",
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +47,21 @@
       "title": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
       "published_on": "2026-11-25",
       "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261204592042.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-04"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "summary": "続報で、健診予約システム管理者版の一部機能の脆弱性を利用した不正アクセスにより、128,926名の健診予約情報（氏名・生年月日・住所・保険証記号・番号など）の漏えいを確認したと公表。健診結果等の漏えいは確認されていない。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

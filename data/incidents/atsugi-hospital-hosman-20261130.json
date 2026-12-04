@@ -1,0 +1,61 @@
+{
+  "id": "atsugi-hospital-hosman-20261130",
+  "organization": {
+    "name": "厚木市立病院（ウェブ患者予約システム）",
+    "sector": "自治体"
+  },
+  "title": "ウェブ患者予約システム「ホスピタル・マネジャー」の提供事業者への不正アクセスで予約情報最大延べ2,800件が漏えいした可能性",
+  "summary": "ウェブ患者予約システムを手がけるメディカルノートの「ホスピタル・マネジャー」に11月25日夜から翌日にかけて不正アクセスがあり、ウェブで予約した患者の氏名・生年月日・住所・問診回答・診察券画像など最大延べ2,800件と、病院担当職員3人程度の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "予約システム提供事業者メディカルノートの「ホスピタル・マネジャー」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2800,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "ウェブで予約した患者の予約情報（延べ）。"
+    },
+    {
+      "count": 3,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "病院担当職員（氏名・メールアドレス・ログインIDなど）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "振り仮名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "予約希望日時",
+    "問診への回答",
+    "診察券などの画像"
+  ],
+  "related_vendor": "株式会社メディカルノート",
+  "sources": [
+    {
+      "url": "https://www.city.atsugi.kanagawa.jp/material/files/group/3/byouinhuseiakusesu.pdf",
+      "type": "official",
+      "title": "ウェブ予約システムに不正アクセス 市立病院の予約情報漏えいの恐れ",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

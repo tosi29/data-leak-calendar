@@ -4,28 +4,32 @@
     "name": "日本経済新聞社",
     "sector": "企業・団体"
   },
-  "title": "Microsoft 365アカウントへの不正アクセス",
-  "summary": "社員アカウントからなりすましメールが送信され、送信先の氏名・メールアドレスやメールの一部が漏えいしたとみられる。",
+  "title": "Microsoft 365アカウントへの不正アクセスで個人情報6,353件が漏えいまたはそのおそれ",
+  "summary": "社員が使うMicrosoft 365のアカウントが不正ログインを受け、なりすましメールが送信された。11月30日の第2報で、アカウント上の個人情報6,353件（社外505件、従業員等5,848件）の氏名・メールアドレスなどが漏えいしたか、そのおそれがあると公表した。",
   "published_on": "2026-10-04",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-11-30",
   "first_published_on": "2026-10-04",
   "publication_kind": "initial",
   "verification": "official",
   "leak_status": "suspected",
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "対象規模は確認した資料に記載なし・調査中"
+      "count": 6353,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "社外の方505件、当社および一部のグループ会社の従業員等5,848件。漏えいまたはそのおそれ。"
     }
   ],
   "data_types": [
     "氏名",
     "メールアドレス",
-    "メール本文"
+    "メール本文",
+    "電話番号",
+    "住所",
+    "勤務先",
+    "学歴"
   ],
   "cause": {
     "category": "credentials",
@@ -40,10 +44,23 @@
       "title": "サイバー攻撃による情報漏洩、不審メールの送信について : 最新情報 | 日本経済新聞社",
       "published_on": "2026-10-04",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1593.html",
+      "type": "official",
+      "title": "サイバー攻撃による情報漏洩について（第2報）",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-04"
     }
   ],
   "notes": "約9,000件は不正送信数であり、漏えい人数ではない。同日公表のGoogle Workspace事案とは別記録。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "第2報で、不正ログインを受けたアカウント上の個人情報6,353件（社外505件、当社およびグループ会社の従業員等5,848件）が漏えいしたか、そのおそれがあると公表。氏名・メールアドレスのほか、一部は電話番号・住所・勤務先・学歴を含む。",
+      "source_index": 1
+    }
+  ],
   "incident_type": "attack",
   "vendors": [
     {
@@ -60,6 +77,10 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
         "status": "reviewed"
       }
     ]

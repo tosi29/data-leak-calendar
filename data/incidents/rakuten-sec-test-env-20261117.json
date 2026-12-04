@@ -11,14 +11,14 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-24",
+  "updated_on": "2026-12-04",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
-    "certainty": "unknown",
-    "detail": "テスト環境のシステムへの第三者による不正アクセス（11月11日に漏えいのおそれ、11月16日に検知）。原因は調査中。"
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ステージング環境で外部業者提供のAPIの脆弱性を突いたSQLインジェクション（WAFを経由しないアクセスの遮断設定漏れ）。マスキングしていない本番データを検証用データベースに保存していた。"
   },
   "impact": [
     {
@@ -68,6 +68,13 @@
       "title": "当社お客様の情報漏えいに関するお詫びとお知らせ（第2報）",
       "published_on": "2026-11-24",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261204592091.pdf",
+      "type": "official",
+      "title": "当社子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関する経緯と今後の対応について（お客様情報漏えいに関する経緯と今後の対応について（第３報））",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-04"
     }
   ],
   "updates": [
@@ -75,6 +82,11 @@
       "date": "2026-11-24",
       "summary": "第2報で、氏名・生年月日・住所・電話番号などを含む個人情報の漏えいが約441万件（うち口座未開設者約119万件）、部店・お客様コードとログインIDに限った漏えいが約1,198万口座と公表。11月19日には金融庁から報告徴求命令を受けたと公表。",
       "source_index": 2
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "第3報で、ステージング環境のAPIへのSQLインジェクションで侵入され、マスキングしていない本番データを保存した検証用データベースから11月11日・15日・16日に情報が持ち出されたと公表。WAFを経由しないアクセスの遮断設定漏れと、例外手続を経ない本番データ利用が原因とした。",
+      "source_index": 3
     }
   ],
   "notes": ""

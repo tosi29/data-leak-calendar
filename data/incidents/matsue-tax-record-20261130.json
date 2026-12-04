@@ -1,0 +1,51 @@
+{
+  "id": "matsue-tax-record-20261130",
+  "organization": {
+    "name": "松江市（市税の滞納整理記録）",
+    "sector": "自治体"
+  },
+  "title": "市税の滞納整理に関する内部記録が外部に漏えいし投稿サイトで閲覧可能に、元市民1名と関係者48名の情報",
+  "summary": "滞納管理システムから出力された元市民1名の市税の滞納整理に関する経過記録が、紙媒体で外部に持ち出されたとみられ、インターネットの投稿サイト上で少なくとも約10日間閲覧可能だった。記録には関係者48名（うち市職員23名）の氏名等も記載されていた。2025年10月30日の情報提供で判明したが、詳細な原因・経緯は不明。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2025-10-30",
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "unknown",
+  "cause": {
+    "category": "unknown",
+    "certainty": "unknown",
+    "detail": "庁舎内で紙に印刷された文書が外部に持ち出された可能性が高いとするが、アクセスログの保存期間が終了しており詳細は不明。職員への聴取で関与者は確認されなかった。"
+  },
+  "impact": [
+    {
+      "count": 49,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "元市民1名と、記録に記載された関係者48名（うち市職員23名）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "市税の滞納整理の経過記録"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.matsue.lg.jp/kurashi_tetsuzuki/zeikin/oshirase/26882.html",
+      "type": "official",
+      "title": "市税の滞納整理に関する記録文書の外部漏えいについてのお詫びとご報告",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": "判明は2025年10月30日。市による公表は2026年11月30日。"
+}

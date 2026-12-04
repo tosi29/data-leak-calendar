@@ -1,0 +1,47 @@
+{
+  "id": "iid-marble-asp-20261202",
+  "organization": {
+    "name": "イード（ECシステム「marble ASP」）",
+    "sector": "企業・団体"
+  },
+  "title": "ECシステム「marble ASP」の脆弱性を突いた不正アクセスで利用企業2社のECサイトが改ざんされ、カード情報と個人情報が流出した可能性",
+  "summary": "提供するECシステム「marble ASP」の一部機能の脆弱性が悪用され、利用企業2社が運営するECサイトの購入画面等のプログラムが改ざんされた。購入画面で入力されたクレジットカード情報と個人情報が外部に送信された可能性がある。件数は調査中。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-17",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「marble ASP」の一部機能の脆弱性の悪用による購入画面等のプログラム改ざん。侵入経路の詳細は調査中。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "影響が確認された利用企業のECサイト。購入者の件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "クレジットカード情報",
+    "購入画面で入力された個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261202590768.pdf",
+      "type": "official",
+      "title": "当社提供サービス「marble ASP」への不正アクセスによる個人情報流出の可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
