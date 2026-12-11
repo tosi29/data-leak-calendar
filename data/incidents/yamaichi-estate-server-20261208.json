@@ -1,0 +1,44 @@
+{
+  "id": "yamaichi-estate-server-20261208",
+  "organization": {
+    "name": "ヤマイチエステート",
+    "sector": "企業・団体"
+  },
+  "title": "レンタルサーバー上の旧ブログに不正なファイルが設置され、同じサーバーのマンション会員・資料請求者などの個人情報21,490件が漏えいした可能性",
+  "summary": "利用するレンタルサーバー上の旧ブログに2023年7月から8月にかけて不正なファイルが設置されていたことが判明し、同じサーバー上のマンション会員登録・資料請求・採用応募者などの個人情報（本番環境のデータ21,490件）にアクセス可能な状態だった。取得・閲覧の有無は確認できていない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2023-07-01",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "レンタルサーバー上の旧ブログに不正なファイルが設置された。"
+  },
+  "impact": [
+    {
+      "count": 21490,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "本番環境のデータ件数（同一人物の重複を含み得る）。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261208593257.pdf",
+      "type": "official",
+      "title": "当社が利用するサーバーへの不正アクセス及び個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

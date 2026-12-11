@@ -1,0 +1,44 @@
+{
+  "id": "ibaraki-nurse-manaable-20261208",
+  "organization": {
+    "name": "茨城県看護協会（研修管理「manaable」）",
+    "sector": "企業・団体"
+  },
+  "title": "研修の申込・受講管理に使う「manaable」への不正アクセスで研修利用者の個人情報が外部に漏えいした可能性",
+  "summary": "研修の申込・受講管理に利用するmanaable株式会社の「manaable」が第三者による不正アクセスを受け、研修を利用した人の個人情報が外部に漏えいした可能性があることを確認した。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「manaable」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.ina.or.jp/archives/50405",
+      "type": "official",
+      "title": "（お詫び）「manaable（マナブル）」への不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "共通の提供元の事案（manaable-platform-20261202）と対象が重複し得る。"
+}

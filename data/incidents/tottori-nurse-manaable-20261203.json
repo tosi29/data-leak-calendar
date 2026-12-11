@@ -1,0 +1,58 @@
+{
+  "id": "tottori-nurse-manaable-20261203",
+  "organization": {
+    "name": "鳥取県看護協会（研修管理システム「manaable」）",
+    "sector": "企業・団体"
+  },
+  "title": "研修管理システム「manaable」への不正アクセスで会員・研修受講者等の氏名・連絡先などが漏えいした可能性",
+  "summary": "研修の申込・受講管理に利用するmanaable株式会社の「manaable」への不正アクセスで、会員・研修受講者等の氏名・メールアドレス・電話番号・生年月日・性別・住所の一部が漏えいした可能性があるとの報告を同社から受けた。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "研修管理システム「manaable」の運営会社への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://tottori-kangokyokai.or.jp/2026/12/03/%e7%a0%94%e4%bf%ae%e7%ae%a1%e7%90%86%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cmanaable%ef%bc%88%e3%83%9e%e3%83%8a%e3%83%96%e3%83%ab%ef%bc%89%e3%80%8d%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2",
+      "type": "official",
+      "title": "研修管理システム「manaable（マナブル）」への不正アクセスについて",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://tottori-kangokyokai.or.jp/2026/12/08/%e7%a0%94%e4%bf%ae%e7%ae%a1%e7%90%86%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cmanaable%ef%bc%88%e3%83%9e%e3%83%8a%e3%83%96%e3%83%ab%ef%bc%89%e3%80%8d%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2-2",
+      "type": "official",
+      "title": "研修管理システム「manaable（マナブル）」への不正アクセスについて（第3報）",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "共通の提供元の事案（manaable-platform-20261202）と対象が重複し得る。"
+}

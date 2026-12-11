@@ -1,0 +1,60 @@
+{
+  "id": "flight-ec-rider-20261204",
+  "organization": {
+    "name": "フライトソリューションズ（EC-Rider B2BⅠ）",
+    "sector": "企業・団体"
+  },
+  "title": "ECシステム「EC-Rider B2BⅠ」関連サーバーへの不正アクセスで管理IDと担当者メールアドレス最大15件が閲覧、利用者の漢検協会でも会場情報が漏洩",
+  "summary": "ECシステム「EC-Rider B2BⅠ」に関連する同社管理下のサーバーへの第三者による不正アクセスで、管理IDと担当者のメールアドレス最大15件の閲覧を確認した。同サーバーを経由した不正アクセスで、利用者の日本漢字能力検定協会が管理する取引先団体の会場情報206,740件が漏洩した。12月9日の第2報で、別の利用者の管理サイトでも12月7日にパスワード再設定機能等を悪用した不正ログインがあり、一部情報の閲覧・取得を確認したと公表した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "サービス管理用サイトに残存した脆弱性と接続元制限の不備が悪用された不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "管理IDと担当者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "管理ID",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.flight.co.jp/news/20261204%ef%bd%b000",
+      "type": "official",
+      "title": "当社サーバーへの不正アクセスによる情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.flight.co.jp/news/20261209%ef%bd%b000",
+      "type": "official",
+      "title": "当社サーバーへの不正アクセスによる情報漏洩に関するお詫びとお知らせ（第2報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "第2報で、別の利用者の管理サイトへの不正ログインと情報の閲覧・取得を確認したと公表。件数・個人情報への該当性は調査中。",
+      "source_index": 1
+    }
+  ],
+  "notes": "日本漢字能力検定協会の会場情報（団体の情報）は確認待ち候補（dec03-kanken-review）。"
+}

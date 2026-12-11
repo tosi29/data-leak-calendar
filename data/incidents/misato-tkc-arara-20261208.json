@@ -1,0 +1,46 @@
+{
+  "id": "misato-tkc-arara-20261208",
+  "organization": {
+    "name": "三郷市（マイナンバーカード交付予約・オンライン申請システム）",
+    "sector": "自治体"
+  },
+  "title": "システム提供事業者TKCが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス1,057件が漏えい",
+  "summary": "市が運用するマイナンバーカード交付予約システムとオンライン申請システムについて、提供事業者TKCが利用するアララのメール配信サービス「アララメッセージ」への第三者の不正アクセスで、利用者のメールアドレス1,057件が外部に漏えいした。氏名・住所・個人番号・申請内容等は漏えいしていない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アララの「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1057,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.misato.lg.jp/soshiki/kikakuseisakubu/johoseisaku/johoinfo/13882.html",
+      "type": "official",
+      "title": "外部メール送信サービスへの不正アクセス及び個人情報の漏えいについて",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

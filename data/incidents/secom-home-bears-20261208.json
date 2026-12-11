@@ -1,0 +1,49 @@
+{
+  "id": "secom-home-bears-20261208",
+  "organization": {
+    "name": "セコムホームサービス（家事サポートサービス・ベアーズ）",
+    "sector": "企業・団体"
+  },
+  "title": "家事サポートサービスの業務委託先ベアーズへの不正アクセスで利用者の個人情報360件が漏えい",
+  "summary": "家事サポートサービスの業務委託先ベアーズが管理するシステムへの第三者による不正アクセスで、同社を通じて本サービスを利用した顧客の個人情報360件（氏名325件、住所42件、電話番号14件、メールアドレス14件）が漏えいの対象に含まれていることを確認した。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "業務委託先ベアーズが管理・運用するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 360,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名325件、住所42件、電話番号14件、メールアドレス14件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ベアーズ",
+  "sources": [
+    {
+      "url": "https://www.secom.co.jp/news/20261208.html",
+      "type": "official",
+      "title": "家事サポートサービスの業務委託先への不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

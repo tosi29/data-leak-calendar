@@ -1,0 +1,55 @@
+{
+  "id": "forit-afb-20261210",
+  "organization": {
+    "name": "フォーイット（afb）",
+    "sector": "企業・団体"
+  },
+  "title": "アフィリエイトサービス「afb」の脆弱性を突いた不正アクセスでパートナー情報最大約48万件などが漏洩した可能性",
+  "summary": "アフィリエイトサービス「afb」のシステムの脆弱性を悪用した不正アクセスでデータのダウンロードの形跡が確認され、パートナー情報最大約48万件とクライアント情報最大約1万件が漏洩した可能性がある。氏名・住所・銀行口座情報・ハッシュ化されたパスワードなどを含む。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 480000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "パートナー情報。"
+    },
+    {
+      "count": 10000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "クライアント情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "銀行口座情報",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.for-it.co.jp/pressroom/news/20261210",
+      "type": "official",
+      "title": "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

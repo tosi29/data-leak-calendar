@@ -1,0 +1,50 @@
+{
+  "id": "parco-dm-pictona-20261208",
+  "organization": {
+    "name": "パルコデジタルマーケティング（PICTONA・SCコンシェルジュ）",
+    "sector": "企業・団体"
+  },
+  "title": "商業施設向け「PICTONA」「SCコンシェルジュ」への不正アクセスで、大丸松坂屋百貨店の顧客情報3,567件など保管情報の漏えいの有無を調査",
+  "summary": "J.フロントリテイリングの子会社パルコデジタルマーケティングが提供する「PICTONA」と「SCコンシェルジュ」への不正アクセスを11月28日・30日に検知し、両サービスを停止した。情報漏えいは確認できていないが、大丸松坂屋百貨店の顧客情報3,567件（うちクレジットカード番号等を含む25件）、取引先情報最大135,810件などの漏えいの有無を調査している。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-28",
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "商業施設向けサービスのシステムへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3567,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "大丸松坂屋百貨店の顧客情報（うちカード番号等を含む25件）。"
+    },
+    {
+      "count": 135810,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "取引先情報。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261208593210.pdf",
+      "type": "official",
+      "title": "当社子会社におけるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

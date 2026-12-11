@@ -1,0 +1,51 @@
+{
+  "id": "nerima-childcare-bears-20261209",
+  "organization": {
+    "name": "練馬区（育児支援ヘルパー事業・ベアーズ）",
+    "sector": "自治体"
+  },
+  "title": "育児支援ヘルパー事業の受託事業者ベアーズのシステムへの不正アクセスで利用者37名の個人情報が流出",
+  "summary": "育児支援ヘルパー事業を受託する株式会社ベアーズのシステムへの第三者による不正アクセスで、12月8日に区の事業の利用者37名の氏名・住所・生年月日・電話番号・口座情報・鍵管理情報などの個人情報が流出したことを確認した。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "受託事業者ベアーズのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 37,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "区の事業の利用者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "口座情報",
+    "鍵管理情報"
+  ],
+  "related_vendor": "株式会社ベアーズ",
+  "sources": [
+    {
+      "url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.files/20261209.pdf",
+      "type": "official",
+      "title": "育児支援ヘルパー事業利用者の個人情報の流出について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

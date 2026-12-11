@@ -1,0 +1,57 @@
+{
+  "id": "sigma-i-entry-20261206",
+  "organization": {
+    "name": "シグマ（i-entry）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインユーザー登録に使う「i-entry」への不正アクセスで顧客79,798件の氏名・住所・パスワードなどが漏えいした可能性",
+  "summary": "日本国内のオンラインユーザー登録システム等として利用するスカラコミュニケーションズの「i-entry」への第三者による不正アクセスで、顧客情報79,798件（メールアドレスによる重複除く）の氏名・住所・電話番号・メールアドレス・同サイトのパスワードが漏えいした可能性がある。",
+  "published_on": "2026-12-06",
+  "first_published_on": "2026-12-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "スカラコミュニケーションズの「i-entry」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 79798,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレスによる重複除く。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "パスワード"
+  ],
+  "related_vendor": "株式会社スカラコミュニケーションズ",
+  "sources": [
+    {
+      "url": "https://www.sigma-global.com/jp/news/2026/12/06/012483",
+      "type": "official",
+      "title": "弊社が利用する外部システムへの不正アクセスおよびお客様情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-06",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.sigma-global.com/jp/news/2026/12/07/012484",
+      "type": "official",
+      "title": "（第二報：お問い合わせ窓口の設置について）弊社が利用する外部システムへの不正アクセスおよびお客様情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,75 @@
+{
+  "id": "seibu-prince-club-20261207",
+  "organization": {
+    "name": "西武・プリンスホテルズワールドワイド（SEIBU PRINCE CLUB）",
+    "sector": "企業・団体"
+  },
+  "title": "会員情報を照会する仕組みへの不正アクセスでSEIBU PRINCE CLUB会員約286万人の氏名・住所・PASMO番号などが漏えい",
+  "summary": "Seibu Prince Global Rewardsアプリで会員誌を表示する際に使う仕組みに第三者が外部から不正にアクセスし、11月19日から12月1日にかけて会員情報の照会を繰り返していた。SEIBU PRINCE CLUB会員約286万人のお客さま番号・氏名・生年月日・性別・住所・電話番号・メールアドレス・ポイント数・PASMO番号などが漏えいした。PASMO協議会は12月8日、モバイルPASMO（Android）の一部機能を悪用される懸念があるとして機能を停止した。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-19",
+  "detected_on": "2026-12-04",
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "会員情報を照会する仕組みへの第三者による直接アクセスの繰り返し。"
+  },
+  "impact": [
+    {
+      "count": 2860000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "SEIBU PRINCE CLUB会員。"
+    }
+  ],
+  "data_types": [
+    "お客さま番号",
+    "氏名",
+    "生年月日",
+    "性別",
+    "配偶者有無",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ポイント数",
+    "PASMO番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://d18slle4wlf9ku.cloudfront.net/seibuprince.com-1509694152/cms/pressroom/20261207_ja.pdf",
+      "type": "official",
+      "title": "SEIBU PRINCE CLUB会員情報の一部漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.pasmo.co.jp/src/info/news/2026/1208000260.html",
+      "type": "official",
+      "title": "SEIBU PRINCE CLUB会員情報の漏えいに伴うモバイルPASMOの一部機能の停止について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://ssl4.eir-parts.net/doc/9024/announcement/126932/00.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（西武ホールディングス）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "summary": "PASMO協議会が、漏えいした会員情報にPASMO ID番号が含まれることを確認し、モバイルPASMO（Android）の一部機能を停止したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "西武ホールディングスと西武・プリンスホテルズワールドワイドの連名の公表を1記録にまとめた。ログインパスワード・クレジットカード番号は含まれない。"
+}

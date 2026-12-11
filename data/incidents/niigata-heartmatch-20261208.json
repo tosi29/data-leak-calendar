@@ -1,0 +1,50 @@
+{
+  "id": "niigata-heartmatch-20261208",
+  "organization": {
+    "name": "新潟県（婚活マッチングシステム「ハートマッチにいがた」）",
+    "sector": "自治体"
+  },
+  "title": "県が運営する婚活マッチングシステムへの不正アクセスで退会者を含む会員データ6,529件の氏名・住所・年収などが漏えい",
+  "summary": "県が運営する婚活マッチングシステム「ハートマッチにいがた」のサーバーへの不正アクセスを12月7日に保守管理事業者が感知し、退会者を含む会員データ6,529件（氏名・生年月日・住所・電話番号・年収など）が漏えいした。プロフィール写真等の画像データの漏えいはない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "婚活マッチングシステムのサーバーへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6529,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員データ（退会者を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "年収"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html",
+      "type": "official",
+      "title": "県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

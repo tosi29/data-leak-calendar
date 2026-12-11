@@ -1,0 +1,46 @@
+{
+  "id": "autobacs-id-pwreset-20261210",
+  "organization": {
+    "name": "オートバックスセブン（共通オートバックスIDログインサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "共通IDログインサイトのパスワード再設定機能を悪用され、最大271名の登録電話番号が閲覧された可能性",
+  "summary": "「共通オートバックスIDログインサイト」のパスワード再設定機能が11月29日に第三者に悪用され、再設定方法にSMSを設定していた顧客最大271名（延べ数）の登録電話番号が閲覧された可能性がある。不審なパスワード再設定の通知メール・SMSも送信された。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-29",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "パスワード再設定機能の悪用。"
+  },
+  "impact": [
+    {
+      "count": 271,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "延べ数。"
+    }
+  ],
+  "data_types": [
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "type": "official",
+      "title": "当社が運営する「共通オートバックスIDログインサイト」への不正アクセスによる個人情報漏えいの可能性および不審メール配信に関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "ECサイト「オートスタイル」の事案（autobacs-autostyle-20261204）とは別の事案。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kumamoto-city-furusato-chat-20261204",
+  "organization": {
+    "name": "熊本市（ふるさと納税・受託事業者のビジネスチャット）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税業務の受託事業者が使うビジネスチャットへのフィッシングによる不正アクセスで寄附者等約72,000人分が漏洩した恐れ",
+  "summary": "熊本県が12月1日に公表したふるさと納税業務受託事業者（サイバーレコード）への不正アクセスについて、同事業者が受託する熊本市のふるさと納税業務の寄附者等の情報も含まれていたことが判明した。ビジネスチャットへのフィッシングによる不正アクセスで、チャット内で共有された寄附者等の氏名・住所・電話番号・メールアドレス・生年月日等約72,000人分が漏洩した恐れがある。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "受託事業者が利用するビジネスチャットサービスへのフィッシングによる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 72000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "寄附者等。精査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.city.kumamoto.jp/kiji00374124/index.html",
+      "type": "official",
+      "title": "ふるさと応援寄附金業務受託事業者への不正アクセスについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "受託事業者の事案（cyber-records-chatwork-20261202）、熊本県の事案（kumamoto-furusato-chat-20261202）と同じ原因。"
+}

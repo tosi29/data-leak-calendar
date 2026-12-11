@@ -1,0 +1,44 @@
+{
+  "id": "m3-pointclub-creansmaerd-20261204",
+  "organization": {
+    "name": "エムスリー（Point Club）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先クレアンスメアードのシステムへの不正アクセスでPoint Club利用者61,650名の個人情報の一部が漏えい",
+  "summary": "委託先のクレアンスメアードが運用するシステムへの第三者による不正アクセスの影響で、Point Clubの利用に際し登録した個人情報の一部が漏えいしたことを確認したとの報告を受けた。対象は61,650名（オーダー情報と会員情報のメールアドレスから重複を除いて算出）。m3.comのログインパスワード等は委託先に提供していない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先クレアンスメアードが運用するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 61650,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "Point Club利用者（重複除く）。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "株式会社クレアンスメアード",
+  "sources": [
+    {
+      "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

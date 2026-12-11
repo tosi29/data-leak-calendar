@@ -1,0 +1,62 @@
+{
+  "id": "kufu-retail-leaders-20261126",
+  "organization": {
+    "name": "くふうカンパニー（リテール・リーダーズ）",
+    "sector": "企業・団体"
+  },
+  "title": "「リテール・リーダーズ」の管理用アカウントへの不正ログインでサイト運営者・制作委託先担当者の氏名・メールアドレス等が取得",
+  "summary": "運営する「リテール・リーダーズ」で第三者による不正アクセスが発生し、11月24日からサービスを一時停止した。12月7日の調査結果で、管理画面への不正ログインと不正プログラムの設置によりサイトのバックアップデータが取得され、サイト管理用アカウントに登録された従業員・退職者・制作委託先担当者の氏名・メールアドレス・ユーザー名・変換済みパスワードが外部に取得されたと公表した。読者の情報は対象外。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "管理画面へのログイン試行の繰り返しでサイト管理用アカウントに不正ログインし、不正なプログラムを設置してバックアップデータを取得した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "サイト運営・制作に関わる従業員・退職者と制作委託先の担当者。人数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "ログイン用ユーザー名",
+    "変換済みパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kufu.co.jp/2026/12/03/kufu-announce-6",
+      "type": "official",
+      "title": "「リテール・リーダーズ」における不正アクセスの発生とサービス一時停止についてのお詫びとお知らせ（追記：11/30 サービス再開済）",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://kufu.co.jp/2026/12/07/kufu-announce-7",
+      "type": "official",
+      "title": "「リテール・リーダーズ」への不正アクセスに関する調査結果のご報告",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "summary": "調査結果で、管理用アカウントに登録された従業員・退職者・制作委託先担当者の情報が外部に取得されたと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

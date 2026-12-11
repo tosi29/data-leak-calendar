@@ -1,0 +1,46 @@
+{
+  "id": "niigata-rekishi-museum-mail-20261204",
+  "organization": {
+    "name": "新潟県立歴史博物館",
+    "sector": "自治体"
+  },
+  "title": "利用するメール関連サービス事業者への不正アクセスで関係22団体のメールアドレスなどが流出した可能性",
+  "summary": "利用するメール関連サービス事業者のシステムが第三者による不正アクセスを受け、関係22団体のメールアドレスなどの登録情報が流出した可能性がある。11月26日に事業者から報告を受けた。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール関連サービス事業者のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 22,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "関係団体のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.niigata.lg.jp/sec/rekishi/mail.html",
+      "type": "official",
+      "title": "メール関連サービス事業者への不正アクセスによる情報流出の可能性について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

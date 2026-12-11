@@ -1,0 +1,44 @@
+{
+  "id": "scala-i-entry-20261208",
+  "organization": {
+    "name": "スカラ（スカラコミュニケーションズ「i-entry」）",
+    "sector": "企業・団体"
+  },
+  "title": "アンケートフォームシステム「i-entry」への不正アクセスで利用企業8社の環境の回答情報が流出",
+  "summary": "連結子会社スカラコミュニケーションズが提供するアンケートフォームシステム「i-entry」に12月4日、第三者が不正なプログラムを設置したうえで共用データベースサーバからデータを窃取し、利用企業8社の環境に保存されていたアンケートや申込フォームの回答情報が外部に流出した。10月公表のFAQシステム「i-ask」の事案とは異なる方法による窃取。全環境を停止している。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-04",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "不正なプログラムを設置し、共用データベースサーバからデータを窃取した。"
+  },
+  "impact": [
+    {
+      "count": 8,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "流出した回答情報を保存していた利用企業。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scalagrp.jp/news/scom-1208",
+      "type": "official",
+      "title": "当社連結子会社のアンケートフォームシステムへの不正アクセスによる 個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "利用企業（シグマ、ジャックスなど）の公表と対象が重複する。"
+}

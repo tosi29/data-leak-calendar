@@ -1,0 +1,46 @@
+{
+  "id": "parkful-misdelivery-20261204",
+  "organization": {
+    "name": "パークフル",
+    "sector": "企業・団体"
+  },
+  "title": "送信予約メールの宛先設定誤りで顧客のメールアドレス24件が外部へ流出",
+  "summary": "11月19日18時に送信予約したメールで宛先設定を誤り、顧客のメールアドレス24件が外部へ流出した。12月2日に芦屋市から事実確認の連絡を受けて発覚した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-19",
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "送信予約したメールの宛先設定の誤り。"
+  },
+  "impact": [
+    {
+      "count": 24,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://parkful.net/2026/12/security-notice-2",
+      "type": "official",
+      "title": "メール誤送信に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "vook-karte-20261204",
+  "organization": {
+    "name": "Vook（過去に利用したKARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "2024年に契約を終了した「KARTE」上に残っていたデータが不正アクセスで漏えい、利用者のメールアドレス・氏名・住所などの一部",
+  "summary": "過去にウェブサイト改善のために利用し2024年12月31日に契約を終了したプレイドの「KARTE」上に、削除されずに残っていたデータの一部が、11月13日の不正アクセスで漏えいした。利用者のメールアドレス・会員ID・氏名・住所などの一部が対象。10月30日公表の不正アクセス事案とは別事案。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドのサーバーの脆弱性を悪用した不正アクセス。契約終了後もデータが削除されていなかった。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID",
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://vook.co.jp/676",
+      "type": "official",
+      "title": "当社が過去に利用していた外部サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "対象人数は公表されていない。"
+}

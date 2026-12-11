@@ -1,0 +1,48 @@
+{
+  "id": "tokyotheatres-tcg-members-20261207",
+  "organization": {
+    "name": "東京テアトル（TCGメンバーズ会員システム）",
+    "sector": "企業・団体"
+  },
+  "title": "TCGメンバーズ会員システムへの不正アクセスで会員10名の氏名・生年月日・性別が閲覧できる状態に",
+  "summary": "12月4日にTCGメンバーズ会員システムへの第三者による不正アクセスがあり、最大794名の会員がログイン等に影響を受けた。このうち10名の氏名・生年月日・性別が不正アクセス者から閲覧できる状態となり、漏えいしたおそれがある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-04",
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "TCGメンバーズ会員システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "氏名・生年月日・性別が閲覧できる状態になった会員（ログインに影響を受けた最大794名の内数）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ttcg.jp/topics/images/tcg20261207.pdf",
+      "type": "official",
+      "title": "不正アクセスおよび個人情報漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

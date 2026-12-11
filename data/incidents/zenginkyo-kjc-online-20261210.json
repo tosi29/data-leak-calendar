@@ -1,0 +1,49 @@
+{
+  "id": "zenginkyo-kjc-online-20261210",
+  "organization": {
+    "name": "全国銀行協会（全国銀行個人信用情報センター）",
+    "sector": "企業・団体"
+  },
+  "title": "インターネット本人申告・本人開示システムへの不正アクセスで申込者約12万4千人の個人情報が流出した可能性",
+  "summary": "全国銀行個人信用情報センターの本体とは独立したインターネット本人申告・本人開示システムが不正アクセスを受け、2026年9月14日以降の申込者約12万4千人の氏名・住所・生年月日などが流出した可能性がある。本人開示の約8千人分は借入れ情報を含む開示報告書が対象。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "インターネット本人申告・本人開示システムへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 124000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "2026年9月14日以降の申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "開示報告書（借入れ情報）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.zenginkyo.or.jp/news/2026/n121001",
+      "type": "official",
+      "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

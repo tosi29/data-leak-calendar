@@ -1,0 +1,51 @@
+{
+  "id": "mynavi-middlesenior-list-20261208",
+  "organization": {
+    "name": "マイナビ（マイナビミドルシニア）",
+    "sector": "企業・団体"
+  },
+  "title": "「マイナビミドルシニア」へのパスワードリスト攻撃による不正ログインで会員47名の個人情報が閲覧された可能性",
+  "summary": "運営する「マイナビミドルシニア」でパスワードリスト攻撃による不正ログインが発生し、会員47名の氏名・年齢・住所・電話番号などログイン時に閲覧できる情報が第三者に閲覧された可能性がある。全会員のログインパスワードをリセットした。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "パスワードリスト攻撃による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 47,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "年齢",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://mynavi-ms.jp/informations/294",
+      "type": "official",
+      "title": "不正ログインによる個人情報漏えいの可能性とパスワード再設定のお願い",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

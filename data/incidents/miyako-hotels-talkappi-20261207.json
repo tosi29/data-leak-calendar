@@ -1,0 +1,49 @@
+{
+  "id": "miyako-hotels-talkappi-20261207",
+  "organization": {
+    "name": "近鉄・都ホテルズ（talkappi INQUIRY/ORDER）",
+    "sector": "企業・団体"
+  },
+  "title": "受付フォームに使う「talkappi INQUIRY/ORDER」への不正アクセスで3ホテルのフォーム利用者計489件が漏洩した可能性",
+  "summary": "ウェスティン都ホテル京都・大阪マリオット都ホテル・都ホテル博多の公式サイトで申込・問い合わせの受付フォームに使うアクティバリューズの「talkappi INQUIRY/ORDER」への第三者による不正アクセスで、フォーム利用者の氏名・住所・電話番号・メールアドレスなど計489件が外部に漏洩した可能性があると委託先から報告を受けた。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アクティバリューズの「talkappi INQUIRY/ORDER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 489,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "3ホテルの受付フォーム利用者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.miyakohotels.ne.jp/topic/information/248",
+      "type": "official",
+      "title": "【都ホテルズ＆リゾーツ】業務委託先システムへの不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ（12/9更新）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

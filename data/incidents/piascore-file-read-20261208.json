@@ -1,0 +1,50 @@
+{
+  "id": "piascore-file-read-20261208",
+  "organization": {
+    "name": "Piascore（楽譜配信サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "楽譜購入処理のプログラムの不具合でサーバ内のファイルが外部から読み取られ得る状態、会員・販売者の情報最大約142万件",
+  "summary": "楽譜配信サービスの購入処理プログラムの一部に不具合があり、会員のメールアドレスや変換済みパスワード、販売者の氏名・住所・口座情報などを含むサーバ内の一部ファイルが外部から読み取られる可能性がある状態だったことが社内点検で判明した。対象となり得るデータは最大約142万件（人数ではない）。会員登録失敗時にパスワードが平文で記録されていた179名には個別に連絡した。不正取得は確認されていないが、記録のない期間があり完全には確認できない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "購入処理プログラムの不具合によりサーバ内のファイルが外部から読み取られ得る状態だった。"
+  },
+  "impact": [
+    {
+      "count": 1420000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "データベースの登録件数と個人情報を含み得るファイル数の合算。人数ではない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "変換済みパスワード",
+    "氏名",
+    "住所",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://piascore.com/ja/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/privacy-20261208",
+      "type": "official",
+      "title": "個人情報の取り扱いに関する重要なお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

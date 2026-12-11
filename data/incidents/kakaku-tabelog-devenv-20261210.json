@@ -1,0 +1,48 @@
+{
+  "id": "kakaku-tabelog-devenv-20261210",
+  "organization": {
+    "name": "カカクコム（食べログ 開発・検証環境）",
+    "sector": "企業・団体"
+  },
+  "title": "「食べログ」の開発・検証環境への不正アクセスで氏名・メールアドレス等を含むデータ約8.5万件が取得・閲覧された可能性",
+  "summary": "「食べログ」の開発・検証環境に、外部の開発パートナー向けゲートウェイのIPアドレス制限を回避して侵入され、開発環境のデータベースのデータの一部が取得され、検証環境のデータの一部が閲覧された可能性がある。氏名・メールアドレス・電話番号のいずれかを含むデータは約8.5万件（架空に加工されたデータを含む）。本番環境への侵入は確認されていない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-15",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "開発パートナー向けゲートウェイのIPアドレス制限を回避されて開発環境に侵入された。"
+  },
+  "impact": [
+    {
+      "count": 85000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "氏名・メールアドレス・電話番号のいずれかを含むデータ（架空に加工されたデータを含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corporate.kakaku.com/news/20261210",
+      "type": "official",
+      "title": "当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

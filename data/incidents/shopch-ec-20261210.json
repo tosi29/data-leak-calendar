@@ -1,0 +1,55 @@
+{
+  "id": "shopch-ec-20261210",
+  "organization": {
+    "name": "ジュピターショップチャンネル（ショップチャンネルECサイト ほか）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトのシステムへの不正アクセスで氏名・生年月日50,770件が漏えいした可能性、641件の漏えいを確認",
+  "summary": "「ショップチャンネルECサイト」「うちのね、」「CanauBi」のシステムに12月5日から7日にかけて不正アクセスがあり、氏名・生年月日50,770件が漏えいした可能性がある。氏名・電話番号・メールアドレス430件、メールアドレス194件、氏名・電話番号17件の漏えいを確認した。パスワード・カード情報・住所は含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "通販サイトのシステムへの外部の第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 641,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいを確認した情報。"
+    },
+    {
+      "count": 50770,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある氏名・生年月日。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.shopch.jp/pc/cmn/a/info/notice261210",
+      "type": "official",
+      "title": "当社システムへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

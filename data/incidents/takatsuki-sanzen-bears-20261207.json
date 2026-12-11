@@ -1,0 +1,46 @@
+{
+  "id": "takatsuki-sanzen-bears-20261207",
+  "organization": {
+    "name": "高槻市（産前産後育児サポート事業・ベアーズ）",
+    "sector": "自治体"
+  },
+  "title": "産前産後育児サポート事業の委託事業者ベアーズへの不正アクセスで利用者1名の電話番号が漏えい",
+  "summary": "産前産後育児サポート事業の委託事業者ベアーズが運用する基幹システムへの第三者による不正アクセスで、同社に予約された利用者の個人情報が不正に取得された。同社の調査で、本事業に関して漏えいした個人情報は電話番号（1名分）のみと確認された。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託事業者ベアーズの基幹システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "電話番号。"
+    }
+  ],
+  "data_types": [
+    "電話番号"
+  ],
+  "related_vendor": "株式会社ベアーズ",
+  "sources": [
+    {
+      "url": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "type": "official",
+      "title": "高槻市産前産後育児サポート事業の委託事業者への不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

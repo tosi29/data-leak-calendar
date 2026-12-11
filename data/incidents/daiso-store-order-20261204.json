@@ -1,0 +1,49 @@
+{
+  "id": "daiso-store-order-20261204",
+  "organization": {
+    "name": "大創産業（DAISO店舗別注システム）",
+    "sector": "企業・団体"
+  },
+  "title": "店舗別注（取り寄せ）受付システムで管理者権限を不正取得され、申込者約26.6万件の氏名・電話番号・注文内容などが漏洩",
+  "summary": "DAISO店舗の別注（店舗取り寄せ）受付システムで第三者に管理者権限を不正に取得されて不正アクセスを受け、2021年2月から2026年11月の申込者約26.6万件（266,080件）の氏名・電話番号・一部のメールアドレス・注文内容が閲覧・取得された。侵入経路は調査中。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "unknown",
+    "detail": "管理者権限を不正に取得されて不正アクセスを受けた。侵入経路は調査中。"
+  },
+  "impact": [
+    {
+      "count": 266080,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "別注の申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス（一部）",
+    "注文内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "type": "official",
+      "title": "店舗別注システムへの不正アクセスによる個人情報漏洩のお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

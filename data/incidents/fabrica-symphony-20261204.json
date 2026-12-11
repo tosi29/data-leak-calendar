@@ -1,0 +1,48 @@
+{
+  "id": "fabrica-symphony-20261204",
+  "organization": {
+    "name": "ファブリカコミュニケーションズ（symphonyシリーズ）",
+    "sector": "企業・団体"
+  },
+  "title": "「symphony」シリーズへの脆弱性を突いた不正アクセスで販売管理の担当者や車選びドットコムの問い合わせ者のメールアドレス約65,000件が流出したおそれ",
+  "summary": "symphonyシリーズのシステムが11月27日夜から28日朝にかけて第三者による不正アクセスを受けた。12月9日の第二報で、システムの脆弱性を突いた不正アクセスが原因とし、symphony販売管理の担当者と、同システム経由で車選びドットコムに掲載された車両に問い合わせた一般消費者のメールアドレス約65,000件、一部の氏名、暗号化されたログインパスワードが流出したおそれがあると公表した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-27",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 65000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "販売管理の担当者と問い合わせた一般消費者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名（一部）",
+    "暗号化されたログインパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fabrica-com.co.jp/news/news/5257",
+      "type": "official",
+      "title": "symphonyシリーズへの不正アクセスによる情報流出のおそれについて【第二報】",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "同じURLで12月4日に第一報を掲載し、12月9日に第二報へ更新。"
+}

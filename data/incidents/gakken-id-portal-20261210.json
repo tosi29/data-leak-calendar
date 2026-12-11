@@ -1,0 +1,50 @@
+{
+  "id": "gakken-id-portal-20261210",
+  "organization": {
+    "name": "学研プロダクツサポート（Gakken ID）",
+    "sector": "企業・団体"
+  },
+  "title": "共通会員IDサービス「Gakken ID」のポータルサイトへの脆弱性を突いた不正アクセスで最大2,625,279件の個人情報が漏えい",
+  "summary": "学研ホールディングスの子会社学研プロダクツサポートが運営する「Gakken ID」のポータルサイトがシステム上の脆弱性を突いた不正アクセスを受け、一部未成年者を含む利用者の氏名・生年月日・住所・電話番号・メールアドレスなど最大2,625,279件が漏えいしたことが12月9日に判明した。パスワードやカード情報は含まれない。ポータルと連携サービスサイトを停止した。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ポータルサイトのシステム上の脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2625279,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "利用者（一部未成年者を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.gakken.co.jp/ja/news/20269370289940480.html",
+      "type": "official",
+      "title": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報）",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

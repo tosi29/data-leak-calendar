@@ -1,0 +1,48 @@
+{
+  "id": "every-delishkitchen-20261210",
+  "organization": {
+    "name": "エブリー（デリッシュキッチン）",
+    "sector": "企業・団体"
+  },
+  "title": "「デリッシュキッチン」の一部システムへの不正アクセスで会員4,289名のユーザーIDや利用情報が取得された",
+  "summary": "レシピ動画サービス「デリッシュキッチン」の一部システムへの第三者による不正アクセスで、会員4,289名のユーザーID・メールアドレス（826件）・サービスの利用情報が取得されたことを確認した。認証の仕組みの不備を修正した。電話番号・パスワード・決済情報は含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "一部システムの認証の仕組みの不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4289,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員（メールアドレスは826件）。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "メールアドレス",
+    "サービス利用情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261210594569.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報等の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案（every-karte-20261118）とは別の事案。"
+}

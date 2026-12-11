@@ -1,0 +1,48 @@
+{
+  "id": "ibridge-fruitmail-20261203",
+  "organization": {
+    "name": "アイブリッジ（フルーツメール）",
+    "sector": "企業・団体"
+  },
+  "title": "ポイントサイト「フルーツメール」のシステムへの不正アクセスで会員約95,000人のID・ニックネーム・保有ポイント等が取得された可能性",
+  "summary": "運営するフルーツメールのシステムに第三者による不正アクセスがあり、一部会員のフルーツメールID、ニックネーム、保有ポイント数などが取得された可能性がある。12月11日の最終報で、影響を受けた可能性のある会員を約95,000人と推定した。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "フルーツメールのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 95000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "影響を受けた可能性のある会員（推定）。"
+    }
+  ],
+  "data_types": [
+    "フルーツメールID",
+    "ニックネーム",
+    "保有ポイント数"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fruitmail.net/information/detail?article=info_20261203_Incident",
+      "type": "official",
+      "title": "不正アクセスによる個人情報に関するお詫びとご報告（最終報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "同じURLで12月3日に掲載し、12月11日に最終報へ更新。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "curves-ientry-20261209",
+  "organization": {
+    "name": "カーブスジャパン（広告問い合わせ管理・i-entry）",
+    "sector": "企業・団体"
+  },
+  "title": "広告の問い合わせ情報の管理に使う「i-entry」への不正アクセスで問い合わせ者の個人情報最大328,453件が漏えいした可能性",
+  "summary": "カーブスホールディングスの子会社カーブスジャパンが広告の問い合わせ情報の管理に使う、スカラコミュニケーションズの「i-entry」が第三者の不正アクセスを受け、広告への問い合わせ者の個人情報最大328,453件が漏えいした可能性がある。会員情報や決済情報は含まれない。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "業務委託先スカラコミュニケーションズの「i-entry」への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 328453,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "広告への問い合わせ者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "住所",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社スカラコミュニケーションズ",
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+      "type": "official",
+      "title": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（scala-i-entry-20261208）と対象が重複する。"
+}

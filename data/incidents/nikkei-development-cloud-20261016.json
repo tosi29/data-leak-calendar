@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-20",
+  "updated_on": "2026-12-07",
   "verification": "secondary",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 1830000,
+      "count": 1975174,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "公表された対象規模。漏えい状況は本文を参照。"
+      "qualifier": "exact",
+      "description": "うち単体では個人を特定できない識別子のみ1,814,001件。"
     }
   ],
   "data_types": [
@@ -40,8 +40,21 @@
       "title": "開発用クラウドへの不正アクセスによる情報漏えい",
       "published_on": "2026-10-16",
       "checked_on": "2026-10-20"
+    },
+    {
+      "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1602.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏洩について（第2報）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "summary": "第2報で、外部に漏洩した個人情報を1,975,174件（10月16日時点の約183万件から約14万件増）と確認。うち識別子のみ1,814,001件、識別子に氏名等を含むもの80,811件、氏名・メールアドレス等80,362件。",
+      "source_index": 1
+    }
+  ],
   "notes": "公式本文は直接取得できず、公表日と内訳を明記する報道本文で確認。約15万件・メールアドレス約12万件は総件数の内数。183万人の流出とは扱わない。既存のMicrosoft 365・Google Workspace事案とは別。"
 }

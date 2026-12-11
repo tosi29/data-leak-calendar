@@ -1,0 +1,44 @@
+{
+  "id": "sanei-presentation-system-20261207",
+  "organization": {
+    "name": "日本産業衛生学会（発表データ登録システム）",
+    "sector": "企業・団体"
+  },
+  "title": "学術大会の発表データ登録システムで認証の不備を突かれ、発表者74件の情報が流出",
+  "summary": "第96回～第99回学術大会のオンデマンド配信用発表データ登録システムで、委託先アトラスが運用する部分のサーバー側の認証に不備があり、国外の第三者がAI等による脆弱性探索でこれを突いて本来閲覧できない情報を取得した。11月12日に検知し、発表者74件の情報流出を確認した。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "委託先が運用するシステムのサーバー側の認証の不備を突かれた。"
+  },
+  "impact": [
+    {
+      "count": 74,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "第96回～第99回学術大会の発表者。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "株式会社アトラス",
+  "sources": [
+    {
+      "url": "https://www.sanei.or.jp/news/public/individual.html?entry_id=1658",
+      "type": "official",
+      "title": "発表データ登録システムへの不正アクセスによる情報流出について",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

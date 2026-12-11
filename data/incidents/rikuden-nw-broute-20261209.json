@@ -1,0 +1,47 @@
+{
+  "id": "rikuden-nw-broute-20261209",
+  "organization": {
+    "name": "北陸電力送配電（Bルートサービス申込システム）",
+    "sector": "企業・団体"
+  },
+  "title": "電力メーター情報発信サービスの申込システムへの不正アクセスで申込者339名の運転免許証・マイナンバーカードの写しなどが漏洩",
+  "summary": "電力メーター情報発信サービス（Bルートサービス）の申込システムへの不正アクセスで、2025年7月1日以降の申込者339名の運転免許証やマイナンバーカードの写しなどの本人確認書類が外部に漏洩したことを12月8日に確認した。12月3日の不正な申し込みを受けてシステムを停止していた。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "申込システムへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 339,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "2025年7月1日以降の申込者。"
+    }
+  ],
+  "data_types": [
+    "運転免許証の写し",
+    "マイナンバーカードの写し"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.rikuden.co.jp/nw_press/attach/26120901.pdf",
+      "type": "official",
+      "title": "不正アクセスおよび本人確認書類の情報漏洩について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

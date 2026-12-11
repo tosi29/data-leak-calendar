@@ -1,0 +1,48 @@
+{
+  "id": "lycorp-app-external-send-20261204",
+  "organization": {
+    "name": "LINEヤフー（Yahoo!メールアプリ等）",
+    "sector": "企業・団体"
+  },
+  "title": "Yahoo!メールのウィジェットや一部アプリから受信メールの件名・送信者情報や識別情報が外部の広告効果測定サービスへ送信",
+  "summary": "社内の自主点検で、Yahoo!メール（iPhone/iPad版）のウィジェットから受信メールを開いた際に、件名・送信者の表示名とメールアドレス・受信者の識別情報などが外部の広告効果測定サービスに送信されていたこと（2021年2月～2026年10月）と、Yahoo! JAPAN IDでログインした状態で対象アプリに遷移した際にも情報が送信されていたことが判明した。いずれも設定上の不備によるもので、送信先は最長14日間保管後に削除した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2021-02-01",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "improper_sharing",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "アプリの設定上の不備により、不要な情報が外部の広告効果測定サービスへ送信された。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "受信メールの件名",
+    "送信者の表示名・メールアドレス",
+    "Yahoo! JAPAN ID等の識別情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/021037",
+      "type": "official",
+      "title": "一部アプリによる情報の外部送信に関するお知らせとお詫び",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "対象人数は公表されていない。外部からの不正アクセスに起因するものではない。"
+}

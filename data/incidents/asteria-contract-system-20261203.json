@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-08",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,28 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "契約管理システムに登録された一部の顧客。件数・項目は調査中。"
+      "count": 20635,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "顧客・販売代理店の企業名・氏名・メールアドレス・電話番号・契約情報等。"
+    },
+    {
+      "count": 2543,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "問い合わせ内容の一部。"
+    },
+    {
+      "count": 185,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "Platio開発者アカウント。"
+    },
+    {
+      "count": 20901,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "株主番号・持株数等（延べ、重複含む。氏名・メールアドレスは含まない）。"
     }
   ],
   "data_types": [
@@ -39,8 +57,21 @@
       "title": "不正アクセスの可能性に関するご報告",
       "published_on": "2026-12-03",
       "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://jp.asteria.com/news/2026120846869",
+      "type": "official",
+      "title": "当社が管理するシステムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "summary": "12月8日の公表で、11月24日～12月1日の不正アクセスにより、顧客・販売代理店の企業名・氏名・メールアドレス・電話番号・契約情報等最大20,635件、問い合わせ内容の一部最大2,543件、Platio開発者アカウント185件、株主情報延べ20,901件が読み取られた可能性があると公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

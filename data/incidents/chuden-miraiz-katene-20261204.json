@@ -1,0 +1,46 @@
+{
+  "id": "chuden-miraiz-katene-20261204",
+  "organization": {
+    "name": "中部電力ミライズ（カテエネ）",
+    "sector": "企業・団体"
+  },
+  "title": "「カテエネ」関連システムへの不正アクセスで一部サーバーから外部に情報が送信され、登録メールアドレス14件が漏えいした可能性",
+  "summary": "12月3日に「カテエネ」の関連システムへの不正アクセスとみられる不審な通信を検知し、一部サーバーを隔離してWebサービスを停止した。一部サーバーから外部に情報が送信され、カテエネ登録メールアドレス14件が漏えいした可能性がある。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-03",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「カテエネ」関連システムへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "カテエネ登録メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://miraiz.chuden.co.jp/info/press/1218795_1938.html",
+      "type": "official",
+      "title": "当社Webサービスへの不正アクセスによる情報漏えいの可能性および一部サービスの停止について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

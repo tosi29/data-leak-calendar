@@ -1,0 +1,50 @@
+{
+  "id": "menicon-clickmiru-20261204",
+  "organization": {
+    "name": "メニコン（ClickMiru）",
+    "sector": "企業・団体"
+  },
+  "title": "コンタクトレンズ注文サービス「ClickMiru」への不正アクセスで顧客情報813件が漏えいした可能性",
+  "summary": "コンタクトレンズ注文サービス「ClickMiru」のシステムが第三者による不正アクセスを受け、氏名・生年月日・住所・電話番号・メールアドレスなど一部の顧客情報813件が外部に漏えいした可能性がある。クレジットカード情報は含まれない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「ClickMiru」システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 813,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.menicon.co.jp/company/news/vol1312.html",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによるコンタクトレンズ注文サービス「ClickMiru」における個人情報漏えいの可能性について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

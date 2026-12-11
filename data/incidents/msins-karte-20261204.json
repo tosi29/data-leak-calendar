@@ -1,0 +1,44 @@
+{
+  "id": "msins-karte-20261204",
+  "organization": {
+    "name": "三井住友海上火災保険（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託先プレイドの「KARTE」への不正アクセスで傷害保険Web契約募集システム利用者の情報60,004件が漏えい",
+  "summary": "業務委託先プレイドの「KARTE」で、内部処理の脆弱性を悪用して取得された認証情報により第三者が管理画面に不正アクセスし、特定団体向けの傷害保険Web契約募集システムを利用した顧客の情報60,004件が漏えいした。当該番号のみから個別の顧客を特定することはできない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "KARTEの内部処理の脆弱性を悪用して取得された認証情報で管理画面に不正アクセスされた。"
+  },
+  "impact": [
+    {
+      "count": 60004,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "傷害保険Web契約募集システムの利用者。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.ms-ins.com/news/fy2026/pdf/1204_1.pdf",
+      "type": "official",
+      "title": "プレイド社の不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "animate-tsuhan-file-20261210",
+  "organization": {
+    "name": "アニメイト（アニメイト通販）",
+    "sector": "企業・団体"
+  },
+  "title": "アニメイト通販のシステムで外部から取得できない設定のファイルが取得され、顧客6,163件と従業員の個人情報が漏えい",
+  "summary": "アニメイト通販のシステムで本来外部からアクセスできないファイルが11月17日以降に第三者に取得されていた。2017〜2021年の出荷関連データに含まれる顧客6,163件の氏名・住所・電話番号・メールアドレスなどと、退職者3,710件を含む従業員の従業員番号やメールアドレスが漏えいした。カード情報とパスワードは含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-17",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "本来外部からアクセスできないファイルへの第三者による不正なアクセス。"
+  },
+  "impact": [
+    {
+      "count": 6163,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客の情報（2017〜2021年の出荷関連データ）。"
+    },
+    {
+      "count": 3710,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "退職した従業員の情報（在職中の従業員分は別途）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "従業員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.animate.co.jp/news/56435",
+      "type": "official",
+      "title": "アニメイト通販における個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

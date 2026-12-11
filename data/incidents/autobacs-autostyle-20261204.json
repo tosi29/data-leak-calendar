@@ -1,0 +1,56 @@
+{
+  "id": "autobacs-autostyle-20261204",
+  "organization": {
+    "name": "オートバックスセブン（ECサイト「オートスタイル」）",
+    "sector": "企業・団体"
+  },
+  "title": "ECサイト「オートスタイル」への不正アクセスで会員最大38,510名の情報が外部に取得された可能性、システムを悪用した不審メールも送信",
+  "summary": "ECサイト「オートスタイル」で11月28日～30日に第三者による不正アクセスが発生し、会員最大38,510名の情報が外部に取得された可能性がある。一部システムの脆弱性が悪用され、会員の氏名・住所・電話番号・メールアドレスと延べ117,170件の配送先情報が対象。同サイトのメール送信機能が不正に利用され、約32,700件の顧客宛に通知メールが送信された。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": "2026-11-30",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ECサイト「オートスタイル」の一部システム上の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 38510,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "オートスタイル会員。"
+    },
+    {
+      "count": 117170,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員の配送先情報（延べ）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "配送先情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.autobacs.co.jp/ja/news/news-202612041000.html",
+      "type": "official",
+      "title": "当社が運営するECサイト「オートスタイル」への不正アクセスによる個人情報漏えいの可能性および不審メール配信に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "11月18日公表のKARTE経由の事案（sweep-87c9e9d777-20261118）とは別事案。"
+}

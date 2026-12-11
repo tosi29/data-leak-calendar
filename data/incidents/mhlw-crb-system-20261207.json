@@ -1,0 +1,47 @@
+{
+  "id": "mhlw-crb-system-20261207",
+  "organization": {
+    "name": "厚生労働省（認定臨床研究審査委員会申請・情報公開システム）",
+    "sector": "国・公的機関"
+  },
+  "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスで、委員の略歴などを含む非公開の申請用PDF約2,500個が漏えいしたおそれ",
+  "summary": "運用保守業務の委託事業者から、認定臨床研究審査委員会申請・情報公開システムに特定のIPアドレスから多数回の不正アクセスがあり、保管していた申請用PDFファイル約5,700個が漏えいしたおそれがあると12月4日に報告を受けた。うち約2,500個は非公開で、委員の勤務歴・資格情報を含む略歴や設置法人の登記事項証明書等の個人情報を含む。同様の不正アクセスがあった臨床研究等提出・公開システムとともに運用を停止した。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-04",
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "特定のIPアドレスからの多数回の不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2500,
+      "unit": "documents",
+      "qualifier": "approximate",
+      "description": "非公開の申請用PDF（個人情報を含む）。全体では約5,700個。"
+    }
+  ],
+  "data_types": [
+    "委員の略歴（勤務歴・資格情報）",
+    "登記事項証明書"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_77887.html",
+      "type": "official",
+      "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

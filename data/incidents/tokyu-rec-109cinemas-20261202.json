@@ -1,0 +1,91 @@
+{
+  "id": "tokyu-rec-109cinemas-20261202",
+  "organization": {
+    "name": "東急レクリエーション（109シネマズ公式ウェブサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "109シネマズ公式ウェブサイトへの不正アクセスでシネマポイント会員約170万件など個人情報が漏えいした可能性",
+  "summary": "12月1日未明に109シネマズ公式ウェブサイトへの不正アクセスを検知し、全ウェブサービスを停止した。WEBキャンペーン応募者情報最大91,364件、シネマポイント会員情報約170万件、退会者情報約1万5千件が漏えいした可能性がある。12月8日・9日は全館を休業した。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "109シネマズ公式ウェブサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1700000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "シネマポイント会員情報。"
+    },
+    {
+      "count": 91364,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "2024年2月22日以前のWEBキャンペーン応募者情報。"
+    },
+    {
+      "count": 15000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "退会者情報（会員情報約170万件とは別）。"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "ログインID",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "鑑賞履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tokyu-rec.co.jp/news/6065",
+      "type": "official",
+      "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.tokyu-rec.co.jp/news/6102",
+      "type": "official",
+      "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）",
+      "published_on": "2026-12-05",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://109cinemas.net/news/10236.html",
+      "type": "official",
+      "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第３報）",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "summary": "第2報で、シネマポイント会員情報約170万件も漏えいした可能性が高いと公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-10",
+      "summary": "第3報で、退会者情報約1万5千件の漏えいの可能性と会員情報の新たな項目（鑑賞履歴など）を公表。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

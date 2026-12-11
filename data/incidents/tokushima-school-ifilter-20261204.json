@@ -1,0 +1,46 @@
+{
+  "id": "tokushima-school-ifilter-20261204",
+  "organization": {
+    "name": "徳島県教育委員会（i-FILTER@Cloud）",
+    "sector": "自治体"
+  },
+  "title": "フィルタリングに使うi-FILTER@Cloudの提供元デジタルアーツへの不正アクセスで県立学校30校の児童生徒約8,400名のメールアドレスが閲覧され得る状態に",
+  "summary": "県立学校の1人1台端末のフィルタリングに使用するi-FILTER@Cloudの提供元デジタルアーツへの不正アクセスで、県立学校30校の児童生徒約8,400名分のメールアドレスが第三者に閲覧され得る状態にあった。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "i-FILTER@Cloudの提供元デジタルアーツへの不正アクセス。運用情報が第三者に閲覧され得る状態にあった。"
+  },
+  "impact": [
+    {
+      "count": 8400,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "県立学校30校の児童生徒（メールアドレス）。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "デジタルアーツ株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428",
+      "type": "official",
+      "title": "i-FILTER@Cloudにおける不正アクセスによる児童生徒のメールアドレス漏えいの可能性について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

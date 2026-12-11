@@ -1,0 +1,50 @@
+{
+  "id": "fiteasy-crm-20261210",
+  "organization": {
+    "name": "フィットイージー（顧客管理システム）",
+    "sector": "企業・団体"
+  },
+  "title": "会員管理の顧客管理システムへの不正アクセスで会員の個人情報43,183件が漏えいしたおそれ",
+  "summary": "会員管理に利用する顧客管理システムで、アクセス制限が回避される第三者による不正アクセスがあり、会員の氏名・生年月日・住所・電話番号・メールアドレスなど43,183件が外部に漏えいしたおそれがある。決済情報やパスワードは含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "顧客管理システムのアクセス制限が回避された。"
+  },
+  "impact": [
+    {
+      "count": 43183,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員の個人情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261210594835.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれに関するお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

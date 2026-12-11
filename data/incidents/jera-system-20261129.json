@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-28",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-09",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,7 +25,19 @@
       "count": 428,
       "unit": "records",
       "qualifier": "exact",
-      "description": "流出した保有情報（個人情報の件数は不明）。"
+      "description": "流出した情報（ファイル）。"
+    },
+    {
+      "count": 120,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取引先関係者の氏名・メールアドレス。"
+    },
+    {
+      "count": 386,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "グループ社員の氏名・メールアドレス。"
     }
   ],
   "data_types": [
@@ -47,6 +59,13 @@
       "title": "当社システムへの不正アクセスによる情報の流出（第二報） | お知らせ（2026年） | JERA",
       "published_on": "2026-11-30",
       "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.jera.co.jp/news/notice/20261209_2629",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる情報の流出（終報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
     }
   ],
   "updates": [
@@ -54,6 +73,11 @@
       "date": "2026-11-30",
       "summary": "第二報で、流出した情報にメールアドレスや取引先に関する情報が一部含まれている可能性があると公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "終報で、流出した428件のファイルに取引先関係者120件とグループ社員386件の個人情報（氏名・メールアドレス）が含まれていたと公表。",
+      "source_index": 2
     }
   ],
   "notes": "10月30日公表の「アララメッセージ」の事案とは別に記録する。"

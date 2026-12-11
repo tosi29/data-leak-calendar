@@ -1,0 +1,69 @@
+{
+  "id": "acworks-sites-20261210",
+  "organization": {
+    "name": "ACワークス（動画AC・イラストAC など）",
+    "sector": "企業・団体"
+  },
+  "title": "一部サイトへの不正アクセスで動画ACクリエイター8,773名の登録情報や本人確認書類の画像などが漏えい",
+  "summary": "12月2日に一部サイトで第三者による不正なアクセスの痕跡を確認し、個人情報の漏えいを確認した。12月7日時点で、動画ACクリエイターの登録情報8,773名（氏名・住所・メールアドレス・ハッシュ化パスワードなど）、イラストレーターのメールアドレス100名、本人確認書類の画像3名などが漏えい、または漏えいした恐れがある。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "一部サイトへの第三者による不正なアクセス。"
+  },
+  "impact": [
+    {
+      "count": 8773,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "動画ACクリエイターの登録情報。"
+    },
+    {
+      "count": 100,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "イラストレーターのメールアドレス。"
+    },
+    {
+      "count": 3,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "動画ACクリエイターの本人確認書類（3名分）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "ハッシュ化されたパスワード",
+    "本人確認書類の画像"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://status.acworks.co.jp/incident",
+      "type": "official",
+      "title": "不正アクセスに関するお知らせ（本件概要）",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://status.acworks.co.jp/impact",
+      "type": "official",
+      "title": "漏えいした、もしくは漏えいした恐れのある個人情報の詳細",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

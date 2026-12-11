@@ -1,0 +1,58 @@
+{
+  "id": "pwm-odk-kizuna-20261204",
+  "organization": {
+    "name": "PWM日本証券（PWM IFA-Tools・AccountView）",
+    "sector": "企業・団体"
+  },
+  "title": "ODKソリューションズ提供の営業支援ツール等への不正アクセスで最大約42,000口座の氏名・口座番号などが閲覧可能な状態に",
+  "summary": "ODKソリューションズから提供を受けるIFA向け営業支援ツール「PWM IFA-Tools」と口座管理ツール「AccountView」（ODKでは「KIZUNA-X」）への第三者による不正アクセスで、顧客の個人情報の一部が外部から閲覧可能な状態だった。口座一覧の最大約42,000口座（口座番号・氏名・フリガナ・買付余力・保有残高合計）、顧客ユーザ一覧約12,000口座（メールアドレス・ユーザIDなど）が対象。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ODKソリューションズが提供するシステムで、第三者が認証を経ずに閲覧できる画面を通じて顧客情報を閲覧可能だった。"
+  },
+  "impact": [
+    {
+      "count": 42000,
+      "unit": "accounts",
+      "qualifier": "maximum_approximate",
+      "description": "口座一覧（口座番号・氏名・フリガナ・買付余力・保有残高合計）。"
+    },
+    {
+      "count": 12000,
+      "unit": "accounts",
+      "qualifier": "approximate",
+      "description": "顧客ユーザ一覧（メールアドレス・ユーザID・最終ログイン日時も）。"
+    }
+  ],
+  "data_types": [
+    "口座番号",
+    "氏名",
+    "フリガナ",
+    "買付余力",
+    "保有残高合計金額",
+    "メールアドレス",
+    "ユーザID"
+  ],
+  "related_vendor": "株式会社ODKソリューションズ",
+  "sources": [
+    {
+      "url": "https://www.pwm.co.jp/archives/176758",
+      "type": "official",
+      "title": "お客様情報の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "ログインパスワード・マイナンバーの漏えいは確認されていない。"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "hyogo-furusato-tabechoku-20261204",
+  "organization": {
+    "name": "兵庫県（ふるさと納税・食べチョク）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税ポータルサイト「食べチョク」への不正アクセスで県への寄附申込の個人情報最大590件が漏えい",
+  "summary": "ふるさと納税の寄附受付に利用するポータルサイト「食べチョク」の運営事業者ビビッドガーデンから、第三者の不正アクセスにより県への寄附情報を含む個人情報が漏えいしたとの報告を受けた。対象は県への寄附申込に係る個人情報最大590件。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "運営事業者ビビッドガーデンが管理するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 590,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "県へのふるさと納税の寄附申込に係る個人情報（漏えい及び漏えいのおそれ）。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "株式会社ビビッドガーデン",
+  "sources": [
+    {
+      "url": "https://web.pref.hyogo.lg.jp/kk20/tabechokurouei.html",
+      "type": "official",
+      "title": "ふるさと納税ポータルサイト「食べチョク」への不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

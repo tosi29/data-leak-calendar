@@ -1,0 +1,44 @@
+{
+  "id": "mie-nurse-manaable-20261209",
+  "organization": {
+    "name": "三重県（看護職員等向け研修・manaable）",
+    "sector": "自治体"
+  },
+  "title": "看護職員研修の委託先の看護協会が使う研修管理システム「manaable」への不正アクセスで研修受講者等の個人情報が流出した可能性",
+  "summary": "県・府が看護職員研修を委託する看護協会が利用する研修管理システム「manaable」が第三者の不正アクセスを受け、研修受講者等の氏名・メールアドレス・電話番号・生年月日・住所などが流出した可能性がある。件数は確認中。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "研修管理システム「manaable」の公開経路の一部の内部処理の脆弱性を悪用した不正取得。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm",
+      "type": "official",
+      "title": "manaable株式会社で発生した不正アクセスに伴う個人情報流出の可能性について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "共通の提供元の事案（manaable-platform-20261202）と対象が重複し得る。"
+}

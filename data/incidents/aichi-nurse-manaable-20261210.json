@@ -1,0 +1,50 @@
+{
+  "id": "aichi-nurse-manaable-20261210",
+  "organization": {
+    "name": "愛知県（看護職員向け研修・manaable）",
+    "sector": "自治体"
+  },
+  "title": "看護職員研修の委託先の看護協会が使う研修管理システム「manaable」への不正アクセスで研修申込者等の個人情報が漏えいした可能性",
+  "summary": "県が看護職員向け研修を委託する看護協会が利用する研修管理システム「manaable」が第三者の不正アクセスを受け、研修申込者等の氏名・メールアドレス・電話番号・生年月日・住所などが漏えいした可能性がある。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "研修管理システム「manaable」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3800,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "2021年4月以降の研修申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html",
+      "type": "official",
+      "title": "manaable株式会社で発生した不正アクセスに伴う個人情報の漏えいの可能性について",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "共通の提供元の事案（manaable-platform-20261202）と対象が重複し得る。"
+}

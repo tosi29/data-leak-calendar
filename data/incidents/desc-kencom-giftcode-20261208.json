@@ -1,0 +1,47 @@
+{
+  "id": "desc-kencom-giftcode-20261208",
+  "organization": {
+    "name": "DeSCヘルスケア（kencom）",
+    "sector": "企業・団体"
+  },
+  "title": "「kencom」への不正アクセスでポイント交換で発行したギフトコードの一部が会員IDと紐づいた状態で取得",
+  "summary": "運営するkencomが12月4日23時頃から5日未明にかけて第三者の不正アクセスを受け、利用者がポイント交換などで受け取ったギフトコードの一部が会員ID（内部管理番号）と紐づいた状態で不正に取得された。氏名・生年月日・メールアドレス・健診結果などの取得は確認されていない。対象範囲は調査中。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-04",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "kencomへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "ギフトコード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://desc-hc.co.jp/archives/6905",
+      "type": "official",
+      "title": "kencomへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-09",
+  "updated_on": "2026-12-09",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "大阪歴史博物館の講座等でteketを利用した人。件数は確認中。"
+      "count": 181,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "teket利用者の氏名（119名分）。"
     }
   ],
   "data_types": [
@@ -41,8 +41,21 @@
       "title": "大阪市：報道発表資料 大阪歴史博物館において利用する電子チケット販売・管理サービスでの情報漏えいの可能性について（第1報）",
       "published_on": "2026-11-09",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000693634.html",
+      "type": "official",
+      "title": "大阪歴史博物館において利用する電子チケット販売・管理サービスでの情報漏えいについて（終報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "終報で、運営事業者teketの報告により、同サービス利用者の氏名181件（119名分）が漏えいしたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

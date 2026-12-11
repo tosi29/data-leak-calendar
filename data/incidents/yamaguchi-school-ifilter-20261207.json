@@ -1,0 +1,47 @@
+{
+  "id": "yamaguchi-school-ifilter-20261207",
+  "organization": {
+    "name": "山口県教育委員会（i-FILTER@Cloud）",
+    "sector": "自治体"
+  },
+  "title": "学習者用端末のフィルタリング「i-FILTER@Cloud」の運営会社への不正アクセスで県立学校児童生徒約15,000人分のメールアドレスを含むログ等が閲覧され得る状態に",
+  "summary": "学習者用端末で利用するWebフィルタリングサービス「i-FILTER@Cloud」を運営するデジタルアーツから、運用に用いる認証情報が第三者に不正に取得され、サービスの利用に関するログ・設定情報が閲覧され得る状態にあったとの報告を12月1日に受けた。対象は県立学校等68校の児童生徒約15,000人分のメールアドレスを含むログ・設定情報。閲覧・取得の事実は確認されていない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "デジタルアーツの運用に用いる認証情報が第三者に不正に取得された。"
+  },
+  "impact": [
+    {
+      "count": 15000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "県立学校等68校の児童生徒（メールアドレスを含むログ・設定情報）。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "フィルタリングのログ・設定情報"
+  ],
+  "related_vendor": "デジタルアーツ株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.yamaguchi.lg.jp/press/372657.html",
+      "type": "official",
+      "title": "学習者用端末のWebフィルタリングサービスにおける情報の閲覧可能状態について",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

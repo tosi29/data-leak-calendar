@@ -1,0 +1,46 @@
+{
+  "id": "kyushu-u-anpic-arara-20261207",
+  "organization": {
+    "name": "九州大学（安否確認システム「ANPIC」・アララ メッセージ）",
+    "sector": "教育・研究"
+  },
+  "title": "安否確認システム「ANPIC」が使う「アララ メッセージ」への不正アクセスで教職員・学生のメールアドレス37,023件が漏えい",
+  "summary": "安否確認システム「ANPIC」がメール配信に利用するアララの「アララ メッセージ」が第三者による不正アクセスを受け、ANPICに登録された教職員・学生のメールアドレス37,023件（対象28,699人）が漏えいした。同じお知らせで外部サービスへの不正アクセスに伴う別の事案も公表した。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アララのメール配信サービス「アララ メッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 28699,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "教職員・学生（メールアドレス37,023件）。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アバンセシステム",
+  "sources": [
+    {
+      "url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221",
+      "type": "official",
+      "title": "外部サービスへの不正アクセスに伴う個人情報の漏えい等について",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "お知らせでは2件の事案を公表しており、この記録はANPIC（アララ メッセージ）の事案。"
+}

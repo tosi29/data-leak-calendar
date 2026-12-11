@@ -1,0 +1,46 @@
+{
+  "id": "mazda-karte-20261204",
+  "organization": {
+    "name": "マツダ（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託先プレイドの「KARTE」への不正アクセスでお客さま番号最大114,446件が漏えいした可能性",
+  "summary": "業務委託先プレイドが提供する「KARTE」への第三者による不正アクセスで、同サービスに保管されていたお客さま情報の一部（お客さま番号）最大114,446件が漏えいした可能性がある。マツダが管理するシステムへの不正アクセスは確認されていない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 114446,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "お客さま番号。"
+    }
+  ],
+  "data_types": [
+    "お客さま番号"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261204a.pdf",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによるお客さま情報の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

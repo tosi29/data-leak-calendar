@@ -1,0 +1,50 @@
+{
+  "id": "interedu-upload-20261210",
+  "organization": {
+    "name": "インターエデュ・ドットコム（インターエデュ・エデュスタ）",
+    "sector": "企業・団体"
+  },
+  "title": "アップロード機能の脆弱性を突いた不正プログラムの設置で会員情報最大117,103件などが持ち出された",
+  "summary": "学究社の連結子会社インターエデュ・ドットコムのシステムがアップロード機能の脆弱性を悪用されて不正なプログラムを設置され、会員情報等が外部に持ち出された。インターエデュ会員の情報が最大117,103件、終了した「塾サーチ」の情報が最大2,458件。クレジットカード情報は保持していない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アップロード機能の脆弱性を悪用した不正なプログラムの設置。"
+  },
+  "impact": [
+    {
+      "count": 117103,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "インターエデュ会員に関する情報。"
+    },
+    {
+      "count": 2458,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "「塾サーチ」に関する情報。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261210594821.pdf",
+      "type": "official",
+      "title": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

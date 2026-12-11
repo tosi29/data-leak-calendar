@@ -1,0 +1,46 @@
+{
+  "id": "toyama-nurse-manaable-20261207",
+  "organization": {
+    "name": "富山県（看護職員向け研修・manaable）",
+    "sector": "自治体"
+  },
+  "title": "看護職員向け研修の委託先が使う研修システム「manaable」への不正アクセスで研修受講者23名分の氏名が漏洩したおそれ",
+  "summary": "県の看護職員向け研修の委託先・富山県看護協会が活用する日本訪問看護財団の研修で使われるmanaableの研修システムが第三者の不正アクセスを受け、研修受講者23名分の氏名（ふりがな）が漏洩した可能性がある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "研修システム「manaable」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 23,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "研修受講者（氏名・ふりがな）。"
+    }
+  ],
+  "data_types": [
+    "氏名（ふりがな）"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/1204/kensyuukanrisisutemu20261207.html",
+      "type": "official",
+      "title": "看護職員向け研修システムに係る個人情報漏洩のおそれについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "共通の提供元の事案（manaable-platform-20261202）と対象が重複し得る。"
+}

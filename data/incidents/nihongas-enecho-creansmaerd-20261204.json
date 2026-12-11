@@ -1,0 +1,47 @@
+{
+  "id": "nihongas-enecho-creansmaerd-20261204",
+  "organization": {
+    "name": "日本ガスグループ（エネちょポイント）",
+    "sector": "企業・団体"
+  },
+  "title": "ポイントサービスの運用委託先クレアンスメアードへの不正アクセスで3,878名のメールアドレス・ログインパスワードが漏えい",
+  "summary": "ポイントサービス「エネちょポイント」の運用委託先クレアンスメアードが第三者による不正アクセスを受け、3,887アカウント（3,878名、メールアドレスの重複を除く）のメールアドレスとログインパスワードが外部に漏えいした。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "運用委託先クレアンスメアードへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3878,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスの重複を除く。3,887アカウント。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ログインパスワード"
+  ],
+  "related_vendor": "株式会社クレアンスメアード",
+  "sources": [
+    {
+      "url": "https://www.nihongas.co.jp/news/2026/12/post-480.html",
+      "type": "official",
+      "title": "「エネちょポイント」の運用委託先（株式会社クレアンスメアード）への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

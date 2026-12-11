@@ -1,0 +1,44 @@
+{
+  "id": "saga-pref-services-20261209",
+  "organization": {
+    "name": "佐賀県（訪問看護師養成講習会・manaable ほか）",
+    "sector": "自治体"
+  },
+  "title": "事業で利用する研修管理システム「manaable」などへの不正アクセスで講習会受講者の氏名などが漏洩した可能性",
+  "summary": "事業で利用するサービスについて事業者から不正アクセスの報告があったと公表した。研修管理システム「manaable」の事案で訪問看護師養成講習会の受講者の氏名、マラソン大会の申込サイト「RUNNET」の事案でさが桜マラソンの申込者の情報などが漏洩した可能性がある。流出範囲は各事業者が調査中。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "県が利用する外部サービス（manaable、RUNNETなど）への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+      "type": "official",
+      "title": "県が事業で利用しているサービスにおける不正アクセス等について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "1つのページで複数の外部サービスの事案を周知しており、1記録にまとめた。"
+}

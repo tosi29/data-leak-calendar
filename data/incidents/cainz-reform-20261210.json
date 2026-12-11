@@ -1,0 +1,48 @@
+{
+  "id": "cainz-reform-20261210",
+  "organization": {
+    "name": "カインズ（CAINZ Reform）",
+    "sector": "企業・団体"
+  },
+  "title": "リフォームサイト「CAINZ Reform」への不正アクセスで施工事例の紹介を承諾した顧客17,127件のメールアドレス等が漏えいした可能性",
+  "summary": "運営するリフォームサイト「CAINZ Reform」が12月5日から7日の間に不正アクセスを受け、施工事例の紹介に承諾した顧客17,127件のメールアドレス・会員番号・郵便番号などが漏えいした可能性がある。氏名・住所・電話番号やクレジットカード情報の漏えいは確認されていない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "システムの脆弱性を狙った第三者による不正アクセスとみられる。"
+  },
+  "impact": [
+    {
+      "count": 17127,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "施工事例の紹介に承諾した顧客の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員番号",
+    "郵便番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.cainz.co.jp/news/19269",
+      "type": "official",
+      "title": "第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

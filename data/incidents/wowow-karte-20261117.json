@@ -4,14 +4,14 @@
     "name": "WOWOW",
     "sector": "企業・団体"
   },
-  "title": "番組・サービス案内に使う「KARTE」への不正アクセスで連携していた顧客のメールアドレス・生年月日などが漏えいした可能性",
+  "title": "番組・サービス案内に使う「KARTE」への不正アクセスで顧客の生年月日・性別・内部管理用ID 5,312,081件が漏えいした可能性",
   "summary": "番組・サービス案内に使う「KARTE」への不正アクセスで連携していた顧客のメールアドレス・生年月日などが漏えいした可能性。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-12-09",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,17 +22,15 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 5312081,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "KARTEに連携していた顧客情報。件数は調査中。"
+      "qualifier": "exact",
+      "description": "生年月日・性別・内部管理用ID。"
     }
   ],
   "data_types": [
-    "メールアドレス",
     "生年月日",
     "性別",
-    "郵便番号",
     "内部管理用ID"
   ],
   "related_vendor": "株式会社プレイド",
@@ -43,8 +41,21 @@
       "title": "業務委託先に対する不正アクセスに伴うお客さまの個人情報漏えいの可能性に関するお知らせとお詫び",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://news.wowow.co.jp/5867.html",
+      "type": "official",
+      "title": "業務委託先に対する不正アクセスに伴うお客さまの個人情報漏えいの可能性に関するお知らせとお詫び（第2報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "第2報で、漏えいした可能性のある情報を生年月日・性別・内部管理用IDとし、対象件数5,312,081件と公表。第1報で挙げたメールアドレスと郵便番号は対象外と確認した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

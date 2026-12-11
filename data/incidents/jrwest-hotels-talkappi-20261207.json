@@ -1,0 +1,49 @@
+{
+  "id": "jrwest-hotels-talkappi-20261207",
+  "organization": {
+    "name": "JR西日本ホテルズ（talkappi INQUIRY/ORDER）",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせ受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで申込情報の一部が漏えいした可能性",
+  "summary": "12月5日午前、問い合わせ受付や各種申込受付に利用するアクティバリューズの「talkappi INQUIRY/ORDER」に第三者による不正アクセスがあり、申込内容を表示する機能のアクセス制限の不備により、氏名・電話番号・メールアドレス・住所など申込情報の一部が漏えいした可能性がある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「talkappi INQUIRY/ORDER」の申込内容表示機能のアクセス制限の不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://jrwest-hotels.jp/news/2200",
+      "type": "official",
+      "title": "申込・問い合わせ受付システム「talkappi INQUIRY/ORDER」への不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -594,18 +594,6 @@
     "note": "2026年11月1日再調査：10月31日の読売新聞本文は約1,100人の情報への懸念を説明。組織の対外公表日が特定できず、記事日を公表日へ置換しない。 2026年11月13日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
   },
   {
-    "id": "week-nov1-token",
-    "organization": "東建コーポレーション",
-    "reported_on": "2026-10-28",
-    "verification": "pending",
-    "reference_url": "https://www.token.co.jp/20261028.html",
-    "note": "2026年11月1日再調査：10月28日の本文は27日の攻撃とシステム停止を説明するが、実際の個人情報への影響範囲は未確定。 2026年11月13日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。",
-    "reviewed_on": "2026-11-29",
-    "checked_urls": [
-      "https://www.token.co.jp/20261028.html"
-    ]
-  },
-  {
     "id": "week-nov1-nipponkayaku",
     "organization": "日本化薬（チェコ子会社）",
     "reported_on": "2026-10-28",
@@ -1546,30 +1534,18 @@
     "note": "2026年12月3日調査：公表索引では約121万人の受講者情報が外部にダウンロードされ漏えいとされるが、公式サイトが公開停止中（HTTP 503）で本文未確認のため保留。"
   },
   {
-    "id": "dec03-109cinemas-review",
-    "organization": "109シネマズ",
-    "reported_on": "2026-12-01",
-    "verification": "pending",
-    "reference_url": "https://109cinemas.net/",
-    "reviewed_on": "2026-12-03",
-    "checked_urls": [
-      "https://109cinemas.net/"
-    ],
-    "note": "2026年12月3日調査：公表索引ではシステムへの不正アクセスの可能性を確認し、個人情報への影響の有無を調査中とされるが、公式サイトがHTTP 503で本文未確認のため保留。"
-  },
-  {
     "id": "dec03-kanken-review",
     "organization": "日本漢字能力検定協会",
     "reported_on": "2026-12-01",
     "verification": "pending",
     "reference_url": "https://www.kanken.or.jp/topics/2026/120115865.html",
-    "reviewed_on": "2026-12-04",
+    "reviewed_on": "2026-12-11",
     "checked_urls": [
       "https://www.kanken.or.jp/topics/2026/120115865.html",
       "https://www.kanken.or.jp/topics/2026/120215920.html",
       "https://www.kanken.or.jp/kanken/topics/2026/120415932.html"
     ],
-    "note": "2026年12月3日調査：ウェブサービスの一部で不正アクセスを確認しマイページ等を停止。12月2日の第2報でも個人情報への影響の有無は確認中で、影響が公表されていないため保留。 2026年12月4日再調査：12月4日の公表で、団体向けWeb書籍注文サイトの委託先（フライトソリューションズ）経由の不正アクセスにより団体の会場情報206,740件（会場名・所在地・電話番号等）の漏えいを確認したが、受検者の個人情報の漏えいは確認されていないとしており継続。"
+    "note": "2026年12月3日調査：ウェブサービスの一部で不正アクセスを確認しマイページ等を停止。12月2日の第2報でも個人情報への影響の有無は確認中で、影響が公表されていないため保留。 2026年12月4日再調査：12月4日の公表で、団体向けWeb書籍注文サイトの委託先（フライトソリューションズ）経由の不正アクセスにより団体の会場情報206,740件（会場名・所在地・電話番号等）の漏えいを確認したが、受検者の個人情報の漏えいは確認されていないとしており継続。 2026年12月11日再調査：12月7日の更新ページは本文を取得できず、受検者の個人情報の漏えいを公表した資料は確認できないため継続。"
   },
   {
     "id": "dec03-toyama-tabechoku-review",
@@ -1661,11 +1637,11 @@
     "reported_on": "2026-12-02",
     "verification": "pending",
     "reference_url": "https://officebot.jp/info/261202/",
-    "reviewed_on": "2026-12-04",
+    "reviewed_on": "2026-12-11",
     "checked_urls": [
       "https://officebot.jp/info/261202/"
     ],
-    "note": "2026年12月4日調査：AIサービスの構成システムが攻撃されBOT識別情報が取得され、アクセス制限のない一部顧客のBOTで回答生成や資料のダウンロードが行われた形跡があると公表。顧客情報の外部流出の可能性はあるが、個人情報が含まれるかは本文に記載がなく保留。"
+    "note": "2026年12月4日調査：AIサービスの構成システムが攻撃されBOT識別情報が取得され、アクセス制限のない一部顧客のBOTで回答生成や資料のダウンロードが行われた形跡があると公表。顧客情報の外部流出の可能性はあるが、個人情報が含まれるかは本文に記載がなく保留。 2026年12月11日再調査：12月7日の第二報で、100社149BOTでBOTチャット画面から回答の出力と登録ファイルのダウンロードが行われ、19社19名の管理者アカウントのパスワードがリセットされたと公表。流出した回答・登録ファイルに個人情報が含まれるかは記載がなく継続。"
   },
   {
     "id": "dec04-suzuka-anpic-review",
@@ -1690,5 +1666,257 @@
       "https://www.ryobi-tours.jp/12151/"
     ],
     "note": "2026年12月4日調査：予約手配システム「Rikisha Easy REZ!」の運営元アップルワールドへの不正アクセスについて公表。同社利用客の情報漏えいの有無・件数は運営元で確認中と記載されており保留。"
+  },
+  {
+    "id": "dec11-janpara-review",
+    "organization": "じゃんぱら（販売WEBサイト）",
+    "reported_on": "2026-12-04",
+    "verification": "pending",
+    "reference_url": "https://about.janpara.co.jp/985",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://about.janpara.co.jp/985"
+    ],
+    "note": "2026年12月11日調査：販売WEBサイトを11月25日から停止し、12月4日に「不正アクセス発生による個人情報漏えいのおそれに関するお知らせ」のPDFを掲載。PDFを直接取得できず件数・対象情報を未確認のため保留。"
+  },
+  {
+    "id": "dec11-yamada-tsukumo-akuru-review",
+    "organization": "ヤマダデンキ（TSUKUMO・アクル）",
+    "reported_on": "2026-12-04",
+    "verification": "pending",
+    "reference_url": "https://www.yamada-denki.jp/information/pdf/261204_1.pdf",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
+    ],
+    "note": "2026年12月11日調査：公表索引ではTSUKUMO ECサイトで利用するアクルのサービスへの不正アクセスで顧客情報の一部が外部に流出した可能性とされるが、公式PDFを取得できず（接続リセット）未確認のため保留。"
+  },
+  {
+    "id": "dec11-rikuden-hokulink-review",
+    "organization": "北陸電力（ほくリンク）",
+    "reported_on": "2026-12-04",
+    "verification": "pending",
+    "reference_url": "https://www.rikuden.co.jp/press/attach/26120402.pdf",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.rikuden.co.jp/press/attach/26120402.pdf"
+    ],
+    "note": "2026年12月11日調査：ほくリンク関連システムで会員のポイントが減少する不審な操作9件（18,000ポイント）を確認しシステムを停止。個人情報漏えいの有無は調査中と記載されており保留。"
+  },
+  {
+    "id": "dec11-osakagas-review",
+    "organization": "大阪ガス",
+    "reported_on": "2026-12-04",
+    "verification": "pending",
+    "reference_url": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html"
+    ],
+    "note": "2026年12月11日調査：公表索引では12月3日に判明した不正アクセスで情報漏洩の有無を調査中とされるが、公式ページがHTTP 403で本文未確認のため保留。"
+  },
+  {
+    "id": "dec11-kumamoto-pref-teket-review",
+    "organization": "熊本県（主催イベント・teket）",
+    "reported_on": "2026-12-04",
+    "verification": "pending",
+    "reference_url": "https://www.wacoca.com/news/3002235",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.wacoca.com/news/3002235"
+    ],
+    "note": "2026年12月11日調査：報道では県主催イベント5件の申込に使われた「teket」への不正アクセスで48人分の氏名・メールアドレスが漏えいした可能性とされるが、県の公式資料を確認できず保留。"
+  },
+  {
+    "id": "dec11-nhn-techorus-review",
+    "organization": "NHN テコラス（データセンターの管理サーバー）",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://nhn-techorus.com/support/detail/QsLiJWT9"
+    ],
+    "note": "2026年12月11日調査：データセンター内の管理サーバーへの不正アクセスの痕跡を確認し、12月8日に一部顧客環境で別経路の不正アクセスも確認。顧客への影響・情報流出の有無は精査中と記載されており保留。Cygamesは報道で一部タイトルのゲーム利用データの漏えいを公表（氏名・連絡先等の個人情報は影響なし）とされるが、公式ページがHTTP 403で未確認。"
+  },
+  {
+    "id": "dec11-elecom-review",
+    "organization": "エレコム（ELECOM Healthcare Cloud・ChatPlus）",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://www.elecom.co.jp/news/important/20261207-02",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.elecom.co.jp/news/important/20261207-02"
+    ],
+    "note": "2026年12月11日調査：公表索引ではChatPlus経由で最大112,053件の漏えいの可能性と、ELECOM Healthcare Cloudの設定不備による閲覧可能状態が公表されたとされるが、公式ページがHTTP 403で本文未確認のため保留。"
+  },
+  {
+    "id": "dec11-eyecity-review",
+    "organization": "アイシティ（マイページ・ほしいとき便）",
+    "reported_on": "2026-12-05",
+    "verification": "pending",
+    "reference_url": "https://www.eyecity.jp/news/view/20261205",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.eyecity.jp/news/view/20261205"
+    ],
+    "note": "2026年12月11日調査：第三者による不正アクセスを検知しマイページ・ほしいとき便・アプリ等を停止。影響範囲は調査中で個人情報への影響は公表されておらず保留。"
+  },
+  {
+    "id": "dec11-kama-cyberrecords-review",
+    "organization": "嘉麻市（ふるさと納税・委託先のChatwork）",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://www.city.kama.lg.jp/site/furusatotax/45525.html",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.city.kama.lg.jp/site/furusatotax/45525.html"
+    ],
+    "note": "2026年12月11日調査：ふるさと納税業務の委託先サイバーレコードのChatworkアカウントへのフィッシングで、チャット内容と添付ファイルが閲覧できる状態にあったと公表。市の寄附者等の情報が含まれるかは調査中と記載されており保留。"
+  },
+  {
+    "id": "dec11-goldwin-ec-review",
+    "organization": "ゴールドウイン（自社ECシステム）",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://about.goldwin.co.jp/news/page-41146",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://about.goldwin.co.jp/news/page-41146"
+    ],
+    "note": "2026年12月11日調査：12月4日に自社ECシステムへの不正アクセスを確認しGoldwin Online Store等を停止。情報漏えいの有無は調査中と記載されており保留。"
+  },
+  {
+    "id": "dec11-nestle-review",
+    "organization": "ネスレ",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident"
+    ],
+    "note": "2026年12月11日調査：サイバーセキュリティインシデントの兆候を調査中との声明（公表索引による）。公式ページはHTTP 403で、日本法人の公表や個人情報への影響は確認できず保留。"
+  },
+  {
+    "id": "dec11-jaccs-ientry-review",
+    "organization": "ジャックス（i-entry）",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://www.jaccs.co.jp/information/emerge/page_01228.html",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.jaccs.co.jp/information/emerge/page_01228.html"
+    ],
+    "note": "2026年12月11日調査：公表索引では委託先スカラコミュニケーションズの「i-entry」への不正アクセスで教育ローン審査書類提出等の個人情報最大48,521件が持ち出されたとされるが、公式ページがHTTP 403で本文未確認のため保留。"
+  },
+  {
+    "id": "dec11-tomiz-review",
+    "organization": "富澤商店（オンラインショップ）",
+    "reported_on": "2026-12-07",
+    "verification": "pending",
+    "reference_url": "https://tomiz.com/information/detail/2788",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://tomiz.com/information/detail/2788"
+    ],
+    "note": "2026年12月11日調査：公表索引ではコーポレートサイトへの不正アクセスでバックアップのオンラインショップ顧客情報766,491件が漏えいしたとされるが、公式ページがHTTP 403で本文未確認のため保留。"
+  },
+  {
+    "id": "dec11-iwaki-tkc-arara-review",
+    "organization": "いわき市（マイナンバーカード交付予約・管理システム）",
+    "reported_on": "2026-12-08",
+    "verification": "pending",
+    "reference_url": "https://www.city.iwaki.lg.jp/www/contents/1792980003464/index.html",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.city.iwaki.lg.jp/www/contents/1792980003464/index.html"
+    ],
+    "note": "2026年12月11日調査：市の漏えい事案一覧ページに「マイナンバーカード交付予約・管理システム」のメールアドレス漏えいの調査結果へのリンクが追加されたが、リンク先の本文と件数を確認できず保留。"
+  },
+  {
+    "id": "dec11-staffservice-valuehr-review",
+    "organization": "スタッフサービス・ホールディングス（バリューHR）",
+    "reported_on": "2026-12-08",
+    "verification": "pending",
+    "reference_url": "https://www.nikkei.com/article/DGXZQOUC0843Q0Y6A201C2000000",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.nikkei.com/article/DGXZQOUC0843Q0Y6A201C2000000"
+    ],
+    "note": "2026年12月11日調査：報道では委託先バリューHRの健診予約システムへの不正アクセスで派遣スタッフ等1,386人の個人情報が漏洩したとされるが、公式資料を確認できず保留。"
+  },
+  {
+    "id": "dec11-niigata-city-school-chat-review",
+    "organization": "新潟市教育委員会（市立小学校の公開型グループチャット）",
+    "reported_on": "2026-12-08",
+    "verification": "pending",
+    "reference_url": "https://www.niigata-nippo.co.jp/articles/-/957387",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.niigata-nippo.co.jp/articles/-/957387"
+    ],
+    "note": "2026年12月11日調査：報道では職員間の情報共有に使った公開型グループチャットに第三者が書き込み、児童4人・職員32人の氏名が流出したとされるが、公式資料を確認できず保留。"
+  },
+  {
+    "id": "dec11-nikkansports-ransom-review",
+    "organization": "日刊スポーツ新聞東京本社（新聞製作システム）",
+    "reported_on": "2026-12-08",
+    "verification": "pending",
+    "reference_url": "https://www.nikkansports.com/info/news/202612080001790.html",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.nikkansports.com/info/news/202612080001790.html"
+    ],
+    "note": "2026年12月11日調査：新聞製作システムの障害がランサムウェア被害とみられると公表。番組表提供への影響のみで、個人情報への影響は記載がなく保留。"
+  },
+  {
+    "id": "dec11-nissen-review",
+    "organization": "ニッセン（ニッセンオンライン）",
+    "reported_on": "2026-12-09",
+    "verification": "pending",
+    "reference_url": "https://www.nissen.co.jp/oshirase/261208",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.nissen.co.jp/oshirase/261208"
+    ],
+    "note": "2026年12月11日調査：公表索引では11月26日～12月8日にログイン状態で閲覧した顧客の氏名・住所・カード情報の一部などが漏えいしたとされるが、公式ページがHTTP 403で本文未確認のため保留。"
+  },
+  {
+    "id": "dec11-bears-core-review",
+    "organization": "ベアーズ（基幹システム）",
+    "reported_on": "2026-12-04",
+    "verification": "pending",
+    "reference_url": "https://www.happy-bears.com/news/detail36041",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.happy-bears.com/news/detail36041"
+    ],
+    "note": "2026年12月11日調査：公表索引では12月1日に基幹システムから顧客97,572人・従業員86,314人の計183,886人の情報が取得されたとされるが、公式ページがHTTP 403（ブラウザでも同様）で本文未確認のため保留。委託元の自治体・事業者の公表は個別に掲載した。"
+  },
+  {
+    "id": "dec11-tepco-ep-kurashi-review",
+    "organization": "東京電力エナジーパートナー（くらしサポートサイト）",
+    "reported_on": "2026-12-09",
+    "verification": "pending",
+    "reference_url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+    ],
+    "note": "2026年12月11日調査：公表索引では社外サービスへの不正アクセスで顧客情報1,257件の漏えいを確認し、最大915,976件に漏えいの可能性とされるが、公式資料がHTTP 403（ブラウザでも同様）で本文未確認のため保留。"
+  },
+  {
+    "id": "dec11-asteria-handbook-review",
+    "organization": "アステリア（Handbook）",
+    "reported_on": "2026-12-10",
+    "verification": "pending",
+    "reference_url": "https://jp.asteria.com/news/2026121047015",
+    "reviewed_on": "2026-12-11",
+    "checked_urls": [
+      "https://jp.asteria.com/news/2026121047015"
+    ],
+    "note": "2026年12月11日調査：モバイル向けコンテンツ管理システム「Handbook」の一部サーバーへの不正アクセスを公表。顧客のコンテンツや契約情報の外部流出は確認されておらず、続報待ち。"
   }
 ]

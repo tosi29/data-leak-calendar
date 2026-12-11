@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-12",
-  "updated_on": "2026-11-19",
+  "updated_on": "2026-12-07",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,7 +25,13 @@
       "count": 8220,
       "unit": "records",
       "qualifier": "exact",
-      "description": "第2報で判明したクレジットカード情報（カード番号、名義人、有効期限、セキュリティコード）。会員・注文者の氏名・住所等も対象。"
+      "description": "クレジットカード情報（第2報）。"
+    },
+    {
+      "count": 2910000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "個人情報。メールアドレスの重複を除く（第3報）。"
     }
   ],
   "data_types": [
@@ -53,6 +59,13 @@
       "title": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（第2報）",
       "published_on": "2026-11-19",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.hankoya.org/contents/press/20261207.html",
+      "type": "official",
+      "title": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（第3報）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
     }
   ],
   "updates": [
@@ -60,6 +73,11 @@
       "date": "2026-11-19",
       "summary": "決済画面の改ざんによりカード情報が外部へ送信される状態だったと判明し、件数を公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "第3報で、漏えいした可能性のある個人情報を最大約291万件（メールアドレスの重複を除く）、対象期間を2008年～2026年と公表。",
+      "source_index": 2
     }
   ],
   "notes": "GoQSystem経由の注文情報流出（ハンコヤドットコムのモール店舗）とは別の事案。"

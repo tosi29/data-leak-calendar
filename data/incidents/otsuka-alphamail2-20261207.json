@@ -1,0 +1,53 @@
+{
+  "id": "otsuka-alphamail2-20261207",
+  "organization": {
+    "name": "大塚商会（アルファメール2）",
+    "sector": "企業・団体"
+  },
+  "title": "メールサービス「アルファメール2」を構成するシステムへの不正アクセスで一部利用者のメールアカウントのパスワードが閲覧された可能性",
+  "summary": "提供するメールサービス「アルファメール2」を構成するシステムへの第三者による不正アクセスで、一部の顧客の管理者・利用者メールアカウントのパスワードが閲覧された可能性がある。データの外部公開やパスワードを使った不正ログインは確認されていない。12月8日の第1報で、不正アクセスの経路を遮断し防止策を完了したと公表した。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「アルファメール2」を構成するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアカウントのパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.otsuka-shokai.co.jp/news/customer/2026/261207a.html",
+      "type": "official",
+      "title": "「アルファメール2」における不正アクセスについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.alpha-mail.jp/news/service/2026/027558.html",
+      "type": "official",
+      "title": "「アルファメール2」における不正アクセスについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "対象のアカウント数は公表されていない。"
+}

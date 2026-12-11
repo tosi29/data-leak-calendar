@@ -1,0 +1,56 @@
+{
+  "id": "dpfp-tosapo-form-20261209",
+  "organization": {
+    "name": "国民民主党（党サポマイページ）",
+    "sector": "企業・団体"
+  },
+  "title": "党員・サポーター管理システムの総合受付フォームへの不正アクセスで879名の個人情報が漏えい、45名は漏えいのおそれ",
+  "summary": "党公式ウェブサイトや党員・サポーター管理システム「党サポマイページ」のフォームなどへの情報の不正取得を試みるサイバー攻撃を確認し、総合受付フォームへの不正アクセスで党員・サポーター879名の氏名・住所・生年月日・電話番号・メールアドレスなどの漏えいを確認した。45名は漏えいのおそれがある。総合受付フォームのシステム設計上の不備も判明した。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "総合受付フォームのシステム設計上の不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 879,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認した党員・サポーター。"
+    },
+    {
+      "count": 924,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれがある45名を含む合計。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://new-kokumin.jp/news/business/20261209_1",
+      "type": "official",
+      "title": "【重要】個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

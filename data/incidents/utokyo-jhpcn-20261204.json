@@ -1,0 +1,49 @@
+{
+  "id": "utokyo-jhpcn-20261204",
+  "organization": {
+    "name": "東京大学（情報基盤センター・JHPCN課題管理システム）",
+    "sector": "教育・研究"
+  },
+  "title": "JHPCN課題管理システムのWebサーバの設定不備と不正アクセスで申込者・審査員2,001名分の氏名・所属・メールアドレスが漏えいまたはそのおそれ",
+  "summary": "情報基盤センターが運用するJHPCN課題管理システムのWebサーバで、設定の不備と外部の第三者による不正アクセスにより、2011～2020年度の共同研究課題申込書、課題審査委員、利用者の認証情報の持ち出しとその可能性を11月12日に確認した。申込者や審査員の氏名・所属・メールアドレス計2,001名分（重複除く）が含まれる。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "Webサーバの設定の不備と外部の第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2001,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "課題申込者・審査員など（重複除く。漏えいの確認と可能性を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属",
+    "メールアドレス",
+    "認証情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html",
+      "type": "official",
+      "title": "情報基盤センターが運用するWebサーバにおける情報漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

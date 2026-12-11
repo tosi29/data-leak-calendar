@@ -1,0 +1,46 @@
+{
+  "id": "mitsui-direct-karte-20261204",
+  "organization": {
+    "name": "三井ダイレクト損害保険（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "Webサイトで使う「KARTE」への不正アクセスでWebサイト閲覧者のお客さま番号151件が漏えいした可能性",
+  "summary": "Webサイトで利用するプレイドの「KARTE」への第三者による不正アクセスで、Webサイトを閲覧した顧客の一部のお客さま番号151件が漏えいした可能性がある。氏名・住所・電話番号・口座番号・カード番号等は含まない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 151,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "お客さま番号。漏えいの可能性がある件数。"
+    }
+  ],
+  "data_types": [
+    "お客さま番号"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.mitsui-direct.co.jp/information/20261204.html",
+      "type": "official",
+      "title": "プレイド社への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "odakyu-opcard-webcas-20261204",
+  "organization": {
+    "name": "小田急電鉄（旧OPカードWebサービス・WEBCAS）",
+    "sector": "企業・団体"
+  },
+  "title": "旧「OPカードWebサービス」のメール配信に使っていた「WEBCAS」の作業用サーバーへの不正アクセスで30,723名分の情報が漏えい",
+  "summary": "2023年2月まで運営していた「OPカードWebサービス」のメール配信に利用していた「WEBCAS」の作業用サーバーが第三者の不正アクセスを受け、残存していた顧客情報が漏えいした。氏名・メールアドレス・ポイントカード情報の30,723名分（メールアドレスは39,310件）。11月27日に報告を受けた。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信システム「WEBCAS」の作業用サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30723,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "旧OPカードWebサービス利用者。メールアドレスは39,310件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "ポイントカード情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.odakyu.jp/notice/sqhj7l0000000pgc-att/sqhj7l0000000pgj.pdf",
+      "type": "official",
+      "title": "お客さま情報の漏えいについて（お詫び）",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

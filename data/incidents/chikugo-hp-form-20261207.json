@@ -1,0 +1,51 @@
+{
+  "id": "chikugo-hp-form-20261207",
+  "organization": {
+    "name": "筑後市（市公式ホームページのお問い合わせフォーム）",
+    "sector": "自治体"
+  },
+  "title": "市公式ホームページへの不正アクセスで2012年以降のお問い合わせフォームの入力情報が漏えい、メールアドレス5,360件など",
+  "summary": "市公式ホームページのプログラムの脆弱性を突いた第三者による不正アクセスで、2012年11月から2026年11月4日までにお問い合わせフォームに入力された情報の漏えいが判明した。ホームページ保守の委託事業者から12月2日に報告を受けた。メールアドレス5,360件、住所2,909件、個人情報を含む問い合わせ内容1,417件など。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "市公式ホームページのプログラムの脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5360,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス。ほかに住所2,909件、ふりがな562件、電話番号132件、個人情報を含む問い合わせ内容1,417件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ふりがな",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "お問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.chikugo.lg.jp/shisei/_6166/_1882/_32200.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

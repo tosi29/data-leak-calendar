@@ -1,0 +1,56 @@
+{
+  "id": "screen-cc-keikokulabel-20261209",
+  "organization": {
+    "name": "SCREENクリエイティブコミュニケーションズ（警告ラベル.com）",
+    "sector": "企業・団体"
+  },
+  "title": "「警告ラベル.com」への不正アクセスで顧客の氏名・メールアドレス最大3,187件や受注明細などが漏えい",
+  "summary": "提供するサービス「警告ラベル.com」が第三者による不正アクセスを受け、12月8日にサービス内の個人情報の漏えいを確認した。顧客の氏名・メールアドレス最大3,187件、受注明細最大12,371件、見積情報最大1,123件、送付メール最大3,155件、ログイン履歴最大3,354件が漏えいの可能性がある。サービスは停止中。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「警告ラベル.com」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3187,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "顧客の氏名・メールアドレス。"
+    },
+    {
+      "count": 12371,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "受注明細。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "受注明細",
+    "見積情報",
+    "ログイン履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.screen.co.jp/cre/topics/info261209",
+      "type": "official",
+      "title": "当社提供サービスへの不正アクセスに伴う、お客様情報の漏えいに関するお詫びとお知らせ（第一報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

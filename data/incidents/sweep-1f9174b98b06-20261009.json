@@ -4,16 +4,16 @@
     "name": "キッセイ商事・キッセイ薬品工業",
     "sector": "企業・団体"
   },
-  "title": "グループ会社への不正アクセスで要配慮個人情報等が流出した可能性",
+  "title": "グループ会社キッセイ商事への不正アクセスで個人情報16,706件が漏えい",
   "summary": "キッセイ商事で不正アクセスを確認。第三者からデータ窃取を通知され、要配慮個人情報等を含む影響範囲を調査中。",
   "published_on": "2026-10-09",
   "first_published_on": "2026-10-09",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-07",
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-12-07",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "公表された対象規模。漏えいの可能性を含む。"
+      "count": 16706,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "重複を除く。キッセイ商事で漏えいした個人情報。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "グループ会社への不正アクセスで要配慮個人情報等が流出した可能性",
       "published_on": "2026-10-09",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.kissei.co.jp/news/uploaded/a27c14480ec8ef4006ea00c419a4e82e.pdf",
+      "type": "official",
+      "title": "当社グループ会社への不正アクセスについて（2報）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "summary": "第2報で、キッセイ商事で漏えいした個人情報は16,706件（重複除く）と公表。クレジットカード情報・口座情報等の漏えいは確認されていない。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

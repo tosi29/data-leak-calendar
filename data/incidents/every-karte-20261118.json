@@ -1,0 +1,48 @@
+{
+  "id": "every-karte-20261118",
+  "organization": {
+    "name": "エブリー（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "利用する「KARTE」への不正アクセスでユーザーID・年代・性別42,383件が漏えい",
+  "summary": "利用するプレイドの「KARTE」への第三者による不正アクセスで、KARTEに連携していたユーザー情報が読み取られた。12月4日の第二報で、漏えいした件数をユーザーID・年代・性別の42,383件に確定した。氏名・住所・電話番号・メールアドレス等は含まれない。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 42383,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ユーザーID・年代・性別。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "年代",
+    "性別"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://corp.every.tv/news/20261204",
+      "type": "official",
+      "title": "当社が利用する外部サービスへの不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第二報）",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "11月18日の第一報本文は未確認。カレンダー日は第二報に記載の第一報公表日。"
+}

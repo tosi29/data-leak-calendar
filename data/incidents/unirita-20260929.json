@@ -9,7 +9,7 @@
   "published_on": "2026-09-29",
   "occurred_on": null,
   "detected_on": "2026-09-28",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-07",
   "first_published_on": "2026-09-29",
   "publication_kind": "initial",
   "verification": "official",
@@ -56,6 +56,13 @@
       "title": "ユニリタ 適時開示資料（続報）",
       "published_on": "2026-12-02",
       "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261207592745.pdf",
+      "type": "official",
+      "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
     }
   ],
   "notes": "システムからの情報窃取は確認されているが、個人情報の範囲が確定していないため「可能性」として掲載。",
@@ -69,6 +76,11 @@
       "date": "2026-12-02",
       "summary": "続報で、11月30日にファイル共有サービス上の別URLで窃取されたとみられる情報が再び公開されていることを確認し、削除を要請したと公表。公開された情報は既に把握している窃取情報の一部。",
       "source_index": 2
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "続報で、11月30日にファイル共有サービス上の別URLで再公開を確認した窃取情報について、削除要請の結果12月4日に削除されたことを12月7日に確認したと公表。",
+      "source_index": 3
     }
   ],
   "incident_type": "attack",
@@ -87,6 +99,10 @@
       },
       {
         "source_index": 2,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 3,
         "status": "reviewed"
       }
     ]

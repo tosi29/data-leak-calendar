@@ -1,0 +1,53 @@
+{
+  "id": "montbell-website-20261208",
+  "organization": {
+    "name": "モンベル（モンベル・ウェブサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "「モンベル・ウェブサイト」への不正アクセスで会員・ふるさと納税申込者など延べ約439万件の個人情報とカード番号の一部が漏えいした可能性",
+  "summary": "運営する「モンベル・ウェブサイト（montbell.jp）」への外部からの不正アクセスで、12月3日に顧客の個人情報が不正に取得されたことを確認した。2015年10月1日から2026年12月2日の期間のモンベルクラブ会員やふるさと納税の申込者など延べ約439万件の氏名・住所・電話番号・生年月日・メールアドレスなどと、カード登録者のカード番号の一部・有効期限が漏えいした可能性がある。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-03",
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「モンベル・ウェブサイト」への外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4390000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "延べ件数（重複を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "性別",
+    "生年月日",
+    "メールアドレス",
+    "クレジットカード番号の一部",
+    "有効期限"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.montbell.jp",
+      "type": "official",
+      "title": "モンベル・ウェブサイトへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "nisshinbo-hp-cms-20261204",
+  "organization": {
+    "name": "日清紡ホールディングス（グループのホームページ管理システム）",
+    "sector": "企業・団体"
+  },
+  "title": "グループ7社のホームページで使う共通の管理システムへの不正アクセスで問い合わせフォーム利用者4,807件などが漏えいした可能性",
+  "summary": "日清紡ホールディングスとグループ各社のホームページで利用する共通の管理システムが、システムの一部の脆弱性を悪用した第三者の不正アクセスを受け、保存されていた情報が外部に取得された可能性がある。取得範囲を確定できず、お問い合わせフォーム利用者4,807件とホームページ管理担当者99人の情報を漏えいの可能性があるものとして公表した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-19",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "共通のホームページ管理システムの一部の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4807,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "お問い合わせフォーム利用者。"
+    },
+    {
+      "count": 99,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ホームページ管理担当者。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nisshinbo.co.jp/pd/index.html",
+      "type": "official",
+      "title": "当社グループのホームページ管理システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

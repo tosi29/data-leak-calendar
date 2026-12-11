@@ -4,28 +4,28 @@
     "name": "パル（PAL CLOSET）",
     "sector": "企業・団体"
   },
-  "title": "通販サイト「PAL CLOSET」への不正アクセスで一部顧客の情報に漏えいの可能性",
+  "title": "通販サイト「PAL CLOSET」への脆弱性を悪用した不正アクセスで会員情報約960万件が流出",
   "summary": "通販サイト「PAL CLOSET」への外部からの不正アクセスを12月1日に確認してサイトをメンテナンス状態にした。一部顧客の情報が外部へ漏えいした可能性があり、情報の詳細と対象範囲は調査中。12月2日に運営を再開した。",
   "published_on": "2026-12-02",
   "first_published_on": "2026-12-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-12-01",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-08",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
+    "category": "vulnerability",
     "certainty": "confirmed",
-    "detail": "通販サイトへの外部からの不正アクセス。"
+    "detail": "システムの一部に存在した脆弱性を悪用した第三者による不正アクセス。"
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "一部の顧客。範囲は調査中。"
+      "count": 9600000,
+      "unit": "accounts",
+      "qualifier": "approximate",
+      "description": "会員情報（アカウント件数）。うち注文情報約408万件。"
     }
   ],
   "data_types": [
@@ -39,8 +39,33 @@
       "title": "【重要】当社サイトへの不正アクセスに関するお詫びとお知らせ（第一報） | PAL CLOSET(パルクローゼット)のニュース | PAL CLOSET(パルクローゼット) - パルグループ公式ファッション通販サイト",
       "published_on": "2026-12-02",
       "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001",
+      "type": "official",
+      "title": "【重要】当社システムへの不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ（第二報）",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261208593063.pdf",
+      "type": "official",
+      "title": "当社連結子会社のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-11"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "summary": "第二報で、システムの脆弱性を悪用した不正アクセスにより会員情報約960万件（アカウント件数、うち注文情報約408万件）が外部へ流出したと判断したと公表。クレジットカード情報は保持していない。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-08",
+      "summary": "第二報で、システムの脆弱性を悪用した不正アクセスにより会員情報約960万件（アカウント件数、うち注文情報約408万件）が外部へ流出したと判断したと公表。クレジットカード情報は保持していない。",
+      "source_index": 2
+    }
+  ],
   "notes": "11月19日公表の「KARTE」の事案とは別に記録する。"
 }

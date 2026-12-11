@@ -1,0 +1,44 @@
+{
+  "id": "oita-chuokai-studio-20261207",
+  "organization": {
+    "name": "大分県中小企業団体中央会（経営指導員採用サイト・Studio）",
+    "sector": "企業・団体"
+  },
+  "title": "採用サイトに使う「Studio」のクラウド環境への不正アクセスで応募フォームの送信者情報が閲覧・取得できる状態だった可能性",
+  "summary": "経営指導員採用サイトで利用していたWebサイト作成ツール「Studio」のクラウド環境への第三者による不正アクセスで、応募フォームから過去に送信された応募者の個人情報の一部が外部から閲覧・取得できる状態にあった可能性がある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "Studio株式会社のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.chuokai-oita.or.jp/2026/12/07/%E7%B5%8C%E5%96%B6%E6%8C%87%E5%B0%8E%E5%93%A1%E6%8E%A1%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%B8%AD%E5%A4%AE%E4%BC%9A",
+      "type": "official",
+      "title": "経営指導員採用サイトにおける個人情報漏えいの可能性について（お詫びとお知らせ）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "共通の提供元の事案（studio-cloud-20261016）と対象が重複し得る。"
+}

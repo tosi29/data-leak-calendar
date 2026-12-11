@@ -1,0 +1,55 @@
+{
+  "id": "jfa-passport-20261209",
+  "organization": {
+    "name": "日本サッカー協会（JFA Passport・JFA ID）",
+    "sector": "企業・団体"
+  },
+  "title": "公式アプリ「JFA Passport」への攻撃で、窃取された認証情報等によりJFA ID会員の情報約250万件が閲覧・取得されたおそれ",
+  "summary": "10月17日に公式アプリ「JFA Passport」への不正アクセスを試みる攻撃があり、当初は漏えいなしと公表していた。12月9日の第4報で、窃取された認証情報等を使えば一定の条件下でJFA ID会員の情報を閲覧・取得できる状態にあり、閲覧・取得されていないことを立証できないとして、氏名・生年月日・顔写真など約250万件の漏えいのおそれを公表した。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-10-18",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者が窃取した認証情報等を用いて会員情報を閲覧・取得できる状態にあった。外部送信の痕跡は確認されていない。"
+  },
+  "impact": [
+    {
+      "count": 2500000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "JFA ID会員の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "顔写真"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jfa.jp/news/00037132",
+      "type": "official",
+      "title": "【第4報】JFA公式アプリ「JFA Passport」への不正アクセスを試みる攻撃に伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.jfa.jp/about_jfa/news/00036942",
+      "type": "official",
+      "title": "【第2報】JFA公式アプリ「JFA Passport」への不正なアクセスを試みる攻撃に関する調査結果と今後の対応について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": "10月18日の初報と10月22日の第2報では個人情報の漏えいは確認されていないとしていた。カレンダー日は漏えいのおそれを公表した第4報。"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "crooz-cloud-20261204",
+  "organization": {
+    "name": "クルーズ",
+    "sector": "企業・団体"
+  },
+  "title": "業務用クラウドサーバー環境への不正アクセスでホテル宿泊客約4,000件の旅券番号などを含むファイルが外部に持ち出された",
+  "summary": "第三者によるクラウドサーバー環境への不正アクセスで、業務用クラウドサービス上に保存されていたファイルの一部が外部に持ち出された。ホテルコンバージョン事業の宿泊客の氏名・性別・国籍・旅券番号等約4,000件、Ada.事業の取引先情報約150件、役職員の情報約1,000件の漏洩が判明した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "クラウドサーバー環境への第三者による不正アクセス。不正に作成されたアカウントを停止した。"
+  },
+  "impact": [
+    {
+      "count": 4000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "ホテル宿泊客（氏名・性別・国籍・旅券番号等）。"
+    },
+    {
+      "count": 150,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "Ada.事業の取引先（メールアドレス・銀行口座情報等）。"
+    },
+    {
+      "count": 1000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "役職員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "国籍",
+    "旅券番号",
+    "メールアドレス",
+    "銀行口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261204592040.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

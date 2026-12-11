@@ -1,0 +1,50 @@
+{
+  "id": "aist-system-20261204",
+  "organization": {
+    "name": "産業技術総合研究所",
+    "sector": "教育・研究"
+  },
+  "title": "情報システムの一部への不正アクセスで役職員等10,875人と所外5,497人の個人情報が漏えいした可能性",
+  "summary": "10月29日に利用する情報システムの一部で外部からの不正アクセスを確認した。調査の結果、役職員等最大10,875人のメールアドレス・氏名・所属・役職と、所外の最大5,497人の連携先組織名・所属・氏名・住所・電話番号が漏えいした可能性があると公表した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "情報システムの一部への外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10875,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "役職員等（メールアドレス・氏名・所属・役職）。"
+    },
+    {
+      "count": 5497,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "所外の関係者（連携先組織名・所属・氏名・住所・電話番号）。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.aist.go.jp/aist_j/news/announce/au20261204.html",
+      "type": "official",
+      "title": "個人情報の漏えいの可能性について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
