@@ -1,0 +1,48 @@
+{
+  "id": "cm-17682824-20261202",
+  "organization": {
+    "name": "三豊市（高瀬南部保育所・松崎こども園）",
+    "sector": "自治体"
+  },
+  "title": "保育施設で使う「ルクミー」が利用する「KARTE」への不正アクセスで保護者などの情報が漏えい",
+  "summary": "保育施設で使う「ルクミー」が利用する「KARTE」が第三者の不正アクセスを受け、保護者などの情報が漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ルクミー」を提供するユニファが利用する「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "保護者の氏名",
+    "保護者のメールアドレス",
+    "子どもの生年月日"
+  ],
+  "related_vendor": "ユニファ株式会社（再委託先：株式会社プレイド）",
+  "sources": [
+    {
+      "url": "https://joho-rouei.jp/incident/2026-2498",
+      "type": "news",
+      "title": "三豊市：保育施設で使う「ルクミー」が利用する「KARTE」への不正アクセスで保護者などの情報が漏えい",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

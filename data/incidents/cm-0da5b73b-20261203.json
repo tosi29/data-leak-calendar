@@ -1,0 +1,48 @@
+{
+  "id": "cm-0da5b73b-20261203",
+  "organization": {
+    "name": "荒井食品",
+    "sector": "企業・団体"
+  },
+  "title": "ランサムウェア攻撃で顧客や仕入先の情報最大31,000件に漏えいの可能性",
+  "summary": "ギフト商品の発送で預かった顧客情報と一部の仕入先の情報、最大31,000件が流出した可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 31000,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "流出した可能性のある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://arai-foods.co.jp/pages/1?b_id=9&detail=1&r_id=56",
+      "type": "official",
+      "title": "【続報】第三者による不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

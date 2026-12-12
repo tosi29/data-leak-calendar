@@ -1,0 +1,50 @@
+{
+  "id": "cm-5879e21d-20261020",
+  "organization": {
+    "name": "LIFULL",
+    "sector": "企業・団体"
+  },
+  "title": "一部サービスのサイトに使う「Studio」への不正アクセスで一部サービスのフォーム利用者情報に漏えいの可能性",
+  "summary": "一部サービスのサイトに使う「Studio」が第三者の不正アクセスを受け、一部サービスのフォーム利用者情報が漏えいした可能性がある。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "会社名",
+    "所属部署"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://lifull.com/news/50746/",
+      "type": "official",
+      "title": "Webサイト制作ツール「studio」への不正アクセスに伴う情報漏えいの可能性について",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

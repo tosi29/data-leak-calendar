@@ -1,0 +1,46 @@
+{
+  "id": "cm-a309efcf-20261109",
+  "organization": {
+    "name": "ヤマスタ（ONE COMPATH）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスで利用者の情報232件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、利用者の情報232件が漏えいした。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 232,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://yamasta.yamakei.co.jp/info/info_20261109.html",
+      "type": "official",
+      "title": "アンケート依頼および回答特典の当選メールの配信に使用した外部サービスにおける個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

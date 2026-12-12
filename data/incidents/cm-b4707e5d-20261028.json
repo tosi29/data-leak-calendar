@@ -1,0 +1,47 @@
+{
+  "id": "cm-b4707e5d-20261028",
+  "organization": {
+    "name": "十文字学園女子大学",
+    "sector": "教育・研究"
+  },
+  "title": "学生と職員が使うシステムへの攻撃で個人情報に漏えいの可能性",
+  "summary": "9月19日に外部からの攻撃で学生と職員のIDやパスワードを管理するサーバーが壊され、システムが使えなくなった。個人情報が漏えいした可能性もあるとしている。",
+  "published_on": "2026-10-28",
+  "first_published_on": "2026-10-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-19",
+  "detected_on": null,
+  "updated_on": "2026-10-28",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "ID",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.cube-soft.jp/article/4110780",
+      "type": "news",
+      "title": "十文字学園女子大学にサイバー攻撃",
+      "published_on": "2026-10-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

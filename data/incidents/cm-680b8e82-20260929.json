@@ -1,0 +1,46 @@
+{
+  "id": "cm-680b8e82-20260929",
+  "organization": {
+    "name": "いわき市",
+    "sector": "自治体"
+  },
+  "title": "ひとり親家庭等医療費助成の受給者証を誤送付",
+  "summary": "2世帯への送付で受給者証を取り違え、1人の情報が別の世帯に渡った。",
+  "published_on": "2026-09-29",
+  "first_published_on": "2026-09-29",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-29",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "受給者証の封入・送付の誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "受給者証が別世帯に渡った人。"
+    }
+  ],
+  "data_types": [
+    "受給者証の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.47news.jp/15017905.html",
+      "type": "news",
+      "title": "誤送付で１人の個人情報漏えい いわき市 10月01日 福島民報",
+      "published_on": "2026-10-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

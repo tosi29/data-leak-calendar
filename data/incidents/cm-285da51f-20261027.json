@@ -1,0 +1,46 @@
+{
+  "id": "cm-285da51f-20261027",
+  "organization": {
+    "name": "いわき市（ふるさとチョイス）",
+    "sector": "自治体"
+  },
+  "title": "「ふるさとチョイス」への不正アクセスで市への寄附者などの情報に漏えいの可能性",
+  "summary": "ふるさと納税サイト「ふるさとチョイス」（トラストバンク）が不正アクセスを受け、サイト利用者の情報が流出した。市への寄附者の情報も含まれる可能性がある。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "トラストバンクの「ふるさとチョイス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "市の寄附者分の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会員・寄附者の個人情報"
+  ],
+  "related_vendor": "株式会社トラストバンク",
+  "sources": [
+    {
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1792980003464/index.html",
+      "type": "official",
+      "title": "本市における不正アクセス等への対応状況について",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

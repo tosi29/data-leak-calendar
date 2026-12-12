@@ -1,0 +1,48 @@
+{
+  "id": "cm-1f94c73c-20261127",
+  "organization": {
+    "name": "君津市（公立保育園・こども園）",
+    "sector": "自治体"
+  },
+  "title": "保育施設で使う「ルクミー」が利用する「KARTE」への不正アクセスで保護者などの情報に漏えいの可能性",
+  "summary": "保育施設で使う「ルクミー」が利用する「KARTE」が第三者の不正アクセスを受け、保護者などの情報が漏えいした可能性がある。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ルクミー」を提供するユニファが利用する「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "保護者の氏名",
+    "保護者のメールアドレス",
+    "子どもの生年月日"
+  ],
+  "related_vendor": "ユニファ株式会社（再委託先：株式会社プレイド）",
+  "sources": [
+    {
+      "url": "https://www.city.kimitsu.lg.jp/site/kosodate/95492.html",
+      "type": "official",
+      "title": "不正アクセスにより個人情報が漏えいした可能性のある事案の発生について",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-efa66965-20261117",
+  "organization": {
+    "name": "日本心理学会",
+    "sector": "教育・研究"
+  },
+  "title": "学会大会に使った「Confit」への不正アクセスで大会の発表データに登録された情報41件が漏えい",
+  "summary": "学会大会に使った「Confit」が第三者の不正アクセスを受け、大会の発表データに登録された情報41件が漏えいした。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "株式会社アトラスのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 41,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "大会の発表データに登録された情報。"
+    }
+  ],
+  "data_types": [
+    "発表者の登録情報"
+  ],
+  "related_vendor": "株式会社アトラス",
+  "sources": [
+    {
+      "url": "https://psych.or.jp/meeting/20261117",
+      "type": "official",
+      "title": "本学会大会で利用した「Confit」への不正アクセスに伴う個人情報漏えいの可能性について（お詫びとご報告）",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

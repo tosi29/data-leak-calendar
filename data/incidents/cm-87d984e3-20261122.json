@@ -1,0 +1,50 @@
+{
+  "id": "cm-87d984e3-20261122",
+  "organization": {
+    "name": "伊香保グリーン牧場",
+    "sector": "企業・団体"
+  },
+  "title": "LINE公式アカウントの運営に使う「COMSBI」への不正アクセスで登録者の情報31,164人が漏えい",
+  "summary": "LINE公式アカウントの運営に使う「COMSBI」（ソニックムーブ）が第三者の不正アクセスを受け、登録者の情報31,164人が漏えいした。",
+  "published_on": "2026-11-22",
+  "first_published_on": "2026-11-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ソニックムーブの「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 31164,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "LINEの表示名",
+    "プロフィール画像",
+    "LINEユーザーID",
+    "生年月",
+    "性別"
+  ],
+  "related_vendor": "株式会社ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.greenbokujo.jp/topics/58971/",
+      "type": "official",
+      "title": "【重要】当社LINE公式アカウントにご登録のお客様の個人情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

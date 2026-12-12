@@ -1,0 +1,52 @@
+{
+  "id": "cm-5ac71d3e-20261201",
+  "organization": {
+    "name": "富山赤十字病院",
+    "sector": "医療・福祉"
+  },
+  "title": "医療機関からの予約受付に使う「Hospital Manager」への不正アクセスで患者の情報48人に漏えいの可能性",
+  "summary": "医療機関からの予約受付に使う「Hospital Manager」（メディカルノート）が第三者の不正アクセスを受け、患者の情報48人が漏えいした可能性がある。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メディカルノートの予約サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 48,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "予約情報",
+    "問診内容"
+  ],
+  "related_vendor": "株式会社メディカルノート",
+  "sources": [
+    {
+      "url": "https://www.toyama-med.jrc.or.jp/wp/wp-content/uploads/20261201kozinjoho.pdf",
+      "type": "official",
+      "title": "Hospital Managerへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

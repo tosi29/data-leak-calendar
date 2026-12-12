@@ -1,0 +1,46 @@
+{
+  "id": "cm-f6523980-20261105",
+  "organization": {
+    "name": "システムサポート",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスでメールアドレス253件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、メールアドレス253件が漏えいした。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 253,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.sts-inc.co.jp/news/3897/",
+      "type": "official",
+      "title": "外部メール配信サービスへの不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

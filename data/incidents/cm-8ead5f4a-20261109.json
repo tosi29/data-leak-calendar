@@ -1,0 +1,53 @@
+{
+  "id": "cm-8ead5f4a-20261109",
+  "organization": {
+    "name": "アイランド壹岐2号館",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約システム「RESERVE GATE α」への不正アクセスで宿泊予約者の情報に漏えいの可能性",
+  "summary": "宿泊予約システム「RESERVE GATE α」が第三者の不正アクセスを受け、宿泊予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "株式会社ナバックのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "宿泊情報",
+    "勤務先"
+  ],
+  "related_vendor": "株式会社ナバック",
+  "sources": [
+    {
+      "url": "https://islandiki2.com/wordpress/?p=341",
+      "type": "official",
+      "title": "【重要】お客様の個人情報漏えいの可能性に関するお知らせと注意喚起",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

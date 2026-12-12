@@ -1,0 +1,49 @@
+{
+  "id": "cm-bce4c204-20261120",
+  "organization": {
+    "name": "ワンファイブホテルズ（ザ ノット 福岡天神）",
+    "sector": "企業・団体"
+  },
+  "title": "事前チェックインに使う「PreCheck-in」への不正アクセスで宿泊予約者の情報に漏えいの可能性",
+  "summary": "事前チェックインに使う「PreCheck-in」（USEN-ALMEX）が第三者の不正アクセスを受け、宿泊予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "USEN-ALMEXの「PreCheck-in」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "住所",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社USEN-ALMEX",
+  "sources": [
+    {
+      "url": "https://hotel-the-knot.jp/fukuokatenjin/2026/11/20/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E4%BA%8B%E5%89%8D%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/",
+      "type": "official",
+      "title": "オンライン事前チェックインサービスへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

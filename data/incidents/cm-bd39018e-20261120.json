@@ -1,0 +1,48 @@
+{
+  "id": "cm-bd39018e-20261120",
+  "organization": {
+    "name": "Nstock",
+    "sector": "企業・団体"
+  },
+  "title": "業務で使う「Notion AI」への不正アクセスで個別相談の記録に漏えいの可能性",
+  "summary": "業務で使う「Notion AI」（Notion Labs）が第三者の不正アクセスを受け、個別相談の記録が漏えいした可能性がある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理を委託されたFireworks AIの環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "相談の実施日",
+    "相談内容の主題",
+    "提携先への紹介の有無"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://nstock.co.jp/news/20261120-security-notice",
+      "type": "official",
+      "title": "当社が利用するクラウドサービスの再委託先への不正アクセスに伴う 個人データ漏えいのおそれに関するお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

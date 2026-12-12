@@ -1,0 +1,53 @@
+{
+  "id": "cm-952b2052-20261019",
+  "organization": {
+    "name": "学校法人芦屋学園／芦屋大学",
+    "sector": "教育・研究"
+  },
+  "title": "学内システムへの不正アクセスで個人情報に漏えいの可能性",
+  "summary": "学内システムが海外のIPアドレスを経由した不正アクセスを受け、内部データベースの個人情報へのアクセスの痕跡が見つかった。11月20日の第3報でも漏えいの可能性は否定できないとしている。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "学内データベースの個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ashiya-e.jp/news/20261120g01/",
+      "type": "official",
+      "title": "【第3報】 学内システムへの不正アクセスに関するお知らせ（個人情報の漏えいのおそれについて）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.ashiya-u.ac.jp/topics/news/20261022ky/",
+      "type": "official",
+      "title": "【第 2 報】 学内システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

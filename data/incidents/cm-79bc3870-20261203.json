@@ -1,0 +1,47 @@
+{
+  "id": "cm-79bc3870-20261203",
+  "organization": {
+    "name": "仙台福祉サービス協会",
+    "sector": "医療・福祉"
+  },
+  "title": "介護記録に使う「Care-wing」への不正アクセスで訪問介護利用者の情報が漏えい",
+  "summary": "介護記録に使う「Care-wing」（ロジック）が第三者の不正アクセスを受け、訪問介護利用者の情報が漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護事業所向けサービス「Care-wing」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ"
+  ],
+  "related_vendor": "株式会社ロジック",
+  "sources": [
+    {
+      "url": "https://sendai-fukushi.or.jp/pdf/release_20261203.pdf",
+      "type": "official",
+      "title": "Care-wingへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

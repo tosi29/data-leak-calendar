@@ -1,0 +1,54 @@
+{
+  "id": "cm-8d2b6b39-20261203",
+  "organization": {
+    "name": "丹波篠山市立丹波篠山総合スポーツセンター",
+    "sector": "自治体"
+  },
+  "title": "施設の運営管理に使う「BIZ MANAGER」への不正アクセスで利用者の情報49件に漏えいの可能性",
+  "summary": "施設の運営管理に使う「BIZ MANAGER」（ミズノ）が第三者の不正アクセスを受け、利用者の情報49件が漏えいした可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 49,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴"
+  ],
+  "related_vendor": "ミズノ株式会社／ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://shisetsu.mizuno.jp/m-7135/news/page/61555",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

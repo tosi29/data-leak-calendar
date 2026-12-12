@@ -1,0 +1,48 @@
+{
+  "id": "cm-c69242e8-20261209",
+  "organization": {
+    "name": "タングラム斑尾東急リゾート",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで送迎バス予約者の情報に漏えいの可能性",
+  "summary": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」（アクティバリューズ）が第三者の不正アクセスを受け、送迎バス予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.tangram.jp/ski/news/detail.php?CN=448600&date=20261209",
+      "type": "official",
+      "title": "【お詫びとお知らせ】当施設が利用する外部システムへの不正アクセスに伴う個人情報漏えいのおそれについて │ お知らせ ┃ 【公式】タングラム斑尾東急リゾート",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

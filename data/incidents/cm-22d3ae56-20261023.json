@@ -1,0 +1,50 @@
+{
+  "id": "cm-22d3ae56-20261023",
+  "organization": {
+    "name": "埼玉大学",
+    "sector": "教育・研究"
+  },
+  "title": "メール配信に使う「ブラストメール」への不正アクセスで大学の契約者情報が漏えい",
+  "summary": "メール配信に使う「ブラストメール」（ラクスライトクラウド）が第三者の不正アクセスを受け、大学の契約者情報が漏えいした。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "大学名",
+    "担当課名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.saitama-u.ac.jp/news_archives/202610221400.html",
+      "type": "official",
+      "title": "本学が利用するメール配信サービス事業者への不正アクセスについて(お詫び)",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

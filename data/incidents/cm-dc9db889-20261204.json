@@ -1,0 +1,54 @@
+{
+  "id": "cm-dc9db889-20261204",
+  "organization": {
+    "name": "広島県総合グランド（Balcom BMW 広島総合グランド）",
+    "sector": "自治体"
+  },
+  "title": "施設の運営管理に使う「BIZ MANAGER」への不正アクセスで利用者の情報52件が漏えい",
+  "summary": "施設の運営管理に使う「BIZ MANAGER」（ミズノ）が第三者の不正アクセスを受け、利用者の情報52件が漏えいした。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 52,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴"
+  ],
+  "related_vendor": "ミズノ株式会社／ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://shisetsu.mizuno.jp/m-7103/news/page/61551",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

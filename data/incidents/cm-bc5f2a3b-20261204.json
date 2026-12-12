@@ -1,0 +1,47 @@
+{
+  "id": "cm-bc5f2a3b-20261204",
+  "organization": {
+    "name": "POST COFFEE",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで2022年までの利用者の情報30,015件が漏えい",
+  "summary": "案内配信や利用分析に使う「KARTE」（プレイド）が第三者の不正アクセスを受け、2022年までの利用者の情報30,015件が漏えいした。契約終了後も一部のデータが提供元に残っていた。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30015,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2022年までの利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://postcoffee.co/help/1400?srsltid=AY6E960qxoYSu3gpgkgNGvhdQsj2iz1VvQlOUnPNB5jq3erg69TIbrAW",
+      "type": "official",
+      "title": "当社が利用していた外部サービス「KARTE」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

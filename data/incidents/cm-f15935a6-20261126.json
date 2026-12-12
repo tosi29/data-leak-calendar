@@ -1,0 +1,48 @@
+{
+  "id": "cm-f15935a6-20261126",
+  "organization": {
+    "name": "エモーションテック",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで顧客企業の担当者などの情報174件が漏えい",
+  "summary": "案内配信や利用分析に使う「KARTE」（プレイド）が第三者の不正アクセスを受け、顧客企業の担当者などの情報174件が漏えいした。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 174,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客企業の担当者などの情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名またはユーザー名",
+    "顧客識別情報"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://emotion-tech.co.jp/news/2026/1126/",
+      "type": "official",
+      "title": "【重要】個人情報の漏えいに関するお詫びとお知らせ（第二報：11月26日）",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-afd2a25b-20261027",
+  "organization": {
+    "name": "福岡県（100歳祝状の配送）",
+    "sector": "自治体"
+  },
+  "title": "祝状の配送を委託する佐川急便の荷物問い合わせサービスへの不正アクセスで祝状の送付先の情報488件に漏えいの可能性",
+  "summary": "祝状の配送を委託する佐川急便の荷物問い合わせサービスが第三者の不正アクセスを受け、祝状の送付先の情報488件が漏えいした可能性がある。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便株式会社のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 488,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "祝状の送付先の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.fukuoka.lg.jp/contents/rojin-nohi.html",
+      "type": "official",
+      "title": "不正アクセスにより個人情報が漏えいした可能性のある事案について（注意喚起）",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

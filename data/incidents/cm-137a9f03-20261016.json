@@ -1,0 +1,49 @@
+{
+  "id": "cm-137a9f03-20261016",
+  "organization": {
+    "name": "長岡技術科学大学",
+    "sector": "教育・研究"
+  },
+  "title": "健康診断を受けた学生3,113人のデータに漏えいのおそれ",
+  "summary": "健康診断の再委託先でメールアカウントが乗っ取られ、2024年から2026年に受診した学生3,113人のデータを含むメールが閲覧された可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-07-31",
+  "detected_on": "2026-08-03",
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "再委託先のシステム設定不備によるメールアカウントの乗っ取り。"
+  },
+  "impact": [
+    {
+      "count": 3113,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "卒業・修了生を含む学生。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "学籍番号",
+    "健康診断結果"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nagaokaut.ac.jp/news/announcement/20261016_4792.html",
+      "type": "official",
+      "title": "個人情報の漏えいに関するお知らせ",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

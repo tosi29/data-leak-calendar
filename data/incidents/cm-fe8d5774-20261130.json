@@ -1,0 +1,48 @@
+{
+  "id": "cm-fe8d5774-20261130",
+  "organization": {
+    "name": "京王観光（東京都職員共済組合の宿泊施設事業）",
+    "sector": "企業・団体"
+  },
+  "title": "京王グループのネットワークへの不正アクセスで宿泊施設利用者の情報7,506人に漏えいの可能性",
+  "summary": "京王グループのネットワークが第三者の不正アクセスを受け、宿泊施設利用者の情報7,506人が漏えいした可能性がある。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "京王観光株式会社のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7506,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "宿泊施設利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名（カナ）",
+    "生年月日",
+    "予約代表者の電話番号"
+  ],
+  "related_vendor": "京王観光株式会社",
+  "sources": [
+    {
+      "url": "https://www.kyosai.metro.tokyo.jp/info/2026/11/tokyosainews74.php",
+      "type": "official",
+      "title": "【都共済ニュース臨時号】京王観光株式会社への不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

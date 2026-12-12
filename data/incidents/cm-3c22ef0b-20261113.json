@@ -1,0 +1,46 @@
+{
+  "id": "cm-3c22ef0b-20261113",
+  "organization": {
+    "name": "鰺ヶ沢町（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付予約システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス3件が漏えい",
+  "summary": "マイナンバーカード交付予約システムが使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、利用者のメールアドレス3件が漏えいした。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.ajigasawa.lg.jp/kurashi/madoguchi/mynumbercard-yoyaku/kosekinenkin01-.html",
+      "type": "official",
+      "title": "マイナンバーカード交付予約・管理システムへの不正アクセスに関する調査結果とお詫び 鰺ヶ沢町ホームページ",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

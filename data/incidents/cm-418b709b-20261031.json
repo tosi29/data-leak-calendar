@@ -1,0 +1,49 @@
+{
+  "id": "cm-418b709b-20261031",
+  "organization": {
+    "name": "経済産業省（ベツナナ）",
+    "sector": "国・公的機関"
+  },
+  "title": "会員制スペース「ベツナナ」の登録者約1,100人の情報に漏えいの可能性",
+  "summary": "外部の企業関係者らが利用する「ベツナナ」の会員登録情報に不正アクセスがあり、約1,100人分が漏えいした可能性がある。",
+  "published_on": "2026-10-31",
+  "first_published_on": "2026-10-31",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-31",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1100,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "会員登録者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.yomiuri.co.jp/economy/20261031-GYT1T00010/",
+      "type": "news",
+      "title": "経済産業省「ベツナナ」の会員情報に漏えいの可能性",
+      "published_on": "2026-10-31",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

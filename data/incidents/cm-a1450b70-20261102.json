@@ -1,0 +1,46 @@
+{
+  "id": "cm-a1450b70-20261102",
+  "organization": {
+    "name": "熊本県（イベント参加者）",
+    "sector": "自治体"
+  },
+  "title": "イベント業務の委託先への不正アクセスでイベント参加者の情報478人が漏えい",
+  "summary": "イベント業務の委託先が第三者の不正アクセスを受け、イベント参加者の情報478人が漏えいした。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "イベント業務の受託事業者のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 478,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "イベント参加者の情報。"
+    }
+  ],
+  "data_types": [
+    "参加者の個人情報"
+  ],
+  "related_vendor": "イベント業務の受託事業者",
+  "sources": [
+    {
+      "url": "https://www.kab.co.jp/news/article/17018201/31519890?ro=17018201&ri=0",
+      "type": "news",
+      "title": "熊本県：イベント業務の委託先への不正アクセスでイベント参加者の情報478人が漏えい",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-ac38e3b3-20261104",
+  "organization": {
+    "name": "本庄市（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付予約システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス36件が漏えい",
+  "summary": "マイナンバーカード交付予約システムが使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、利用者のメールアドレス36件が漏えいした。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 36,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.honjo.lg.jp/kurashi_tetsuzuki/22834.html",
+      "type": "official",
+      "title": "マイナンバーカード交付予約・管理システムの委託先におけるメールアドレスの漏えいについて／本庄市",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

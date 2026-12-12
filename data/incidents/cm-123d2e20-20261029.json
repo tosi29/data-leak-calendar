@@ -1,0 +1,46 @@
+{
+  "id": "cm-123d2e20-20261029",
+  "organization": {
+    "name": "ネットスクール",
+    "sector": "企業・団体"
+  },
+  "title": "GMOメイクショップの「MakeRepeater」が連携する「アララメッセージ」への不正アクセスで顧客のメールアドレス6,098件が漏えい",
+  "summary": "GMOメイクショップの「MakeRepeater」が連携する「アララメッセージ」（アララ）が第三者の不正アクセスを受け、顧客のメールアドレス6,098件が漏えいした。",
+  "published_on": "2026-10-29",
+  "first_published_on": "2026-10-29",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-29",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6098,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.net-school.co.jp/news/bm202610/",
+      "type": "official",
+      "title": "ブラストメールへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ(11/12 更新)",
+      "published_on": "2026-10-29",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

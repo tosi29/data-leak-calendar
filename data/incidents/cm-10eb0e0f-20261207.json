@@ -1,0 +1,49 @@
+{
+  "id": "cm-10eb0e0f-20261207",
+  "organization": {
+    "name": "KOTAIバイオテクノロジーズ",
+    "sector": "企業・団体"
+  },
+  "title": "不正アクセスでファイル31,666件が取得され取引先などの情報に漏えいの可能性",
+  "summary": "顧客ポータルが11月22日から24日に不正アクセスを受け、ファイル31,666件が取得された。見積書や請求書などに顧客の氏名や所属が含まれ、漏えいした可能性がある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 31666,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取得されたファイル。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属",
+    "代理店名",
+    "取引内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kotai-bio.com/jp/news/post-6311/",
+      "type": "official",
+      "title": "当社顧客ポータルへの不正アクセスによるお客様情報および研究データの漏えいについて（第一報）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

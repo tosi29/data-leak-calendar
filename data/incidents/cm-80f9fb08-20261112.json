@@ -1,0 +1,50 @@
+{
+  "id": "cm-80f9fb08-20261112",
+  "organization": {
+    "name": "ユナイテッドアローズ（海外向けECサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "商品の保管・発送を委託するオープンロジへの不正アクセスで届け先の情報が漏えい",
+  "summary": "商品の保管・発送を委託するオープンロジが第三者の不正アクセスを受け、届け先の情報が漏えいした。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "物流委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "商品情報"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.united-arrows.co.jp/news/16713/",
+      "type": "official",
+      "title": "外部委託先システム「オープンロジ」における個人情報漏えいに関するお詫びとご報告（海外向けECサイト：ユナイテッドアローズ グローバル オンライン・TABAYA United Arrows）",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

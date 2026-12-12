@@ -1,0 +1,46 @@
+{
+  "id": "cm-0576e790-20261102",
+  "organization": {
+    "name": "大津市（市立中学校）",
+    "sector": "自治体"
+  },
+  "title": "教員の日報を誤って84家庭に配信し生徒18人の情報が漏えい",
+  "summary": "市立中学校が、生徒18人の情報が載った教員の日報を誤って84家庭に配信した。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "保護者向け配信での添付・送信の誤り。"
+  },
+  "impact": [
+    {
+      "count": 18,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "日報に記載された生徒。"
+    }
+  ],
+  "data_types": [
+    "生徒に関する記載"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kyoto-np.co.jp/articles/-/1819297",
+      "type": "news",
+      "title": "大津市の中学校が教員日報を誤配信",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

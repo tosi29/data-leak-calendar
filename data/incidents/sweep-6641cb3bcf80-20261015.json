@@ -4,16 +4,16 @@
     "name": "小池酸素工業",
     "sector": "企業・団体"
   },
-  "title": "サイバー攻撃後に公開されたファイルと個人情報への影響を調査",
-  "summary": "被害サーバーに個人情報が含まれており、自社から流出した疑いのある電子ファイルの公開を確認したと公表。",
+  "title": "サイバー攻撃で取引先・株主・従業員・応募者らの個人情報が漏えい",
+  "summary": "共有サーバーのファイルに不正にアクセスされ、取引先・株主・従業員とその家族・採用応募者の個人情報が漏えいした。件数には漏えいのおそれがあるものを含む。",
   "published_on": "2026-10-15",
   "first_published_on": null,
   "publication_kind": "unknown",
   "occurred_on": null,
   "detected_on": "2026-10-05",
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,14 +22,47 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "公表された対象規模。漏えいの可能性を含む。"
+      "count": 6000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "顧客・取引先の関係者。"
+    },
+    {
+      "count": 4500,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "株主。"
+    },
+    {
+      "count": 833,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "退職者を含む従業員。"
+    },
+    {
+      "count": 531,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "従業員の家族。"
+    },
+    {
+      "count": 1800,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "採用応募者。"
     }
   ],
   "data_types": [
-    "被害サーバー内の個人情報（詳細項目・範囲は調査中）"
+    "氏名",
+    "会社名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "株主番号",
+    "所有株式数",
+    "マイナンバー（従業員と家族）",
+    "大学名"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +72,21 @@
       "title": "サイバー攻撃後に公開されたファイルと個人情報への影響を調査",
       "published_on": "2026-10-15",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://koike-japan.com/pages/1?detail=1&b_id=206&r_id=535",
+      "type": "official",
+      "title": "サイバー攻撃による個人情報の漏えいに関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "調査の結果、取引先・株主・従業員・応募者らの情報の漏えいを確認したと公表。漏えいのおそれがあるものを含む件数を示した。",
+      "source_index": 1
+    }
+  ],
   "notes": "記事の表示日と構造化データのdatePublishedは10月15日。サイト更新時刻を公表日に転用しない。先行する初報の有無は未確定。"
 }

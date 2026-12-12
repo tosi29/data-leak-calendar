@@ -1,0 +1,47 @@
+{
+  "id": "cm-17a98c36-20261009",
+  "organization": {
+    "name": "岩手県（賃上げ支援事業の受託者テレビ岩手）",
+    "sector": "自治体"
+  },
+  "title": "賃上げ支援事業の申請書類を誤送信し従業員47人の氏名や時給が漏えい",
+  "summary": "賃上げ支援事業を受託するテレビ岩手が、申請した1事業者の従業員47人の情報を含むメールを別の宛先へ送った。",
+  "published_on": "2026-10-09",
+  "first_published_on": "2026-10-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-06",
+  "detected_on": null,
+  "updated_on": "2026-10-09",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "委託先によるメールの誤送信。"
+  },
+  "impact": [
+    {
+      "count": 47,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "申請事業者の従業員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "時給"
+  ],
+  "related_vendor": "株式会社テレビ岩手",
+  "sources": [
+    {
+      "url": "https://newsdig.tbs.co.jp/articles/-/3003028?display=1",
+      "type": "news",
+      "title": "県から委託受けた放送局が個人情報を漏えい 物価高騰に対する賃上げを支援する事業 申請事業者の問い合わせで発覚 岩手",
+      "published_on": "2026-10-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

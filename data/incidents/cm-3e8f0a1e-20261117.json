@@ -1,0 +1,48 @@
+{
+  "id": "cm-3e8f0a1e-20261117",
+  "organization": {
+    "name": "北海道（道立保健所）",
+    "sector": "自治体"
+  },
+  "title": "保健所のホームページに544人の個人情報を誤掲載",
+  "summary": "道立保健所のホームページに、飲食店経営者ら544人の住所や電話番号などを誤って掲載した。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開資料の確認不足による誤掲載。"
+  },
+  "impact": [
+    {
+      "count": 544,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "資料に記載された人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.47news.jp/15246012.html",
+      "type": "news",
+      "title": "北海道立保健所、個人情報544人分漏えい HPに電話番号・住所など誤掲載 11月17日 北海道新聞",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

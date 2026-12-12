@@ -1,0 +1,50 @@
+{
+  "id": "cm-cb9da3bc-20261118",
+  "organization": {
+    "name": "シーホース三河（公式オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインショップに使っていた業務システムへの不正アクセスで購入者の情報835人に漏えいの可能性",
+  "summary": "オンラインショップに使っていた業務システムが第三者の不正アクセスを受け、購入者の情報835人が漏えいした可能性がある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "オンラインショップ業務システムの提供元のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 835,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "購入者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "郵便番号",
+    "住所",
+    "電話番号",
+    "購入履歴"
+  ],
+  "related_vendor": "オンラインショップ業務システムの提供元",
+  "sources": [
+    {
+      "url": "https://go-seahorses.jp/news/detail/id=28148",
+      "type": "official",
+      "title": "当社が以前利用していた業務システムへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

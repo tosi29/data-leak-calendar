@@ -1,0 +1,46 @@
+{
+  "id": "cm-1a551409-20261119",
+  "organization": {
+    "name": "田尻町",
+    "sector": "自治体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスで登録メールアドレス710件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、登録メールアドレス710件が漏えいした。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 710,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/somubu/kikakujinkenka/kikakuosirase/5806.html",
+      "type": "official",
+      "title": "メールマガジン配信サービスにおける不正アクセスによる情報漏えいについて／田尻町ホームページ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

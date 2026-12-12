@@ -1,0 +1,46 @@
+{
+  "id": "cm-9abfd744-20261124",
+  "organization": {
+    "name": "モノグサ（Monoxer）",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで利用者のユーザーID44件が漏えい",
+  "summary": "案内配信や利用分析に使う「KARTE」（プレイド）が第三者の不正アクセスを受け、利用者のユーザーID44件が漏えいした。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 44,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者のユーザーID。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://company.monoxer.com/news/261124/",
+      "type": "official",
+      "title": "当社が利用する外部サービス「KARTE」への不正アクセスに伴う情報漏えいに関するお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

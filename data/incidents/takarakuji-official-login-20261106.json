@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-11",
+  "updated_on": "2026-11-12",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "対象会員数は未公表。"
+      "count": 4436,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "会員情報が閲覧された可能性があるアカウント。"
     }
   ],
   "data_types": [
@@ -46,6 +46,13 @@
       "url": "https://www.takarakuji-preliminary.jp/newsrelease_20261111.pdf",
       "title": "宝くじ公式サイトおよび公式アプリの一時停止について（2026年11月11日更新）",
       "published_on": "2026-11-11"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/450/4450798/",
+      "type": "news",
+      "title": "宝くじ公式サイトの会員情報に閲覧の可能性",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
     }
   ],
   "updates": [
@@ -53,6 +60,11 @@
       "date": "2026-11-11",
       "summary": "更新。一部の会員で第三者による不正ログインがあり、パスワード変更に加えて会員情報が閲覧された可能性を確認。リスト型攻撃の可能性があり、対象者には個別にメールで連絡。サーバー・データベースへの侵入と会員データの流出は未確認。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-12",
+      "summary": "会員情報が閲覧された可能性があるのは4,436アカウントと発表。",
+      "source_index": 2
     }
   ],
   "notes": "一部の会員で意図しないパスワード変更と会員情報の閲覧の可能性を確認。サーバー・データベースへの侵入の形跡や会員データの流出は未確認。サイトとアプリを停止中で、売場販売は継続。"

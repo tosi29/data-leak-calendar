@@ -1,0 +1,46 @@
+{
+  "id": "cm-5bfbafde-20261102",
+  "organization": {
+    "name": "香南市（健診予約システム）",
+    "sector": "自治体"
+  },
+  "title": "健診予約システムへの不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "健診予約システムが第三者の不正アクセスを受け、利用者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "株式会社両備システムズのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "利用者の個人情報"
+  ],
+  "related_vendor": "株式会社両備システムズ",
+  "sources": [
+    {
+      "url": "https://www.city.kochi-konan.lg.jp/soshikikarasagasu/kenkotaisakuka/3/13638.html",
+      "type": "official",
+      "title": "健診予約システムにおける不正アクセスによる個人情報漏洩について／香南市",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-8fbbed8c-20261109",
+  "organization": {
+    "name": "ECナビ（ポンポンモニター）",
+    "sector": "企業・団体"
+  },
+  "title": "外部提携先ファンくるのシステムへの不正アクセスでポンポンモニター利用者の情報が漏えい",
+  "summary": "外部提携先ファンくるのシステムが第三者の不正アクセスを受け、ポンポンモニター利用者の情報が漏えいした。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "株式会社ファンくるのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "識別ID",
+    "性別",
+    "初回利用日"
+  ],
+  "related_vendor": "株式会社ファンくる",
+  "sources": [
+    {
+      "url": "https://ecnavi.jp/help/information/info/1427/",
+      "type": "official",
+      "title": "外部提携先における不正アクセスについてのお知らせ",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-e96b828e-20261119",
+  "organization": {
+    "name": "ソラーレ ホテルズ アンド リゾーツ（14施設）",
+    "sector": "企業・団体"
+  },
+  "title": "事前チェックインに使う「PreCheck-in」への不正アクセスで宿泊予約者の情報17件に漏えいの可能性",
+  "summary": "事前チェックインに使う「PreCheck-in」（USEN-ALMEX）が第三者の不正アクセスを受け、宿泊予約者の情報17件が漏えいした可能性がある。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "USEN-ALMEXの「PreCheck-in」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "宿泊予約者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "住所",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社USEN-ALMEX",
+  "sources": [
+    {
+      "url": "https://www.solarehotels.com/announce/detail/001392.html",
+      "type": "official",
+      "title": "事前チェックインサービスへの不正アクセスによる お客様の個人情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

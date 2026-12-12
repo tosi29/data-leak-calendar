@@ -1,0 +1,46 @@
+{
+  "id": "cm-115fe07c-20261023",
+  "organization": {
+    "name": "金沢市消防局",
+    "sector": "自治体"
+  },
+  "title": "「ブラストメール」への不正アクセスで約1,700事業所の情報に漏えいの可能性",
+  "summary": "メール配信に使う「ブラストメール」が不正アクセスを受け、登録する約1,700事業所の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1700,
+      "unit": "organizations",
+      "qualifier": "approximate",
+      "description": "登録事業所。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.47news.jp/15124397.html",
+      "type": "news",
+      "title": "金沢市消防局のメールに不正アクセス 1700事業所の登録情報が流出した可能性 10月23日 北國新聞",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

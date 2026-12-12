@@ -1,0 +1,46 @@
+{
+  "id": "cm-c56d3d65-20261211",
+  "organization": {
+    "name": "利府町（マイナンバーカード予約管理システム）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付予約システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス281件が漏えい",
+  "summary": "マイナンバーカードの予約管理システムが使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、予約者のメールアドレス281件が漏えいした。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 281,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "予約者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html",
+      "type": "official",
+      "title": "マイナンバーカード予約管理システムにおけるメールアドレスの漏えいについて",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-240a5516-20261125",
+  "organization": {
+    "name": "愛知トヨタEAST／愛知トヨタWEST",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで試乗予約などの利用者情報約70,000件に漏えいの可能性",
+  "summary": "案内配信や利用分析に使う「KARTE」（プレイド）が第三者の不正アクセスを受け、試乗予約などの利用者情報約70,000件が漏えいした可能性がある。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 70000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "試乗予約などの利用者情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "連絡先",
+    "年収区分",
+    "家族構成"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.aichi-toyota.jp/file/special/81366/33010/newsrelease/%E5%85%AC%E8%A1%A8%E6%96%8720261125.pdf",
+      "type": "official",
+      "title": "KARTEへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

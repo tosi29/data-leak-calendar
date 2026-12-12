@@ -1,0 +1,47 @@
+{
+  "id": "cm-822b9e0d-20261111",
+  "organization": {
+    "name": "靖国神社",
+    "sector": "企業・団体"
+  },
+  "title": "お守りなどの申込サイトへの不正アクセスで約14,500件の個人情報が漏えい",
+  "summary": "お守りなどの申し込みを受け付けるサイトが不正アクセスを受け、利用者の個人情報約14,500件が漏えいした。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14500,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "対象の個人情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://newsdig.tbs.co.jp/articles/-/3079458?display=1",
+      "type": "news",
+      "title": "靖国神社のお守りなど受け付けるサイトに不正アクセス 氏名・メアドなどの個人情報約1万4500件が漏えい",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

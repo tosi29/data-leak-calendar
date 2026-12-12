@@ -1,0 +1,47 @@
+{
+  "id": "cm-de50c223-20261118",
+  "organization": {
+    "name": "いわき市教育委員会",
+    "sector": "自治体"
+  },
+  "title": "採点済みテストを裏紙に使い2人の情報が漏えい",
+  "summary": "採点済みのテストが裏紙として使われ、児童生徒2人の情報が他の人に渡った。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "採点済み答案の裏紙利用。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "答案に記載された児童生徒。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "答案の内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.47news.jp/15252491.html",
+      "type": "news",
+      "title": "プリント裏紙に採点済みテスト、いわきの公立学校 ２人の氏名、点数漏えい 11月19日 福島民友新聞",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

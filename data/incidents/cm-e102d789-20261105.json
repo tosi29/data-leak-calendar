@@ -1,0 +1,46 @@
+{
+  "id": "cm-e102d789-20261105",
+  "organization": {
+    "name": "SKE48 Mobile",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスで会員のメールアドレスへの影響を調査",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、会員のメールアドレスに影響がないか確認している。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://ske48.co.jp/news/detail/60664",
+      "type": "official",
+      "title": "アララメッセージへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

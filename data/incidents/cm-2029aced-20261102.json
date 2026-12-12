@@ -1,0 +1,46 @@
+{
+  "id": "cm-2029aced-20261102",
+  "organization": {
+    "name": "入善町（子育て・結婚応援メールマガジン）",
+    "sector": "自治体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスで登録メールアドレスが漏えい",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、登録メールアドレスが漏えいした。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.nyuzen.toyama.jp/kekkon/joho/6991.html",
+      "type": "official",
+      "title": "メールマガジンサービスへの不正アクセスについて（続報）／入善町",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-b1e9d1df-20261204",
+  "organization": {
+    "name": "KKTイノベート",
+    "sector": "企業・団体"
+  },
+  "title": "チケット販売・申込に使う「teket」への不正アクセスで説明会などの申込者情報最大69件に漏えいの可能性",
+  "summary": "チケット販売・申込に使う「teket」が第三者の不正アクセスを受け、説明会などの申込者情報最大69件が漏えいした可能性がある。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電子チケットサービス「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 69,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "説明会などの申込者情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://kkti.jp/info/410/",
+      "type": "official",
+      "title": "弊社が利用するイベント申込システム「teket」における 不正アクセスに関するお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

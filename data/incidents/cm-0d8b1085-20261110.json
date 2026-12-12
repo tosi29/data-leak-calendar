@@ -1,0 +1,52 @@
+{
+  "id": "cm-0d8b1085-20261110",
+  "organization": {
+    "name": "昭和音楽大学",
+    "sector": "教育・研究"
+  },
+  "title": "チケット販売・申込に使う「teket」への不正アクセスで購入者・申込者の情報への影響を調査",
+  "summary": "チケット販売・申込に使う「teket」が第三者の不正アクセスを受け、購入者・申込者の情報に影響がないか確認している。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電子チケットサービス「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日（一部）",
+    "年齢（一部）",
+    "性別（一部）",
+    "住所（一部）",
+    "電話番号（一部）"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.tosei-showa-music.ac.jp/news/information/20261110_004032.html",
+      "type": "official",
+      "title": "teketへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

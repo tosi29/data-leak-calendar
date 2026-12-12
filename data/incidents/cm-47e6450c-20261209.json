@@ -1,0 +1,55 @@
+{
+  "id": "cm-47e6450c-20261209",
+  "organization": {
+    "name": "千本テラス",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約システム「Check Inn」への不正アクセスで宿泊予約者の情報に漏えいの可能性",
+  "summary": "宿泊予約システム「Check Inn」が第三者の不正アクセスを受け、宿泊予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Check Inn株式会社のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "生年月日",
+    "性別",
+    "国籍",
+    "パスポート番号",
+    "職業",
+    "予約内容"
+  ],
+  "related_vendor": "Check Inn株式会社",
+  "sources": [
+    {
+      "url": "https://senbon-terrace.jp/news/important_yoyakusystem/",
+      "type": "official",
+      "title": "【重要なお知らせ】予約管理システムへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-0ad44538-20261210",
+  "organization": {
+    "name": "スパリゾートハワイアンズ",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで送迎バス予約などの申込情報10,150件に漏えいの可能性",
+  "summary": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」（アクティバリューズ）が第三者の不正アクセスを受け、送迎バス予約などの申込情報10,150件が漏えいした可能性がある。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10150,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "送迎バス予約などの申込情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "フォームへの回答内容"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.hawaiians.co.jp/news/4350/",
+      "type": "official",
+      "title": "業務委託先システムへの不正アクセスに伴う個人情報漏洩の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-1b734ace-20261106",
+  "organization": {
+    "name": "木村石鹸工業",
+    "sector": "企業・団体"
+  },
+  "title": "ブランドサイトに使う「Studio」への不正アクセスでブランドサイトの問い合わせ情報450件に漏えいの可能性",
+  "summary": "ブランドサイトに使う「Studio」が第三者の不正アクセスを受け、ブランドサイトの問い合わせ情報450件が漏えいした可能性がある。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 450,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ブランドサイトの問い合わせ情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名・所属",
+    "電話番号",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.kimurasoap.co.jp/a/c/news/l/important/2026-11-06?srsltid=AYCX9vIJOrwJyGGnv1T1qQnHxAeRX01BBASTRoHpJFrAAafCcxAtgQuX",
+      "type": "official",
+      "title": "Studio株式会社への不正アクセスに伴う、弊社ブランドサイトにおける情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

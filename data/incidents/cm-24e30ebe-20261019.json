@@ -1,0 +1,46 @@
+{
+  "id": "cm-24e30ebe-20261019",
+  "organization": {
+    "name": "秋田県（あきたデジタルアカデミー）",
+    "sector": "自治体"
+  },
+  "title": "「Studio」への不正アクセスで受講申請者164人の情報に漏えいの可能性",
+  "summary": "「あきたデジタルアカデミー」のサイトに使う「Studio」が不正アクセスを受け、164人の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 164,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "受講申請者。"
+    }
+  ],
+  "data_types": [
+    "フォームに入力された項目"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.47news.jp/15106834.html",
+      "type": "news",
+      "title": "県「あきたデジタルアカデミー」 １６４人分の情報漏えいか ウェブ事業者へ不正アクセス 10月19日 秋田魁新報",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

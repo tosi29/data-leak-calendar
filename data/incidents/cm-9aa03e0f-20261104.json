@@ -1,0 +1,47 @@
+{
+  "id": "cm-9aa03e0f-20261104",
+  "organization": {
+    "name": "平成エンタープライズ",
+    "sector": "企業・団体"
+  },
+  "title": "高速バス予約サイトへの不正アクセスでクレジットカード情報6,949件に漏えいの可能性",
+  "summary": "高速バス予約サイトが不正アクセスを受け、利用者が入力したカード番号やセキュリティコードなど6,949件が漏えいした可能性がある。不正利用の報告もある。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6949,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "クレジットカード情報。"
+    }
+  ],
+  "data_types": [
+    "カード番号",
+    "セキュリティコード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.ntv.co.jp/category/society/87f68bedb90d4239be7b8c1d4b0ce531/entry",
+      "type": "news",
+      "title": "高速バス予約サイトのクレジットカード情報に漏えいの可能性",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

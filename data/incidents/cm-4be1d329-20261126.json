@@ -1,0 +1,49 @@
+{
+  "id": "cm-4be1d329-20261126",
+  "organization": {
+    "name": "CFFジャパン",
+    "sector": "企業・団体"
+  },
+  "title": "レンタルサーバーへの不正アクセスで過去の資料請求者約464件の情報に漏えいの可能性",
+  "summary": "レンタルサーバーが不正アクセスを受け、2005年7月から2007年1月の資料請求者約464件の情報が外部から閲覧できる状態になっていた。漏えいの可能性は否定できないとしている。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 464,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "資料請求者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cffjapan.org/news/cff/6418",
+      "type": "official",
+      "title": "個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

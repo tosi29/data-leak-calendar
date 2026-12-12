@@ -1,0 +1,46 @@
+{
+  "id": "cm-83d15db4-20261203",
+  "organization": {
+    "name": "三洋貿易",
+    "sector": "企業・団体"
+  },
+  "title": "社員のメールアカウントへの不正アクセスでメール73件が閲覧された可能性",
+  "summary": "社員1人のメールアカウントが不正アクセスを受け、メール73件が外部から閲覧された可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "メールアカウント1件への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 73,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧された可能性があるメール。"
+    }
+  ],
+  "data_types": [
+    "メールに含まれる個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sanyo-trading.co.jp/2026/12/03/unauthorized_access/",
+      "type": "official",
+      "title": "当社メールアカウントへの不正アクセスに関するお詫び",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

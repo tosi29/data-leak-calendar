@@ -1,0 +1,54 @@
+{
+  "id": "cm-a6fc8ed0-20261202",
+  "organization": {
+    "name": "京都アクアリーナ（大興設備開発）",
+    "sector": "企業・団体"
+  },
+  "title": "施設の運営管理に使う「BIZ MANAGER」への不正アクセスで利用者の情報2,107件に漏えいの可能性",
+  "summary": "施設の運営管理に使う「BIZ MANAGER」（ミズノ）が第三者の不正アクセスを受け、利用者の情報2,107件が漏えいした可能性がある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2107,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴"
+  ],
+  "related_vendor": "ミズノ株式会社／ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://kyoto-aquarena.com/news/page/61528",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる 個人情報漏えいに関するおわびとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

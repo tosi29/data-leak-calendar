@@ -1,0 +1,48 @@
+{
+  "id": "cm-6d11026a-20261210",
+  "organization": {
+    "name": "ホテル エルシエント京都八条口",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで忘れ物の問い合わせ者の情報71件に漏えいの可能性",
+  "summary": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」（アクティバリューズ）が第三者の不正アクセスを受け、忘れ物の問い合わせ者の情報71件が漏えいした可能性がある。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 71,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "忘れ物の問い合わせ者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.elcient.com/kyoto/news/dt851_0zzw9j/",
+      "type": "official",
+      "title": "株式会社アクティバリューズへの不正アクセスに伴う当施設をご利用のお客様の個人情報漏えいのおそれについて",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

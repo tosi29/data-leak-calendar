@@ -1,0 +1,46 @@
+{
+  "id": "cm-07d4755b-20261208",
+  "organization": {
+    "name": "桑名市消防本部（NET119）",
+    "sector": "自治体"
+  },
+  "title": "NET119緊急通報に使う「SpeeCAN RAIDEN」への不正アクセスでNET119の登録者情報に漏えいの可能性",
+  "summary": "NET119緊急通報に使う「SpeeCAN RAIDEN」（アルカディア）が第三者の不正アクセスを受け、NET119の登録者情報が漏えいした可能性がある。調査では持ち出しの痕跡は確認されていない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "NET119の登録情報"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.kuwana.lg.jp/tuushin/anzen/kyuukyuu/net119_2.html",
+      "type": "official",
+      "title": "NET119システムへの不正アクセスに伴う個人情報漏えいに関する調査結果について／桑名市",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

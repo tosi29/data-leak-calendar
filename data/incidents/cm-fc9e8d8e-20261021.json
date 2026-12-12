@@ -1,0 +1,49 @@
+{
+  "id": "cm-fc9e8d8e-20261021",
+  "organization": {
+    "name": "須崎市（釣りバカシティSUSAKI）",
+    "sector": "自治体"
+  },
+  "title": "PRサイトに使う「Studio」への不正アクセスで問い合わせ者の情報3件に漏えいの可能性",
+  "summary": "PRサイトに使う「Studio」が第三者の不正アクセスを受け、問い合わせ者の情報3件が漏えいした可能性がある。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせ者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=6134",
+      "type": "official",
+      "title": "【公表】 不正アクセスに伴う個人情報の漏えいの可能性について",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

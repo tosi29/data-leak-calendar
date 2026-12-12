@@ -1,0 +1,46 @@
+{
+  "id": "cm-3844845b-20261110",
+  "organization": {
+    "name": "湯浅町（GMOトラスト・ログイン）",
+    "sector": "自治体"
+  },
+  "title": "「GMOトラスト・ログイン」の保存先の設定不備で職員など6件の情報が漏えい",
+  "summary": "職員などのID管理に使う「GMOトラスト・ログイン」で、一括登録時に作られるファイルが外部から取得できる状態で保存されており、町の6件の情報が第三者に取得された。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "GMOグローバルサインのクラウドストレージの設定不備。"
+  },
+  "impact": [
+    {
+      "count": 6,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "町に関する情報。"
+    }
+  ],
+  "data_types": [
+    "職員等の個人情報"
+  ],
+  "related_vendor": "GMOグローバルサイン株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.yuasa.wakayama.jp/soshiki/2/12111.html",
+      "type": "official",
+      "title": "GMOトラスト・ログインにおける職員等の個人情報の漏えいについて",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

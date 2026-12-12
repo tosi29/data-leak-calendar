@@ -1,0 +1,49 @@
+{
+  "id": "cm-b29757ca-20261023",
+  "organization": {
+    "name": "京都市（IVS2025関連サイト）",
+    "sector": "自治体"
+  },
+  "title": "関連イベントのサイトに使った「Studio」への不正アクセスでフォーム回答約4,200件に漏えいの可能性",
+  "summary": "関連イベントのサイトに使った「Studio」が第三者の不正アクセスを受け、フォーム回答約4,200件が漏えいした可能性がある。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4200,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "フォーム回答。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名",
+    "役職"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kyoto.lg.jp/sankan/page/0000359652.html",
+      "type": "official",
+      "title": "IVS2025公式サイトで利用していたWeb制作サービス「Studio」で発生した不正アクセス事案による個人情報漏洩の可能性",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

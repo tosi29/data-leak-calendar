@@ -1,0 +1,46 @@
+{
+  "id": "cm-5c71009e-20261210",
+  "organization": {
+    "name": "鹿角市（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付予約システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス31件が漏えい",
+  "summary": "マイナンバーカード交付予約システムが使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、利用者のメールアドレス31件が漏えいした。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 31,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kazuno.lg.jp/soshiki/shimin/kosekinenkin/oshirase/15097.html",
+      "type": "official",
+      "title": "「マイナンバーカード交付予約・管理システム」で利用しているメール配信サービスへの不正アクセス及び個人情報の漏えいについて／鹿角市",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

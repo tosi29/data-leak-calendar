@@ -1,0 +1,53 @@
+{
+  "id": "cm-c08396d2-20261202",
+  "organization": {
+    "name": "SAKIYOMI",
+    "sector": "企業・団体"
+  },
+  "title": "サーバーに残っていた業務用メールが閲覧できる状態となり約720人の情報に影響",
+  "summary": "契約するサーバーが不正アクセスを受け、過去に送受信した業務用メールを第三者が閲覧できる状態だった。約720人分の個人情報が含まれ、漏えいしたものとして対応している。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 720,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "メールに含まれる人。重複の可能性がある。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "部署",
+    "役職",
+    "メールアドレス",
+    "電話番号",
+    "メール本文",
+    "決済完了メールの内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.sns-sakiyomi.com/news/303/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

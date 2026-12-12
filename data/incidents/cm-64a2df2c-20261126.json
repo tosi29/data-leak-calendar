@@ -1,0 +1,46 @@
+{
+  "id": "cm-64a2df2c-20261126",
+  "organization": {
+    "name": "カーヴ・ド・リラックス",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで顧客の内部管理用ID最大25件が漏えい",
+  "summary": "案内配信や利用分析に使う「KARTE」（プレイド）が第三者の不正アクセスを受け、顧客の内部管理用ID最大25件が漏えいした。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 25,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "顧客の内部管理用ID。"
+    }
+  ],
+  "data_types": [
+    "内部管理用ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://company.cavederelax.com/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E5%A4%96%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%8Ckarte%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/",
+      "type": "official",
+      "title": "【重要】外部サービス「KARTE」への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

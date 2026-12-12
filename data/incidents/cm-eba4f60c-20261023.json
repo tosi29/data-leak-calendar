@@ -1,0 +1,48 @@
+{
+  "id": "cm-eba4f60c-20261023",
+  "organization": {
+    "name": "タミヤ",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「ブラストメール」への不正アクセスでイベント参加者の情報345件に漏えいの可能性",
+  "summary": "メール配信に使う「ブラストメール」（ラクスライトクラウド）が第三者の不正アクセスを受け、イベント参加者の情報345件が漏えいした可能性がある。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 345,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "イベント参加者の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名（一部）",
+    "年齢（一部）"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.tamiya.com/japan/newstopics/news_1982",
+      "type": "official",
+      "title": "メール配信サービス「ブラストメール」の不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

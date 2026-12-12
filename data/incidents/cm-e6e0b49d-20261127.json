@@ -1,0 +1,50 @@
+{
+  "id": "cm-e6e0b49d-20261127",
+  "organization": {
+    "name": "サイバール（タオルモール オルタ）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理に使う「GoQSystem」への不正アクセスで注文者・届け先の情報1,545人が漏えい",
+  "summary": "受注管理に使う「GoQSystem」が第三者の不正アクセスを受け、注文者・届け先の情報1,545人が漏えいした。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1545,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "注文者・届け先の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.gyoumutowel.com/f/news261127",
+      "type": "official",
+      "title": "受注管理システムへの不正アクセスによる個人情報漏えいのお詫び",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

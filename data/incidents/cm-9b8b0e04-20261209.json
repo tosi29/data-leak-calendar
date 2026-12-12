@@ -1,0 +1,49 @@
+{
+  "id": "cm-9b8b0e04-20261209",
+  "organization": {
+    "name": "LIGHTz",
+    "sector": "企業・団体"
+  },
+  "title": "業務で使う「Notion AI」への不正アクセスで取引先担当者などの情報24件に漏えいの可能性",
+  "summary": "業務で使う「Notion AI」（Notion Labs）が第三者の不正アクセスを受け、取引先担当者などの情報24件が漏えいした可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理を委託されたFireworks AIの環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 24,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取引先担当者などの情報。"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "連絡先",
+    "商談などのやり取り"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://lightz-inc.com/information/20261209/",
+      "type": "official",
+      "title": "Notion AIの外部委託先への不正アクセスに伴う情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

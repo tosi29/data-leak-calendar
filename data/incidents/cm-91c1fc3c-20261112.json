@@ -1,0 +1,46 @@
+{
+  "id": "cm-91c1fc3c-20261112",
+  "organization": {
+    "name": "仙台こども財団",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「ブラストメール」への不正アクセスでメールマガジンなどの配信先情報に漏えいの可能性",
+  "summary": "メール配信に使う「ブラストメール」（ラクスライトクラウド）が第三者の不正アクセスを受け、メールマガジンなどの配信先情報が漏えいした可能性がある。登録情報の漏えいの有無は確認されていない。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://sendai-kodomo.jp/news/detail---id-453.html",
+      "type": "official",
+      "title": "【重要】メール配信サービス（ブラストメール）への不正アクセスに関する調査結果について（2026年11月12日更新）",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

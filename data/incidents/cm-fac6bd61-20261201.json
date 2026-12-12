@@ -1,0 +1,52 @@
+{
+  "id": "cm-fac6bd61-20261201",
+  "organization": {
+    "name": "fanfare-shop.com",
+    "sector": "企業・団体"
+  },
+  "title": "通販業務に使う外部システムへの不正アクセスで購入者の情報に漏えいの可能性",
+  "summary": "通販業務に使う外部システムが第三者の不正アクセスを受け、購入者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "通販業務システムの提供元のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "注文情報"
+  ],
+  "related_vendor": "通販業務システムの提供元",
+  "sources": [
+    {
+      "url": "https://fanfare-shop.com/shop/information/20261201?srsltid=AY6E960j7nhRIiapLKaxWUtd68OGM-sDtLUCuqf206Nswqzp7yWY9dy3",
+      "type": "official",
+      "title": "委託先システムへの不正アクセスによる個人情報漏えいの可能性について（第二報）",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

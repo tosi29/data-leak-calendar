@@ -1,0 +1,46 @@
+{
+  "id": "cm-afcaeff4-20261019",
+  "organization": {
+    "name": "石川県教育委員会（県立学校7校）",
+    "sector": "自治体"
+  },
+  "title": "県立学校7校のサイトで138人の個人情報が閲覧できる状態に",
+  "summary": "設定更新をきっかけに、県立学校7校のウェブサイトで138人の個人情報が外部から閲覧できる状態になった。うち110人は盲学校の関係者。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "設定の更新に伴う閲覧権限の不備。"
+  },
+  "impact": [
+    {
+      "count": 138,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "閲覧できる状態だった人。"
+    }
+  ],
+  "data_types": [
+    "氏名などの個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://newsdig.tbs.co.jp/articles/-/3022816?display=1",
+      "type": "news",
+      "title": "「不正アクセスとは違う案件」石川県立の学校7校で生徒の成績など閲覧状態に",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-536956f1-20261126",
+  "organization": {
+    "name": "アーバンリサーチ",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで会員番号最大1,760件に漏えいの可能性",
+  "summary": "案内配信や利用分析に使う「KARTE」（プレイド）が第三者の不正アクセスを受け、会員番号最大1,760件が漏えいした可能性がある。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1760,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "会員番号。"
+    }
+  ],
+  "data_types": [
+    "会員番号"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.urban-research.co.jp/news/company/2026/11/info261126/",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴うお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-6e1bfa31-20261125",
+  "organization": {
+    "name": "玄海町（ふるさと応援寄附金）",
+    "sector": "自治体"
+  },
+  "title": "寄附金受領証明書を別の寄附者に誤って同封",
+  "summary": "ふるさと応援寄附金の受領証明書を郵送した際、別の寄附者の証明書を同封した。受け取った人は証明書を破棄していた。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-11",
+  "updated_on": "2026-11-25",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "証明書の封入誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "証明書に記載された寄附者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "寄附番号",
+    "寄附金額",
+    "返礼品名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://joho-rouei.jp/incident/2026-2275",
+      "type": "news",
+      "title": "玄海町 ふるさと応援寄附金の受領証明書の誤同封",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-76f1a715-20261016",
+  "organization": {
+    "name": "紀宝町（防災行政無線メール）",
+    "sector": "自治体"
+  },
+  "title": "防災行政無線のメール配信に使う「SpeeCAN RAIDEN」への不正アクセスで登録メールアドレス927件に漏えいの可能性",
+  "summary": "防災行政無線のメール配信に使う「SpeeCAN RAIDEN」（アルカディア）が第三者の不正アクセスを受け、登録メールアドレス927件が漏えいした可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 927,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録メールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.kiho.lg.jp/news/53876/",
+      "type": "official",
+      "title": "防災行政無線メール配信事業者への不正アクセスによる個人情報漏洩の可能性について",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-7f687d41-20261130",
+  "organization": {
+    "name": "金沢市（金沢ぼうさいドットコム）",
+    "sector": "自治体"
+  },
+  "title": "防災情報メールの配信に使う「SpeeCAN RAIDEN」への不正アクセスで防災情報メールの登録者情報約8,000件に漏えいの可能性",
+  "summary": "防災情報メールの配信に使う「SpeeCAN RAIDEN」（アルカディア）が第三者の不正アクセスを受け、防災情報メールの登録者情報約8,000件が漏えいした可能性がある。調査では持ち出しの痕跡は確認されていない。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "防災情報メールの登録者情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www4.city.kanazawa.lg.jp/important_notice/32390.html",
+      "type": "official",
+      "title": "金沢ぼうさいドットコムの不正アクセスに伴う個人情報漏洩の可能性調査について／金沢市公式ホームページ いいね金沢",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

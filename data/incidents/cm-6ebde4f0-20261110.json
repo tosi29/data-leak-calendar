@@ -1,0 +1,52 @@
+{
+  "id": "cm-6ebde4f0-20261110",
+  "organization": {
+    "name": "prisma（トワs2エール）",
+    "sector": "企業・団体"
+  },
+  "title": "発送業務に使うスタークスの「クラウドロジ」への不正アクセスで購入者の情報に漏えいの可能性",
+  "summary": "発送業務に使うスタークスの「クラウドロジ」が第三者の不正アクセスを受け、購入者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "スタークス株式会社のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "注文情報"
+  ],
+  "related_vendor": "スタークス株式会社",
+  "sources": [
+    {
+      "url": "https://prisma-corp.com/information/%E5%A7%94%E8%A8%97%E5%85%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1/",
+      "type": "official",
+      "title": "委託先システムへの不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

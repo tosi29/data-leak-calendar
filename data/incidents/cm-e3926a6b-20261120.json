@@ -1,0 +1,46 @@
+{
+  "id": "cm-e3926a6b-20261120",
+  "organization": {
+    "name": "小川町",
+    "sector": "自治体"
+  },
+  "title": "申請・予約システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス168件が漏えい",
+  "summary": "申請・予約システムが使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、利用者のメールアドレス168件が漏えいした。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 168,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/3/8/2/7553.html",
+      "type": "official",
+      "title": "不正アクセスに伴うメールアドレスの漏えいについて（お詫び）／和紙のふるさと 小川町",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

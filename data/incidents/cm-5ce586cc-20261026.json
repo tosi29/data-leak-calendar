@@ -1,0 +1,46 @@
+{
+  "id": "cm-5ce586cc-20261026",
+  "organization": {
+    "name": "山都町（ふるさとチョイス）",
+    "sector": "自治体"
+  },
+  "title": "「ふるさとチョイス」への不正アクセスで町への寄附者などの情報に漏えいの可能性",
+  "summary": "ふるさと納税サイト「ふるさとチョイス」（トラストバンク）が不正アクセスを受け、サイト利用者の情報が流出した。町への寄附者の情報も含まれる可能性がある。",
+  "published_on": "2026-10-26",
+  "first_published_on": "2026-10-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "トラストバンクの「ふるさとチョイス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "町の寄附者分の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会員・寄附者の個人情報"
+  ],
+  "related_vendor": "株式会社トラストバンク",
+  "sources": [
+    {
+      "url": "https://www.town.kumamoto-yamato.lg.jp/furusato/kiji00310884/index.html",
+      "type": "official",
+      "title": "ふるさと納税ポータルサイト「ふるさとチョイス」不正アクセスによる個人情報流出に伴う注意喚起 / ふるさと納税 / 山都町",
+      "published_on": "2026-10-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

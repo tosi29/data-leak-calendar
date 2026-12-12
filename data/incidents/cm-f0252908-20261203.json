@@ -1,0 +1,46 @@
+{
+  "id": "cm-f0252908-20261203",
+  "organization": {
+    "name": "香川県（医療的ケア児等支援センター「ソダテル」）",
+    "sector": "自治体"
+  },
+  "title": "支援センターが使う「ロリポップ！レンタルサーバー」への不正アクセスで相談者などの情報に漏えいの可能性",
+  "summary": "支援センターが使う「ロリポップ！レンタルサーバー」が第三者の不正アクセスを受け、相談者などの情報が漏えいした可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "GMOペパボ株式会社のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "要配慮個人情報を含む相談者の情報"
+  ],
+  "related_vendor": "GMOペパボ株式会社",
+  "sources": [
+    {
+      "url": "https://news.infoseek.co.jp/article/ksb_17102174/",
+      "type": "news",
+      "title": "香川県：支援センターが使う「ロリポップ！レンタルサーバー」への不正アクセスで相談者などの情報に漏えいの可能性",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm-1cb83af9-20261111",
+  "organization": {
+    "name": "愛知県立昭和高等学校（学園祭）",
+    "sector": "教育・研究"
+  },
+  "title": "チケット販売・申込に使う「teket」への不正アクセスで購入者・申込者の情報に漏えいの可能性",
+  "summary": "チケット販売・申込に使う「teket」が第三者の不正アクセスを受け、購入者・申込者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電子チケットサービス「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日（一部）",
+    "年齢（一部）",
+    "性別（一部）",
+    "住所（一部）",
+    "電話番号（一部）"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://showa-h.aichi-c.ed.jp/cms/2026/11/post-4889.html",
+      "type": "official",
+      "title": "【お詫び】電子チケット「teket」への不正アクセスによる個人情報の流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

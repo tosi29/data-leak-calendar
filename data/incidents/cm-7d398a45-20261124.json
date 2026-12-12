@@ -1,0 +1,47 @@
+{
+  "id": "cm-7d398a45-20261124",
+  "organization": {
+    "name": "三原市",
+    "sector": "自治体"
+  },
+  "title": "自衛隊への名簿提供で女性366人の情報を誤って提供",
+  "summary": "自衛官募集などの住民基本台帳の閲覧請求への対応で、対象外の女性366人の情報を自衛隊に誤って提供し、その後回収した。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "secondary",
+  "leak_status": "improper_sharing",
+  "incident_type": "accident",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "名簿作成時の対象範囲の誤り。"
+  },
+  "impact": [
+    {
+      "count": 366,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "誤って提供された人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所などの名簿情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://newsdig.tbs.co.jp/articles/-/3108494?display=1",
+      "type": "news",
+      "title": "女性366人の個人情報を漏洩 三原市が自衛隊広島地方協力本部に誤って提供 自衛隊側が書き写して持ち帰る 2日後に自衛隊側から連絡受け判明",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

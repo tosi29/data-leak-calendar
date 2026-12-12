@@ -1,0 +1,47 @@
+{
+  "id": "cm-867b75c5-20261204",
+  "organization": {
+    "name": "北里大学（薬学部の講義サイト）",
+    "sector": "教育・研究"
+  },
+  "title": "講義サイトの設定不備を突かれ学生241人分のアクセス記録などが漏えい",
+  "summary": "薬学部の物理学講義サイトに11月12日から13日にかけて外部から不正アクセスがあり、学生241人分のアクセス記録などが漏えいした。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "アクセス権限の設定の不備。"
+  },
+  "impact": [
+    {
+      "count": 241,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "アクセス記録が漏えいした学生。"
+    }
+  ],
+  "data_types": [
+    "アクセス記録",
+    "セッション情報（一部）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://bankenjp.com/incidents/kitasato-university-physics-server-2026-11",
+      "type": "news",
+      "title": "北里大学の講義サイトへの不正アクセス",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

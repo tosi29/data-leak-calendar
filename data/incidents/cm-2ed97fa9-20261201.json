@@ -1,0 +1,48 @@
+{
+  "id": "cm-2ed97fa9-20261201",
+  "organization": {
+    "name": "TAKUMI TOKYO",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「メール商人」への不正アクセスで配信先の登録情報359件が漏えい",
+  "summary": "メール配信に使う「メール商人」が第三者の不正アクセスを受け、配信先の登録情報359件が漏えいした。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "株式会社EMZのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 359,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "配信先の登録情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "メール本文"
+  ],
+  "related_vendor": "株式会社EMZ",
+  "sources": [
+    {
+      "url": "https://www.takumitokyo.jp/blog/info/%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E5%A7%94%E8%A8%97%E5%85%88%E3%81%A7%E3%81%AE%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A/",
+      "type": "official",
+      "title": "メール配信委託先での個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

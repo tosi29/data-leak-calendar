@@ -1,0 +1,46 @@
+{
+  "id": "cm-37226e43-20261106",
+  "organization": {
+    "name": "AZX Professionals Group",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスでメールマガジン配信先のメールアドレス1,474件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、メールマガジン配信先のメールアドレス1,474件が漏えいした。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1474,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールマガジン配信先のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.azx.co.jp/news/10886",
+      "type": "official",
+      "title": "アララメッセージへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

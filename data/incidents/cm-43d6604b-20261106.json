@@ -1,0 +1,46 @@
+{
+  "id": "cm-43d6604b-20261106",
+  "organization": {
+    "name": "人形町今半（オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスで顧客のメールアドレス60,898件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、顧客のメールアドレス60,898件が漏えいした。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 60898,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://store.imahan.com/view/news/20261106184741?srsltid=AYCX9vKiQZPgdiNqotjnW-Ahr79k-npkR3or0oxb6XJPXVc68OFrACxh",
+      "type": "official",
+      "title": "【11/23更新・第4報】【重要】会員様メールアドレスの漏洩に関するお詫びとご報告",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

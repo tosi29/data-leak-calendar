@@ -1,0 +1,46 @@
+{
+  "id": "cm-bf767637-20261016",
+  "organization": {
+    "name": "釧路市立釧路北陽高等学校",
+    "sector": "教育・研究"
+  },
+  "title": "端末販売・アカウント管理の委託先への不正アクセスで延べ1,150人の情報に漏えいの可能性",
+  "summary": "端末の販売とアカウント管理を委託するポータスのサーバーが不正アクセスを受け、生徒など延べ1,150人の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先ポータスのサーバーへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1150,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "延べ人数。"
+    }
+  ],
+  "data_types": [
+    "生徒などの登録情報"
+  ],
+  "related_vendor": "株式会社ポータス",
+  "sources": [
+    {
+      "url": "https://www.47news.jp/15093282.html",
+      "type": "news",
+      "title": "生徒ら1150人分の情報流出か 釧路北陽高 情報端末に不正アクセス 10月16日 北海道新聞",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

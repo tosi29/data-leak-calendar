@@ -1,0 +1,48 @@
+{
+  "id": "cm-38a7d127-20261127",
+  "organization": {
+    "name": "神奈川県立保健福祉大学（eラーニング）",
+    "sector": "教育・研究"
+  },
+  "title": "eラーニングの案内に使う「アララメッセージ」への不正アクセスで受講生のメールアドレスなど54件が漏えい",
+  "summary": "eラーニングの案内に使う「アララメッセージ」（アララ）が第三者の不正アクセスを受け、受講生のメールアドレスなど54件が漏えいした。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 54,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "受講生のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "視聴用ID",
+    "視聴用パスワード"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.kuhs.ac.jp/att/03840_47756_010.pdf",
+      "type": "official",
+      "title": "アララメッセージへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

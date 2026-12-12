@@ -1,0 +1,55 @@
+{
+  "id": "cm-03f79529-20261203",
+  "organization": {
+    "name": "日本旅行（わくわくジャパン）",
+    "sector": "企業・団体"
+  },
+  "title": "「わくわくジャパン」会員349件の登録情報や添付ファイルに漏えい",
+  "summary": "外国人向け人材紹介サイト「わくわくジャパン」が不正アクセスを受けた。登録した349件の会員情報が対象で、顔写真・履歴書・職務経歴書などの添付ファイル125件は漏えいを確認した。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 125,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいが確認された添付ファイル。"
+    },
+    {
+      "count": 349,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれを含む対象会員。"
+    }
+  ],
+  "data_types": [
+    "会員登録情報",
+    "顔写真",
+    "履歴書",
+    "職務経歴書"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://nta-corporate.jp/wp-content/uploads/2026/12/workwork_1.pdf",
+      "type": "official",
+      "title": "個人情報の漏えいに関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
