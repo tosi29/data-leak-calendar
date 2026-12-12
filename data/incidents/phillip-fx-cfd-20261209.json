@@ -1,0 +1,52 @@
+{
+  "id": "phillip-fx-cfd-20261209",
+  "organization": {
+    "name": "フィリップ・キャピタル証券（FX/CFD・セキュリティトークン）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先の取引システムへの不正アクセスで顧客6,585人の氏名・取引履歴などが漏えい",
+  "summary": "関係会社に運用を委託するオンライン取引システムが12月3日深夜から4日未明に不正アクセスを受け、FX/CFDとセキュリティトークンの取引を申し込んだ6,585人の氏名・生年月日・住所・連絡先・入出金履歴・取引履歴などが漏えいした。取引口座への不正ログインは確認されていない。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-03",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "関係会社が運用する管理系システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6585,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "FX/CFD・セキュリティトークン取引の申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "入出金履歴",
+    "取引履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.phillip.co.jp/information/info/11601",
+      "type": "official",
+      "title": "【重要】弊社委託先（関係会社）が管理するシステムへの不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "10月公表の事案（phillip-digital-securities-20261031）とは別。"
+}

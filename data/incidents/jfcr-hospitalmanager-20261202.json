@@ -1,0 +1,44 @@
+{
+  "id": "jfcr-hospitalmanager-20261202",
+  "organization": {
+    "name": "がん研究会有明病院（オンラインセカンドオピニオン）",
+    "sector": "医療・福祉"
+  },
+  "title": "「Hospital Manager」への不正アクセスでオンラインセカンドオピニオンの受付を停止",
+  "summary": "オンラインセカンドオピニオンで利用するメディカルノートの「Hospital Manager」が不正アクセスを受け、同社が利用者の個人情報の一部が漏えいしたと公表している。病院の利用者への影響は示されておらず、受付を停止している。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する「Hospital Manager」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "病院の利用者への影響は公表されていない。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "株式会社メディカルノート",
+  "sources": [
+    {
+      "url": "https://www.jfcr.or.jp/hospital/information/general/12380.html",
+      "type": "official",
+      "title": "【続報】外部サービス「Hospital Manager」への不正アクセスに伴う オンラインセカンドオピニオンの一時停止について",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（medicalnote-services-20261201）と対象が重複し得る。"
+}

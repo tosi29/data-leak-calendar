@@ -1,0 +1,59 @@
+{
+  "id": "tepco-ep-kurashi-support-20261209",
+  "organization": {
+    "name": "東京電力エナジーパートナー（くらしサポートサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "「くらしサポートサイト」が使う外部サービスへの不正アクセスで1,257件が漏えい、最大915,976件に可能性",
+  "summary": "「くらしサポートサイト」で使う社外サービスへの不正アクセスを12月6日に検知した。1,257件の顧客ID・設置機器・設置先住所などの漏えいを確認し、最大915,976件の氏名・メールアドレス・電話番号などにも漏えいの可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-06",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "サイトで利用する社外サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1257,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいを確認した顧客情報。"
+    },
+    {
+      "count": 915976,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいの可能性がある顧客情報。"
+    }
+  ],
+  "data_types": [
+    "顧客ID",
+    "サービスID",
+    "設置機器情報",
+    "設置先住所",
+    "ログインID",
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+      "type": "official",
+      "title": "「くらしサポートサイト」で利用する社外サービスへの不正アクセスに伴うお客さま情報の漏えいおよび当社Webサービスの一部停止について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

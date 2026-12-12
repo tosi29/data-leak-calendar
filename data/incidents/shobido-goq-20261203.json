@@ -1,0 +1,50 @@
+{
+  "id": "shobido-goq-20261203",
+  "organization": {
+    "name": "粧美堂（ONLINE STORE）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで注文3,390件の顧客情報が漏えい",
+  "summary": "受注管理に使う「GoQSystem」が不正アクセスを受け、注文3,390件の注文者と届け先の氏名・住所・電話番号・メールアドレス・注文内容が漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3390,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "注文データ。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.sho-bionlinestore.jp/contents/news/news-349/",
+      "type": "official",
+      "title": "【重要】外部委託先のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（goq-system-20261112）と対象が重複する。"
+}

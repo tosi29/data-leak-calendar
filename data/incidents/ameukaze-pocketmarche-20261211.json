@@ -1,0 +1,58 @@
+{
+  "id": "ameukaze-pocketmarche-20261211",
+  "organization": {
+    "name": "雨風太陽（ポケットマルシェ）",
+    "sector": "企業・団体"
+  },
+  "title": "「ポケットマルシェ」への不正アクセスで生産者・消費者1,696人の情報が漏えい",
+  "summary": "産直アプリ「ポケットマルシェ」が12月10日に不正アクセスを受け、生産者752人の氏名・メールアドレス・登録書類と、消費者944人のニックネーム・メールアドレスなど計1,696人の情報が漏えいした。一部に暗号化されたパスワードとカード番号の下4桁・有効期限を含む。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「ポケットマルシェ」のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1696,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "生産者752人と消費者944人（退会者49人を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ニックネーム",
+    "メールアドレス",
+    "登録書類",
+    "暗号化されたパスワード",
+    "カード番号下4桁・有効期限"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261211595614.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第2報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案とは別。"
+}

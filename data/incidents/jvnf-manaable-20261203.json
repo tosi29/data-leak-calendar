@@ -1,0 +1,52 @@
+{
+  "id": "jvnf-manaable-20261203",
+  "organization": {
+    "name": "日本訪問看護財団（manaable）",
+    "sector": "企業・団体"
+  },
+  "title": "研修システム「manaable」への不正アクセスで25,165人の氏名が漏えいした可能性",
+  "summary": "利用する研修システム「manaable」が11月25日から27日にかけて不正アクセスを受け、会員13,624人と非会員11,541人の計25,165人の氏名が漏えいした可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "「manaable」の内部処理の脆弱性が悪用された可能性。"
+  },
+  "impact": [
+    {
+      "count": 25165,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員13,624人と非会員11,541人。"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.jvnf.or.jp/news/261203-2jvnf-tsuchi/",
+      "type": "official",
+      "title": "研修プラットフォーム「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "summary": "対象者の総数を25,165人と公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（manaable-platform-20261202）と対象が重複する。"
+}

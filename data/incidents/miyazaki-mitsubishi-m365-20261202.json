@@ -1,0 +1,48 @@
+{
+  "id": "miyazaki-mitsubishi-m365-20261202",
+  "organization": {
+    "name": "宮崎三菱自動車販売（延岡店）",
+    "sector": "企業・団体"
+  },
+  "title": "延岡店のMicrosoft 365アカウントへの不正ログインでなりすましメール10,028件を送信、宛先の氏名・メールアドレスが漏えい",
+  "summary": "延岡店のMicrosoft 365のメールアカウント1件が不正ログインされ、なりすましメール10,028件が送信された。送信先のメールアドレスと氏名が漏えいし、過去のメールも閲覧された可能性がある。漏えいした人数は調査中。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "メールアカウントへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "漏えいした個人情報の件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "メールの内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "type": "official",
+      "title": "当社店舗のメールアカウントへの不正アクセスによるなりすましメール送信に関するお知らせとお詫び",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

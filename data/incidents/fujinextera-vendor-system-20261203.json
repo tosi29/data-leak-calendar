@@ -1,0 +1,57 @@
+{
+  "id": "fujinextera-vendor-system-20261203",
+  "organization": {
+    "name": "フジ・ネクステラ・ラボ",
+    "sector": "企業・団体"
+  },
+  "title": "業務管理システムへの不正アクセスで協力会社219人と問い合わせメール6,436件の情報が漏えいしたおそれ",
+  "summary": "協力会社向け業務管理システムが11月27日に不正アクセスを受け、同じネットワークの問い合わせ管理システムにも侵入された。協力会社の利用者219人の氏名・パスワードなどと、問い合わせメール6,436件の氏名・メールアドレス・内容が漏えいしたおそれがある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "協力会社向け業務管理システムを経由した不正アクセス。経路は調査中。"
+  },
+  "impact": [
+    {
+      "count": 219,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "協力会社の利用者。"
+    },
+    {
+      "count": 6436,
+      "unit": "documents",
+      "qualifier": "exact",
+      "description": "問い合わせメール。"
+    }
+  ],
+  "data_types": [
+    "ID",
+    "氏名",
+    "パスワード",
+    "稼働情報",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fnl.co.jp/news/item/doc/info20261203.pdf",
+      "type": "official",
+      "title": "当社システムへの不正アクセスおよび個人情報漏えいのおそれについて（第一報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

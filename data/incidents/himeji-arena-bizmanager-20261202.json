@@ -1,0 +1,53 @@
+{
+  "id": "himeji-arena-bizmanager-20261202",
+  "organization": {
+    "name": "姫路市（大和工業アリーナ姫路）",
+    "sector": "自治体"
+  },
+  "title": "ミズノの「BIZ MANAGER」への不正アクセスでスポーツ教室の会員473件の情報が漏えいした可能性",
+  "summary": "大和工業アリーナ姫路の指定管理者ミズノが使う「BIZ MANAGER」が不正アクセスを受け、スポーツ教室の会員473件の氏名・住所・学校名・利用履歴などが漏えいした可能性がある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "指定管理者が運用する「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 473,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "スポーツ教室の会員情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "利用履歴"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.himeji.lg.jp/sangyo/0000034861.html",
+      "type": "official",
+      "title": "大和工業アリーナ姫路における個人情報漏えいの可能性について",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "指定管理者の事案（mizuno-bizmanager-20261127）と対象が重複する。"
+}

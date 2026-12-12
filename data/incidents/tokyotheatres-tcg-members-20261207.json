@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": "2026-12-04",
   "detected_on": null,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-11",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -26,6 +26,12 @@
       "unit": "people",
       "qualifier": "exact",
       "description": "氏名・生年月日・性別が閲覧できる状態になった会員（ログインに影響を受けた最大794名の内数）。"
+    },
+    {
+      "count": 1100,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "コーポレートサイトの外部サーバーにあった氏名・メールアドレス。"
     }
   ],
   "data_types": [
@@ -41,8 +47,21 @@
       "title": "不正アクセスおよび個人情報漏えいのおそれに関するお知らせとお詫び",
       "published_on": "2026-12-07",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261211595595.pdf",
+      "type": "official",
+      "title": "当社が利用する外部サーバーへの不正アクセスおよび個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "コーポレートサイトの外部サーバーにも12月5日に不正アクセスがあり、約1,100件の氏名・メールアドレスが漏えいした可能性があると公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

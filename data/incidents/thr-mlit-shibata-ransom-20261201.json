@@ -1,0 +1,50 @@
+{
+  "id": "thr-mlit-shibata-ransom-20261201",
+  "organization": {
+    "name": "国土交通省東北地方整備局",
+    "sector": "国・公的機関"
+  },
+  "title": "委託先の柴田工事調査へのランサムウェア攻撃で補償業務の対象者363人の情報が漏えいした可能性",
+  "summary": "補償関係の業務を委託した柴田工事調査がランサムウェア攻撃を受け、20業務・363人の氏名・住所・年齢・電話番号などが漏えいした可能性がある。漏えいと不正利用の事実は確認されていない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-20",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先への不正アクセスとランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": 363,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "補償関係コンサルタント業務20件の対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "年齢",
+    "電話番号",
+    "物件の調査結果"
+  ],
+  "related_vendor": "柴田工事調査株式会社",
+  "sources": [
+    {
+      "url": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/109686_1.pdf",
+      "type": "official",
+      "title": "業務委託先において個人情報の漏えいの可能性があったことに関するお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "委託先の事案（shibata-koji-ransom-20261120）と対象が重複する。"
+}

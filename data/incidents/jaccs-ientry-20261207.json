@@ -1,0 +1,46 @@
+{
+  "id": "jaccs-ientry-20261207",
+  "organization": {
+    "name": "ジャックス",
+    "sector": "企業・団体"
+  },
+  "title": "申込フォーム「i-entry」への不正アクセスで最大48,521件の個人情報が持ち出し",
+  "summary": "委託先スカラコミュニケーションズの「i-entry」が不正アクセスを受け、教育・ブライダルローンの書類提出、法人カードの申込、一時増枠申請、キャンペーン応募などで取得した最大48,521件の個人情報が持ち出された。項目は調査中。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先の「i-entry」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 48521,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "申込フォームで取得した個人情報。"
+    }
+  ],
+  "data_types": [
+    "申込フォームの登録情報"
+  ],
+  "related_vendor": "株式会社スカラコミュニケーションズ",
+  "sources": [
+    {
+      "url": "https://www.jaccs.co.jp/information/emerge/page_01228.html",
+      "type": "official",
+      "title": "業務委託先への不正アクセスに伴う個人情報の漏えいについて",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（scala-i-entry-20261208）と対象が重複する。"
+}

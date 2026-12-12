@@ -1,0 +1,55 @@
+{
+  "id": "elecom-healthcare-cloud-20261207",
+  "organization": {
+    "name": "エレコム（ELECOM Healthcare Cloud）",
+    "sector": "企業・団体"
+  },
+  "title": "健康管理アプリのクラウドの設定不備で最大約40万人の体重・歩数データが外部から閲覧可能な状態に",
+  "summary": "「ELECOM Healthcare Cloud」のアクセス制御の不備で、2023年6月から2026年11月11日まで、利用者最大約40万人の識別子・体重・歩数・メモを外部から閲覧・更新できる状態だった。254人のメモには健康状態や通院・服薬の記載がある。氏名やメールアドレスは含まれない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2023-06-01",
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "クラウドサービスの一部機能のアクセス制御の設定不備。"
+  },
+  "impact": [
+    {
+      "count": 400000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "対象アプリの登録利用者。"
+    },
+    {
+      "count": 254,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メモに健康状態や通院・服薬の記載がある利用者。"
+    }
+  ],
+  "data_types": [
+    "ユーザー識別子",
+    "体重データ",
+    "歩数データ",
+    "メモ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.elecom.co.jp/news/important/20261207-01/",
+      "type": "official",
+      "title": "ELECOM Healthcare Cloudにおけるお客様情報の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

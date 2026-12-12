@@ -1,0 +1,53 @@
+{
+  "id": "funabashi-parks-bizmanager-20261202",
+  "organization": {
+    "name": "船橋市（運動公園・法典公園）",
+    "sector": "自治体"
+  },
+  "title": "ミズノの「BIZ MANAGER」への不正アクセスで教室参加者16件の情報が漏えい",
+  "summary": "運動公園と法典公園の指定管理者グループの構成企業ミズノが使う「BIZ MANAGER」が不正アクセスを受け、教室などの参加者16件の氏名・住所・保護者氏名・学校名などが漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "指定管理者が運用する「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 16,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "自主事業の参加者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "性別"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.funabashi.lg.jp/gakushu/006/p152649.html",
+      "type": "official",
+      "title": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "指定管理者の事案（mizuno-bizmanager-20261127）と対象が重複する。"
+}

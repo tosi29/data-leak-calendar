@@ -1,0 +1,46 @@
+{
+  "id": "techgala-eventos-20261211",
+  "organization": {
+    "name": "TechGALA Japan（2026: BEYOND）",
+    "sector": "企業・団体"
+  },
+  "title": "公式アプリの「eventos」への不正アクセスで最大3,823件の個人情報が流出した可能性",
+  "summary": "スタートアップイベント「TechGALA Japan 2026: BEYOND」で利用した「eventos」が不正アクセスを受け、参加者等最大3,823件の個人情報が流出した可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "利用する「eventos」の管理者アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 3823,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "イベント参加者等の情報。"
+    }
+  ],
+  "data_types": [
+    "参加登録情報"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://techgala.jp/news01/",
+      "type": "official",
+      "title": "【お詫び】チケット登録サイト「eventos」への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（bravesoft-eventos-20261211）と対象が重複する。"
+}

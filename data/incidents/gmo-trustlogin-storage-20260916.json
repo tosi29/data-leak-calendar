@@ -1,0 +1,82 @@
+{
+  "id": "gmo-trustlogin-storage-20260916",
+  "organization": {
+    "name": "GMOグローバルサイン（GMOトラスト・ログイン）",
+    "sector": "企業・団体"
+  },
+  "title": "クラウドストレージの設定不備で2,492社・45,030人の情報が外部に取得",
+  "summary": "「GMOトラスト・ログイン」の公開用ストレージに利用企業の情報を含むファイルを置き、2017年11月頃から2026年9月15日まで外部から取得できる状態だった。第三者による取得を確認し、対象は2,492社・45,030人。大半はメールアドレスで、ログインのパスワードや決済情報は含まれない。",
+  "published_on": "2026-09-16",
+  "first_published_on": "2026-09-16",
+  "publication_kind": "initial",
+  "occurred_on": "2017-11-14",
+  "detected_on": "2026-09-14",
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開用ストレージへの顧客情報ファイルの保存とアクセス設定の不備。"
+  },
+  "impact": [
+    {
+      "count": 45030,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "利用企業の管理者・メンバーと請求先担当者。"
+    },
+    {
+      "count": 2492,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "利用企業。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "住所",
+    "電話番号",
+    "社員番号・所属など",
+    "利用状況"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.trustlogin.com/20260916",
+      "type": "official",
+      "title": "【重要】GMOトラスト・ログインにおけるお客様情報の漏えいに関するお知らせとお詫び（第一報）",
+      "published_on": "2026-09-16",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://news.trustlogin.com/20261007-1",
+      "type": "official",
+      "title": "【重要】GMOトラスト・ログインにおけるお客様情報の漏えいに関するお知らせとお詫び（続報）",
+      "published_on": "2026-10-07",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://news.trustlogin.com/20261030",
+      "type": "official",
+      "title": "【重要】GMOトラスト・ログインにおけるお客様情報の漏えいに関するお詫びとお知らせ（第三報）",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-10-07",
+      "summary": "続報で、原因となった機能の改修完了を公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-10-30",
+      "summary": "第三報で、対象を暫定値の2,007社・37,747人から2,492社・45,030人に更新。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

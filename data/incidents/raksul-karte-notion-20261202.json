@@ -1,0 +1,72 @@
+{
+  "id": "raksul-karte-notion-20261202",
+  "organization": {
+    "name": "ラクスル（KARTE・Notion AI）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」と「Notion AI」への不正アクセスで会員情報約511万件とやり取りの記録3,929人分が漏えいした可能性",
+  "summary": "利用する「KARTE」と「Notion AI」で不正アクセスがあり、ラクスル約419万件、ダンボールワン約86万件、ペライチ約6万件の会員情報と、Notion AIの記録に含まれる顧客・取引先・応募者・従業員など3,929人の氏名・連絡先などが漏えいした可能性がある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "プレイドの「KARTE」と、Notionの委託先Fireworks AIへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4190000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "ラクスルの会員情報。"
+    },
+    {
+      "count": 860000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "ダンボールワンの会員情報。"
+    },
+    {
+      "count": 60000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "ペライチの会員ID。"
+    },
+    {
+      "count": 3929,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "Notion AIのやり取りの記録に含まれる顧客・取引先・応募者・従業員など。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "従業員規模・業種",
+    "都道府県",
+    "氏名",
+    "所属法人名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "取引・問い合わせ・選考の内容"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://corp.raksul.com/news/press/20261202_raksul_karte_notion/",
+      "type": "official",
+      "title": "当社が利用するクラウドサービスの不正アクセスおよび情報漏えいに関するお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "プレイド・Notionの公表と対象が重複する。"
+}

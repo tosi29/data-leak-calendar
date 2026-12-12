@@ -1,0 +1,67 @@
+{
+  "id": "nhn-techorus-mmds-dc-20261207",
+  "organization": {
+    "name": "NHNテコラス（MMDS・データセンター）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「MMDS」等への不正アクセスで利用企業の担当者や配信先のメールアドレス・氏名などが漏えいした可能性",
+  "summary": "12月6日に脆弱性を悪用した不正アクセスを受け、サーバーの管理者権限を奪われた。メール配信サービス「MMDS」の契約者情報と配信先のメールアドレス・氏名などが漏えいした可能性が高く、一部の顧客環境の情報や認証情報にも影響がある。件数は公表していない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-06",
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "脆弱性を悪用した侵入と管理者権限の奪取。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "メール本文・送信記録",
+    "契約者情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+      "type": "official",
+      "title": "【第3報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105",
+      "type": "official",
+      "title": "メール配信サービス「MMDS」への不正アクセスについて（第3報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "MMDSの第3報で、契約者情報と配信先のメールアドレス・氏名などが漏えいした可能性が高いと公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "データセンターの第3報で、調査状況と顧客環境への影響を更新。",
+      "source_index": 0
+    }
+  ],
+  "notes": "利用企業の公表は別に記録する。"
+}

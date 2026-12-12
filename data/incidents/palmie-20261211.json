@@ -1,0 +1,59 @@
+{
+  "id": "palmie-20261211",
+  "organization": {
+    "name": "パルミー",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインイラスト教室への不正アクセスでメールアドレス最大79,057件などが漏えいした可能性",
+  "summary": "12月3日に不正アクセスがあり、平文のメールアドレス最大79,057件、暗号化されたメールアドレス252,675件、ハッシュ化されたパスワード155,471件が漏えいした可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-03",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "サービスのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 79057,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "平文のメールアドレス。"
+    },
+    {
+      "count": 252675,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "暗号化されたメールアドレス。"
+    },
+    {
+      "count": 155471,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ハッシュ化されたパスワード。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.palmie.jp/subscription_informations/586",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれについてのお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

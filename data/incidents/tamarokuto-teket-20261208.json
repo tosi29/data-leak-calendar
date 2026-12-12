@@ -1,0 +1,51 @@
+{
+  "id": "tamarokuto-teket-20261208",
+  "organization": {
+    "name": "多摩六都科学館",
+    "sector": "企業・団体"
+  },
+  "title": "チケットサービス「teket」への不正アクセスでイベント申込者560件の情報が流出",
+  "summary": "イベントの申込に使う「teket」が不正アクセスを受け、申込者560件の氏名・メールアドレス・生年月日・性別・住所・電話番号が流出した。項目は人により異なる。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 560,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "イベントの購入者・申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.tamarokuto.or.jp/blog/rokuto-report/2026/12/08/teket_report_2/",
+      "type": "official",
+      "title": "【続報】当館が利用するチケット販売システム「teket」の不正アクセスによる個人情報流出とサービス停止について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の公表と対象が重複する。11月8日に第一報があり、件数は12月8日の続報で公表された。"
+}

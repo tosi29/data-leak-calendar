@@ -1,0 +1,67 @@
+{
+  "id": "hatena-blog-ssrf-20261211",
+  "organization": {
+    "name": "はてな（はてなブログ等）",
+    "sector": "企業・団体"
+  },
+  "title": "はてなブログのURL取得機能の脆弱性を突いた不正アクセスで最大18,835人の情報が閲覧された可能性",
+  "summary": "外部URLを取得する機能の脆弱性を悪用した不正アクセスが12月6日からあり、最大18,835人のセッション情報・IPアドレスなどが閲覧された可能性がある。128人のアカウントでなりすましを確認し、92人の情報が従業員用の管理画面で閲覧された。下書き最大2,170件も対象。パスワードとカード番号は含まれない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-06",
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "はてなブログの外部URL取得機能の脆弱性を悪用した内部への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 18835,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "セッション情報等が閲覧された可能性がある利用者（判別できない4,102人を含む）。"
+    },
+    {
+      "count": 128,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "なりすましによるアクセスを確認した利用者。"
+    },
+    {
+      "count": 92,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "従業員用の管理画面で情報を閲覧された利用者。"
+    },
+    {
+      "count": 2170,
+      "unit": "documents",
+      "qualifier": "maximum",
+      "description": "下書き記事。"
+    }
+  ],
+  "data_types": [
+    "セッション情報",
+    "IPアドレス",
+    "アクセスしたURL",
+    "下書き記事"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+      "type": "official",
+      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -5,21 +5,27 @@
     "sector": "企業・団体"
   },
   "title": "社内文書管理システムからの情報窃取",
-  "summary": "文書管理システムへの不正アクセスと情報窃取を確認し、顧客情報などの影響範囲を調査。",
+  "summary": "社内文書管理システムへのなりすましによる不正アクセスで、顧客企業の従業員・社外関係者53,165件と自社社員等1,022件の個人情報、契約情報などが窃取された。",
   "published_on": "2026-09-29",
   "occurred_on": null,
   "detected_on": "2026-09-28",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-11",
   "first_published_on": "2026-09-29",
   "publication_kind": "initial",
   "verification": "official",
   "leak_status": "confirmed",
   "impact": [
     {
-      "count": 51000,
+      "count": 53165,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "客の従業員・社外関係者の個人情報（氏名・所属組織・メールアドレス）。"
+      "qualifier": "exact",
+      "description": "顧客企業の従業員・社外関係者の個人情報。"
+    },
+    {
+      "count": 1022,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "自社社員等の個人情報。"
     }
   ],
   "data_types": [
@@ -30,9 +36,9 @@
     "契約情報"
   ],
   "cause": {
-    "category": "unauthorized_access",
-    "detail": "第三者による不正アクセス。侵入手法の詳細は未公表。",
-    "certainty": "unknown"
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "正規のIDとパスワードを使ったなりすましによる社内文書管理システムへの不正アクセス。"
   },
   "related_vendor": null,
   "sources": [
@@ -63,9 +69,16 @@
       "title": "不正アクセスの発生および情報漏えいに関するお知らせ（続報）",
       "published_on": "2026-12-07",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261210594757.pdf",
+      "type": "official",
+      "title": "不正アクセスによる情報漏えいに関する調査結果および再発防止策のお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
     }
   ],
-  "notes": "システムからの情報窃取は確認されているが、個人情報の範囲が確定していないため「可能性」として掲載。",
+  "notes": "",
   "updates": [
     {
       "date": "2026-11-11",
@@ -81,6 +94,11 @@
       "date": "2026-12-07",
       "summary": "続報で、11月30日にファイル共有サービス上の別URLで再公開を確認した窃取情報について、削除要請の結果12月4日に削除されたことを12月7日に確認したと公表。",
       "source_index": 3
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "調査結果で、正規のIDとパスワードを使ったなりすましによる侵入と、窃取された情報を確定。顧客企業の従業員・社外関係者53,165件と自社社員等1,022件の個人情報に加え、契約情報3,056件と認証情報359件が含まれる。",
+      "source_index": 4
     }
   ],
   "incident_type": "attack",
@@ -103,6 +121,10 @@
       },
       {
         "source_index": 3,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 4,
         "status": "reviewed"
       }
     ]

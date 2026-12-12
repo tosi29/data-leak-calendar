@@ -1,0 +1,68 @@
+{
+  "id": "bravesoft-eventos-20261211",
+  "organization": {
+    "name": "bravesoft（eventos）",
+    "sector": "企業・団体"
+  },
+  "title": "イベント管理サービス「eventos」の管理者アカウントへの不正ログインで約198万件の情報が流出したおそれ",
+  "summary": "イベント管理サービス「eventos」が総当たり攻撃を受け、12月8日から9日にかけて管理者アカウントに不正ログインされた。利用企業・団体74組織分、約198万件の氏名・メールアドレス・住所・購入履歴・アンケート回答などが流出したおそれがある。カード情報とパスワードは含まれない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-08",
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "総当たり攻撃による管理者アカウントへの不正ログインとAPIキーの閲覧。"
+  },
+  "impact": [
+    {
+      "count": 1980000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "利用者の情報。"
+    },
+    {
+      "count": 74,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "サービスを利用する企業・団体。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "生年月日",
+    "性別",
+    "勤務先",
+    "会員ID",
+    "購入履歴",
+    "アンケート回答"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://eventos.tokyo/information/20261211/",
+      "type": "official",
+      "title": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://bravesoft.co.jp/news/20261211/",
+      "type": "official",
+      "title": "eventosへの不正アクセスに関するお知らせ（bravesoft）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "利用企業・団体の公表は別に記録する。"
+}

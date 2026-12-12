@@ -5,27 +5,27 @@
     "sector": "企業・団体"
   },
   "title": "子会社のリモートディテーリング事業データの漏洩",
-  "summary": "子会社のデータベースへの不正アクセスで医療従事者・利用者の情報と予約情報が流出。件数は調査中。",
+  "summary": "子会社のデータベースへの不正アクセスで、医療従事者・利用者の情報と予約情報13,130件が流出した。",
   "published_on": "2026-10-19",
   "first_published_on": "2026-10-19",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-20",
+  "updated_on": "2026-12-11",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
-    "detail": "第三者による不正アクセス。具体的な侵入手法は調査中または未公表。",
-    "certainty": "confirmed"
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "データ分析ツール「Metabase」の脆弱性を突いたSQLインジェクション。"
   },
   "impact": [
     {
-      "count": null,
+      "count": 13130,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "公表された対象規模。漏えい状況は本文を参照。"
+      "qualifier": "exact",
+      "description": "医療従事者・利用者などの個人情報（うち連絡先を含むもの2,261件）。"
     }
   ],
   "data_types": [
@@ -43,8 +43,21 @@
       "title": "子会社のリモートディテーリング事業データの漏洩",
       "published_on": "2026-10-19",
       "checked_on": "2026-10-20"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261211595462.pdf",
+      "type": "official",
+      "title": "当社子会社（エンタッチ株式会社）における不正アクセスおよび情報漏洩に関するお知らせ（続報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "調査結果で、データ分析ツール「Metabase」の脆弱性を突いたSQLインジェクションにより10月9日から10日に情報が持ち出され、個人情報は13,130件（うち連絡先を含むもの2,261件）と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "東邦薬品受託分と直接受託分を含む。グループ他システムへの影響なし。"
 }

@@ -1,0 +1,51 @@
+{
+  "id": "soumu-stat-emicro-20261211",
+  "organization": {
+    "name": "総務省統計局（e-Micro）",
+    "sector": "国・公的機関"
+  },
+  "title": "統計ミクロデータの利用申出窓口「e-Micro」への不正アクセスで2,274アカウントの情報が漏えい",
+  "summary": "統計センターが運用する「e-Micro」が認証ソフトウェアの脆弱性を突いた不正アクセスを受け、2,274アカウントの氏名・メールアドレス・所属が漏えいした。うち2件は住所・生年月日・電話番号も含む。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-18",
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "認証に用いるソフトウェアの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2274,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "利用者アカウント（うち2件は住所・生年月日・電話番号を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "住所",
+    "生年月日",
+    "電話番号"
+  ],
+  "related_vendor": "独立行政法人統計センター",
+  "sources": [
+    {
+      "url": "https://www.soumu.go.jp/main_content/001105835.pdf",
+      "type": "official",
+      "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

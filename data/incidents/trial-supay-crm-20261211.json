@@ -1,0 +1,53 @@
+{
+  "id": "trial-supay-crm-20261211",
+  "organization": {
+    "name": "トライアルホールディングス（SU-PAY）",
+    "sector": "企業・団体"
+  },
+  "title": "「SU-PAY」の顧客管理システムへの不正アクセスで約10,300人の情報が流出",
+  "summary": "決済サービス「SU-PAY」の顧客管理システムへの不正アクセスを12月7日に確認し、約10,300人の情報が流出した。メールアドレス約9,700件、会員番号約1,900件、氏名・電話番号・生年月日各約1,400件などで、マイナンバーカード表面の画像1件を含む。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "顧客管理システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10300,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "SU-PAYの利用者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員番号",
+    "氏名",
+    "電話番号",
+    "生年月日",
+    "住所",
+    "性別",
+    "マイナンバーカード表面"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://trial-holdings.inc/news/release/3714/",
+      "type": "official",
+      "title": "当社電子マネーサービスの顧客管理システムへの不正アクセスに伴う お客様情報の流出について（第一報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案（sweep-4b63dbb6fa-20261117）とは別。"
+}

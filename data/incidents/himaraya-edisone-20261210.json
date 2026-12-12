@@ -1,0 +1,52 @@
+{
+  "id": "himaraya-edisone-20261210",
+  "organization": {
+    "name": "ヒマラヤ（予約システムEDISONE）",
+    "sector": "企業・団体"
+  },
+  "title": "予約システム「EDISONE」への不正アクセスで最大162,241件の予約情報が漏えい",
+  "summary": "店舗予約などに利用するビヨンドの「EDISONE」が12月4日から6日にかけて不正アクセスを受け、最大162,241件の氏名・メールアドレス・電話番号・住所・生年月日・入力内容などが漏えいした。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-04",
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する予約システム「EDISONE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 162241,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "予約者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "生年月日",
+    "性別",
+    "予約時の入力内容"
+  ],
+  "related_vendor": "株式会社ビヨンド",
+  "sources": [
+    {
+      "url": "https://www.hmry.jp/news/news-5275/",
+      "type": "official",
+      "title": "当社予約システムへの不正アクセスに伴う個人情報流出について",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案（himaraya-karte-20261203）とは別。"
+}

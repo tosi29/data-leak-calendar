@@ -1,0 +1,51 @@
+{
+  "id": "livepocket-mmds-20261210",
+  "organization": {
+    "name": "LivePocket",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信の委託先「MMDS」への不正アクセスでチケット購入者・事業者の個人情報が漏えいした可能性",
+  "summary": "メール配信を委託するNHNテコラスの「MMDS」が不正アクセスを受け、送信先のメールアドレスと、12月7日に送信したメールの本文が漏えいした可能性が高い。本文には氏名・申込内容・問い合わせ内容などが含まれ、コンビニ決済では電話番号と支払番号も含む。人数は調査中。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先NHNテコラスのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象者数は調査中。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "申込内容",
+    "問い合わせ内容",
+    "電話番号",
+    "コンビニ決済の支払番号"
+  ],
+  "related_vendor": "NHNテコラス株式会社",
+  "sources": [
+    {
+      "url": "https://livepocket.jp/news/125",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（nhn-techorus-mmds-dc-20261207）と対象が重複する。"
+}

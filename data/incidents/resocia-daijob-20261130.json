@@ -4,28 +4,28 @@
     "name": "ヒューマンリソシア（Daijob.com）",
     "sector": "企業・団体"
   },
-  "title": "転職サイト「Daijob.com」のAI文章生成機能への不正な大量アクセスで求職者最大5,380名の職務経歴が取得された可能性",
-  "summary": "転職サイト「Daijob.com」のAI文章生成機能のAPIサーバーに11月20日に外部から不正な大量アクセスがあり、求職者最大5,380名の職務経歴に関する情報が取得された可能性がある。氏名や連絡先は出力しない仕様で、流出は確認されていない。",
+  "title": "転職サイト「Daijob.com」のAI文章生成機能への不正な大量アクセスで求職者1,754名の職務経歴が取得",
+  "summary": "転職サイト「Daijob.com」のAI文章生成機能のAPIサーバーに11月20日に外部から不正な大量アクセスがあり、求職者1,754名の職務経歴に関する情報が取得された。氏名や連絡先は出力しない仕様。",
   "published_on": "2026-11-30",
   "first_published_on": "2026-11-30",
   "publication_kind": "initial",
   "occurred_on": "2026-11-20",
   "detected_on": null,
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-11",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
+    "category": "configuration",
     "certainty": "confirmed",
-    "detail": "APIサーバーへの外部からの不正な大量アクセス。"
+    "detail": "AI文章生成機能のAPIのアクセス制御の不備を突いた不正な大量アクセス。"
   },
   "impact": [
     {
-      "count": 5380,
+      "count": 1754,
       "unit": "people",
-      "qualifier": "maximum",
-      "description": "職務経歴に関する情報の対象となる求職者。"
+      "qualifier": "exact",
+      "description": "職務経歴に関する情報が取得された求職者。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "＜第一報＞「Daijob.com」の一部機能への不正アクセスに関する お知らせとお詫び",
       "published_on": "2026-11-30",
       "checked_on": "2026-12-03"
+    },
+    {
+      "url": "https://corporate.resocia.jp/info/news/20261211_info",
+      "type": "official",
+      "title": "＜第二報＞「Daijob.com」の一部機能への不正アクセスによる職務経歴情報等の漏えいに関するご報告とお詫び",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "第二報で、取得された求職者を1,754名と確定。APIのアクセス制御の不備が原因と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "11月26日公表の健診予約システムの事案とは別に記録する。"
 }

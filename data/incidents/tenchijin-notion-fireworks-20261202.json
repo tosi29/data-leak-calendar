@@ -1,0 +1,49 @@
+{
+  "id": "tenchijin-notion-fireworks-20261202",
+  "organization": {
+    "name": "天地人（Notion AI）",
+    "sector": "企業・団体"
+  },
+  "title": "Notion AIの処理委託先への不正アクセスで取引先担当者約24人の情報が漏えいした可能性",
+  "summary": "Notionの外部委託先Fireworks AIへの不正アクセスで、10月5日から24日のNotion AIのチャット記録の一部が漏えいした可能性がある。記録に含まれる取引先担当者など約24人の氏名・メールアドレス・所属などが対象。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-10",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "Notionの外部委託先Fireworks AIへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 24,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "取引先担当者など。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属・役職",
+    "所属先の住所・電話番号"
+  ],
+  "related_vendor": "Notion Labs, Inc.",
+  "sources": [
+    {
+      "url": "https://tenchijin.co.jp/ja/notice/bf265291-3e46-4ee3-ba9b-a8e357815ff3/",
+      "type": "official",
+      "title": "Notion社の外部委託先への不正アクセスに伴うNotion AIの個人情報漏えいの可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

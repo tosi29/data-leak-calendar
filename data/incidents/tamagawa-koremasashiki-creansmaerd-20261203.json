@@ -1,0 +1,53 @@
+{
+  "id": "tamagawa-koremasashiki-creansmaerd-20261203",
+  "organization": {
+    "name": "ボートレース多摩川（是政式ポイント生活）",
+    "sector": "企業・団体"
+  },
+  "title": "ポイントサイトへの不正アクセスで64,913アカウントのメールアドレス・パスワードが漏えい",
+  "summary": "「是政式ポイント生活」を運営するクレアンスメアードのシステムが不正アクセスを受け、64,913アカウント（61,408人）のメールアドレスとログインパスワードが取得された。サイトは停止中。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "運営委託先クレアンスメアードのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 64913,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "会員アカウント。"
+    },
+    {
+      "count": 61408,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスの重複を除いた人数。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ログインパスワード"
+  ],
+  "related_vendor": "株式会社クレアンスメアード",
+  "sources": [
+    {
+      "url": "https://boatrace-tamagawa.com/modules/news/?news_id=008100",
+      "type": "official",
+      "title": "是政式ポイント生活サイトへの不正アクセスおよび情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

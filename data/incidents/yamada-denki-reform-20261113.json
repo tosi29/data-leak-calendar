@@ -4,16 +4,16 @@
     "name": "ヤマダデンキ（リフォーム管理システム）",
     "sector": "企業・団体"
   },
-  "title": "リフォーム管理システムへの不正アクセスで営業記録最大350万件への影響を調査",
-  "summary": "リフォーム管理システムへの不正アクセスで営業記録最大350万件への影響を調査。",
+  "title": "リフォーム管理システムへの不正アクセスで見積データ最大999,557件が持ち出された可能性",
+  "summary": "リフォーム管理システムへの不正アクセスで、氏名・住所・電話番号・メールアドレス・見積内容などの見積データ最大999,557件が外部へ持ち出された可能性がある。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-12-09",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 3500000,
+      "count": 999557,
       "unit": "records",
       "qualifier": "maximum",
-      "description": "氏名・住所・電話番号・リフォーム実施履歴などの営業記録。外部への流出は調査中。"
+      "description": "リフォームの見積データ。"
     }
   ],
   "data_types": [
@@ -42,8 +42,21 @@
       "title": "当社リフォーム管理システムへの不正アクセスについて",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf",
+      "type": "official",
+      "title": "当社リフォーム管理システムへの不正アクセスに関するお詫びとお知らせ（第2報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "第2報で、持ち出された可能性があるのは見積データを保管するサーバーだけと判明し、対象を最大350万件から最大999,557件に修正。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

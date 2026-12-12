@@ -1,0 +1,53 @@
+{
+  "id": "sakai-baraike-bizmanager-20261203",
+  "organization": {
+    "name": "堺市（原池公園体育館等）",
+    "sector": "自治体"
+  },
+  "title": "ミズノの「BIZ MANAGER」への不正アクセスでイベント申込者22人の情報が漏えい",
+  "summary": "原池公園体育館等の指定管理者の代表法人ミズノが使う「BIZ MANAGER」が不正アクセスを受け、自主事業のイベントなどに申し込んだ22人の氏名・住所・保護者氏名・学校名などが漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "指定管理者が運用する「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 22,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "自主事業の申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "性別"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.sakai.lg.jp/kurashi/sports/oshirase/baraikeoshirase.html",
+      "type": "official",
+      "title": "堺市原池公園体育館等が運用する施設運営管理システムにおける不正アクセスに伴う情報漏えいについて 堺市",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "指定管理者の事案（mizuno-bizmanager-20261127）と対象が重複する。"
+}

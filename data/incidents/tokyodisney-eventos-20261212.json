@@ -1,0 +1,44 @@
+{
+  "id": "tokyodisney-eventos-20261212",
+  "organization": {
+    "name": "オリエンタルランド等3社（東京ディズニーリゾート）",
+    "sector": "企業・団体"
+  },
+  "title": "「eventos」への不正アクセスでファンダフル・ディズニー会員サービスなどの個人情報が漏えいした可能性",
+  "summary": "ファンダフル・ディズニーの会員サービス、ウェディング相談、リゾートライナーの貸切抽選などで利用する「eventos」が不正アクセスを受け、利用者の個人情報が漏えいした可能性がある。12月11日から対象サービスを停止し、項目と件数を調査している。",
+  "published_on": "2026-12-12",
+  "first_published_on": "2026-12-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "利用する「eventos」の管理者アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象者数と項目は調査中。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://www.tokyodisneyresort.jp/attention/20261212/",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（bravesoft-eventos-20261211）と対象が重複する。"
+}

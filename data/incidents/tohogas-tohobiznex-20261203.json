@@ -1,0 +1,51 @@
+{
+  "id": "tohogas-tohobiznex-20261203",
+  "organization": {
+    "name": "東邦ガス（TOHOBIZNEX）",
+    "sector": "企業・団体"
+  },
+  "title": "法人向け会員サイト「TOHOBIZNEX」への不正アクセスで顧客情報218件が流出",
+  "summary": "12月2日に複数のWebサイトへの大量アクセスと不審なアカウント作成があり、法人・個人事業主向けの「TOHOBIZNEX」で不正に作られたアカウントから顧客情報218件が流出した。氏名・支払方法や、使用場所の名称・住所・契約内容・料金を含む。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-02",
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "不正に作成されたアカウントを通じた顧客情報への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 218,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "TOHOBIZNEXの顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "支払方法",
+    "お客さま番号",
+    "使用場所の名称・住所",
+    "契約内容",
+    "電気料金"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tohogas.co.jp/news/pdf/press_1203_01.pdf",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる個人情報流出について",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,66 @@
+{
+  "id": "kishiwada-arcadia-20261015",
+  "organization": {
+    "name": "岸和田市（情報配信サービス・NET119）",
+    "sector": "自治体"
+  },
+  "title": "委託先アルカディアの情報配信サービスへの不正アクセスで約3,600件の個人情報が漏えいした可能性",
+  "summary": "緊急時の情報配信を委託するアルカディアのシステムが不正アクセスを受け、保育施設の保護者・市民・市職員・病院職員など約3,600件の氏名・電話番号・メールアドレスなどが漏えいした可能性がある。最終報で、外部へ持ち出された痕跡は確認されていないと公表した。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先アルカディアが運営するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3600,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "公表された各課の対象件数の合計。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "ファクス番号",
+    "メールアドレス",
+    "施設名",
+    "住所",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.kishiwada.lg.jp/page/20261015-arcadia.html",
+      "type": "official",
+      "title": "報道発表『市受託事業者の情報配信サービスへの不正アクセスに伴う個人情報漏洩の 可能性について（第一報）』",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.city.kishiwada.lg.jp/page/20261201houdou.html",
+      "type": "official",
+      "title": "報道発表「市受託事業者の情報配信サービスへの不正アクセスに伴う個人情報漏洩の 可能性について（最終報）」",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "最終報で、委託先の調査では個人情報を持ち出した痕跡は確認されていないと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

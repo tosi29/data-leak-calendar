@@ -1,0 +1,46 @@
+{
+  "id": "hirosaki-u-anpic-arara-20261203",
+  "organization": {
+    "name": "弘前大学（安否確認システムANPIC）",
+    "sector": "教育・研究"
+  },
+  "title": "安否確認システムのメール配信に使う「アララメッセージ」への不正アクセスで121人のメールアドレスが漏えい",
+  "summary": "安否確認システム「ANPIC」の配信に使う「アララメッセージ」が不正アクセスを受け、学生79人と職員42人の計121人、135件のメールアドレスが漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ANPICが利用する「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 121,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "学生79人と職員42人（メールアドレスは135件）。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.hirosaki-u.ac.jp/119129/",
+      "type": "official",
+      "title": "安否確認システム（ANPIC）におけるメールアドレスの漏えいについて",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

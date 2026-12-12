@@ -1,0 +1,50 @@
+{
+  "id": "cocoloni-mail-20261130",
+  "organization": {
+    "name": "cocoloni（メールマガジン・購入履歴）",
+    "sector": "企業・団体"
+  },
+  "title": "管理システムへの不正アクセスで利用者のメールアドレス・購入履歴などが流出",
+  "summary": "11月6日に管理システムが不正アクセスを受け、メールアドレス・会員ID・メールマガジンの配信状況・携帯キャリアの利用者識別ID・購入履歴などが流出した。件数は公表していない。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-06",
+  "detected_on": "2026-11-06",
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "管理するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID",
+    "メールマガジンの配信状況",
+    "携帯キャリアの利用者識別ID",
+    "購入履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cocoloni.com/wp-content/uploads/2026/11/261130.pdf",
+      "type": "official",
+      "title": "不正アクセスによるメールアドレス等の流出に関するご報告とお詫び",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "1月公表の事案（cocoloni-account-20260121）とは別。"
+}

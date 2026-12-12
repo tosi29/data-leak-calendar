@@ -1,0 +1,83 @@
+{
+  "id": "daiichi-shiryo-ransom-20260831",
+  "organization": {
+    "name": "第一飼料",
+    "sector": "企業・団体"
+  },
+  "title": "サーバーへのランサムウェア攻撃で取引先・社員など1,660件の情報が流出した可能性",
+  "summary": "8月29日に複数のサーバーが暗号化され、同時に被害を受けた親会社では一部ファイルの窃取を確認した。最終報で、顧客・取引先1,450件と採用応募者・社員210件の氏名・住所・口座情報・健診結果などが流出した可能性を否定できないと公表した。",
+  "published_on": "2026-08-31",
+  "first_published_on": "2026-08-31",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-29",
+  "detected_on": "2026-08-29",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "外部からの不正アクセスとランサムウェアによる暗号化。"
+  },
+  "impact": [
+    {
+      "count": 1450,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客・取引先の情報。"
+    },
+    {
+      "count": 210,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "採用応募者と社員（退職者を含む）の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "口座情報",
+    "健診結果",
+    "履歴書の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.daiichishiryo.co.jp/doc/info.pdf",
+      "type": "official",
+      "title": "ランサムウェア被害の発生について",
+      "published_on": "2026-08-31",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.daiichishiryo.co.jp/doc/info2.pdf",
+      "type": "official",
+      "title": "【第2報】当社サーバーへの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-10-08",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.daiichishiryo.co.jp/doc/info3.pdf",
+      "type": "official",
+      "title": "【最終報】当社サーバーへの不正アクセスに関する調査結果とお詫び",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-10-08",
+      "summary": "第2報で、親会社での一部データの流出と、顧客・取引先・応募者・社員の情報が流出した可能性を公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "最終報で、流出を否定できない情報を計1,660件と確定。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "smartcamp-boxil-20261203",
+  "organization": {
+    "name": "スマートキャンプ（BOXIL）",
+    "sector": "企業・団体"
+  },
+  "title": "SaaS比較サイト「BOXIL」の脆弱性を突かれ資料請求者207人の情報が漏えいした可能性",
+  "summary": "システムの脆弱性が悪用され、11月29日から30日まで資料請求の情報を含むファイルを外部から取得できる状態だった。207人の氏名・会社名・メールアドレス・電話番号などが対象。持ち出しは確認されていないが、取得の有無を示す記録が残っていない。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-29",
+  "detected_on": "2026-11-30",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの一部機能の脆弱性の悪用。"
+  },
+  "impact": [
+    {
+      "count": 207,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "資料請求者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "メールアドレス",
+    "電話番号",
+    "会社住所",
+    "部署・役職"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://smartcamp.co.jp/news/information/article/261203",
+      "type": "official",
+      "title": "「BOXIL」への不正アクセスによる個人情報漏えいのおそれに関するお詫びとご報告",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

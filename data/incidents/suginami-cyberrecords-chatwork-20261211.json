@@ -1,0 +1,50 @@
+{
+  "id": "suginami-cyberrecords-chatwork-20261211",
+  "organization": {
+    "name": "杉並区（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税業務の委託先のChatworkアカウントへの不正アクセスで寄附者約70人の情報が閲覧可能な状態に",
+  "summary": "委託先サイバーレコードの従業員のChatworkアカウントがフィッシングで乗っ取られ、11月17日から18日まで、区への寄附者約70人の氏名・住所・電話番号・メールアドレス・生年月日などを第三者が閲覧できる状態だった。流出の痕跡は確認されていない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-17",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先従業員のChatworkアカウントへのフィッシングによる不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 70,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "ふるさと納税の寄附者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.city.suginami.tokyo.jp/news/30710.html",
+      "type": "official",
+      "title": "杉並区ふるさと納税支援業務事業者への不正アクセスによる個人情報漏えいのおそれについて（2026年12月11日）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "委託先の事案（cyber-records-chatwork-20261202）と対象が重複する。"
+}

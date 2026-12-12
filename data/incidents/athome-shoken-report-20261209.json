@@ -1,0 +1,55 @@
+{
+  "id": "athome-shoken-report-20261209",
+  "organization": {
+    "name": "アットホーム（商圏情報レポート）",
+    "sector": "企業・団体"
+  },
+  "title": "「商圏情報レポート」への不正アクセスで不動産会社3,913社の利用履歴が漏えい、担当者2,930人に可能性",
+  "summary": "不動産会社向け「商圏情報レポート」のシステムが11月19日に不正アクセスを受け、利用する3,913社の利用履歴が漏えいした。レポートに記載された担当者2,930人の氏名・会社住所・電話番号も漏えいした可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-19",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先が保守・運用するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3913,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "利用履歴が漏えいした加盟不動産会社。"
+    },
+    {
+      "count": 2930,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "氏名などが漏えいした可能性がある担当者。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "利用履歴",
+    "担当者名",
+    "会社住所・電話番号"
+  ],
+  "related_vendor": "技研商事インターナショナル株式会社",
+  "sources": [
+    {
+      "url": "https://www.athome.co.jp/corporate/news/topics/oshirase-202612/",
+      "type": "official",
+      "title": "「商圏情報レポート」における不正アクセスによる個人情報漏えいのお詫びとご報告",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "賃貸管理システムの事案（athome-chintai-kanri-20261113）とは別。"
+}

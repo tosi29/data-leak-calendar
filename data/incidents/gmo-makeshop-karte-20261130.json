@@ -1,0 +1,53 @@
+{
+  "id": "gmo-makeshop-karte-20261130",
+  "organization": {
+    "name": "GMOメイクショップ（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "管理画面で使う「KARTE」への不正アクセスでショップIDなど33件が流出、最大293件に可能性",
+  "summary": "管理画面のお知らせ表示に使う「KARTE」が不正アクセスを受け、ショップIDと副管理者ID33件の流出を確認した。流出した可能性があるものを含めると293件。メールアドレスや注文者の情報は含まれない。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 33,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出を確認したショップID・副管理者ID。"
+    },
+    {
+      "count": 293,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出した可能性があるショップID・副管理者ID。"
+    }
+  ],
+  "data_types": [
+    "ショップID",
+    "副管理者ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.makeshop.co.jp/news/info/2026-11-30/",
+      "type": "official",
+      "title": "【重要】弊社が利用する外部サービス「KARTE」への不正アクセスによる情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元プレイドの公表と対象が重複する。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "takeo-kawanobori-studypocket-20261201",
+  "organization": {
+    "name": "武雄市教育委員会（川登中学校・スタディポケット）",
+    "sector": "自治体"
+  },
+  "title": "学習支援サービス「スタディポケット」への不正アクセスで生徒・卒業生と教職員132人の情報が閲覧",
+  "summary": "川登中学校が利用する「スタディポケット」が不正アクセスを受け、生徒・卒業生105人と教職員27人の氏名・ニックネーム・メールアドレス・学年などが外部から閲覧された。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-26",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する「スタディポケット」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 132,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "生徒・卒業生105人と教職員27人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ニックネーム",
+    "メールアドレス",
+    "学校名",
+    "学年",
+    "最終ログイン日時"
+  ],
+  "related_vendor": "スタディポケット株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.takeo.lg.jp/kyouiku-blog/2026/12/post-435.html",
+      "type": "official",
+      "title": "学習支援サービス「スタディポケット」における個人情報漏えいについて（お詫びとお知らせ）",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studypocket-20261130）と対象が重複する。"
+}

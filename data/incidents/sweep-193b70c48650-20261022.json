@@ -4,16 +4,16 @@
     "name": "四国旅客鉄道（JR四国ツアーWeb）",
     "sector": "企業・団体"
   },
-  "title": "メールマガジン登録情報最大約3万件が漏えいした可能性",
-  "summary": "ブラストメールへの不正アクセスで、会員の氏名・生年月日・住所・メールアドレスの漏えい可能性を公表。",
+  "title": "「ブラストメール」への不正アクセスでメールマガジン登録情報最大約3万件の漏えいは確認されず",
+  "summary": "ブラストメールへの不正アクセスで、メールマガジン会員の氏名・生年月日・住所・メールアドレス最大約3万件の漏えいの可能性を公表したが、その後の調査で漏えいは確認されなかった。漏えいしたのは契約時に登録した同社の担当者名などの契約者情報。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-12-11",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": 30000,
       "unit": "records",
       "qualifier": "maximum_approximate",
-      "description": "公表された対象規模。漏えいの可能性を含む。"
+      "description": "当初公表したメールマガジン登録情報。調査で漏えいは確認されなかった。"
     }
   ],
   "data_types": [
@@ -42,9 +42,22 @@
       "title": "メールマガジン登録情報最大約3万件が漏えいした可能性",
       "published_on": "2026-10-22",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/12/11/20261211%2007.pdf",
+      "type": "official",
+      "title": "株式会社ラクスライトクラウドで発生した不正アクセスに関する調査結果について",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "運営会社の調査で、メールマガジン登録者の情報の漏えいは確認されず、漏えいしたのは同社が契約時に登録した会社名・担当者名などの契約者情報だけと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "",
   "vendors": [
     {

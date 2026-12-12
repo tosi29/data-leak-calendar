@@ -1,0 +1,50 @@
+{
+  "id": "yamada-tsukumo-akuru-20261204",
+  "organization": {
+    "name": "ヤマダデンキ（TSUKUMO ECサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "ECサイトで使うアクルのサービスへの不正アクセスで顧客情報が流出した可能性",
+  "summary": "「TSUKUMO」のECサイトで使うアクルのサービスが不正アクセスを受け、利用者のユーザーID・氏名・メールアドレス・電話番号・住所などの一部が流出した可能性がある。人数は確認中。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アクルのデータ分析システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象者数は確認中。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": "株式会社アクル",
+  "sources": [
+    {
+      "url": "https://www.yamada-denki.jp/information/pdf/261204_1.pdf",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる情報流出の可能性について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（akuru-data-analysis-20261203）と対象が重複する。"
+}

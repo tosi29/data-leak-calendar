@@ -1,0 +1,54 @@
+{
+  "id": "miyashiro-park-bizmanager-20261203",
+  "organization": {
+    "name": "宮代町（総合運動公園）",
+    "sector": "自治体"
+  },
+  "title": "ミズノの「BIZ MANAGER」への不正アクセスでスイミングスクール生781人の情報が漏えい",
+  "summary": "総合運動公園の指定管理者ミズノが使う「BIZ MANAGER」が不正アクセスを受け、スイミングスクール生781人の氏名・住所・保護者氏名・学校名・利用履歴などが漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "指定管理者が運用する「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 781,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "スイミングスクール生。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "利用履歴",
+    "料金・契約情報"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.miyashiro.lg.jp/0000027252.html",
+      "type": "official",
+      "title": "【宮代町総合運動公園】「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "指定管理者の事案（mizuno-bizmanager-20261127）と対象が重複する。"
+}

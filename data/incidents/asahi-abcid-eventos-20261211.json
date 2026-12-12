@@ -1,0 +1,59 @@
+{
+  "id": "asahi-abcid-eventos-20261211",
+  "organization": {
+    "name": "朝日放送テレビ・朝日放送ラジオ（ABC ID）",
+    "sector": "企業・団体"
+  },
+  "title": "「eventos」への不正アクセスで「ABC ID」登録者の個人情報が漏えい",
+  "summary": "会員サービス「ABC ID」で利用する「eventos」が不正アクセスを受け、登録者の個人情報が漏えいした。解説記事では、のべ約93,000名の氏名・メールアドレス・住所・電話番号・職業などが対象とされる。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "利用する「eventos」の管理者アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 93000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "登録者ののべ人数（解説記事による）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "職業"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://abcid.asahi.co.jp/",
+      "type": "official",
+      "title": "ABC ID 個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://smartscope.blog/blog/eventos-data-breach-about-1-98-million-records-2026",
+      "type": "reference",
+      "title": "eventosへの不正アクセスに関する解説記事",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（bravesoft-eventos-20261211）と対象が重複する。件数と項目は公式リリースのPDFを取得できず、解説記事による。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "forstartups-startupdb-karte-20261203",
+  "organization": {
+    "name": "フォースタートアップス（STARTUP DB）",
+    "sector": "企業・団体"
+  },
+  "title": "契約終了後も残っていた「KARTE」のデータから約26,878件の氏名・メールアドレスなどが流出した可能性",
+  "summary": "「STARTUP DB」で2024年9月まで利用した「KARTE」が不正アクセスを受け、削除されずに残っていた利用者など約26,878件の氏名・メールアドレス・会員IDが流出した可能性がある。求職者の情報は含まれない。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 26878,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "STARTUP DBの過去の利用者など。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会員ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.forstartups.com/news/20261203",
+      "type": "official",
+      "title": "【12月10日更新】「STARTUP DB」で過去に利用していた外部サービス「KARTE」における情報流出に関するお知らせとお詫び（求職者様情報は対象外）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "summary": "対象者への連絡と、プレイドへの残存データの消去要求などの対応を追記。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元プレイドの公表と対象が重複する。Notion AIの事案（forstartups-notion-fireworks-20261113）とは別。"
+}

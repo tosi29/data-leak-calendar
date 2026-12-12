@@ -1,0 +1,54 @@
+{
+  "id": "stripe-intl-stripeclub-login-20261201",
+  "organization": {
+    "name": "ストライプインターナショナル（STRIPE CLUB不正ログイン）",
+    "sector": "企業・団体"
+  },
+  "title": "「STRIPE CLUB」の会員24人のアカウントに不正ログイン、17人の情報が漏えいしたおそれ",
+  "summary": "11月26日に会員24人のアカウントへの不正ログインがあり、17人の氏名・住所・電話番号・生年月日などの画面が表示された。うち2人は注文履歴と一部を伏せたカード情報の画面も対象。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "第三者による会員アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 24,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "不正ログインされた会員（うち会員情報画面へのアクセスは17人）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "会員番号",
+    "注文履歴",
+    "カード情報の一部"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.stripe-intl.com/news/2026/1201-01/",
+      "type": "official",
+      "title": "STRIPE CLUBへの不正ログインに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案（stripe-intl-karte-20261117）とは別。"
+}

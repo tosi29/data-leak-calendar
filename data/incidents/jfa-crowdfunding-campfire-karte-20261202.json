@@ -1,0 +1,53 @@
+{
+  "id": "jfa-crowdfunding-campfire-karte-20261202",
+  "organization": {
+    "name": "日本サッカー協会（JFAクラウドファンディング・KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "CAMPFIREが使う「KARTE」への不正アクセスで起案者・支援者のメールアドレスなどが漏えい",
+  "summary": "JFAクラウドファンディングのシステムを提供するCAMPFIREが利用する「KARTE」が不正アクセスを受け、11月11日までに登録した起案者・支援者のメールアドレスとハッシュ化されたユーザーIDが漏えいしたか、そのおそれがある。件数は公表していない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ハッシュ化されたユーザーID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.jfa.jp/news/00037100/",
+      "type": "official",
+      "title": "（2026年12月11日追記）JFAクラウドファンディングをご利用の皆様へ（外部サービス「KARTE」への不正アクセスに関するご報告）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "CAMPFIREがKARTEとの連携を停止し、新たな会員情報が提供されない状態であることを追記。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元プレイドの公表と対象が重複する。4月公表のCAMPFIREの事案（jfa-campfire-20260425）とは別。"
+}

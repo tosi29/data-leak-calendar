@@ -1,0 +1,63 @@
+{
+  "id": "rikuden-hokulink-20261204",
+  "organization": {
+    "name": "北陸電力（ほくリンク）",
+    "sector": "企業・団体"
+  },
+  "title": "会員サイト「ほくリンク」への不正アクセスで45件の契約者情報が漏えいした可能性",
+  "summary": "会員サイト「ほくリンク」の関連システムへの不正アクセスで、45件の氏名・住所・電話番号・メールアドレス・使用量や料金が漏えいした可能性がある。会員のポイントが不正に操作された事例も9件、19,500ポイント分を確認した。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「ほくリンク」関連システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 45,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "使用量・料金"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.rikuden.co.jp/press/attach/26120402.pdf",
+      "type": "official",
+      "title": "ほくリンクにおける不審な操作について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.rikuden.co.jp/press/attach/26121101.pdf",
+      "type": "official",
+      "title": "北陸電力会員サービス「ほくリンク」関連システムへの不正アクセス疑いについて（第2報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "第2報で、45件の個人情報が漏えいした可能性を公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

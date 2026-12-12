@@ -1,0 +1,50 @@
+{
+  "id": "polestar-sapporo-talkappi-20261209",
+  "organization": {
+    "name": "ホテルポールスター札幌",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせ受付システムの不備で宴会などの問い合わせ50件が閲覧可能な状態に",
+  "summary": "予約・問い合わせの受付に使うアクティバリューズのシステムで12月5日に不正アクセスがあり、6月12日から12月4日に宴会・法要・会議の問い合わせフォームから送信された50件の氏名・電話番号・メールアドレス・住所などを第三者が閲覧できる状態だった。取得の有無は調査中。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "委託先システムの不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 50,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームの送信内容。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.polestar-sapporo.com/news/%e3%80%90%e3%81%8a%e8%a9%ab%e3%81%b3%e3%81%a8%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e5%bd%93%e6%96%bd%e8%a8%ad%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e5%a4%96%e9%83%a8%e3%82%b7%e3%82%b9/",
+      "type": "official",
+      "title": "【お詫びとお知らせ】当施設が利用する外部システムへの不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（activalues-talkappi-20261208）と対象が重複する。"
+}

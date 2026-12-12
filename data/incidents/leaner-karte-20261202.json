@@ -1,0 +1,46 @@
+{
+  "id": "leaner-karte-20261202",
+  "organization": {
+    "name": "Leaner Technologies（リーナー）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで利用者の内部識別子最大50件が漏えいしたおそれ",
+  "summary": "業務で利用していた「KARTE」が不正アクセスを受け、サービス利用者の内部管理用識別子最大50件と取引先企業名の一部が漏えいしたおそれがある。氏名や連絡先は含まれない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 50,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "利用者の内部管理用識別子。"
+    }
+  ],
+  "data_types": [
+    "内部管理用の識別子"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://leaner.jp/news/20261202",
+      "type": "official",
+      "title": "当社が利用していたクラウドサービス「KARTE」への不正アクセスに起因する、個人情報漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元プレイドの公表と対象が重複する。"
+}

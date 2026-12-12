@@ -1,0 +1,46 @@
+{
+  "id": "janpara-ec-20261204",
+  "organization": {
+    "name": "じゃんぱら（通販サイト）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトのサーバーへの不正アクセスで連絡掲示板に記載された氏名最大16人分が漏えいしたおそれ",
+  "summary": "11月24日に通販サイトのWebサーバーで不正アクセスと不正なプログラムの設置を確認した。顧客データベースから持ち出された痕跡はないが、連絡掲示板に書き込まれた氏名最大16人分を読み取られた可能性を否定できない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-24",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Webサーバーへの不正アクセスと不正なプログラムの設置。"
+  },
+  "impact": [
+    {
+      "count": 16,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "連絡掲示板に氏名が記載された顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://about.janpara.co.jp/wp-content/uploads/2026/12/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E7%99%BA%E7%94%9F%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+      "type": "official",
+      "title": "不正アクセス発生による個人情報漏えいのおそれに関するお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

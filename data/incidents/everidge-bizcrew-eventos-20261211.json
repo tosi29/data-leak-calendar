@@ -1,0 +1,48 @@
+{
+  "id": "everidge-bizcrew-eventos-20261211",
+  "organization": {
+    "name": "エバーリッジ（Bizcrew）",
+    "sector": "企業・団体"
+  },
+  "title": "「eventos」への不正アクセスで「Bizcrew」利用者の会員ID・プロフィール情報などが取得",
+  "summary": "「Bizcrew」で利用する「eventos」が不正アクセスを受け、利用者の会員ID・ログインID・プロフィール情報が第三者に取得されたことを確認した。件数は公表していない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "利用する「eventos」の管理者アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "ログインID",
+    "プロフィール情報"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://www.everidge.co.jp/news/article/H4qrObem",
+      "type": "official",
+      "title": "イベント運営サービス「eventos」への不正アクセスに伴う、お客様情報の漏えいに関するお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（bravesoft-eventos-20261211）と対象が重複する。"
+}

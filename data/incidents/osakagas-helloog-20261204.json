@@ -1,0 +1,64 @@
+{
+  "id": "osakagas-helloog-20261204",
+  "organization": {
+    "name": "大阪ガス（HelloOG!ポータル）",
+    "sector": "企業・団体"
+  },
+  "title": "法人向け「HelloOG!ポータル」への不正アクセスで1,816アカウントの契約・担当者情報が漏えい",
+  "summary": "法人向けサイト「HelloOG!ポータル」への不正アクセスが12月3日に判明し、1,816アカウントの契約名義・住所・電話番号・担当者名・メールアドレス・使用量や料金が漏えいした。個人客8人と取引先532件への影響も調査している。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-03",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「HelloOG!ポータル」等への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1816,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "HelloOG!ポータルのアカウント。"
+    }
+  ],
+  "data_types": [
+    "契約名義",
+    "住所",
+    "電話番号",
+    "担当者名",
+    "メールアドレス",
+    "使用量・料金"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html",
+      "type": "official",
+      "title": "当社システムへの不正アクセスについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.osakagas.co.jp/company/press/pr2026/1828688_60967.html",
+      "type": "official",
+      "title": "当社システムへの不正アクセスについて（第3報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "第3報で、1,816アカウントの契約・担当者情報の漏えいを公表。個人客8人と取引先532件への影響は調査中。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

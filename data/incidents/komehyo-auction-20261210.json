@@ -1,0 +1,54 @@
+{
+  "id": "komehyo-auction-20261210",
+  "organization": {
+    "name": "コメ兵ホールディングス（KOMEHYOオークション）",
+    "sector": "企業・団体"
+  },
+  "title": "「KOMEHYOオークション」のシステムへの不正アクセスで会員の連絡先・口座情報などが漏えいした可能性",
+  "summary": "子会社コメ兵の業者向けオークションのシステムが不正アクセスを受け、12月10日時点で内部の顧客情報が第三者に複数回閲覧されたことを確認した。会員番号・法人名・代表者名・住所・電話番号・メールアドレス・振込口座などが対象で、持ち出しの有無と件数は調査中。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "開発者アカウントや一部会員へのなりすましによる不正アクセスの疑い。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の会員数は調査中。"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "法人名・屋号",
+    "代表者名",
+    "生年月日",
+    "古物商許可番号",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "振込口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://komehyohds.com/2026/12/10/%E5%BD%93%E7%A4%BE%E3%81%AE%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8C%E9%81%8B%E5%96%B6%E3%81%99%E3%82%8B%E3%80%8Ckomehyo%E3%82%AA%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86/",
+      "type": "official",
+      "title": "当社の子会社が運営する「KOMEHYOオークションシステム」への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案（sweep-e4d20c732a-20261116）とは別。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "wakayama-school-teams-20261202",
+  "organization": {
+    "name": "和歌山県教育委員会（県立学校のTeams）",
+    "sector": "自治体"
+  },
+  "title": "Microsoft Teamsのライセンス作業の設定漏れで約25,000人の氏名・学校名などが他校から閲覧可能に",
+  "summary": "管理委託事業者が11月28日に行ったライセンス付け替え作業で閲覧制限が外れ、12月1日まで県立学校の生徒・教職員など約25,000人の氏名・学校名・アカウント名などを他校の利用者が検索・閲覧できる状態だった。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "委託事業者によるライセンス付け替え作業での閲覧制限の解除。"
+  },
+  "impact": [
+    {
+      "count": 25000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "県立学校の生徒・教職員、教育庁職員など。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "学校名",
+    "アカウント名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.wakayama.lg.jp/prefg/501500/d00223430.html",
+      "type": "official",
+      "title": "県立学校の児童生徒、教職員及び県教育庁職員等が利用するクラウドサービス内の検索設定の不備に伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

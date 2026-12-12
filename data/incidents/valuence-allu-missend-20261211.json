@@ -1,0 +1,50 @@
+{
+  "id": "valuence-allu-missend-20261211",
+  "organization": {
+    "name": "バリュエンスジャパン（ALLU）",
+    "sector": "企業・団体"
+  },
+  "title": "顧客一覧のURLを誤送信し最大7,005人の情報が漏えいした可能性",
+  "summary": "「ALLU」で12月8日から9日にかけ、顧客一覧を閲覧できるURLを顧客8人に誤って送信した。最大7,005人の氏名・生年月日・都道府県・顧客ID・取引履歴が対象で、外部から3件のアクセスを確認した。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-08",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "顧客一覧を閲覧できるURLの誤送信。"
+  },
+  "impact": [
+    {
+      "count": 7005,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "一覧に含まれる顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "都道府県",
+    "顧客ID",
+    "取引履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.valuence.inc/news/2026/12/11/allu-customer-information-notice/",
+      "type": "official",
+      "title": "【お詫び】お客さま情報の取り扱いに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,57 @@
+{
+  "id": "toysrus-bazaarvoice-20261211",
+  "organization": {
+    "name": "日本トイザらス（商品レビュー・Bazaarvoice）",
+    "sector": "企業・団体"
+  },
+  "title": "商品レビューの委託先Bazaarvoiceのクラウドへの不正アクセスで顧客22,194人の情報が漏えい",
+  "summary": "商品レビュー機能を委託するBazaarvoiceのクラウド環境が10月に不正アクセスを受け、レビュー投稿者等22,194人と業務委託先の担当者1人の氏名またはニックネーム・メールアドレス・注文番号・金額・IPアドレスなどが漏えいした。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-15",
+  "detected_on": "2026-11-26",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先Bazaarvoiceのクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 22194,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客。"
+    },
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "業務委託先の担当者。"
+    }
+  ],
+  "data_types": [
+    "氏名またはニックネーム",
+    "メールアドレス",
+    "注文番号",
+    "購入金額",
+    "都道府県・市区町村",
+    "IPアドレス"
+  ],
+  "related_vendor": "Bazaarvoice, Inc.",
+  "sources": [
+    {
+      "url": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261211_01.pdf",
+      "type": "official",
+      "title": "当社が利用する外部サービスへの不正アクセスに伴う一部のお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "ポイント残高照会システムの事案（toysrus-app-pointsystem-20261202）とは別。"
+}

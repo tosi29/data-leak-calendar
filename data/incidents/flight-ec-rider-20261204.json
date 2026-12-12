@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-11",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -26,6 +26,18 @@
       "unit": "records",
       "qualifier": "maximum",
       "description": "管理IDと担当者のメールアドレス。"
+    },
+    {
+      "count": 2180,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "別の利用者のサイトの注文者情報（別に注文情報1,097件）。"
+    },
+    {
+      "count": 6,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "別の利用者のサイトの管理者の認証情報。"
     }
   ],
   "data_types": [
@@ -47,6 +59,13 @@
       "title": "当社サーバーへの不正アクセスによる情報漏洩に関するお詫びとお知らせ（第2報）",
       "published_on": "2026-12-09",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.flight.co.jp/news/20261211%ef%bd%b000/",
+      "type": "official",
+      "title": "【重要】当社サービスにおける不正アクセスによる情報漏洩に関するお詫びとお知らせ（第3報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
     }
   ],
   "updates": [
@@ -54,6 +73,11 @@
       "date": "2026-12-09",
       "summary": "第2報で、別の利用者の管理サイトへの不正ログインと情報の閲覧・取得を確認したと公表。件数・個人情報への該当性は調査中。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "第3報で、別の利用者のサイトから管理者の認証情報6件、注文者情報2,180件、注文情報1,097件が漏えいしたと公表。",
+      "source_index": 2
     }
   ],
   "notes": "日本漢字能力検定協会の会場情報（団体の情報）は確認待ち候補（dec03-kanken-review）。"

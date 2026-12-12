@@ -1,0 +1,50 @@
+{
+  "id": "sangetsu-curtain-nanotech-20261202",
+  "organization": {
+    "name": "サンゲツ（カーテン縫製）",
+    "sector": "企業・団体"
+  },
+  "title": "縫製委託先のサーバーへの不正アクセスで顧客50,500件の情報が漏えいした可能性",
+  "summary": "カーテン縫製を委託する陸前織物とコウンのシステムを運用するナノテックのサーバーで、ソフトウェアの脆弱性から不正なプログラムが設置された。2021年11月から2026年10月まで、顧客50,500件の氏名・住所・電話番号・注文内容などが閲覧できる状態だったおそれがある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2021-11-07",
+  "detected_on": "2026-10-24",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "再委託先のサーバーで稼働するソフトウェアの脆弱性の悪用。"
+  },
+  "impact": [
+    {
+      "count": 50500,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "縫製の発注に伴う顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "注文内容",
+    "配送情報"
+  ],
+  "related_vendor": "株式会社ナノテック",
+  "sources": [
+    {
+      "url": "https://www.sangetsu.co.jp/information/detail/20261201133325.html",
+      "type": "official",
+      "title": "弊社委託先への不正アクセスによるお客さま個人情報漏えい可能性について",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kyoto-confetti-20261202",
+  "organization": {
+    "name": "京都市（ロームシアター京都・京都芸術センター）",
+    "sector": "自治体"
+  },
+  "title": "チケット販売「カンフェティ」への不正アクセスで会員の個人情報が流出",
+  "summary": "両施設が利用するチケット販売サイト「カンフェティ」の運営事業者ロングランプランニングのサーバーが不正アクセスを受け、会員の氏名・メールアドレス・電話番号・生年月日などが流出したと報告を受けた。件数は運営事業者が確認中。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-26",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「カンフェティ」の脆弱性を利用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "市の施設に関わる対象者数は確認中。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ログインID",
+    "氏名",
+    "電話番号",
+    "郵便番号",
+    "生年月日",
+    "住所",
+    "性別",
+    "カード情報の一部"
+  ],
+  "related_vendor": "ロングランプランニング株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360662.html",
+      "type": "official",
+      "title": "京都市文化芸術企画課が所管する施設で利用している チケット販売サービス「カンフェティ」への 不正アクセスによる個人情報流出",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（longrun-confetti-20261127）と対象が重複する。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "nttpc-webarena-suite-20261211",
+  "organization": {
+    "name": "NTTPCコミュニケーションズ（WebARENA SuiteX・SuiteS）",
+    "sector": "企業・団体"
+  },
+  "title": "契約管理用のログが外部から閲覧できる状態となり472契約の契約者情報が漏えいした可能性",
+  "summary": "WebARENA SuiteX・SuiteSの契約管理に関するログが外部から閲覧できる状態だった。472契約の契約者名・氏名・住所・電話番号・メールアドレス・請求先などが漏えいした可能性があり、サーバー名やIPアドレス等の技術情報も含まれる。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "契約管理用のログファイルが外部から閲覧できる状態になっていた。"
+  },
+  "impact": [
+    {
+      "count": 472,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "契約者情報を含む契約。"
+    }
+  ],
+  "data_types": [
+    "契約者名",
+    "会社名",
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "請求先情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nttpc.co.jp/press/important/2026/12/202612111000.html",
+      "type": "official",
+      "title": "「WebARENA SuiteX / SuiteS」お客さま情報の漏えいの可能性に関するお詫びとご報告",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://help.arena.ne.jp/hc/ja/articles/45716288375447",
+      "type": "official",
+      "title": "WebARENA SuiteX・SuiteSにおける情報漏えいの可能性について（サポートサイト）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "6月公表の事案（nttpc-suitex-20260623）とは別。"
+}

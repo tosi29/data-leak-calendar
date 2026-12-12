@@ -1,0 +1,54 @@
+{
+  "id": "iid-response-mediainnovation-20261211",
+  "organization": {
+    "name": "イード（レスポンス・Media Innovation）",
+    "sector": "企業・団体"
+  },
+  "title": "業務システムの脆弱性を突いた不正アクセスで「レスポンス」等の会員38,765人の情報が漏えい",
+  "summary": "業務システムの脆弱性を悪用した不正アクセスで、「レスポンス」「Media Innovation」の会員38,765人の氏名・メールアドレス・プロフィール画像URLなどが漏えいした。一部は法人名・電話番号・生年月日・役職・所有車を含む。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "業務システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 38765,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "プロフィール画像URL",
+    "内部ID",
+    "法人名",
+    "電話番号",
+    "生年月日",
+    "役職",
+    "所有車"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://s.response.jp/pages/info/notice.html",
+      "type": "official",
+      "title": "「レスポンス」および「Media Innovation」の会員情報の漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "マーブルASPの事案とは別。"
+}

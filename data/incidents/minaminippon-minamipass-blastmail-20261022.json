@@ -1,0 +1,74 @@
+{
+  "id": "minaminippon-minamipass-blastmail-20261022",
+  "organization": {
+    "name": "南日本新聞社（みなみパス）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで会員最大約66,500人の情報が漏えいした可能性",
+  "summary": "ラクスライトクラウドのメール配信サービス「ブラストメール」が不正アクセスを受け、会員サービス「みなみパス」の利用者最大約66,500人の氏名・メールアドレス・生年月日・居住市町村などが漏えいした可能性がある。12月11日の第4報で配信の一部再開を公表した。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-21",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用するメール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 66500,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "みなみパスの会員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "居住市町村"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://373news.com/corporation/notice/press/id_bfcd6f6b-43d6-4d48-931c-d9cac9dae279",
+      "type": "official",
+      "title": "【お詫びとご報告】外部委託先への不正アクセスによる当社会員情報流出について（第１報）",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://373news.com/corporation/notice/press/id_bf3929e6-1d90-4183-9aa5-4bbcf70f5d84",
+      "type": "official",
+      "title": "【お詫びとご報告】外部委託先への不正アクセスによる当社会員情報流出について（第２報）",
+      "published_on": "2026-10-26",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "http://373news.com/corporation/notice/press/id_30ca489c-00b8-4b2b-9c06-c31dca143c45",
+      "type": "official",
+      "title": "【お詫びとご報告】外部委託先への不正アクセスによる当社会員情報流出について（第４報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-10-26",
+      "summary": "第2報を公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "第4報で、メール配信の一部再開と、11月4日に個人情報保護委員会へ報告したことを公表。",
+      "source_index": 2
+    }
+  ],
+  "notes": "提供元の公表と対象が重複する。"
+}

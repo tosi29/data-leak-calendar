@@ -1,0 +1,58 @@
+{
+  "id": "hachioji-ichojuku-solvvy-20261203",
+  "organization": {
+    "name": "八王子市（学園都市大学いちょう塾）",
+    "sector": "自治体"
+  },
+  "title": "講座管理システムへのサイバー攻撃で受講者・講師最大14,407件の情報が漏えいした可能性",
+  "summary": "学園都市大学「いちょう塾」の管理に使うSolvvyのクラウドシステムが11月28日にサイバー攻撃を受け、受講者12,511件の氏名・住所・電話番号・生年月日などと、講師1,896件の連絡先・振込口座が漏えいした可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "Solvvyが管理するクラウド環境への外部からの攻撃。"
+  },
+  "impact": [
+    {
+      "count": 12511,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "受講者の情報。"
+    },
+    {
+      "count": 1896,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "講師の情報（支払先口座を含む）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "生年月日",
+    "性別",
+    "口座情報"
+  ],
+  "related_vendor": "Solvvy株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/kurashi/shimin/002/a7891236/p038571.html",
+      "type": "official",
+      "title": "学園都市大学管理システムにおけるサイバー攻撃及び利用者の個人情報漏えいの可能性について",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
