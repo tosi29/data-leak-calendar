@@ -1,0 +1,51 @@
+{
+  "id": "suntory-wellness-comado-karte-20261119",
+  "organization": {
+    "name": "サントリーウエルネス（Comado・KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリ「Comado」で使う「KARTE」への不正アクセスで最大947,667件の情報が漏えい",
+  "summary": "アプリ「Comado」で使う「KARTE」が11月13日に不正アクセスを受け、最大947,667件のニックネーム・性別・年齢・購入商品名・アプリ内IDなどが漏えいした。氏名・連絡先・カード番号は含まれない。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": "2026-11-18",
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "利用する「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 947667,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "Comadoから連携していた顧客情報。"
+    }
+  ],
+  "data_types": [
+    "ニックネーム",
+    "性別",
+    "年齢",
+    "購入商品名",
+    "Comado ID",
+    "支払い方法の区分"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.suntory-kenko.com/information/273/",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元プレイドの公表と対象が重複する。12月9日公表のComadoへの不正アクセス（suntory-wellness-comado-20261209）とは別。"
+}

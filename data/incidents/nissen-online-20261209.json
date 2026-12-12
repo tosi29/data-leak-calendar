@@ -1,0 +1,53 @@
+{
+  "id": "nissen-online-20261209",
+  "organization": {
+    "name": "ニッセン（ニッセンオンライン）",
+    "sector": "企業・団体"
+  },
+  "title": "「ニッセンオンライン」への不正アクセスで会員情報が漏えい、不審なメール・通知も配信",
+  "summary": "サイト内の一部機能が悪用され、11月26日から12月8日にログインして閲覧した顧客の一部の氏名・住所・電話番号・生年月日・メールアドレス・カード情報の一部、アプリの認証トークンなどが漏えいした。商品Q&A機能を通じて不審なメールやプッシュ通知も配信された。件数は調査中。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "サイト内の一部機能を悪用した不正アクセス。該当箇所は修正済み。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "メールアドレス",
+    "カード番号の上6桁・下2桁、有効期限、名義",
+    "訪問者ID",
+    "アプリの認証トークン"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nissen.co.jp/oshirase/261208/",
+      "type": "official",
+      "title": "弊社サイトへの不正アクセスによる情報漏えいおよび不審なメール・通知配信に関するお詫びとお知らせ（第一報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

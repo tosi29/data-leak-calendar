@@ -1,17 +1,17 @@
 {
   "checked_on": "2026-12-13",
-  "checked_at": "2026-12-13T00:19:00+09:00",
+  "checked_at": "2026-12-13T00:25:00+09:00",
   "coverage_start": "2026-12-11",
   "coverage_end": "2026-12-13",
   "stats": {
     "baseline_incidents": 3608,
-    "added_incidents": 100,
-    "total_incidents": 3708,
+    "added_incidents": 106,
+    "total_incidents": 3714,
     "updated_incidents": 16,
     "baseline_candidates": 156,
-    "new_candidates": 4,
-    "resolved_candidates": 11,
-    "pending_candidates": 149
+    "new_candidates": 3,
+    "resolved_candidates": 15,
+    "pending_candidates": 144
   },
   "added_incident_ids": [
     "33bank-app-karte-20261203",
@@ -51,6 +51,7 @@
     "hokusei-ntt-west-certificate-20261211",
     "iid-response-mediainnovation-20261211",
     "istyle-cosme-shopping-karte-20261202",
+    "iwaki-mynumber-arara-20261105",
     "jaccs-ientry-20261207",
     "janpara-ec-20261204",
     "jcast-ransom-20261211",
@@ -72,6 +73,7 @@
     "miyazaki-mitsubishi-m365-20261202",
     "miyazaki-nurse-manaable-20261209",
     "nhn-techorus-mmds-dc-20261207",
+    "nissen-online-20261209",
     "noe-rikisha-20261203",
     "ntt-west-certificate-20261211",
     "nttpc-webarena-suite-20261211",
@@ -80,6 +82,7 @@
     "osaka-ue-ntt-west-certificate-20261211",
     "osakagas-helloog-20261204",
     "palmie-20261211",
+    "peach-cuenote-20261120",
     "phillip-fx-cfd-20261209",
     "polestar-sapporo-talkappi-20261209",
     "raksul-karte-notion-20261202",
@@ -93,6 +96,9 @@
     "soumu-stat-emicro-20261211",
     "stripe-intl-stripeclub-login-20261201",
     "suginami-cyberrecords-chatwork-20261211",
+    "suntory-wellness-comado-20261209",
+    "suntory-wellness-comado-karte-20261119",
+    "suntory-wellness-ec-20261210",
     "takeo-kawanobori-studypocket-20261201",
     "tamagawa-koremasashiki-creansmaerd-20261203",
     "tamarokuto-teket-20261208",
@@ -136,7 +142,6 @@
   "new_candidate_ids": [
     "dec13-shataku-tasklink-review",
     "dec13-tcu-ntt-west-review",
-    "dec13-suntory-wellness-cyber-review",
     "dec13-kagawa-nurse-manaable-review"
   ],
   "resolved_candidate_ids": [
@@ -150,7 +155,11 @@
     "dec11-jaccs-ientry-review",
     "dec11-bears-core-review",
     "dec11-tepco-ep-kurashi-review",
-    "dec11-yamada-tsukumo-akuru-review"
+    "dec11-yamada-tsukumo-akuru-review",
+    "dec11-nissen-review",
+    "nov26-suntory-wellness-karte-review",
+    "nov26-peach-cuenote-review",
+    "dec11-iwaki-tkc-arara-review"
   ],
   "excluded": [
     {
@@ -193,12 +202,11 @@
     "前回調査（12月11日）以降を対象に、JSON形式の2索引で12月10日以降に公表・更新された行、12月10～12日の適時開示の一覧、Web検索から一次情報を確認した。",
     "索引に遅れて追加された行を拾うため、11月28日以降に公表・更新された446群まで範囲を広げ、URLと組織名で既存の掲載と照合した。このため9～11月に公表された事案も新規に含む。",
     "「eventos」、NTT西日本の証明書発行サービス、MMDS、BIZ MANAGER、KARTEなど共通の提供元を経由した事案は、公表した委託元ごとに記録し、提供元の記録との重複を備考に記載した。",
-    "前回HTTP 403などで読めなかった確認待ちの公式ページをブラウザで再確認し、本文を読めた11件を掲載へ移した。"
+    "前回HTTP 403などで読めなかった確認待ちの公式ページをブラウザで再確認し、掲載条件を満たした15件を掲載へ移した。"
   ],
   "limitations": [
     "「eventos」と証明書発行サービスは利用組織の公表が続いており、12月12～13日分の網羅性は低い。",
-    "朝日放送テレビ・ラジオの「ABC ID」は公式リリースのPDFを取得できず、件数と項目は解説記事による。東北電力の件数は報道による。",
-    "ニッセン、サントリーウエルネス、ネスレは公式本文を確認できず、確認待ちとした。"
+    "ネスレは国内の対象者の有無を確認できず、確認待ちを継続した。"
   ],
   "search_result_urls": [
     "https://incidents.seory.co.jp/incidents.json",

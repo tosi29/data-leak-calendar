@@ -1,0 +1,57 @@
+{
+  "id": "suntory-wellness-ec-20261210",
+  "organization": {
+    "name": "サントリーウエルネス（ECサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "ECサイトで使う外部サービスへの不正アクセスで顧客情報が流出、27件は氏名・連絡先を含む",
+  "summary": "ECサイトの運営に使う外部サービスが12月10日に不正アクセスを受け、顧客情報の一部が流出した。対象はECサイトの利用者ID1,822件と、氏名・電話番号・メールアドレス・顧客番号などを含む27件。ECサイト本体への不正ログインは確認されていない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ECサイトの運営に使う外部サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1822,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ECサイトの利用者ID。"
+    },
+    {
+      "count": 27,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名・電話番号・メールアドレスなどを含む顧客情報。"
+    }
+  ],
+  "data_types": [
+    "EC ID",
+    "顧客番号",
+    "氏名",
+    "都道府県",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.suntory-kenko.com/static/docs/information/20261210.pdf",
+      "type": "official",
+      "title": "第二報：不正アクセスによるECサイト個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "アプリ「Comado」の事案（suntory-wellness-comado-20261209）とは別。"
+}

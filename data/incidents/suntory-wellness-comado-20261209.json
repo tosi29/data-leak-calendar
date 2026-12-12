@@ -1,0 +1,56 @@
+{
+  "id": "suntory-wellness-comado-20261209",
+  "organization": {
+    "name": "サントリーウエルネス（Comado）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリ「Comado」への不正アクセスで顧客番号など最大834,754件が漏えいした可能性",
+  "summary": "アプリ「Comado」が12月7日に不正アクセスを受け、最大834,754件のセッションID・アプリ内ID・顧客番号・記事の著者名が漏えいした可能性がある。顧客の氏名・連絡先・カード番号の漏えいは確認されていない。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-07",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アプリ「Comado」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 834754,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "セッションID",
+    "Comado ID",
+    "顧客番号",
+    "記事の著者名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.suntory-kenko.com/static/docs/information/20261209.pdf",
+      "type": "official",
+      "title": "第一報：不正アクセスによるComado個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.suntory-kenko.com/information/279/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "KARTEの事案（suntory-wellness-comado-karte-20261119）とECサイトの事案（suntory-wellness-ec-20261210）とは別。"
+}
