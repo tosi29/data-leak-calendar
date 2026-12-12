@@ -1,0 +1,46 @@
+{
+  "id": "cs-e8741fc4-20261030",
+  "organization": {
+    "name": "ハンコヤドットコム",
+    "sector": "企業・団体"
+  },
+  "title": "ユミルリンクのメール配信サービス「Cuenote FC」への不正アクセスで14,296件のメール配信先の情報が漏えい",
+  "summary": "ユミルリンクのメール配信サービス「Cuenote FC」が第三者による不正アクセスを受けた。14,296件のメール配信先の情報の漏えいが確認された。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ユミルリンクのメール配信サービス「Cuenote FC」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14296,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメール配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ユミルリンク株式会社",
+  "sources": [
+    {
+      "url": "https://www.hankoya.org/contents/press/20261030.html",
+      "type": "official",
+      "title": "当社が利用する外部メール配信サービス「Cuenote FC」への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ymirlink-cuenote-20261019）と対象が重複する。"
+}

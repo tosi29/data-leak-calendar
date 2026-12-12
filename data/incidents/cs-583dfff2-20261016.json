@@ -1,0 +1,51 @@
+{
+  "id": "cs-583dfff2-20261016",
+  "organization": {
+    "name": "気仙沼・本吉地域広域行政事務組合消防本部",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで193人の登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。193人の登録者の情報が漏えいした可能性がある。対象は氏名、電話番号、FAX番号、メールアドレス、生年月日、性別。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 193,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://km-fire.jp/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E7%99%BB%E9%8C%B2%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E6%B4%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+      "type": "official",
+      "title": "不正アクセスによる登録情報の漏洩について",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

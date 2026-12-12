@@ -1,0 +1,47 @@
+{
+  "id": "cs-eea52354-20261111",
+  "organization": {
+    "name": "Ronique Store",
+    "sector": "企業・団体"
+  },
+  "title": "商品発送を委託するオープンロジのシステムへの不正アクセスで商品の届け先情報に漏えいのおそれ",
+  "summary": "商品発送を委託するオープンロジのシステムが第三者による不正アクセスを受けた。商品の届け先情報が漏えいした可能性がある。対象は注文内容、届け先情報。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "商品発送を委託するオープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "注文内容",
+    "届け先情報"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.ronique.net/pages/notice",
+      "type": "official",
+      "title": "配送業務委託先（株式会社オープンロジ）への不正アクセスによるお客様情報の漏えいの可能性について【第一報】",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（openlogi-system-20261111）と対象が重複する。"
+}

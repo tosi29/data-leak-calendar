@@ -1,0 +1,50 @@
+{
+  "id": "cm-c59d7f15-20260812",
+  "organization": {
+    "name": "名古屋鉄道（WEB ナビ名鉄のハイキング）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先名鉄協商へのランサムウェア攻撃で賞品申込者の情報に漏えいの可能性",
+  "summary": "2023年6月から2026年5月までにハイキングの賞品引き換えを申し込んだ人が対象。流出や公開の事実は確認されていない。",
+  "published_on": "2026-08-12",
+  "first_published_on": "2026-08-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-08-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先名鉄協商のサーバーへのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ポイント情報"
+  ],
+  "related_vendor": "名鉄協商株式会社",
+  "sources": [
+    {
+      "url": "https://www.meitetsu.co.jp/info/20260812_apology_and_notice.pdf",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-08-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

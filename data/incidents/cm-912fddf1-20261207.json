@@ -1,0 +1,50 @@
+{
+  "id": "cm-912fddf1-20261207",
+  "organization": {
+    "name": "官澤綜合法律事務所",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信「メール商人」への不正アクセスで配信先の情報が漏えい",
+  "summary": "メールマガジンの配信に使う「メール商人」が11月12日に不正アクセスを受けた。アドレスのほか、任意で登録された氏名や住所なども含む。法律相談の内容は含まれない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「メール商人」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "会社名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社イー・エム・ズィー",
+  "sources": [
+    {
+      "url": "https://www.kanzawa-lo.com/news/6163/",
+      "type": "official",
+      "title": "【重要】メールマガジン配信アドレス等個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（emz-mshonin-20261113）と対象が重複する。"
+}

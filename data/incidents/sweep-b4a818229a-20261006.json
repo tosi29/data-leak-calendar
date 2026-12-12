@@ -1,0 +1,54 @@
+{
+  "id": "sweep-b4a818229a-20261006",
+  "organization": {
+    "name": "豊田市消防本部",
+    "sector": "自治体"
+  },
+  "title": "火元の住所や周辺96世帯の住宅地図を報道機関22社へFAXで誤送信",
+  "summary": "火災出動の文書を報道機関22社へ誤って送り、火元者1人の名字と住所、周辺96世帯の住宅地図情報が伝わった。",
+  "published_on": "2026-10-06",
+  "first_published_on": "2026-10-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "FAX送信時の送信先確認の不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "火元者。"
+    },
+    {
+      "count": 96,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "住宅地図に載った周辺世帯。"
+    }
+  ],
+  "data_types": [
+    "名字",
+    "住所",
+    "住宅地図情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.toyota.aichi.jp/pressrelease/1080326/1080445.html",
+      "type": "official",
+      "title": "火災出動に係る個人情報を含む文書のファクス誤送信について",
+      "published_on": "2026-10-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

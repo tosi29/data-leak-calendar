@@ -1,0 +1,46 @@
+{
+  "id": "sweep-6bbf3e2df6-20261207",
+  "organization": {
+    "name": "文京区（地域学校協働本部）",
+    "sector": "自治体"
+  },
+  "title": "地域コーディネーター55人へのメールでアドレス57件を宛先欄に表示",
+  "summary": "事業ガイドの原稿作成を依頼するメールを、宛先欄にアドレスを入れて送信した。当日に謝罪と削除依頼を行った。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCで送るべきメールを宛先欄で送信。"
+  },
+  "impact": [
+    {
+      "count": 55,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "アドレスを表示された対象者。メールアドレスは57件。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.bunkyo.lg.jp/kuseijouhou/kouhou/houdou/r08/12/p008302.html",
+      "type": "official",
+      "title": "地域学校協働本部事業における個人情報の誤送信事案の発生について",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

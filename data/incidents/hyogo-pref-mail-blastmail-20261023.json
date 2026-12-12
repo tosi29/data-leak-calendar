@@ -1,0 +1,59 @@
+{
+  "id": "hyogo-pref-mail-blastmail-20261023",
+  "organization": {
+    "name": "兵庫県（公民連携・介護・入札参加者向けメール）",
+    "sector": "自治体"
+  },
+  "title": "「ブラストメール」への不正アクセスで3種類の配信先アドレスに漏えいの可能性",
+  "summary": "県の情報発信に使う「ブラストメール」が不正アクセスを受け、公民連携ニュースの読者約2,000件、介護事業所約8,500件、入札参加資格者約4,200件のアドレスが漏えいした可能性がある。大半は企業や事業所の代表アドレスで、一部に担当者個人のアドレスを含む。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "「ひょうごSDGs公民連携ニュース」の読者。"
+    },
+    {
+      "count": 8500,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "介護保険サービス事業所の連絡先。"
+    },
+    {
+      "count": 4200,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "入札参加資格者の連絡先。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会社名"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://web.pref.hyogo.lg.jp/ks04/kisyahappyou_jyouhourouei.html",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスに伴うメールアドレス漏えいの可能性について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-0d19f1de-20261022",
+  "organization": {
+    "name": "あきる野市（職員参集システム）",
+    "sector": "自治体"
+  },
+  "title": "職員参集システムの市アカウントへの不正アクセスで職員情報が漏えい",
+  "summary": "スパイラルローキャスが運営する職員参集システムで、市のアカウントが不正アクセスを受けた。市民の情報は含まれない。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "職員参集システム上の市アカウントへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "職員番号",
+    "所属部署",
+    "パスワード",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社スパイラルローキャス",
+  "sources": [
+    {
+      "url": "https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000020/20347/20261022.pdf",
+      "type": "official",
+      "title": "職員参集システムへの不正アクセスについて",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（spiral-locas-20261022）と対象が重複する。"
+}

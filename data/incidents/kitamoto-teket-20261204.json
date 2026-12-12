@@ -1,0 +1,47 @@
+{
+  "id": "kitamoto-teket-20261204",
+  "organization": {
+    "name": "北本市文化センター（teket）",
+    "sector": "自治体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスで公演申込者の情報8件が漏えい",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、公演申込者の情報8件が漏えいした。対象は氏名・メールアドレス。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした申込者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.city.kitamoto.lg.jp/oshirase/19755.html",
+      "type": "official",
+      "title": "電子チケットサービス「teket」への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

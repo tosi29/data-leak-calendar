@@ -1,0 +1,57 @@
+{
+  "id": "iwakuni-remoccho-studio-20261031",
+  "organization": {
+    "name": "岩国市（リモートワーク推進プログラム）",
+    "sector": "自治体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで申込み・問い合わせ情報に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、申込み・問い合わせ情報が漏えいした可能性がある。対象は氏名・年代・住所・メールアドレス・電話番号・自由記入の内容。",
+  "published_on": "2026-10-31",
+  "first_published_on": "2026-10-31",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "年代",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "自由記入の内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.iwakuni.lg.jp/soshiki/38/121837.html",
+      "type": "official",
+      "title": "Studioへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-05",
+      "summary": "第二報を公表し、登録者へ注意喚起のメールを送信した。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cs-e1d6e4e3-20260924",
+  "organization": {
+    "name": "ファーストキャビン",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-09-24",
+  "first_published_on": "2026-09-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-09-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://first-cabin.jp/%E3%80%90%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91/",
+      "type": "official",
+      "title": "【重要なお知らせ】当ホテルや予約サイトを装ったフィッシング詐欺に関しまして",
+      "published_on": "2026-09-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（temairazu-20260928）と対象が重複する。"
+}

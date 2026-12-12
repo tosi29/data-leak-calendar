@@ -1,0 +1,56 @@
+{
+  "id": "cm-e6628615-20260918",
+  "organization": {
+    "name": "奈良県（薬務・衛生課）",
+    "sector": "自治体"
+  },
+  "title": "医薬品の申請データを移すUSBメモリを紛失 363名分の個人情報を取り扱い",
+  "summary": "国の電子申請システムと県の端末の間でデータを渡すためのUSBメモリが所在不明になった。法人15社分の製品情報も扱っていた。保存データは暗号化され、使用にはパスワードが必要。",
+  "published_on": "2026-09-18",
+  "first_published_on": "2026-09-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-18",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "使用後に所定の場所へ戻す課内規定の不徹底。"
+  },
+  "impact": [
+    {
+      "count": 363,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "USBメモリで取り扱った個人情報の対象者。"
+    },
+    {
+      "count": 15,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "製造品目などの情報を取り扱った法人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "申請担当者の情報",
+    "製造品目情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.nara.lg.jp/documents/26253/0918hp.pdf",
+      "type": "official",
+      "title": "USBメモリの紛失について",
+      "published_on": "2026-09-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

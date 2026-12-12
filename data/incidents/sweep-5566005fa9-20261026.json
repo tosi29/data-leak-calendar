@@ -1,0 +1,46 @@
+{
+  "id": "sweep-5566005fa9-20261026",
+  "organization": {
+    "name": "オークファン",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信システム「Cuenote」への不正アクセスでメール配信先情報が漏えい",
+  "summary": "利用するメール配信システム「Cuenote」が第三者による不正アクセスを受け、メール配信先情報が漏えいした。対象はメールアドレス。11月2日の第二報で、配信先アドレスの流出を確認したと公表した。",
+  "published_on": "2026-10-26",
+  "first_published_on": "2026-10-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ユミルリンクのプログラムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ユミルリンク株式会社",
+  "sources": [
+    {
+      "url": "https://help.aucfan.com/hc/ja/articles/63447246532633",
+      "type": "official",
+      "title": "メール配信システムへの不正アクセスに伴う情報漏えいの可能性について",
+      "published_on": "2026-10-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ymirlink-cuenote-20261019）と対象が重複する。"
+}

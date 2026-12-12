@@ -1,0 +1,50 @@
+{
+  "id": "cs-b3ac379f-20261002",
+  "organization": {
+    "name": "クォードインyokote",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。対象は氏名、メールアドレス、宿泊施設名、宿泊日、宿泊料金。",
+  "published_on": "2026-10-02",
+  "first_published_on": "2026-10-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "宿泊施設名",
+    "宿泊日",
+    "宿泊料金"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://4inn.jp/news/%e3%80%90%e7%b6%9a%e5%a0%b1%e3%83%bb%e9%87%8d%e8%a6%81%e3%80%91%e5%bc%8a%e7%a4%be%e9%81%8b%e5%96%b6%e3%83%9b%e3%83%86%e3%83%ab%e3%82%92%e8%a3%85%e3%81%a3%e3%81%9f%e4%b8%8d%e5%af%a9%e3%81%aa%e3%83%a1/",
+      "type": "official",
+      "title": "【続報・重要】弊社運営ホテルを装った不審なメッセージにご注意ください（システム提供元における情報流出の可能性について）",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（temairazu-20260928）と対象が重複する。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sweep-d97e393094-20261211",
+  "organization": {
+    "name": "山形県（看護職員研修・manaable）",
+    "sector": "自治体"
+  },
+  "title": "研修管理システム「manaable」への不正アクセスで3,633人分の研修受講者の情報に漏えいの可能性",
+  "summary": "利用する研修管理システム「manaable」が第三者による不正アクセスを受け、3,633人分の研修受講者の情報が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号・生年月日・性別・住所。県が看護協会に委託する研修の延べ人数。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「manaable」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3633,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html",
+      "type": "official",
+      "title": "看護職員向け研修事業における個人情報漏えいの可能性について",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（manaable-platform-20261202）と対象が重複する。"
+}

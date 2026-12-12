@@ -1,0 +1,48 @@
+{
+  "id": "sweep-3bb651de34-20261013",
+  "organization": {
+    "name": "川島町（かわべえメール等）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで登録者情報約7,671件に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、登録者情報約7,671件が漏えいした可能性がある。対象はメールアドレス・氏名・電話番号。町のメールと学校の緊急メールの登録分が対象。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7671,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.kawajima.saitama.jp/item/15707.htm",
+      "type": "official",
+      "title": "メール配信システムの不正アクセスによる個人情報漏洩の可能性について/ 川島町",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

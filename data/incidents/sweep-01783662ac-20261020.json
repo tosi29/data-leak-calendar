@@ -1,0 +1,50 @@
+{
+  "id": "sweep-01783662ac-20261020",
+  "organization": {
+    "name": "LayerX（コーポレートサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報最大2,295件に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報最大2,295件が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号・会社名・問い合わせ内容。2022年6月から2023年11月までの問い合わせが対象。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2295,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "会社名",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://layerx.co.jp/news/202610201500/",
+      "type": "official",
+      "title": "当社が利用するクラウドサービス「Studio」への不正アクセスに伴う、当社コーポレートサイトのお問い合わせ情報の漏えいの可能性に関するお知らせ / ニュース / 株式会社LayerX",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

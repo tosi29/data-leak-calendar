@@ -1,0 +1,46 @@
+{
+  "id": "cs-72e59560-20261015",
+  "organization": {
+    "name": "秋田ケーブルテレビ",
+    "sector": "企業・団体"
+  },
+  "title": "スマートフォン向けオプションサービスの提供元ソースネクストへの不正アクセスでオプションサービスの利用者の情報が漏えい",
+  "summary": "スマートフォン向けオプションサービスの提供元ソースネクストが第三者による不正アクセスを受けた。オプションサービスの利用者の情報の漏えいが確認された。対象はメールアドレス。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "スマートフォン向けオプションサービスの提供元ソースネクストへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ソースネクスト株式会社",
+  "sources": [
+    {
+      "url": "https://www.cna.ne.jp/catv-page/oshirase/54410",
+      "type": "official",
+      "title": "当社スマホサービスオプションの「スマートフォンセキュリティ」の情報漏えいの可能性について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（sourcenext-20261015）と対象が重複する。"
+}

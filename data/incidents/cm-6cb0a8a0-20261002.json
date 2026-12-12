@@ -1,0 +1,46 @@
+{
+  "id": "cm-6cb0a8a0-20261002",
+  "organization": {
+    "name": "福岡市（港湾空港局）",
+    "sector": "自治体"
+  },
+  "title": "港湾統計調査の関係者へのメールでアドレス45件を表示",
+  "summary": "BCCに入れるべき宛先を互いに見える状態で送った。45件のうち25件が個人情報に当たる。",
+  "published_on": "2026-10-02",
+  "first_published_on": "2026-10-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先をBCCに入れなかった一斉送信。"
+  },
+  "impact": [
+    {
+      "count": 45,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "受信者に表示されたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/261002_kojinjohoryuushutsujian.pdf",
+      "type": "official",
+      "title": "メールアドレスの流出について",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

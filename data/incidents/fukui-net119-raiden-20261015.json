@@ -1,0 +1,44 @@
+{
+  "id": "fukui-net119-raiden-20261015",
+  "organization": {
+    "name": "福井市（NET119）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスでNET119登録者の情報への影響を調査中",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、NET119登録者の情報に影響があるかを調査している。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "影響範囲は調査中。"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.fukui.lg.jp/kurasi/bosai/syoubo/p073469.html",
+      "type": "official",
+      "title": "情報配信システムへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

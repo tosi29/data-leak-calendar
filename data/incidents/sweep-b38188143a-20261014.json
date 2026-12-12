@@ -1,0 +1,48 @@
+{
+  "id": "sweep-b38188143a-20261014",
+  "organization": {
+    "name": "茨城県（営繕課）",
+    "sector": "自治体"
+  },
+  "title": "低入札価格調査の通知を別の業者へFAXで誤送信",
+  "summary": "開札した工事の低入札価格調査の通知をFAXで送る際、別の工事の調査対象者宛ての通知を添付した。業者名、代表者名、入札に関する情報が第三者に伝わった。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-07",
+  "detected_on": "2026-10-07",
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "FAX送信時の添付書類の取り違え。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "通知に記載された業者。"
+    }
+  ],
+  "data_types": [
+    "業者名",
+    "代表者名",
+    "入札情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261014eizen.pdf",
+      "type": "official",
+      "title": "誤送信による入札関連情報の漏えいについて",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

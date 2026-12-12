@@ -1,0 +1,51 @@
+{
+  "id": "cs-f3667875-20261020",
+  "organization": {
+    "name": "エコリング",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理に使う「WASABI SWITCH」への不正アクセスで注文情報に漏えいのおそれ",
+  "summary": "受注管理に使う「WASABI SWITCH」が第三者による不正アクセスを受けた。注文情報が漏えいした可能性がある。対象は氏名、住所、電話番号、メールアドレス、注文内容、届け先情報。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-14",
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "受注管理に使う「WASABI SWITCH」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容",
+    "届け先情報"
+  ],
+  "related_vendor": "株式会社ワサビ",
+  "sources": [
+    {
+      "url": "https://ecoring.co.jp/2026/10/20/209245/",
+      "type": "official",
+      "title": "【重要】WASABI SWITCHへの不正アクセスに伴う個人情報流出の可能性と、不審なメールに関するお知らせ",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（wasabi-switch-20261016）と対象が重複する。"
+}

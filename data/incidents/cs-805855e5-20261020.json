@@ -1,0 +1,46 @@
+{
+  "id": "cs-805855e5-20261020",
+  "organization": {
+    "name": "鹿児島テレビ放送",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで13件のフォーム送信情報に漏えいのおそれ",
+  "summary": "ウェブサイト制作サービス「Studio」が第三者による不正アクセスを受けた。13件のフォーム送信情報が漏えいした可能性がある。対象は氏名。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 13,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがあるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.kts-tv.co.jp/plus/single.html?id=277",
+      "type": "official",
+      "title": "不正アクセスに伴う個人情報流出の可能性について",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

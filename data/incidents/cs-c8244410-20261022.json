@@ -1,0 +1,46 @@
+{
+  "id": "cs-c8244410-20261022",
+  "organization": {
+    "name": "iichi",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで162,269件のメール配信先の情報が漏えい",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。162,269件のメール配信先の情報の漏えいが確認された。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 162269,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメール配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.iichi.com/news/4yfazxd21q",
+      "type": "official",
+      "title": "【重要】メール配信サービスへの不正アクセスによる情報漏えいについて（続報・既報の訂正）",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

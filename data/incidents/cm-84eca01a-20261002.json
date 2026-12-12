@@ -1,0 +1,53 @@
+{
+  "id": "cm-84eca01a-20261002",
+  "organization": {
+    "name": "呉信用金庫（顧客情報の紛失）",
+    "sector": "企業・団体"
+  },
+  "title": "顧客情報を記載した書類を紛失 最大350先と21先が対象",
+  "summary": "広島のローンセンターの預り証綴り7冊と、呉のローンセンターの文書発送管理簿3枚が対象。職員が誤って廃棄した可能性があるとしている。",
+  "published_on": "2026-10-02",
+  "first_published_on": "2026-10-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-02",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "店舗で保管していた書類の紛失。"
+  },
+  "impact": [
+    {
+      "count": 350,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "紛失した書類に記載された取引先。"
+    },
+    {
+      "count": 21,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "別の書類に記載された取引先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "取引内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kure-shinkin.jp/notice/2026/pdf/20261002_risk_customer.pdf",
+      "type": "official",
+      "title": "お客さま情報の紛失について",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

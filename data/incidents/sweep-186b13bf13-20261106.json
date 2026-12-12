@@ -1,0 +1,53 @@
+{
+  "id": "sweep-186b13bf13-20261106",
+  "organization": {
+    "name": "高槻市（市立中学校）",
+    "sector": "教育・研究"
+  },
+  "title": "授業中に小テストの点数12人分と成績資料14人分を教室のスクリーンに投影",
+  "summary": "教員がパソコンで過去の小テストの結果を見た際、プロジェクターとの無線接続を切っておらず、複数の生徒の目に触れた。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-13",
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "プロジェクターとの接続の解除漏れ。"
+  },
+  "impact": [
+    {
+      "count": 12,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "小テストの点数が表示された生徒。"
+    },
+    {
+      "count": 14,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "成績資料が表示された生徒。"
+    }
+  ],
+  "data_types": [
+    "小テストの点数",
+    "成績資料"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.takatsuki.osaka.jp/uploaded/attachment/71865.pdf",
+      "type": "official",
+      "title": "市立中学校における個人情報の漏えいについて",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

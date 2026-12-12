@@ -1,0 +1,49 @@
+{
+  "id": "sweep-6813c84057-20261021",
+  "organization": {
+    "name": "ベイジ",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報が漏えいした可能性がある。対象は氏名・メールアドレス・志望動機・自己紹介。採用サイトのエントリーと面談申込みが対象。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "志望動機",
+    "自己紹介"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://baigie.me/news/20261021-9254/",
+      "type": "official",
+      "title": "当社採用サイトのフォームに関する個人情報流出の可能性についてのお知らせとお詫び",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

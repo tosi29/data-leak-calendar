@@ -1,0 +1,51 @@
+{
+  "id": "sweep-4e50fbe6b9-20261022",
+  "organization": {
+    "name": "レベルエンター（AI.R-Scorer）",
+    "sector": "企業・団体"
+  },
+  "title": "採点サービス「AI.R-Scorer」のサーバー侵害で教職員・生徒の情報に漏えいのおそれ",
+  "summary": "2025年12月5日にウェブアプリの基盤ソフトの脆弱性を悪用され、遠隔操作のプログラムを置かれた。2026年10月21日に見つかるまで、教職員や生徒の情報、答案、採点結果などを取得できる状態だった。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2025-12-05",
+  "detected_on": "2026-10-21",
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブアプリの基盤ソフトウェアの脆弱性の悪用。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "パスワードのハッシュ値",
+    "学籍番号",
+    "学校名",
+    "答案・採点結果"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://levelenter.com/posts/MjUPeYGD",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

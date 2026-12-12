@@ -1,0 +1,52 @@
+{
+  "id": "sweep-1dabaa588b-20261015",
+  "organization": {
+    "name": "大隅肝属地区消防組合（NET119）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスでNET119登録者の情報に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、NET119登録者の情報が漏えいした可能性がある。対象は氏名・生年月日・性別・住所・電話番号・メールアドレスなど。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "FAX番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.kinko.lg.jp/somu-h/somu/bousai.html",
+      "type": "official",
+      "title": "錦江町／NET119システム委託先における不正アクセス事案の発生について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

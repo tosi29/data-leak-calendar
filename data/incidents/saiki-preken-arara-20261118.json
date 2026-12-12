@@ -1,0 +1,52 @@
+{
+  "id": "saiki-preken-arara-20261118",
+  "organization": {
+    "name": "佐伯市（さいきプレ券）",
+    "sector": "自治体"
+  },
+  "title": "「アララメッセージ」への不正アクセスで利用者・取扱店舗のアドレス1,705件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、利用者・取扱店舗のアドレス1,705件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1705,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "電子商品券の利用者のメールアドレス。"
+    },
+    {
+      "count": 281,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取扱店舗のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.saiki.oita.jp/kiji00312160/index.html",
+      "type": "official",
+      "title": "【電子プレミアム商品券】外部メール配信サービス事業者への不正アクセスによる個人情報（メールアドレス）の漏えいについて【第2報】 / 佐伯市",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

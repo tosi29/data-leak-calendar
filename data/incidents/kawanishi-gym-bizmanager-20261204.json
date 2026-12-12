@@ -1,0 +1,50 @@
+{
+  "id": "kawanishi-gym-bizmanager-20261204",
+  "organization": {
+    "name": "川西市市民体育館",
+    "sector": "自治体"
+  },
+  "title": "指定管理者ミズノの施設運営管理システム「BIZ MANAGER」への不正アクセスで利用者の情報102件に漏えいの可能性",
+  "summary": "利用する指定管理者ミズノの施設運営管理システム「BIZ MANAGER」が第三者による不正アクセスを受け、利用者の情報102件が漏えいした可能性がある。対象は氏名・生年月日・住所・電話番号・メールアドレス。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "管理画面への第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 102,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいまたは漏えいした可能性があるイベント参加者情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kawanishi.hyogo.jp/kurashi/shimin/sports/osirase/1026012.html",
+      "type": "official",
+      "title": "施設運営管理システムへの不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（mizuno-bizmanager-20261127）と対象が重複する。"
+}

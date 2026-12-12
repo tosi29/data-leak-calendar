@@ -1,0 +1,50 @@
+{
+  "id": "cm-38689442-20261102",
+  "organization": {
+    "name": "鹿児島市（危機管理課）",
+    "sector": "自治体"
+  },
+  "title": "避難計画の様式ファイルの非表示シートに457人の個人情報",
+  "summary": "市のサイトの福祉専門職向けページに載せたエクセルの様式に、避難で支援が必要な人と支援者の情報が残っていた。掲載は2025年10月ごろからで、利用者の連絡で判明した。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-31",
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "非表示シートに個人情報が残るファイルの掲載。"
+  },
+  "impact": [
+    {
+      "count": 457,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "要支援者132人と避難支援者325人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "障害等級"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kagoshima.lg.jp/soumu/soumu/soumu/documents/roueikouhyou33.pdf",
+      "type": "official",
+      "title": "避難行動要支援者に係る情報の市ホームページにおける誤掲載",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sweep-75fe40ae22-20261020",
+  "organization": {
+    "name": "埼玉県（ぷらっとさいたま）",
+    "sector": "自治体"
+  },
+  "title": "メール配信システム「Cuenote」への不正アクセスで669人分の情報サイト登録者の情報に漏えいの可能性",
+  "summary": "利用するメール配信システム「Cuenote」が第三者による不正アクセスを受け、669人分の情報サイト登録者の情報が漏えいした可能性がある。対象は氏名・メールアドレス・法人名・業種。受託者ナレッジクライマーが使う配信システムの侵害で、スマート農業の情報サイトの登録者が対象。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ユミルリンクのプログラムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 669,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "法人名",
+    "業種"
+  ],
+  "related_vendor": "ユミルリンク株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/a0903/news/page/news2026102001.html",
+      "type": "official",
+      "title": "ユミルリンク株式会社で発生した不正アクセスに伴う個人情報流出の可能性について",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ymirlink-cuenote-20261019）と対象が重複する。"
+}

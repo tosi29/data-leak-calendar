@@ -1,0 +1,54 @@
+{
+  "id": "cm-24cd529f-20261021",
+  "organization": {
+    "name": "モニタス（Qzoo）",
+    "sector": "企業・団体"
+  },
+  "title": "アンケートサイト「Qzoo」への不正アクセスで会員情報約40万件に漏えいの可能性",
+  "summary": "システムの脆弱性を突かれ、SQLインジェクションでデータベースを閲覧・更新された。連絡先のほか、年収などのアンケート回答や口座情報も含む。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性を悪用したSQLインジェクション。"
+  },
+  "impact": [
+    {
+      "count": 400000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "10月17日時点で保有していた全会員情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会員ID",
+    "パスワード",
+    "口座情報",
+    "年収・職業などの回答"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://monitas.co.jp/news/security-notice-20261021.html",
+      "type": "official",
+      "title": "当社が運営するアンケートサイト「Qzoo」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

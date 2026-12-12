@@ -1,0 +1,46 @@
+{
+  "id": "sweep-8ae0d3374f-20261022",
+  "organization": {
+    "name": "サンライズプロモーション東京",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象はメールアドレス。自社の配信先が対象に含まれるかは確認中。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://sunrisetokyo.com/news/37741/",
+      "type": "official",
+      "title": "外部メール配信サービスへの不正アクセスに伴うお客様情報の漏えいの可能性について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

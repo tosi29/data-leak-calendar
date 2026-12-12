@@ -1,0 +1,49 @@
+{
+  "id": "sweep-13f76aa246-20261210",
+  "organization": {
+    "name": "フェニックス・シーガイア・リゾート",
+    "sector": "企業・団体"
+  },
+  "title": "予約受付に使うアクティバリューズのシステムへの不正アクセスで申込情報最大19,034件に漏えいのおそれ",
+  "summary": "予約・問い合わせの受付に使う外部システムの運営会社アクティバリューズが12月5日に不正アクセスを確認し、申込情報が漏えいしたおそれがある。イベント・キャンペーン17,947件、アクティビティ683件、ゴルフコンペ329件、ブライダル75件で、同じ人の複数申込みを含む。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アクティバリューズの「talkappi」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 19034,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれがある申込情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://seagaia.co.jp/information/1628",
+      "type": "official",
+      "title": "【重要】業務委託先システムへの不正アクセスに伴う個人情報漏洩の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（activalues-talkappi-20261208）と対象が重複する。"
+}

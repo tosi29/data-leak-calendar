@@ -1,0 +1,51 @@
+{
+  "id": "sweep-5f40311b33-20261018",
+  "organization": {
+    "name": "はぴっく（オリジナルおみくじ製作所）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報約1,350件に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報約1,350件が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号・住所・会社名・要望。2023年6月以降の問い合わせと見積もりが対象。",
+  "published_on": "2026-10-18",
+  "first_published_on": "2026-10-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1350,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "会社名",
+    "要望"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://original-omikuji.com/posts/20261018",
+      "type": "official",
+      "title": "【重要】ウェブサイト制作サービス「Studio」への不正アクセスに伴う、お客様情報流出の可能性について(お詫びとお知らせ)",
+      "published_on": "2026-10-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

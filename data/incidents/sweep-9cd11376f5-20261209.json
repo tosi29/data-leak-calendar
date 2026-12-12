@@ -1,0 +1,53 @@
+{
+  "id": "sweep-9cd11376f5-20261209",
+  "organization": {
+    "name": "出光興産（idemitsu オートシェア）",
+    "sector": "企業・団体"
+  },
+  "title": "カーシェア「idemitsu オートシェア」への不正アクセスで2,997件の個人情報が漏えい",
+  "summary": "11月29日に通常と異なるアクセスを検知し、12月3日に漏えいを確認してサービスを一時停止した。対象は会員1,523件と、緊急連絡先として登録された1,474件。一部はカードのブランドと下4桁も含む。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-29",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 2997,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員1,523件と緊急連絡先1,474件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "運転免許証番号",
+    "緊急連絡先"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.idemitsu.com/jp/information/2026/261209.pdf",
+      "type": "official",
+      "title": "「idemitsu オートシェア」への不正アクセスによる個人情報漏えいについて（第一報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

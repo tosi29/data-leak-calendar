@@ -1,0 +1,52 @@
+{
+  "id": "cm-833a8bfb-20261211",
+  "organization": {
+    "name": "西松屋チェーン",
+    "sector": "企業・団体"
+  },
+  "title": "不正アクセスで会員情報最大約214万件が流出 出産予定月や子の生年月も",
+  "summary": "12月7日から8日にかけて不正アクセスを受けた。会員番号、メールアドレス、ポイント情報なども含む。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-07",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 2140000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "流出した会員情報。"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "メールアドレス",
+    "郵便番号",
+    "出産予定月",
+    "子の性別・生年月",
+    "ポイント情報",
+    "LINE識別ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "type": "official",
+      "title": "不正アクセスによる会員情報の流出について",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

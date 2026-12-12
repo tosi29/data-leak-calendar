@@ -1,0 +1,53 @@
+{
+  "id": "sweep-61fb99da60-20261112",
+  "organization": {
+    "name": "eBay Japan（Qoo10）",
+    "sector": "企業・団体"
+  },
+  "title": "ショッピングモール「Qoo10」への不正アクセスで会員の個人情報の一部が閲覧される",
+  "summary": "11月6日に外部の第三者がシステムに不正アクセスし、個人情報の一部が閲覧された。対象人数は調査中。決済情報とパスワードの漏えいを示す証拠は確認されていない。認証トークンを無効化し、強制ログアウトを行った。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-06",
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は調査中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "連絡先",
+    "生年月日",
+    "性別",
+    "住所",
+    "身体的特徴（任意入力）",
+    "IPアドレス",
+    "ポイント残高"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.qoo10.jp/gmkt.inc/Main/PopupNotice.aspx?nid=6246",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の閲覧について",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

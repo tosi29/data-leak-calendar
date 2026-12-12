@@ -1,0 +1,46 @@
+{
+  "id": "cm-2e5da52e-20261126",
+  "organization": {
+    "name": "alba lab（アルバラボ）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信「メール商人」への不正アクセスでメールアドレス4,708件が漏えい",
+  "summary": "2024年8月5日時点で登録していた配信先のアドレスが対象。当初は流出なしと案内していたが、提供元の追加調査で判明した。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「メール商人」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4708,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社イー・エム・ズィー",
+  "sources": [
+    {
+      "url": "https://www.albalab.co.jp/archives/24840",
+      "type": "official",
+      "title": "【重要】メール配信サービス「メール商人」への不正アクセスによる弊社顧客情報の流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（emz-mshonin-20261113）と対象が重複する。"
+}

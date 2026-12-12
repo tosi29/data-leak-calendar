@@ -1,0 +1,46 @@
+{
+  "id": "cm-bf43ee45-20261014",
+  "organization": {
+    "name": "TWIN PLANET（高嶺のなでしこ公式ファンクラブ）",
+    "sector": "企業・団体"
+  },
+  "title": "「FaveConnect」管理画面への不正ログインでファンクラブ会員の情報に閲覧の可能性",
+  "summary": "日テレWandsと提供するファンクラブの管理画面が不正ログインを受けた。退会後6か月以内の人も対象に含まれる。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "「FaveConnect」管理画面への第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会員情報"
+  ],
+  "related_vendor": "株式会社日テレWands",
+  "sources": [
+    {
+      "url": "https://twinplanet.co.jp/5805/",
+      "type": "official",
+      "title": "「高嶺のなでしこオフィシャルファンクラブ」会員様の個人情報が閲覧された可能性に関するお詫びとお知らせ",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ntv-wands-faveconnect-20261014）と対象が重複する。"
+}

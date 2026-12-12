@@ -1,0 +1,46 @@
+{
+  "id": "sweep-8266fa4643-20261104",
+  "organization": {
+    "name": "AIRDO（メール配信先）",
+    "sector": "企業・団体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメール配信先アドレス最大673,920件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メール配信先アドレス最大673,920件が漏えいした。対象はメールアドレス。ワクワクメールなど会員向けメールの配信先が対象。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 673920,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいした情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.airdo.jp/news/2026/news-10708.html",
+      "type": "official",
+      "title": "【重要】メール配信システムへの不正アクセスとメールサービスの再開について",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

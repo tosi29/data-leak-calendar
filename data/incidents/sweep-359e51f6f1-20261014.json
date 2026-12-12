@@ -1,0 +1,51 @@
+{
+  "id": "sweep-359e51f6f1-20261014",
+  "organization": {
+    "name": "トイポ（トイポアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "顧客管理アプリ「トイポアプリ」の脆弱性を突かれ利用者情報が漏えい",
+  "summary": "一部のシステムに、認証済みの利用者がほかの利用者の情報を取得できる脆弱性があり、実際に取得された記録があった。10月4日に確認し、脆弱性は修正した。対象人数は公式ページに示されていない。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-04",
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "認証済みの利用者がほかの利用者の情報を取得できる脆弱性。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "電話番号",
+    "ユーザーID",
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://toypo.notion.site/3f481a88502580f29a39d3eb439ee785",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "利用企業の公表分（jrkyushu-food-toypo-20261013）と対象が重複する。"
+}

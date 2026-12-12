@@ -1,0 +1,52 @@
+{
+  "id": "cm-796c8bf3-20261014",
+  "organization": {
+    "name": "長門市（Net119緊急通報システム）",
+    "sector": "自治体"
+  },
+  "title": "Net119の提供事業者への不正アクセスで利用者11人の情報に漏えいの可能性",
+  "summary": "市消防本部が使う緊急通報システムの事業者が不正アクセスを受けた。影響範囲は事業者が調べている。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "Net119の提供事業者への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 11,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいの可能性がある利用者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "FAX番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagato.yamaguchi.jp/site/shoubou/71093.html",
+      "type": "official",
+      "title": "Net119緊急通報システムの不正アクセスに伴う情報漏洩の可能性について",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

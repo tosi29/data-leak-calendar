@@ -1,0 +1,51 @@
+{
+  "id": "cm-ceb3c374-20260414",
+  "organization": {
+    "name": "STARTDASH（Kyuun）",
+    "sector": "企業・団体"
+  },
+  "title": "管理画面のログが外部から閲覧でき39,267名の情報に漏えいの可能性",
+  "summary": "内部のログ管理画面に第三者が無断でアクセスできる状態だった。海外サイトで販売されていた見本データと一部が一致した。3月25日以降の利用者が対象。",
+  "published_on": "2026-04-14",
+  "first_published_on": "2026-04-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-04-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "内部ログ管理画面に無断でアクセスできる脆弱性。"
+  },
+  "impact": [
+    {
+      "count": 39267,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいの可能性がある利用者。"
+    }
+  ],
+  "data_types": [
+    "ハンドルネーム",
+    "メールアドレス",
+    "電話番号",
+    "ログインパスワード",
+    "プロフィール情報",
+    "IPアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://startdash.co.jp/customerdata/",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-04-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

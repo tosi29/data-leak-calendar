@@ -1,0 +1,49 @@
+{
+  "id": "cm-a3d38da6-20261209",
+  "organization": {
+    "name": "nol hakone myojindai",
+    "sector": "企業・団体"
+  },
+  "title": "受付フォームに使う「talkappi」への不正アクセスで利用者の情報に漏えいのおそれ",
+  "summary": "6月13日から12月4日までに問い合わせなどのフォームを使った人が対象。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アクティバリューズの「talkappi INQUIRY/ORDER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "フォームの入力内容"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.nolhotels.com/hakone-myojindai/information/detail.php?p=430",
+      "type": "official",
+      "title": "【お詫びとお知らせ】当施設が利用する外部システムへの不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（activalues-talkappi-20261208）と対象が重複する。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cs-c4dff476-20261020",
+  "organization": {
+    "name": "アンカーネットワークサービス",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理に使う「WASABI SWITCH」への不正アクセスで1,011件の注文情報に漏えいのおそれ",
+  "summary": "受注管理に使う「WASABI SWITCH」が第三者による不正アクセスを受けた。1,011件の注文情報が漏えいした可能性がある。対象は氏名、住所、電話番号、メールアドレス。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-14",
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "受注管理に使う「WASABI SWITCH」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1011,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある注文情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ワサビ",
+  "sources": [
+    {
+      "url": "https://www.anchor-net.co.jp/news/2026/10/3024/",
+      "type": "official",
+      "title": "【第1報】弊社が利用する外部受注管理システムへの不正アクセスに伴う、不審なメール（返金案内・LINE誘導）へのご注意のお願い",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（wasabi-switch-20261016）と対象が重複する。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sweep-fbf84c8115-20261211",
+  "organization": {
+    "name": "大阪府（健康経営セミナー2026）",
+    "sector": "自治体"
+  },
+  "title": "委託事業者が使うメール配信サービスへの不正アクセスでセミナー参加者783人の情報が漏えい",
+  "summary": "府、協会けんぽ大阪支部、大阪商工会議所が共催したセミナーの参加者情報が、委託事業者の使う外部メール配信サービスから漏えいした。11月12日に侵入があり、20日に対象と確定した。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託事業者が使う外部メール配信サービスのデータベースへの侵入。"
+  },
+  "impact": [
+    {
+      "count": 783,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした参加者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属企業・団体名",
+    "参加したセミナー"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o100070/prs_51272.html",
+      "type": "official",
+      "title": "「健康経営セミナー2026」参加者情報の漏えいについて",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

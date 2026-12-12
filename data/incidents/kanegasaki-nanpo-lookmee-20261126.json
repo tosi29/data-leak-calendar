@@ -1,0 +1,53 @@
+{
+  "id": "kanegasaki-nanpo-lookmee-20261126",
+  "organization": {
+    "name": "金ケ崎町（南方幼稚園）",
+    "sector": "自治体"
+  },
+  "title": "保育支援アプリ「ルクミー」の提供元が使う「KARTE」への不正アクセスで保護者・園児の情報112件が漏えい",
+  "summary": "利用する保育支援アプリ「ルクミー」の提供元が使う「KARTE」が第三者による不正アクセスを受け、保護者・園児の情報112件が漏えいした。対象はメールアドレス・園児の生年月日。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ルクミーの提供元ユニファが使う「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 112,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいを確認した情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "園児の生年月日"
+  ],
+  "related_vendor": "ユニファ株式会社／株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121000017/",
+      "type": "official",
+      "title": "「ルクミー」外部サービスへの不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "中間報告で112件の漏えいを確認したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（unifa-lookmee-karte-20261117）と対象が重複する。"
+}

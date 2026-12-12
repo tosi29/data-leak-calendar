@@ -1,0 +1,55 @@
+{
+  "id": "cm-8b354027-20261210",
+  "organization": {
+    "name": "楽天証券（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで最大約156.8万件の顧客の年代・性別などに漏えいの可能性",
+  "summary": "別に最大約6.4万件は、ハッシュ化された部店・顧客コードが対象。氏名や連絡先は含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1568000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "年代・性別・生年月などの情報。"
+    },
+    {
+      "count": 64000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "ハッシュ化された部店・顧客コード。"
+    }
+  ],
+  "data_types": [
+    "年代",
+    "性別",
+    "生年月",
+    "ハッシュ化された顧客コード"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "type": "official",
+      "title": "「KARTE」への不正アクセスに関するお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

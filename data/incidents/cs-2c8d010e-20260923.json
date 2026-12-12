@@ -1,0 +1,46 @@
+{
+  "id": "cs-2c8d010e-20260923",
+  "organization": {
+    "name": "ホテルプリヴェ静岡",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。9月21日までに予約し、同日以降に泊まる予約が対象とされる。",
+  "published_on": "2026-09-23",
+  "first_published_on": "2026-09-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-09-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://hotel-prive.com/news/detail.php?id=47",
+      "type": "official",
+      "title": "【9月29日更新】【重要なお知らせ】フィッシングサイトに誘導するメッセージの配信について新着情報",
+      "published_on": "2026-09-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（temairazu-20260928）と対象が重複する。"
+}

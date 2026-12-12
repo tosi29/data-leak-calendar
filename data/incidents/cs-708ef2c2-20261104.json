@@ -1,0 +1,48 @@
+{
+  "id": "cs-708ef2c2-20261104",
+  "organization": {
+    "name": "龍ケ崎市",
+    "sector": "自治体"
+  },
+  "title": "メール配信に使うアララのサービスへの不正アクセスでメール配信先の情報に漏えいのおそれ",
+  "summary": "メール配信に使うアララのサービスが第三者による不正アクセスを受けた。メール配信先の情報が漏えいした可能性がある。対象はメールアドレス、パスワード、病歴・障害等の情報。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使うアララのサービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "パスワード",
+    "病歴・障害等の情報"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/todokede/tetsuduki/20261104132101909.html",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

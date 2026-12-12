@@ -1,0 +1,47 @@
+{
+  "id": "cs-9a232849-20261015",
+  "organization": {
+    "name": "明和町",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで2,009件の登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。2,009件の登録者の情報が漏えいした可能性がある。対象はメールアドレス、性別。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2009,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "性別"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.meiwa.mie.jp/main/soshiki/fukusi1/kenma/nintisyou/5647.html",
+      "type": "official",
+      "title": "おかえりSOSネットワークまつさか（めいわ）への不正アクセスによる情報漏洩の可能性について／明和町ホームページ",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

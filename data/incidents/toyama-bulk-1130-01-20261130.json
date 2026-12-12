@@ -1,0 +1,46 @@
+{
+  "id": "toyama-bulk-1130-01-20261130",
+  "organization": {
+    "name": "富山県（出先機関）",
+    "sector": "自治体"
+  },
+  "title": "別の保護者の住所を記載した通知書を手渡し",
+  "summary": "過去のファイルを上書きして通知書を作った際に住所を直し忘れ、別の保護者の住所が入った通知書を渡した。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-23",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "通知書の住所欄の上書き漏れ。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "住所が伝わった世帯。"
+    }
+  ],
+  "data_types": [
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/documents/58519/ikkatukouhyou1130.pdf",
+      "type": "official",
+      "title": "県の保有個人情報の漏えい等事案概要【令和8年度上半期分】",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

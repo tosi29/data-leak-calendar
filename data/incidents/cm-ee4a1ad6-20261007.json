@@ -1,0 +1,51 @@
+{
+  "id": "cm-ee4a1ad6-20261007",
+  "organization": {
+    "name": "大英産業（Grand Inn Canalside）",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊管理の委託先ホテリエへの不正アクセスで予約情報に漏えいの可能性",
+  "summary": "旧運営会社のアカウントを使ってサーバーに侵入された。4月8日から9月14日までの宿泊者の情報が対象。",
+  "published_on": "2026-10-07",
+  "first_published_on": "2026-10-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先ホテリエのサーバーに残っていた旧運営会社アカウントの悪用。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "国籍",
+    "宿泊日",
+    "宿泊料金"
+  ],
+  "related_vendor": "株式会社ホテリエ",
+  "sources": [
+    {
+      "url": "https://www.daieisangyo.co.jp/news/3218",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-10-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（hotelier-20261013）と対象が重複する。"
+}

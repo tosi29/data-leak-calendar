@@ -1,0 +1,46 @@
+{
+  "id": "cm-c08470c9-20261022",
+  "organization": {
+    "name": "シップス（SHIPS公式通販）",
+    "sector": "企業・団体"
+  },
+  "title": "外部アプリ「Swym」の改ざんで偽決済ページに入力したカード情報に流出の可能性",
+  "summary": "通販サイトで使うSwymのアプリが不正アクセスを受け、購入ボタンから偽の決済ページへ誘導された可能性がある。自社のデータベースからの流出ではない。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-14",
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "外部アプリの開発元Swym Corporationのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "影響を受けた顧客の有無は開発元に確認中。"
+    }
+  ],
+  "data_types": [
+    "クレジットカード情報"
+  ],
+  "related_vendor": "Swym Corporation",
+  "sources": [
+    {
+      "url": "https://ships-cycle-market.jp/blogs/news/swym-security-notice-20261022",
+      "type": "official",
+      "title": "【重要】外部アプリ「Swym Wishlist Plus」におけるセキュリティ事象についてのお知らせとお詫び",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

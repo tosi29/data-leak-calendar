@@ -1,0 +1,52 @@
+{
+  "id": "cm-003d6173-20261104",
+  "organization": {
+    "name": "ユーフォリア（らくらく連絡網＋）",
+    "sector": "企業・団体"
+  },
+  "title": "「らくらく連絡網＋」のメール配信委託先への不正アクセスでアドレス約55万件が流出",
+  "summary": "11月18日の更新で、7月1日から10月31日までの配信記録にあったメールアドレス約55万件が流出したと公表した。連絡網の登録情報ややり取りは対象外。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アララのWebサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 550000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "流出したメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://eu-phoria.jp/news/info/20261104-security-info",
+      "type": "official",
+      "title": "らくらく連絡網＋で利用するメール配信サービスにおける不正アクセスに関するお知らせ",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-18",
+      "summary": "対象を配信記録に含まれるメールアドレス約55万件と公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

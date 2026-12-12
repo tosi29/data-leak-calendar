@@ -1,0 +1,48 @@
+{
+  "id": "sweep-3458516482-20261008",
+  "organization": {
+    "name": "富士薬品（公式通販）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便の荷物問い合わせサービスへの不正アクセスで配送先情報に漏えいの可能性",
+  "summary": "利用する佐川急便の荷物問い合わせサービスが第三者による不正アクセスを受け、配送先情報が漏えいした可能性がある。対象は氏名・住所・電話番号。9月30日までの約100日間の通販購入者が対象になり得る。",
+  "published_on": "2026-10-08",
+  "first_published_on": "2026-10-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "配送委託先の佐川急便のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便株式会社",
+  "sources": [
+    {
+      "url": "https://www.fujiyakuhin.co.jp/notice/article/20261008111035.html",
+      "type": "official",
+      "title": "佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について",
+      "published_on": "2026-10-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（sagawa-20261001）と対象が重複する。"
+}

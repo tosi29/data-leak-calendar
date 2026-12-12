@@ -1,0 +1,60 @@
+{
+  "id": "cm-50ea3f16-20260821",
+  "organization": {
+    "name": "01銀行",
+    "sector": "企業・団体"
+  },
+  "title": "銀行システムへの不正アクセスで最大100社の顧客情報が漏えい",
+  "summary": "8月17日に検知し、27日に漏えいを公表した。対象となった顧客はまだ特定できていない。二次被害は確認されていない。",
+  "published_on": "2026-08-21",
+  "first_published_on": "2026-08-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-08-17",
+  "updated_on": "2026-08-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 100,
+      "unit": "organizations",
+      "qualifier": "maximum",
+      "description": "漏えいした情報の対象企業。"
+    }
+  ],
+  "data_types": [
+    "顧客識別情報",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://01bank.co.jp/news/pdf/2026/0821.pdf",
+      "type": "official",
+      "title": "当行システムに対する不正アクセスのお知らせ",
+      "published_on": "2026-08-21",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://01bank.co.jp/news/pdf/2026/0827.pdf",
+      "type": "official",
+      "title": "当行システムに対する不正アクセスおよび情報漏えい発生のお知らせ",
+      "published_on": "2026-08-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-08-27",
+      "summary": "顧客識別情報とメールアドレスが最大100社分漏えいしたと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "cm-bd3f0941-20261029",
+  "organization": {
+    "name": "交通工学研究会",
+    "sector": "企業・団体"
+  },
+  "title": "旧サイトのフォーム記録が外部から閲覧できる状態で1,361名の情報に漏えいのおそれ",
+  "summary": "旧ウェブサイトで使ったフォームの記録ファイルがサーバーに残り、URLを指定すれば閲覧できた。図書注文、入会、研究発表会の申込者が対象。",
+  "published_on": "2026-10-29",
+  "first_published_on": "2026-10-29",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-25",
+  "updated_on": "2026-10-29",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "サーバーに残した記録ファイルのアクセス制限の不備。"
+  },
+  "impact": [
+    {
+      "count": 1361,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "閲覧可能だった記録の対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス",
+    "勤務先・所属",
+    "生年月日",
+    "会員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jste.or.jp/newstopics/announcement/",
+      "type": "official",
+      "title": "当会ウェブサイトにおける個人情報の漏えいのおそれについて（お詫び）",
+      "published_on": "2026-10-29",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

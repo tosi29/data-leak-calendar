@@ -1,0 +1,46 @@
+{
+  "id": "cs-e95b6173-20260930",
+  "organization": {
+    "name": "六本木ホテルS",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。9月21日までに予約し、同日以降に泊まる予約が対象とされる。",
+  "published_on": "2026-09-30",
+  "first_published_on": "2026-09-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-09-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://hr-roppongi.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e4%ba%88%e7%b4%84%e7%ae%a1%e7%90%86%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%8a%e3%82%88/",
+      "type": "official",
+      "title": "宿泊予約管理システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-09-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（temairazu-20260928）と対象が重複する。"
+}

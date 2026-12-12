@@ -1,0 +1,48 @@
+{
+  "id": "sweep-6dc32e828e-20261014",
+  "organization": {
+    "name": "青森県（防災情報配信システム）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで防災関係者の登録情報約700件に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、防災関係者の登録情報約700件が漏えいした可能性がある。対象は氏名・電話番号・メールアドレス。県・市町村の防災担当者や消防職員が対象で、一般の県民は含まれない。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 700,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.pref.aomori.lg.jp/release/2026/81579.html",
+      "type": "official",
+      "title": "情報配信システムへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

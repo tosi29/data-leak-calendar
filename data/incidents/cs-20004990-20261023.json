@@ -1,0 +1,46 @@
+{
+  "id": "cs-20004990-20261023",
+  "organization": {
+    "name": "イー・ロジット",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで169,585人のメール配信先の情報が漏えい",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。169,585人のメール配信先の情報の漏えいが確認された。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 169585,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいしたメール配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.northmall.com/blogs/news/info_20261023",
+      "type": "official",
+      "title": "委託先メール配信サービスへの不正アクセスによる個人情報漏洩に関するお詫びとお知らせ — Northmall（旧Otto）",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

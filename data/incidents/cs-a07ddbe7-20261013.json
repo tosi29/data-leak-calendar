@@ -1,0 +1,46 @@
+{
+  "id": "cs-a07ddbe7-20261013",
+  "organization": {
+    "name": "名寄市",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。登録者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "登録者情報"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "http://www.city.nayoro.lg.jp/section/bousai/vdh2d1000000cjsw.html",
+      "type": "official",
+      "title": "災害時等の情報伝達手段について（防災情報配信システムは復旧しました）",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

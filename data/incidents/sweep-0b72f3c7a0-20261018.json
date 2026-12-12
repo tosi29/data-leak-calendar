@@ -1,0 +1,49 @@
+{
+  "id": "sweep-0b72f3c7a0-20261018",
+  "organization": {
+    "name": "アセット・ホールディングス（THE CLUB golf village）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報994件に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報994件が漏えいした可能性がある。対象は氏名・電話番号・メールアドレス・所属。2024年1月以降の問い合わせや入会申込みが対象。",
+  "published_on": "2026-10-18",
+  "first_published_on": "2026-10-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 994,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "所属"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://tcgv.jp/news/sjaxJ6DW",
+      "type": "official",
+      "title": "Studioへの不正アクセスによる情報漏えいの可能性について",
+      "published_on": "2026-10-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

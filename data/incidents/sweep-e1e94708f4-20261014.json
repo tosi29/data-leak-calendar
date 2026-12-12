@@ -1,0 +1,50 @@
+{
+  "id": "sweep-e1e94708f4-20261014",
+  "organization": {
+    "name": "スズキ二輪（スズキワールド）",
+    "sector": "企業・団体"
+  },
+  "title": "スズキワールド公式サイトの改ざんで問い合わせ情報約4,400件に漏えいの可能性",
+  "summary": "7月29日にサイトの改ざんと外部リンクの設置を検知して閉鎖した。調査の結果、問い合わせフォームの送信ログが閲覧または取得された可能性があるとわかった。外部へ流出した形跡は確認されていない。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-07-29",
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 4400,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "対象となり得る問い合わせ情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://suzukiworld.jp/post/2026/10/post-70.html",
+      "type": "official",
+      "title": "スズキワールドホームページへの不正アクセスに関するお詫びとご報告",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

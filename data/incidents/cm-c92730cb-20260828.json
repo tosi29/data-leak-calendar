@@ -1,0 +1,49 @@
+{
+  "id": "cm-c92730cb-20260828",
+  "organization": {
+    "name": "ナカバヤシ（REVEX）",
+    "sector": "企業・団体"
+  },
+  "title": "製品サイト「REVEX」の改ざんで問い合わせ情報3,631件に漏えいの可能性",
+  "summary": "サイトで使うシステムの脆弱性を突かれ、サーバーに問い合わせ顧客の情報が残っていた。取得されたことを示す痕跡は確認されていない。",
+  "published_on": "2026-08-28",
+  "first_published_on": "2026-08-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-07-01",
+  "updated_on": "2026-08-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サイトで使うWebシステムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3631,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいの可能性がある問い合わせ情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nakabayashi.co.jp/news/2026/info/1376",
+      "type": "official",
+      "title": "弊社製品紹介サイト「REVEX」に対する不正アクセス及び情報漏えいの可能性について【最終報】",
+      "published_on": "2026-08-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

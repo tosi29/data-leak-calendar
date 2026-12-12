@@ -1,0 +1,49 @@
+{
+  "id": "cs-39be4659-20261023",
+  "organization": {
+    "name": "上野整体健療院",
+    "sector": "企業・団体"
+  },
+  "title": "ファインズの予約システムへの不正アクセスで予約者の情報が漏えい",
+  "summary": "ファインズの予約システムが第三者による不正アクセスを受けた。予約者の情報の漏えいが確認された。対象は氏名、電話番号、メールアドレス、来院・予約履歴。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ファインズの予約システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "来院・予約履歴"
+  ],
+  "related_vendor": "株式会社ファインズ",
+  "sources": [
+    {
+      "url": "https://ueno-kenryou.com/2026/10/23/4325/",
+      "type": "official",
+      "title": "予約システムにおける情報漏えいについてのお詫び",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（fines-20260925）と対象が重複する。"
+}

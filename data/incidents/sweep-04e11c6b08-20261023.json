@@ -1,0 +1,50 @@
+{
+  "id": "sweep-04e11c6b08-20261023",
+  "organization": {
+    "name": "経済同友会",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象は氏名・電話番号・メールアドレス・会社名・役職。政策提言の案内を受け取った会員などが対象。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "会社名",
+    "役職"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.doyukai.or.jp/newsrelease/2026/261023.html",
+      "type": "official",
+      "title": "メール配信サービス「ブラストメール」への不正アクセスに伴う情報漏えいの可能性について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

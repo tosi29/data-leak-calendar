@@ -1,0 +1,59 @@
+{
+  "id": "cm-98101261-20261210",
+  "organization": {
+    "name": "マーキュリー（CoinTrade・Sygna Gate）",
+    "sector": "企業・団体"
+  },
+  "title": "暗号資産の送金通知に使う「Sygna Gate」への不正アクセスで3,553名の情報が流出",
+  "summary": "送金時の通知に使う外部サービスから、CoinTradeの顧客2,554名分の記録と取引記録6,581件が流出した。重複を除く3,553名には他の取引所の利用者も含む。CoinTrade本体への不正アクセスは確認されていない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "Sygna株式会社の「Sygna Gate」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3553,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "取引記録に含まれる人。重複を除く。"
+    },
+    {
+      "count": 6581,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出した取引記録。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "国籍・居住国",
+    "身分証番号",
+    "顧客ID",
+    "ウォレットアドレス",
+    "取引情報"
+  ],
+  "related_vendor": "Sygna株式会社",
+  "sources": [
+    {
+      "url": "https://blog.coin-trade.cc/attention-20261210/",
+      "type": "official",
+      "title": "当社が利用する外部サービスの不正アクセスに起因する、お客さまの個人情報の流出について",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

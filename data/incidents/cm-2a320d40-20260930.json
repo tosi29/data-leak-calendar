@@ -1,0 +1,47 @@
+{
+  "id": "cm-2a320d40-20260930",
+  "organization": {
+    "name": "東洋紡エムシー",
+    "sector": "企業・団体"
+  },
+  "title": "フィッシングで従業員2名のメールアカウントに不正アクセス",
+  "summary": "東洋紡せんいのアカウントから届いた不審メールで2名がフィッシングの被害を受けた。アカウント内のメールや連絡先が対象となる。",
+  "published_on": "2026-09-30",
+  "first_published_on": "2026-09-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "フィッシングによる従業員アカウントの認証情報の窃取。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "不正アクセスを受けた従業員のメールアカウント。"
+    }
+  ],
+  "data_types": [
+    "メールの内容",
+    "連絡先情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.toyobo-mc.jp/wordpress/wp-content/uploads/2026/09/press_release_pdf-260930_2.pdf",
+      "type": "official",
+      "title": "メールアカウントへの不正アクセスについて",
+      "published_on": "2026-09-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

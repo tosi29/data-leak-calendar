@@ -1,0 +1,47 @@
+{
+  "id": "cs-4d0366b1-20261015",
+  "organization": {
+    "name": "常陸太田市",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで約250人の登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。約250人の登録者の情報が漏えいした可能性がある。対象は氏名、電話番号。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 250,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "漏えいのおそれがある登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.hitachiota.ibaraki.jp/shobo-bosai/news/page011463.html",
+      "type": "official",
+      "title": "株式会社アルカディアへの不正アクセスについて",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

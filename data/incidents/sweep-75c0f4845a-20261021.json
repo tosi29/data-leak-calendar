@@ -1,0 +1,54 @@
+{
+  "id": "sweep-75c0f4845a-20261021",
+  "organization": {
+    "name": "バリュエンスジャパン（オンライン買取）",
+    "sector": "企業・団体"
+  },
+  "title": "オンライン買取システムへの不正アクセスで最大1,165人の情報に取得の可能性",
+  "summary": "10月18日に検知した。9月14日から10月18日午前9時までの利用者と従業員の情報が取得された可能性がある。最大439人は氏名、住所、口座情報など、10人は本人確認書類の画像も含む。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-18",
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 1165,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "電話番号などが取得された可能性がある利用者。"
+    }
+  ],
+  "data_types": [
+    "電話番号",
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別",
+    "職業",
+    "メールアドレス",
+    "口座情報",
+    "本人確認書類の画像"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.valuence.inc/news/2026/10/21/notice-regarding-unauthorized-access/",
+      "type": "official",
+      "title": "【お詫び】当社オンライン買取システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

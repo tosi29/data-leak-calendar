@@ -1,0 +1,46 @@
+{
+  "id": "saitama-city-bulk-urawa-fukushi-20261015",
+  "organization": {
+    "name": "さいたま市（浦和区福祉課）",
+    "sector": "自治体"
+  },
+  "title": "市民から預かった書類を別人へ誤送付",
+  "summary": "預かった書類を郵送で返す際に、別の人へ送った。書類には5人分の情報が含まれていた。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-15",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "返却書類の送付先の誤り。"
+  },
+  "impact": [
+    {
+      "count": 5,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "書類に記載された対象者。"
+    }
+  ],
+  "data_types": [
+    "書類に記載の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/007/p134286.html",
+      "type": "official",
+      "title": "事務処理ミス及び事件・事故の状況について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

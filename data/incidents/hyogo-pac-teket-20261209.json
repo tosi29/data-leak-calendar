@@ -1,0 +1,47 @@
+{
+  "id": "hyogo-pac-teket-20261209",
+  "organization": {
+    "name": "兵庫県立芸術文化センター",
+    "sector": "自治体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスでチケット申込者の情報630件が漏えい",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、チケット申込者の情報630件が漏えいした。対象は氏名・メールアドレス。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 630,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした申込者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://web.pref.hyogo.lg.jp/kk18/20261216teket.html",
+      "type": "official",
+      "title": "チケット申込の再委託業者teketにおける個人情報の漏洩",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

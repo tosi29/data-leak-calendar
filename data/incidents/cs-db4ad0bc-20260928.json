@@ -1,0 +1,47 @@
+{
+  "id": "cs-db4ad0bc-20260928",
+  "organization": {
+    "name": "伊勢崎市（両毛システムズ事案）",
+    "sector": "自治体"
+  },
+  "title": "業務を委託する両毛システムズのサーバーへの不正アクセスで3,789件の顧客・利用者の情報に漏えいのおそれ",
+  "summary": "業務を委託する両毛システムズのサーバーが第三者による不正アクセスを受けた。3,789件の顧客・利用者の情報が漏えいした可能性がある。対象は氏名、パスワード。",
+  "published_on": "2026-09-28",
+  "first_published_on": "2026-09-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-12",
+  "detected_on": null,
+  "updated_on": "2026-09-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "両毛システムズのVPNアカウントを悪用した侵入とランサムウェア。"
+  },
+  "impact": [
+    {
+      "count": 3789,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある顧客・利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "パスワード"
+  ],
+  "related_vendor": "株式会社両毛システムズ",
+  "sources": [
+    {
+      "url": "https://www.city.isesaki.lg.jp/soshiki/kyoikubu/shisetsu/23971.html",
+      "type": "official",
+      "title": "本市委託先への不正アクセスによる情報漏洩の可能性について／伊勢崎市",
+      "published_on": "2026-09-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ryomo-systems-20260925）と対象が重複する。"
+}

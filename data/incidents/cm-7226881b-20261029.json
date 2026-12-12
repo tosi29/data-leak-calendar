@@ -1,0 +1,54 @@
+{
+  "id": "cm-7226881b-20261029",
+  "organization": {
+    "name": "阪南大学（大学コンソーシアム大阪）",
+    "sector": "教育・研究"
+  },
+  "title": "大学コンソーシアム大阪のシステムへの不正アクセスで学生情報に漏えいのおそれ",
+  "summary": "単位互換と就業体験型プログラムの出願・管理システムが脆弱性を突かれた。2025・2026年度に出願・参加した学生の情報と大学の管理用アカウントが対象。持ち出しは確認されていない。",
+  "published_on": "2026-10-29",
+  "first_published_on": "2026-10-29",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-20",
+  "detected_on": null,
+  "updated_on": "2026-10-29",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "大学コンソーシアム大阪のシステムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属大学・学部・学年",
+    "学籍番号",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID・パスワード"
+  ],
+  "related_vendor": "特定非営利活動法人大学コンソーシアム大阪",
+  "sources": [
+    {
+      "url": "https://www.hannan-u.ac.jp/gaiyou/news/2026/llinfi00001c0jfb.html",
+      "type": "official",
+      "title": "大学コンソーシアム大阪のWebシステムへの不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-10-29",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（consortium-osaka-20261028）と対象が重複する。"
+}

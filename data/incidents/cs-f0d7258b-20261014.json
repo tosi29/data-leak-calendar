@@ -1,0 +1,47 @@
+{
+  "id": "cs-f0d7258b-20261014",
+  "organization": {
+    "name": "日高広域消防事務組合消防本部",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。登録者の情報が漏えいした可能性がある。対象は電話番号、メールアドレス。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://hidakafire.or.jp/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e9%98%b2%e7%81%bd%e6%83%85%e5%a0%b1%e9%85%8d%e4%bf%a1%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e5%8f%8a%e3%81%b3%e8%81%b4%e8%a6%9a%e3%83%bb%e6%a7%8b%e9%9f%b3%e9%9a%9c/",
+      "type": "official",
+      "title": "【重要】防災情報配信サービス及び聴覚・構音障害者緊急通報サービスへの不正アクセスによる個人情報漏洩の可能性および注意喚起について",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

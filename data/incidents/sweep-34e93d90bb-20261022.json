@@ -1,0 +1,56 @@
+{
+  "id": "sweep-34e93d90bb-20261022",
+  "organization": {
+    "name": "ストラテジックマーケティング（とくモニ！）",
+    "sector": "企業・団体"
+  },
+  "title": "モニター募集サイト「とくモニ！」への不正アクセスで会員42,900人の情報が流出",
+  "summary": "管理用システムが10月21日に不正アクセスを受け、会員約34万人のうち42,900人の情報が流出した。謝礼の受取口座も含まれる。取引先819社の担当者の情報も対象となる。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 42900,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "流出した会員。"
+    },
+    {
+      "count": 819,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "担当者情報が対象となる取引先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "連絡先",
+    "生年月日",
+    "住所",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.strategic-m.jp/pr/notice_20261022.html",
+      "type": "official",
+      "title": "「とくモニ！」における個人情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sweep-2d9f178250-20261021",
+  "organization": {
+    "name": "オトトイ（OTOTOY）",
+    "sector": "企業・団体"
+  },
+  "title": "音楽配信「OTOTOY」への不正アクセスで会員情報最大約48万件に漏えいの可能性",
+  "summary": "10月19日に不正なアクセスを把握してサービスを止め、20日に修正して再開した。会員の内部ユーザーID、メールアドレス、登録日時が漏えいした可能性がある。パスワードや決済情報が閲覧された形跡はない。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-19",
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 480000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいした可能性がある会員情報。"
+    }
+  ],
+  "data_types": [
+    "内部ユーザーID",
+    "メールアドレス",
+    "登録日時"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ototoy.jp/feature/maintenance_20261020",
+      "type": "official",
+      "title": "不正アクセスによるお客様情報漏洩の可能性に関するお知らせ",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

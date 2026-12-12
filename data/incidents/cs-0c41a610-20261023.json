@@ -1,0 +1,46 @@
+{
+  "id": "cs-0c41a610-20261023",
+  "organization": {
+    "name": "福島リビング新聞社",
+    "sector": "企業・団体"
+  },
+  "title": "委託先サンケイリビング新聞社のサーバーへの不正アクセスで応募者・参加者の情報に漏えいのおそれ",
+  "summary": "委託先サンケイリビング新聞社のサーバーが第三者による不正アクセスを受けた。応募者・参加者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先サンケイリビング新聞社のサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "応募者の情報"
+  ],
+  "related_vendor": "株式会社サンケイリビング新聞社",
+  "sources": [
+    {
+      "url": "https://www.f-living.co.jp/news_i/1097/",
+      "type": "official",
+      "title": "【重要】「リビングWeb」への不正アクセスによる個人情報漏えいの可能性およびサービス一時停止に関するお詫びとお知らせ",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（sankeiliving-server-20261021）と対象が重複する。"
+}

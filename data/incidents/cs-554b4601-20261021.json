@@ -1,0 +1,52 @@
+{
+  "id": "cs-554b4601-20261021",
+  "organization": {
+    "name": "アセットリード",
+    "sector": "企業・団体"
+  },
+  "title": "入居申込業務などに使うクラウドサービス「GoWeb」への不正アクセスで入居申込者などの情報への影響を調査",
+  "summary": "入居申込業務などに使うクラウドサービス「GoWeb」が第三者による不正アクセスを受けた。入居申込者などの情報への影響は調査中。対象は氏名、住所、電話番号、メールアドレス、生年月日、性別、パスワード。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "入居申込業務などに使うクラウドサービス「GoWeb」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "パスワード"
+  ],
+  "related_vendor": "GoWeb",
+  "sources": [
+    {
+      "url": "https://assetlead.co.jp/news/%e5%bd%93%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e3%82%af%e3%83%a9%e3%82%a6%e3%83%89%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/",
+      "type": "official",
+      "title": "当社が利用するクラウドサービスへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（goweb-sql-injection-20261026）と対象が重複する。"
+}

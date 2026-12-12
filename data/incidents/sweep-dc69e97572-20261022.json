@@ -1,0 +1,49 @@
+{
+  "id": "sweep-dc69e97572-20261022",
+  "organization": {
+    "name": "B.A.U.M. Consult Japan",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象は氏名・メールアドレス・会社名・部署名。提供元が被害規模を調べている。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名",
+    "部署名"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://baumconsult.co.jp/%e5%bd%93%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e3%83%a1%e3%83%bc%e3%83%ab%e9%85%8d%e4%bf%a1%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af/",
+      "type": "official",
+      "title": "当社が利用するメール配信サービスへの不正アクセスに伴う個人情報流出の可能性について【第1報】",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

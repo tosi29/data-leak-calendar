@@ -1,0 +1,51 @@
+{
+  "id": "sweep-5e0dd3d9a1-20261208",
+  "organization": {
+    "name": "和歌山県看護協会",
+    "sector": "医療・福祉"
+  },
+  "title": "研修管理システム「manaable」への不正アクセスで研修受講者の情報に漏えいの可能性",
+  "summary": "利用する研修管理システム「manaable」が第三者による不正アクセスを受け、研修受講者の情報が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号・生年月日・性別・住所。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「manaable」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.wakayama-kangokyokai.or.jp/wp2021/wp-content/uploads/2026/12/65b64377cff4e1c6fb489d6ae1df7544.pdf",
+      "type": "official",
+      "title": "研修管理システムへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（manaable-platform-20261202）と対象が重複する。"
+}

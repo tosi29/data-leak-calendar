@@ -1,0 +1,49 @@
+{
+  "id": "cm-db01954d-20261016",
+  "organization": {
+    "name": "音楽によるまちづくり推進実行委員会（KURUME MUSIC FES.）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで75件のフォーム送信情報に漏えいの可能性",
+  "summary": "久留米市が事務局を務めるイベントのサイトの問い合わせフォームが対象。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Studio」の一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 75,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいの可能性があるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://kurume-mf.com/news-1-1/5J7MndhQ",
+      "type": "official",
+      "title": "「Studio」への不正アクセスに伴うフォーム送信情報に関するお知らせ",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cs-7581122a-20261016",
+  "organization": {
+    "name": "北海道中央バス",
+    "sector": "企業・団体"
+  },
+  "title": "高速バスの予約システム「発車オーライネット」への不正アクセスで高速バスの予約者の情報に漏えいのおそれ",
+  "summary": "高速バスの予約システム「発車オーライネット」が第三者による不正アクセスを受けた。高速バスの予約者の情報が漏えいした可能性がある。対象は氏名、電話番号、予約便・乗車区間。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "高速バスの予約システム「発車オーライネット」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "予約便・乗車区間"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "http://www.chuo-bus.co.jp/%E3%80%8C%E7%99%BA%E8%BB%8A%E3%82%AA%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%8D%E3%83%83%E3%83%88%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E3%81%8A%E8%A9%AB%E3%81%B3%EF%BC%89%E2%80%A6/main_info/2410.html?ope=det",
+      "type": "official",
+      "title": "高速バス予約システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（kobo-hasshaorai-20261015）と対象が重複する。"
+}

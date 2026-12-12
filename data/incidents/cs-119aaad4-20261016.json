@@ -1,0 +1,49 @@
+{
+  "id": "cs-119aaad4-20261016",
+  "organization": {
+    "name": "諫早市",
+    "sector": "自治体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報に漏えいのおそれ",
+  "summary": "ウェブサイト制作サービス「Studio」が第三者による不正アクセスを受けた。フォーム送信情報が漏えいした可能性がある。対象は氏名、住所、電話番号、メールアドレス。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.isahaya.nagasaki.jp/soshiki/43/50518.html",
+      "type": "official",
+      "title": "道の駅251いいもりじゃがーロードホームページにおける不正アクセスによる個人情報漏洩の可能性",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

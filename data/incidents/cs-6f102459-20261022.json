@@ -1,0 +1,48 @@
+{
+  "id": "cs-6f102459-20261022",
+  "organization": {
+    "name": "放送文化基金",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスでメール配信先の情報に漏えいのおそれ",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。メール配信先の情報が漏えいした可能性がある。対象は氏名、法人名・団体名、メールアドレス。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "法人名・団体名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.hbf.or.jp/info/22088/",
+      "type": "official",
+      "title": "株式会社ラクスライトクラウドで発生した不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

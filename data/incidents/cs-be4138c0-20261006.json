@@ -1,0 +1,46 @@
+{
+  "id": "cs-be4138c0-20261006",
+  "organization": {
+    "name": "岩手銀行",
+    "sector": "企業・団体"
+  },
+  "title": "提携する大和証券が問い合わせ管理に使う外部委託先のサービスへの不正アクセスでインターネット経由の問い合わせ情報に漏えいのおそれ",
+  "summary": "提携する大和証券が問い合わせ管理に使う外部委託先のサービスが第三者による不正アクセスを受けた。インターネット経由の問い合わせ情報が漏えいした可能性がある。",
+  "published_on": "2026-10-06",
+  "first_published_on": "2026-10-06",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-02",
+  "detected_on": null,
+  "updated_on": "2026-10-06",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "提携する大和証券が問い合わせ管理に使う外部委託先のサービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "問い合わせ情報"
+  ],
+  "related_vendor": "大和証券株式会社の外部委託先",
+  "sources": [
+    {
+      "url": "https://www.iwatebank.co.jp/20261006_daiwa.html",
+      "type": "official",
+      "title": "【大和証券との包括的業務提携】大和証券の外部委託先への不正アクセスによるお客さま情報の漏洩の可能性について",
+      "published_on": "2026-10-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（daiwa-20261005）と対象が重複する。"
+}

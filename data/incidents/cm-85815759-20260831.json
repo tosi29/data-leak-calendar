@@ -1,0 +1,46 @@
+{
+  "id": "cm-85815759-20260831",
+  "organization": {
+    "name": "鳥取県（長寿社会課）",
+    "sector": "自治体"
+  },
+  "title": "介護事業者への一斉メールでアドレス163件を表示",
+  "summary": "補助金の実績報告を依頼するメールで、BCCに入れるべきアドレスを宛先欄に入れて送った。受信した事業者の指摘で判明した。",
+  "published_on": "2026-08-31",
+  "first_published_on": "2026-08-31",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-28",
+  "detected_on": null,
+  "updated_on": "2026-08-31",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先をBCCではなく宛先欄に入れた一斉送信。"
+  },
+  "impact": [
+    {
+      "count": 163,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "受信者に表示されたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "http://db.pref.tottori.jp/pressrelease.nsf/5725f7416e09e6da492573cb001f7512/0d90444f28c6273849258e6400073c3c?OpenDocument",
+      "type": "official",
+      "title": "情報の漏えい事案の発生について／報道提供資料／とりネット／鳥取県公式ホームページ",
+      "published_on": "2026-08-31",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

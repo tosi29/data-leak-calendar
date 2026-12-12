@@ -1,0 +1,57 @@
+{
+  "id": "cm-da1d6b59-20261014",
+  "organization": {
+    "name": "L is B（ヘルプサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせ内容が検索機能で第三者に閲覧できる状態に 17件が対象",
+  "summary": "「タグショット／タグアルバム」などのヘルプサイトで、問い合わせの保管場所が検索対象に含まれていた。16社の担当者の連絡先などが対象。外部からの攻撃ではない。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-13",
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "問い合わせ内容の保管場所をサイト内検索の対象に含めた設定。"
+  },
+  "impact": [
+    {
+      "count": 17,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧可能だった問い合わせ。"
+    },
+    {
+      "count": 16,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "問い合わせ元の会社。"
+    }
+  ],
+  "data_types": [
+    "会社・組織名",
+    "氏名",
+    "メールアドレス",
+    "アカウント情報",
+    "問い合わせ内容",
+    "添付ファイル"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://l-is-b.com/ja/news/20261014_25421/",
+      "type": "official",
+      "title": "弊社ヘルプサイトにおけるお問い合わせ情報の閲覧可能事案に関するお詫びとご報告",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

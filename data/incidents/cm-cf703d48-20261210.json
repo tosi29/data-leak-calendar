@@ -1,0 +1,47 @@
+{
+  "id": "cm-cf703d48-20261210",
+  "organization": {
+    "name": "西武学園文理中学・高等学校（ニュース時事能力検定）",
+    "sector": "教育・研究"
+  },
+  "title": "ニュース時事能力検定のシステムへの不正アクセスで団体受検した生徒の情報に漏えいの可能性",
+  "summary": "学校を通じて申し込んだ在校生と卒業生が対象。提出していたのは氏名と生年月日だけだという。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "検定の試験運営システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社シー・ビー・ティ・ソリューションズ",
+  "sources": [
+    {
+      "url": "https://www.bunri-s.ed.jp/news/48566/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏洩に関するご報告",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "検定協会の事案（newskentei-cbt-20261202）と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "shika-bg-bizmanager-20261202",
+  "organization": {
+    "name": "志賀町（富来B&G海洋センター）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者ミズノの施設運営管理システム「BIZ MANAGER」への不正アクセスで利用者の情報272件が漏えい",
+  "summary": "利用する指定管理者ミズノの施設運営管理システム「BIZ MANAGER」が第三者による不正アクセスを受け、利用者の情報272件が漏えいした。対象は氏名・生年月日・住所・電話番号・メールアドレス。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "管理画面への第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 272,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした会員情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.shika.lg.jp/page/11305.html",
+      "type": "official",
+      "title": "施設運営管理システムへの不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（mizuno-bizmanager-20261127）と対象が重複する。"
+}

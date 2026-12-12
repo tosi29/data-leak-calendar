@@ -1,0 +1,59 @@
+{
+  "id": "sweep-b0e3c9f860-20261026",
+  "organization": {
+    "name": "TSUKU TSUKU（ツクツク!!!）",
+    "sector": "企業・団体"
+  },
+  "title": "ECモール「ツクツク!!!」の脆弱性を突かれカード情報19,115件などに漏えいの可能性",
+  "summary": "ECモールの脆弱性を突かれ、通販とウェブチケットのページに不正なプログラムが埋め込まれた。2025年5月10日から9月9日までに新規登録されたカード情報は漏えいした可能性が極めて高く、登録情報362,750件も可能性を否定できない。",
+  "published_on": "2026-10-26",
+  "first_published_on": "2026-10-26",
+  "publication_kind": "initial",
+  "occurred_on": "2025-05-10",
+  "detected_on": null,
+  "updated_on": "2026-10-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ECモールの脆弱性を悪用した不正プログラムの埋め込み。"
+  },
+  "impact": [
+    {
+      "count": 19115,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした可能性が極めて高いカード情報。"
+    },
+    {
+      "count": 362750,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいの可能性を否定できない登録情報。"
+    }
+  ],
+  "data_types": [
+    "カード番号",
+    "カード名義",
+    "有効期限",
+    "セキュリティコード",
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://home.tsuku2.jp/",
+      "type": "official",
+      "title": "不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-10-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

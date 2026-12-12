@@ -1,0 +1,49 @@
+{
+  "id": "cs-4000165c-20261020",
+  "organization": {
+    "name": "ジョイフル本田",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで1,201件のフォーム送信情報に漏えいのおそれ",
+  "summary": "ウェブサイト制作サービス「Studio」が第三者による不正アクセスを受けた。1,201件のフォーム送信情報が漏えいした可能性がある。対象は氏名、住所、電話番号、メールアドレス。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1201,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがあるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.joyfulhonda.co.jp/ja/information/news20261020.html",
+      "type": "official",
+      "title": "外部サービスへの不正アクセスによる個人情報漏えいの可能性に関するお知らせとお詫び",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

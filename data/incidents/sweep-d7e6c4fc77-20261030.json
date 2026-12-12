@@ -1,0 +1,48 @@
+{
+  "id": "sweep-d7e6c4fc77-20261030",
+  "organization": {
+    "name": "茨城県（常陸太田県税事務所）",
+    "sector": "自治体"
+  },
+  "title": "滞納者の照会文書を勤務先ではない法人へ郵送",
+  "summary": "滞納者の勤務先を調べる際に調査票へ誤った法人名を記載し、その法人へ給与などの照会文書を送った。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-22",
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "調査票に記載した法人名の確認不足による誤送付。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象者。"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "氏名",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261030zeimu_1.pdf",
+      "type": "official",
+      "title": "滞納者の税務情報の漏えいについて",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

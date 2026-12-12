@@ -1,0 +1,51 @@
+{
+  "id": "cm-c831ad36-20261020",
+  "organization": {
+    "name": "高生会（社会福祉法人）",
+    "sector": "医療・福祉"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで約843件のフォーム送信情報に漏えいの可能性",
+  "summary": "2022年5月以降にサイトの問い合わせと採用のフォームから送られた情報が対象。心身の状況に触れた内容を含む場合がある。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Studio」の一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 843,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいの可能性があるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://kosei.or.jp/news/vIyrwDf3",
+      "type": "official",
+      "title": "不正アクセスに伴う個人情報漏洩の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

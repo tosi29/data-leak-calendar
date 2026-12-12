@@ -1,0 +1,48 @@
+{
+  "id": "cm-2dff5778-20260413",
+  "organization": {
+    "name": "ユーピーアール（カーシェアリング）",
+    "sector": "企業・団体"
+  },
+  "title": "電話窓口の委託先日本テレネットへの攻撃で会員の情報に漏えいのおそれ",
+  "summary": "過去にカーシェアの電話窓口へ連絡した会員が対象。カードや免許証の情報は含まない。",
+  "published_on": "2026-04-13",
+  "first_published_on": "2026-04-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-04-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先日本テレネットへのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "対応履歴"
+  ],
+  "related_vendor": "日本テレネット株式会社",
+  "sources": [
+    {
+      "url": "https://www.upr-net.co.jp/articles/news/company/20260413/",
+      "type": "official",
+      "title": "カーシェアリングサービスの業務委託先に対する不正アクセスによる会員様情報等の漏えいのおそれについて",
+      "published_on": "2026-04-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "委託先の事案（nippon-telenet-ransom-20260612）と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sweep-d814f7441d-20261017",
+  "organization": {
+    "name": "Zenmetry",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報1,168件に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報1,168件が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号・会社名・問い合わせ内容。旧サイトの2022年8月から2026年5月までの送信分が対象。",
+  "published_on": "2026-10-17",
+  "first_published_on": "2026-10-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1168,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "会社名",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://zenmetry.net/news/studio-unauthorized-access-20261017",
+      "type": "official",
+      "title": "Studio株式会社における不正アクセスに伴う当社旧ウェブサイトのフォーム送信情報の漏えいの可能性についてのお詫びとお知らせ（第一報）",
+      "published_on": "2026-10-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

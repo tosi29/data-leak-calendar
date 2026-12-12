@@ -1,0 +1,50 @@
+{
+  "id": "sweep-f0d2d8ca3f-20261120",
+  "organization": {
+    "name": "群馬県（ここdeサーチ）",
+    "sector": "自治体"
+  },
+  "title": "保育施設等の情報公表システムに職員43人の氏名や賃金を誤掲載",
+  "summary": "施設が経営情報を登録する際に個人情報を含むファイルを添付し、市町村と県の確認でも気づかず公表した。3月5日から10月15日まで閲覧できる状態だった。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-05",
+  "detected_on": "2026-10-15",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公表用の添付ファイルの誤りと確認不足。"
+  },
+  "impact": [
+    {
+      "count": 43,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "掲載された施設職員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "職種",
+    "経験年数",
+    "保有資格",
+    "支払賃金"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/783735.html",
+      "type": "official",
+      "title": "「ここdeサーチ」における個人情報の誤掲載について",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

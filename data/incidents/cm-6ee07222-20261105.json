@@ -1,0 +1,46 @@
+{
+  "id": "cm-6ee07222-20261105",
+  "organization": {
+    "name": "立山町",
+    "sector": "自治体"
+  },
+  "title": "団体への一斉メールで受信者のアドレスを表示",
+  "summary": "全員のメールアドレスが見える状態で送信した。アドレス以外の個人情報の流出はないという。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先を互いに見える状態にした一斉送信。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://webun.jp/articles/-/1123109",
+      "type": "news",
+      "title": "立山町のメール誤送信に関する報道",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

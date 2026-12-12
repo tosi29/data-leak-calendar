@@ -1,0 +1,46 @@
+{
+  "id": "cs-a0b5f4a7-20261017",
+  "organization": {
+    "name": "大川自動車",
+    "sector": "企業・団体"
+  },
+  "title": "高速バスの予約システム「発車オーライネット」への不正アクセスで高速バスの予約者の情報に漏えいのおそれ",
+  "summary": "高速バスの予約システム「発車オーライネット」が第三者による不正アクセスを受けた。高速バスの予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-17",
+  "first_published_on": "2026-10-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "高速バスの予約システム「発車オーライネット」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "予約情報"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "https://www.okawabus.com/info/view/89",
+      "type": "official",
+      "title": "高速バス予約システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-10-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（kobo-hasshaorai-20261015）と対象が重複する。"
+}

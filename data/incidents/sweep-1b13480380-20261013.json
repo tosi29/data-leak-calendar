@@ -1,0 +1,47 @@
+{
+  "id": "sweep-1b13480380-20261013",
+  "organization": {
+    "name": "加古川市（職員向けメール配信）",
+    "sector": "自治体"
+  },
+  "title": "職員向けメール配信の事業者への不正アクセスで職員の情報約2,200件に漏えいの可能性",
+  "summary": "職員向けメール配信システムの運用事業者が不正アクセスを受け、職員の氏名やメールアドレスが漏えいした可能性がある。市民の情報の漏えいは確認されていない。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 2200,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある職員の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/bousai/kikikanrisitsu/sizensaigai/kikikanrikakaranooshirase/51199.html",
+      "type": "official",
+      "title": "事業者に対する不正アクセスに関するお知らせと、本市への影響について／加古川市",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "運用事業者の名称は公表されていない。"
+}

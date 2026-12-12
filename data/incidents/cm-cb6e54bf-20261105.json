@@ -1,0 +1,47 @@
+{
+  "id": "cm-cb6e54bf-20261105",
+  "organization": {
+    "name": "ソニー・インタラクティブエンタテインメント（PlayStation Network）",
+    "sector": "企業・団体"
+  },
+  "title": "家族登録機能の脆弱性で利用者の氏名とメールアドレスに閲覧の可能性",
+  "summary": "「ファミリーメンバーを追加」機能の不具合で、意図しない子どもアカウントが作られて家族に結び付けられた。10月8日に修正した。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「ファミリーメンバーを追加」機能の脆弱性。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2151333.html",
+      "type": "news",
+      "title": "PSNの「ファミリーメンバーを追加」機能の脆弱性に関する報道",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

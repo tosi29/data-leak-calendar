@@ -1,0 +1,47 @@
+{
+  "id": "cm-6d4c1082-20261030",
+  "organization": {
+    "name": "アドウェイズ（GMOトラスト・ログイン）",
+    "sector": "企業・団体"
+  },
+  "title": "IDサービスの保管領域の設定不備で元従業員176名の情報が第三者に取得される",
+  "summary": "利用する「GMOトラスト・ログイン」のファイル保管領域が外部から閲覧できる設定になっており、元従業員の情報を含むファイルが取得されていた。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "提供元のファイル保管領域のアクセス設定の不備。"
+  },
+  "impact": [
+    {
+      "count": 176,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "氏名や業務用アドレスが取得された元従業員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "業務用メールアドレス"
+  ],
+  "related_vendor": "GMOグローバルサイン株式会社",
+  "sources": [
+    {
+      "url": "https://www.adways.net/caution/20261030_gmo/",
+      "type": "official",
+      "title": "当社グループが利用するクラウドサービス「GMOトラスト・ログイン」における個人情報の漏洩について",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（gmo-trustlogin-storage-20260916）と対象が重複する。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cs-1e00e1bf-20261021",
+  "organization": {
+    "name": "湯沢市",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスでメール配信先の情報が漏えい",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。メール配信先の情報の漏えいが確認された。対象は電話番号、メールアドレス。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.city-yuzawa.jp/soshiki/8/6580.html",
+      "type": "official",
+      "title": "緊急・防災メールのサービス停止について【再開】",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

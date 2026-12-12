@@ -1,0 +1,49 @@
+{
+  "id": "cm-97636d90-20260728",
+  "organization": {
+    "name": "中電不動産（月極駐車場）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先名鉄協商へのランサムウェア攻撃で契約者約4,000件の情報に漏えいの可能性",
+  "summary": "2018年7月から2024年10月までに月極駐車場を契約していた顧客が対象。口座情報も含まれる。",
+  "published_on": "2026-07-28",
+  "first_published_on": "2026-07-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-07-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先名鉄協商のサーバーへのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": 4000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいの可能性がある契約者情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "車両情報",
+    "口座情報"
+  ],
+  "related_vendor": "名鉄協商株式会社",
+  "sources": [
+    {
+      "url": "https://www.chudenfudosan.co.jp/info/491.html",
+      "type": "official",
+      "title": "当社業務委託先における不正アクセスに伴うお客さま情報漏えいの可能性について",
+      "published_on": "2026-07-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

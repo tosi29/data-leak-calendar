@@ -1,0 +1,49 @@
+{
+  "id": "sweep-b368af2ea0-20261021",
+  "organization": {
+    "name": "Sally（ウズの問い合わせ窓口）",
+    "sector": "企業・団体"
+  },
+  "title": "社員のメールアカウントの不正利用で「ウズ」の問い合わせ544人分に漏えいのおそれ",
+  "summary": "10月14日に社員のメールアカウントが不正利用され、問い合わせ管理システムに社員になりすましてログインされた。3月30日から10月14日までにアプリ「ウズ」へ問い合わせた544人の情報が対象。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-14",
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "社員のメールアカウントの不正利用によるなりすましログイン。"
+  },
+  "impact": [
+    {
+      "count": 544,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある問い合わせ者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容",
+    "ユーザーID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://sally-inc.jp/news/2026-10-incident",
+      "type": "official",
+      "title": "【重要】お問い合わせ情報の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "同じ発表で公表されたStudio関連の404人分は別の記録とした。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sweep-bd30237e77-20261001",
+  "organization": {
+    "name": "ZonExpert",
+    "sector": "企業・団体"
+  },
+  "title": "出店代行に使うAmazonの管理アカウントが不正に変更され購入者情報に閲覧のおそれ",
+  "summary": "委託元から付与されたセラーセントラルのユーザーアカウントが第三者に不正に変更された。2025年8月8日から18日まで、各社の管理画面で購入者の情報が閲覧され得る状態だった。実際の閲覧は確認できていない。",
+  "published_on": "2026-10-01",
+  "first_published_on": "2026-10-01",
+  "publication_kind": "initial",
+  "occurred_on": "2025-08-08",
+  "detected_on": null,
+  "updated_on": "2026-10-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "Amazonセラーセントラルのユーザーアカウントの不正な変更。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "注文履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.zonexpert.co.jp/news/298/",
+      "type": "official",
+      "title": "Amazonセラーセントラルの不正利用に関するお知らせ",
+      "published_on": "2026-10-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

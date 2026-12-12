@@ -1,0 +1,49 @@
+{
+  "id": "cm-c3f280b1-20261102",
+  "organization": {
+    "name": "合気会",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページへの不正アクセスで問い合わせ情報などに流出の可能性",
+  "summary": "10月29日に警視庁から連絡を受けて判明した。問い合わせフォームの送信内容と、サイトで公開している道場や指導者の情報が対象。入会や昇段級の申請情報は別に管理しており影響はない。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "問い合わせ内容",
+    "道場の公開情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://aikikai.or.jp/single/?news_id=592",
+      "type": "official",
+      "title": "合気会ホームページへの不正アクセスによる情報流出のお詫びとお知らせ",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

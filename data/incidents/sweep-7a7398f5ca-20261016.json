@@ -1,0 +1,48 @@
+{
+  "id": "sweep-7a7398f5ca-20261016",
+  "organization": {
+    "name": "高知市（119RAIDEN）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで最大1,557人分の災害連絡メール登録者の情報に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、最大1,557人分の災害連絡メール登録者の情報が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号。職員と消防団員が対象。県内共用のNET119でも最大300人分に可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1557,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "漏えいした可能性がある対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.kochi.kochi.jp/soshiki/108/bousaijouhouhaishinshisutemu.html",
+      "type": "official",
+      "title": "防災情報配信システム運営事業者への不正アクセスによる情報漏えいのおそれ",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

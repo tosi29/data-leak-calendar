@@ -1,0 +1,49 @@
+{
+  "id": "cs-a3c24bbe-20261012",
+  "organization": {
+    "name": "森のスパリゾート北海道ホテル",
+    "sector": "企業・団体"
+  },
+  "title": "委託先が使うIDCフロンティアのクラウドへの不正アクセスで利用者の情報に漏えいのおそれ",
+  "summary": "委託先が使うIDCフロンティアのクラウドが第三者による不正アクセスを受けた。利用者の情報が漏えいした可能性がある。対象は住所、郵便番号、電話番号、届け先情報。",
+  "published_on": "2026-10-12",
+  "first_published_on": "2026-10-12",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-07",
+  "detected_on": null,
+  "updated_on": "2026-10-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先が使うIDCフロンティアのクラウドへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "郵便番号",
+    "電話番号",
+    "届け先情報"
+  ],
+  "related_vendor": "株式会社IDCフロンティア",
+  "sources": [
+    {
+      "url": "https://www.hokkaidohotel.co.jp/info/detail_2927.html",
+      "type": "official",
+      "title": "【重要】クラウドサービス「IDCFクラウド」で発生した不正アクセスに伴う個人情報漏洩の可能性について",
+      "published_on": "2026-10-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（idcf-portal-20261014）と対象が重複する。"
+}

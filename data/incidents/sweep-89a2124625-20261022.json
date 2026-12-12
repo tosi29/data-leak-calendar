@@ -1,0 +1,49 @@
+{
+  "id": "sweep-89a2124625-20261022",
+  "organization": {
+    "name": "大阪中小企業投資育成",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象はメールアドレス・氏名・会社名・役職。漏えいの連絡は受けておらず、有無は調査中。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "会社名",
+    "役職"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.sbic-wj.co.jp/news/2026/26557/",
+      "type": "official",
+      "title": "メール配信サービス「ブラストメール」への不正アクセスによる情報漏洩の可能性について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

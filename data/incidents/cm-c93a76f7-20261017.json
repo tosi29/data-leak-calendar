@@ -1,0 +1,46 @@
+{
+  "id": "cm-c93a76f7-20261017",
+  "organization": {
+    "name": "デジサポート（DIGYM）",
+    "sector": "企業・団体"
+  },
+  "title": "会員管理システム「DIGYM」への不正アクセスで個人情報に漏えいの可能性",
+  "summary": "不正アクセスを検知し、全サイトへのアクセスを一時遮断した。対象の情報と件数は調査中。",
+  "published_on": "2026-10-17",
+  "first_published_on": "2026-10-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会員情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://digym.cloud/post-955/",
+      "type": "official",
+      "title": "【緊急のお知らせ】不正アクセス検知に伴うサイトの一時停止について",
+      "published_on": "2026-10-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

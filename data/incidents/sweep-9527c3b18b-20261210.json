@@ -1,0 +1,50 @@
+{
+  "id": "sweep-9527c3b18b-20261210",
+  "organization": {
+    "name": "日本貿易振興機構（ジェトロ・お客様情報登録ページ）",
+    "sector": "国・公的機関"
+  },
+  "title": "お客様情報の登録・変更ページへの不正アクセスで16,215人分の個人情報が閲覧される",
+  "summary": "「お客様情報の登録・確認・変更ページ」が11月15日に不正アクセスを受け、16,215人分の情報が不正に閲覧された形跡を確認した。登録内容により氏名、メールアドレス、勤務先、電話番号などが対象となる。ページの利用は停止している。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-15",
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 16215,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "不正に閲覧された形跡がある対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名・会社住所",
+    "所属・役職",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html",
+      "type": "official",
+      "title": "お客様情報の登録・確認・変更ページへの不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-6e851fbe-20261111",
+  "organization": {
+    "name": "京姫鉄道",
+    "sector": "企業・団体"
+  },
+  "title": "物流委託先への不正アクセスで商品の届け先情報1件が流出",
+  "summary": "商品発送の委託先が不正アクセスを受け、4月8日から11月8日までの出荷データに含まれる届け先情報が持ち出された。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "物流委託先のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出した届け先情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "届け先情報"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.kyoki-railway.co.jp/news/2026/11/11/contractor-incident/",
+      "type": "official",
+      "title": "物流委託先への不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（openlogi-system-20261111）と対象が重複する。"
+}

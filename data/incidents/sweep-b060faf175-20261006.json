@@ -1,0 +1,56 @@
+{
+  "id": "sweep-b060faf175-20261006",
+  "organization": {
+    "name": "エバーグリーン・マーケティング",
+    "sector": "企業・団体"
+  },
+  "title": "従業員のメールアカウントへの不正ログインで取引先と法人顧客計1,000件の情報に閲覧の可能性",
+  "summary": "6月26日に従業員1人のメールアカウントが不正ログインを受け、フィッシングメールが送られた。追加調査の結果、アカウント内の情報が閲覧された可能性があると公表した。法人顧客の口座情報は、名義に個人名を含むもの。",
+  "published_on": "2026-10-06",
+  "first_published_on": "2026-10-06",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-26",
+  "detected_on": null,
+  "updated_on": "2026-10-06",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員のメールアカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 237,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "代理店など取引先関係者の情報。"
+    },
+    {
+      "count": 763,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "電力需給契約の法人顧客の情報。"
+    }
+  ],
+  "data_types": [
+    "会社・団体名",
+    "メールアドレス",
+    "住所",
+    "口座情報",
+    "請求情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.egmkt.co.jp/newsroom/news/2026/10982/",
+      "type": "official",
+      "title": "メールアカウントへの不正ログインに関する追加のお知らせ",
+      "published_on": "2026-10-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "7月の初報では情報漏えいは確認されていないとしていた。"
+}

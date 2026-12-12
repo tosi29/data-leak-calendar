@@ -1,0 +1,46 @@
+{
+  "id": "fuchu-fuchupay-arara-20261112",
+  "organization": {
+    "name": "府中市（ふちゅPay）",
+    "sector": "自治体"
+  },
+  "title": "「アララメッセージ」への不正アクセスで利用者・加盟店のアドレス3,363件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、利用者・加盟店のアドレス3,363件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3363,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.fuchu.tokyo.jp/kurashi/machi/fuchupay/oshirase2.html",
+      "type": "official",
+      "title": "外部メール配信サービスへの不正アクセスによるメールアドレスの漏えいについて",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

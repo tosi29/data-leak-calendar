@@ -1,0 +1,48 @@
+{
+  "id": "cm-6fd028ae-20261027",
+  "organization": {
+    "name": "東京消防庁（採用試験の論文）",
+    "sector": "自治体"
+  },
+  "title": "採点委託先への不正アクセスで過去の論文答案など198件に漏えいのおそれ",
+  "summary": "論文添削サービスの試行のためレベルエンターに渡した過去の採用試験の答案画像と添削結果が対象。うち1件に職員の氏名が記載されていた。持ち出しは確認されていない。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先レベルエンターのサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 198,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある答案画像と添削結果。"
+    }
+  ],
+  "data_types": [
+    "論文答案の画像",
+    "添削結果",
+    "氏名"
+  ],
+  "related_vendor": "株式会社レベルエンター",
+  "sources": [
+    {
+      "url": "https://www.tfd.metro.tokyo.lg.jp/inf/saiyo-hacking.html",
+      "type": "official",
+      "title": "業務委託業者への不正アクセスによる情報漏えいのおそれについて",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

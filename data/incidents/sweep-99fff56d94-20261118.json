@@ -1,0 +1,52 @@
+{
+  "id": "sweep-99fff56d94-20261118",
+  "organization": {
+    "name": "三越伊勢丹（オンラインストアの商品レビュー）",
+    "sector": "企業・団体"
+  },
+  "title": "外部の商品レビューサービスへの不正アクセスで利用者39,978人の情報に漏えいのおそれ",
+  "summary": "オンラインストアで使う外部の商品レビューサービスが不正アクセスを受け、利用者の情報が閲覧された可能性がある。対象期間は2014年5月から2026年10月21日まで。カード番号は保有していない。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 39978,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "11月18日時点で漏えいのおそれがある利用者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会員番号",
+    "ニックネーム",
+    "性別",
+    "都道府県",
+    "レビュー内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.imhds.co.jp/corporate/news-release/article30.html",
+      "type": "official",
+      "title": "【重要なお知らせ】三越伊勢丹オンラインストア 商品レビューサービスへの不正アクセスについて",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

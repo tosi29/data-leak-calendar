@@ -1,0 +1,48 @@
+{
+  "id": "cm-7bfb201f-20260810",
+  "organization": {
+    "name": "日産財団",
+    "sector": "企業・団体"
+  },
+  "title": "公式サイトの改ざんでフォーム利用者の情報が閲覧できる状態に",
+  "summary": "ソフトウェアの脆弱性を突かれ、一定期間、フォームに入力された情報が外部から見られる状態だった。6月16日以前の利用者が対象。",
+  "published_on": "2026-08-10",
+  "first_published_on": "2026-08-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-08-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ソフトウェアの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "フォームの入力内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nissan-zaidan.or.jp/wp-content/uploads/2026/08/20260810owabi.pdf",
+      "type": "official",
+      "title": "当財団Webサイトへの不正アクセスについて",
+      "published_on": "2026-08-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

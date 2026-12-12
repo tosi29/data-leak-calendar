@@ -1,0 +1,49 @@
+{
+  "id": "cm-cf07c88c-20261014",
+  "organization": {
+    "name": "米子市（緊急情報FAX等配信サービス）",
+    "sector": "自治体"
+  },
+  "title": "緊急情報の配信事業者への不正アクセスで登録者の情報に漏えいの可能性",
+  "summary": "防災行政無線の内容をメールやFAXで送るサービスの事業者が不正アクセスを受けた。11月30日の最終報告では、持ち出しの痕跡はないが可能性を否定できないとされた。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "配信サービスの運営事業者への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "FAX番号",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.yonago.lg.jp/item/62900.htm",
+      "type": "official",
+      "title": "緊急情報FAX等配信サービス運営事業者への不正アクセスによる個人情報漏えいの可能性について（更新）/米子市ホームページ",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

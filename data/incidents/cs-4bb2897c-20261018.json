@@ -1,0 +1,50 @@
+{
+  "id": "cs-4bb2897c-20261018",
+  "organization": {
+    "name": "CTBメディア",
+    "sector": "企業・団体"
+  },
+  "title": "スマートフォン向けオプションサービスの提供元ソースネクストへの不正アクセスでオプションサービスの利用者の情報が漏えい",
+  "summary": "スマートフォン向けオプションサービスの提供元ソースネクストが第三者による不正アクセスを受けた。オプションサービスの利用者の情報の漏えいが確認された。対象は氏名、住所、電話番号、メールアドレス、パスワード。",
+  "published_on": "2026-10-18",
+  "first_published_on": "2026-10-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "スマートフォン向けオプションサービスの提供元ソースネクストへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "パスワード"
+  ],
+  "related_vendor": "ソースネクスト株式会社",
+  "sources": [
+    {
+      "url": "https://www.ctb.jp/tombo/2026/10/18/41460",
+      "type": "official",
+      "title": "別府市・日出町のケーブルテレビ » CTBモバイル オプションサービスご契約者様に関する情報漏えいについて",
+      "published_on": "2026-10-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（sourcenext-20261015）と対象が重複する。"
+}

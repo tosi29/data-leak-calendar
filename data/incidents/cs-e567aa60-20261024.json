@@ -1,0 +1,46 @@
+{
+  "id": "cs-e567aa60-20261024",
+  "organization": {
+    "name": "長蔵小屋",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「WASIMIL」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「WASIMIL」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-24",
+  "first_published_on": "2026-10-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "宿泊予約管理システム「WASIMIL」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "株式会社AZOO",
+  "sources": [
+    {
+      "url": "https://chozogoya.com/contents/info20261024.html",
+      "type": "official",
+      "title": "予約システムへの不正アクセスによるお客様情報の漏えいに関するお詫びとフィッシングメールに関する注意喚起について",
+      "published_on": "2026-10-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の公表と対象が重複する。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sweep-8c8fd86dcb-20261019",
+  "organization": {
+    "name": "府中市（広島県・道の駅と移住サイト）",
+    "sector": "自治体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報最大154件に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報最大154件が漏えいした可能性がある。対象は氏名・メールアドレス。道の駅123件と移住サイト31件の合計。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 154,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.fuchu.hiroshima.jp/soshiki/keizaikanko/syokokanko/osirase/11981.html",
+      "type": "official",
+      "title": "道の駅びんご府中HPにおけるHP作成プラットフォーム「Studio」への 不正アクセスによる情報漏えいの可能性について／広島県府中市",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

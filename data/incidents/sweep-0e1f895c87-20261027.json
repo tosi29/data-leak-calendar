@@ -1,0 +1,46 @@
+{
+  "id": "sweep-0e1f895c87-20261027",
+  "organization": {
+    "name": "島根県立浜田高等学校",
+    "sector": "教育・研究"
+  },
+  "title": "交流行事の参加予定者へのメールでアドレス42件を宛先欄に表示",
+  "summary": "地域との交流行事の開催時間などを知らせるメールを、宛先欄にアドレスを入れて2グループに送った。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-26",
+  "detected_on": "2026-10-26",
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCで送るべきメールを宛先欄で送信。"
+  },
+  "impact": [
+    {
+      "count": 42,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "表示されたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.shimane.lg.jp/press_release/2026/hdyd8igr89tq.html",
+      "type": "official",
+      "title": "外部へのメール送信に際しての情報（メールアドレス）流出について",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

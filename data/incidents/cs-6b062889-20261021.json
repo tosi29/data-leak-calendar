@@ -1,0 +1,46 @@
+{
+  "id": "cs-6b062889-20261021",
+  "organization": {
+    "name": "KANSEI null 佐賀（オルカ）",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「WASIMIL」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「WASIMIL」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。対象は氏名。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "宿泊予約管理システム「WASIMIL」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "株式会社AZOO",
+  "sources": [
+    {
+      "url": "https://orcainc.jp/当社運営施設で利用する予約管理システムに対す/",
+      "type": "official",
+      "title": "当社運営施設で利用する予約管理システムに対する不正アクセスについて",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の公表と対象が重複する。"
+}

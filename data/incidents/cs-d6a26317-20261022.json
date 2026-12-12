@@ -1,0 +1,51 @@
+{
+  "id": "cs-d6a26317-20261022",
+  "organization": {
+    "name": "経済調査会",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで10,025件のメール配信先の情報が漏えい",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。10,025件のメール配信先の情報の漏えいが確認された。対象は氏名、法人名・団体名、部署・役職、住所、電話番号、メールアドレス。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10025,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメール配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "法人名・団体名",
+    "部署・役職",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.zai-keicho.or.jp/wp-content/uploads/2026/10/20261022-1.pdf",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

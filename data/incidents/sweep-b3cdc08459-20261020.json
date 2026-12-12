@@ -1,0 +1,48 @@
+{
+  "id": "sweep-b3cdc08459-20261020",
+  "organization": {
+    "name": "南風原町",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで防災メール等の登録者情報に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、防災メール等の登録者情報が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.haebaru.lg.jp/soshiki/4/19966.html",
+      "type": "official",
+      "title": "南風原町防災情報メール配信サービス・架電サービスにおける不正アクセスについて（更新）",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

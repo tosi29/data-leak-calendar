@@ -1,0 +1,48 @@
+{
+  "id": "toyama-scop-studio-20261113",
+  "organization": {
+    "name": "富山県（SCOP TOYAMA）",
+    "sector": "自治体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで問い合わせ情報に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、問い合わせ情報が漏えいした可能性がある。対象は氏名・メールアドレス・問い合わせ内容。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/100222/kensei/kouhou/houdou/scopinfo.html",
+      "type": "official",
+      "title": "Studioへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

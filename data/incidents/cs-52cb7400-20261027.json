@@ -1,0 +1,48 @@
+{
+  "id": "cs-52cb7400-20261027",
+  "organization": {
+    "name": "21あおもり産業総合支援センター",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで1,869件のメール配信先の情報が漏えい",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。1,869件のメール配信先の情報の漏えいが確認された。対象は氏名、法人名・団体名、メールアドレス。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1869,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメール配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "法人名・団体名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.21aomori.or.jp/topics/36951",
+      "type": "official",
+      "title": "【第１報】メール配信サービスへの不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

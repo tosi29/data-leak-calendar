@@ -1,0 +1,47 @@
+{
+  "id": "cm-0dce259a-20261022",
+  "organization": {
+    "name": "あさひマーケッツ（お名前.com デスクトップクラウド）",
+    "sector": "企業・団体"
+  },
+  "title": "仮想デスクトップへの不正アクセスで顧客の取引口座ログイン情報に閲覧の可能性",
+  "summary": "「お名前.com デスクトップクラウド」で同社の取引ソフトを使っていた顧客の口座番号とパスワードが対象。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「お名前.com デスクトップクラウド」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "取引口座番号",
+    "パスワード"
+  ],
+  "related_vendor": "GMOインターネット株式会社",
+  "sources": [
+    {
+      "url": "https://www.asahimarkets.co.jp/about-us/company-news/2026/2026.10/2026.10.22/index.html",
+      "type": "official",
+      "title": "「お名前.com デスクトップクラウド」への不正アクセスに関するお知らせ",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（onamae-desktop-20261023）と対象が重複する。"
+}

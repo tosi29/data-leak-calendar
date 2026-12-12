@@ -1,0 +1,51 @@
+{
+  "id": "cs-f629bbda-20261019",
+  "organization": {
+    "name": "光村印刷（子会社大洲を含む）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで490件のフォーム送信情報に漏えいのおそれ",
+  "summary": "ウェブサイト制作サービス「Studio」が第三者による不正アクセスを受けた。490件のフォーム送信情報が漏えいした可能性がある。対象は氏名、法人名・団体名、部署・役職、電話番号、メールアドレス、問い合わせ内容。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 490,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがあるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "法人名・団体名",
+    "部署・役職",
+    "電話番号",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.mitsumura.co.jp/info/year2026/info20261019/",
+      "type": "official",
+      "title": "Studio株式会社で発生した不正アクセスに伴う 個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

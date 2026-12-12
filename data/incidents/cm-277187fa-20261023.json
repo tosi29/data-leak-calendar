@@ -1,0 +1,46 @@
+{
+  "id": "cm-277187fa-20261023",
+  "organization": {
+    "name": "北九州市教育委員会（学校施設開放事業）",
+    "sector": "自治体"
+  },
+  "title": "活動中止を知らせる一斉メールで23名のアドレスを表示",
+  "summary": "戸畑区の学校施設開放事業に関わる指導員や団体関係者への連絡で、BCCではなくTOに宛先を入れた。送信直後に担当者が気づいた。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-23",
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先をBCCではなくTOに入れた一斉送信。"
+  },
+  "impact": [
+    {
+      "count": 23,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "アドレスを表示された対象者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kitakyushu.lg.jp/files/001235649.pdf",
+      "type": "official",
+      "title": "メール誤送信による個人情報の流出について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

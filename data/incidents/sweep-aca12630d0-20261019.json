@@ -1,0 +1,46 @@
+{
+  "id": "sweep-aca12630d0-20261019",
+  "organization": {
+    "name": "羅針盤",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスでフォーム送信情報2,129件に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、フォーム送信情報2,129件が漏えいした可能性がある。対象はフォームの入力内容（項目未公表）。「Japan Wonder Travel」など3サイトの問い合わせが対象。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2129,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "フォームの入力内容（項目未公表）"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://compasscorp.jp/news/1225/",
+      "type": "official",
+      "title": "【重要】当社が利用する外部システム（CMS）への不正アクセスに関するお知らせ（第一報）",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

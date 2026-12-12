@@ -1,0 +1,46 @@
+{
+  "id": "sweep-3766d292bc-20261023",
+  "organization": {
+    "name": "名古屋市（イーブルなごや）",
+    "sector": "自治体"
+  },
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報約1,400件に漏えいの可能性",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報約1,400件が漏えいした可能性がある。対象はメールアドレス。指定管理者が使うメール配信の登録者が対象。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1400,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003949/3006162.html",
+      "type": "official",
+      "title": "不正アクセスにより個人情報が漏えいした可能性のある事案について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

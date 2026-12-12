@@ -1,0 +1,46 @@
+{
+  "id": "cs-d3a22d15-20261028",
+  "organization": {
+    "name": "滋賀県",
+    "sector": "自治体"
+  },
+  "title": "ユミルリンクのメール配信サービス「Cuenote FC」への不正アクセスでメール配信先の情報に漏えいのおそれ",
+  "summary": "ユミルリンクのメール配信サービス「Cuenote FC」が第三者による不正アクセスを受けた。メール配信先の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-28",
+  "first_published_on": "2026-10-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ユミルリンクのメール配信サービス「Cuenote FC」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ユミルリンク株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.shiga.lg.jp/bj00/press-release/34568.html",
+      "type": "official",
+      "title": "ふるさと納税ポータルサイト「さとふる」のメール配信サービスにおける不正アクセスについて",
+      "published_on": "2026-10-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ymirlink-cuenote-20261019）と対象が重複する。"
+}

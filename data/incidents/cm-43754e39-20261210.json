@@ -1,0 +1,52 @@
+{
+  "id": "cm-43754e39-20261210",
+  "organization": {
+    "name": "地球の歩き方（Gakken ID）",
+    "sector": "企業・団体"
+  },
+  "title": "共通会員ID「Gakken ID」への不正アクセスで会員サイト利用者の情報が漏えい",
+  "summary": "学研グループの共通IDで「地球の歩き方」のサイトに登録・ログインした人が対象。新規登録とログインを止めた。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「Gakken ID」への外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "Gakken ID",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社学研プロダクツサポート",
+  "sources": [
+    {
+      "url": "https://www.arukikata.co.jp/release/406261/",
+      "type": "official",
+      "title": "重要なお知らせ（第1報）",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（gakken-id-portal-20261210）と対象が重複する。"
+}

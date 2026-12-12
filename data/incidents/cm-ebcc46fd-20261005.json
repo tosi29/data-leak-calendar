@@ -1,0 +1,46 @@
+{
+  "id": "cm-ebcc46fd-20261005",
+  "organization": {
+    "name": "アマナ",
+    "sector": "企業・団体"
+  },
+  "title": "従業員アカウントを悪用したVPNへの侵入で取引先の個人情報に漏えいの可能性",
+  "summary": "海外からの不正ログインと社内サーバーへの通信を確認した。詳細なログが一部残っておらず、漏えいの可能性を否定できないという。",
+  "published_on": "2026-10-05",
+  "first_published_on": "2026-10-05",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-18",
+  "detected_on": null,
+  "updated_on": "2026-10-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員アカウントを悪用したVPNへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "取引先企業などの個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://amana.jp/news/6782/",
+      "type": "official",
+      "title": "当社ネットワークへの不正アクセス事案に関するご報告（個人情報漏えいの可能性について）",
+      "published_on": "2026-10-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

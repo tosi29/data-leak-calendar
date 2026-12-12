@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-21",
+  "updated_on": "2026-12-03",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -48,6 +48,13 @@
       "title": "健康増進課追加：透析施設情報メール登録者の氏名について",
       "published_on": "2026-10-14",
       "checked_on": "2026-10-21"
+    },
+    {
+      "url": "https://www.pref.miyazaki.lg.jp/kiki-kikikanri/press/2026/12/20261203105510.html",
+      "type": "official",
+      "title": "宮崎県防災・防犯情報メールサービスにおけるメールアドレス等の漏えいの可能性に係る調査結果について",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
     }
   ],
   "updates": [
@@ -55,6 +62,11 @@
       "date": "2026-10-14",
       "summary": "対象の内数785件の透析施設情報メール登録情報に氏名を含む。うち321件は漢字フルネーム。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "調査の結果、データベースへの不正アクセスの痕跡があり漏えいの可能性は否定できないが、持ち出しの痕跡や流出は確認されなかったと公表。",
+      "source_index": 2
     }
   ],
   "notes": "公式本文をブラウザーで取得。NECネッツエスアイへの委託でアルカディアのシステムを利用。透析施設情報メール785件は38,959件の内数、そのうち漢字フルネーム登録321件。合算しない。"

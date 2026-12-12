@@ -1,0 +1,48 @@
+{
+  "id": "cm-8e6bcd10-20260423",
+  "organization": {
+    "name": "大和リース（Dシェア）",
+    "sector": "企業・団体"
+  },
+  "title": "カーシェアの電話窓口の再委託先への攻撃で利用者の情報に漏えいの可能性",
+  "summary": "運営支援と電話窓口を委託するユーピーアールの再委託先、日本テレネットがサイバー攻撃を受けた。Dシェア専用の電話窓口に連絡した人が対象。カードや免許証の情報は含まない。",
+  "published_on": "2026-04-23",
+  "first_published_on": "2026-04-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-04-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "再委託先日本テレネットへのサイバー攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "対応履歴"
+  ],
+  "related_vendor": "ユーピーアール株式会社／日本テレネット株式会社",
+  "sources": [
+    {
+      "url": "https://www.daiwalease.co.jp/news/news_6217.html",
+      "type": "official",
+      "title": "＜重要＞Dシェア（カーシェアリングサービス）業務委託先に対する不正アクセスによる個人情報の漏えいの可能性に関するご報告とお詫び",
+      "published_on": "2026-04-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "再委託先の事案（nippon-telenet-ransom-20260612）と対象が重複する。"
+}

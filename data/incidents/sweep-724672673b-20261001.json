@@ -1,0 +1,50 @@
+{
+  "id": "sweep-724672673b-20261001",
+  "organization": {
+    "name": "エターナルホスピタリティジャパン（鳥貴族）",
+    "sector": "企業・団体"
+  },
+  "title": "採用面接サービス「ApplyNow」への不正アクセスで応募者情報が漏えい",
+  "summary": "利用する採用面接サービス「ApplyNow」が第三者による不正アクセスを受け、応募者情報が漏えいした。対象は氏名・メールアドレス・電話番号・生年月日・性別。鳥貴族のパート・アルバイト応募者の一部が対象。",
+  "published_on": "2026-10-01",
+  "first_published_on": "2026-10-01",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-09",
+  "detected_on": null,
+  "updated_on": "2026-10-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ApplyNowの社内データ分析ツールの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "株式会社ApplyNow",
+  "sources": [
+    {
+      "url": "https://torikizoku.co.jp/assets/uploads/2026/10/2026.10.01.pdf",
+      "type": "official",
+      "title": "採用面接システムへの不正アクセスに伴う個人情報の漏えいについて",
+      "published_on": "2026-10-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（applynow-20260909）と対象が重複する。"
+}

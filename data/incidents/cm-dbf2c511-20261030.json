@@ -1,0 +1,49 @@
+{
+  "id": "cm-dbf2c511-20261030",
+  "organization": {
+    "name": "teket（コーポレートサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで最大2,842件のフォーム送信情報に漏えいの可能性",
+  "summary": "問い合わせフォームに入力された情報が対象で、重複を除くと最大1,206名。チケットサービス「teket」への影響はない。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Studio」の一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2842,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいの可能性があるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "企業名",
+    "氏名",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://corporate.teket.jp/news/Privacy_studio_261030",
+      "type": "official",
+      "title": "当社コーポレートサイトで利用するクラウドサービス「Studio」への不正アクセスによる、お問い合わせ情報の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

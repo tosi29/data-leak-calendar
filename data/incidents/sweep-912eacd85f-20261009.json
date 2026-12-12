@@ -1,0 +1,54 @@
+{
+  "id": "sweep-912eacd85f-20261009",
+  "organization": {
+    "name": "魚沼市（職員採用試験）",
+    "sector": "自治体"
+  },
+  "title": "採用面接サービス「ApplyNow」への不正アクセスで応募者情報116件が漏えい",
+  "summary": "利用する採用面接サービス「ApplyNow」が第三者による不正アクセスを受け、応募者情報116件が漏えいした。対象は氏名・メールアドレス・電話番号・生年月日・性別・アカウント名など。応募登録86件と市担当者の登録30件の合計。利用終了後もデータが残っていた。",
+  "published_on": "2026-10-09",
+  "first_published_on": "2026-10-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-09",
+  "detected_on": null,
+  "updated_on": "2026-10-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ApplyNowの社内データ分析ツールの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 116,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "アカウント名",
+    "パスワード",
+    "受験番号",
+    "合否状況"
+  ],
+  "related_vendor": "株式会社ApplyNow",
+  "sources": [
+    {
+      "url": "https://www.city.uonuma.lg.jp/page/1044022.html",
+      "type": "official",
+      "title": "職員採用試験応募者の個人情報漏えいについて（お知らせとお詫び）",
+      "published_on": "2026-10-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（applynow-20260909）と対象が重複する。"
+}

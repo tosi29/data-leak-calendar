@@ -1,0 +1,47 @@
+{
+  "id": "cm-4258575a-20260907",
+  "organization": {
+    "name": "さくらさくみらい",
+    "sector": "企業・団体"
+  },
+  "title": "委託先への不正アクセスでサーバーのパスワードとメールのバックアップに流出の可能性",
+  "summary": "委託先のクラウドサービス事業者が不正アクセスを受けた。2017年以前のメールのバックアップ環境などのパスワードが対象で、メールアカウント164件のパスワードを変更した。",
+  "published_on": "2026-09-07",
+  "first_published_on": "2026-09-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先クラウドサービス事業者への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "流出した可能性がある情報の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "サーバーのパスワード",
+    "メールのバックアップ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sakura-39.jp/news/27120",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる情報流出の可能性について",
+      "published_on": "2026-09-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

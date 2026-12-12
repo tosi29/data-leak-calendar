@@ -4,16 +4,16 @@
     "name": "RIZAP（chocoZAP・ZAP ID）",
     "sector": "企業・団体"
   },
-  "title": "一部のWebサービスで使う「KARTE」への不正アクセスでZAP ID登録者のメールアドレス最大約432万件などが漏えいした可能性",
-  "summary": "一部のWebサービスで使う「KARTE」への不正アクセスでZAP ID登録者のメールアドレス最大約432万件などが漏えいした可能性。",
+  "title": "一部のWebサービスで使う「KARTE」への不正アクセスでZAP ID登録者の情報4,308,174件が漏えい",
+  "summary": "一部のWebサービスで使う「KARTE」への不正アクセスで、ZAP ID登録者のメールアドレスなど4,308,174件が漏えいした。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-30",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,20 +22,22 @@
   },
   "impact": [
     {
-      "count": 4320000,
+      "count": 4308174,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "ZAP ID登録者のメールアドレス（重複を含む。うち氏名を含むもの最大約6万件）。"
+      "qualifier": "exact",
+      "description": "漏えいが確認されたZAP ID登録者の情報。"
     }
   ],
   "data_types": [
     "メールアドレス",
+    "電話番号",
     "氏名",
     "会員ID",
+    "LINE連携用の識別番号",
     "性別",
     "年代",
     "都道府県",
-    "LINE連携用の識別番号"
+    "誕生月"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -45,8 +47,21 @@
       "title": "【お詫び】外部サービス「KARTE」への不正アクセスによる個人情報漏えいの可能性および一部サービスの一時停止について",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://rizap.co.jp/news/xl0aX7ba",
+      "type": "official",
+      "title": "個人情報の漏えいに関するお知らせ（第2報）",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "第2報で、ZAP ID登録者の情報4,308,174件の漏えいを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

@@ -1,0 +1,56 @@
+{
+  "id": "sweep-a0e6767cc6-20261023",
+  "organization": {
+    "name": "日本成令",
+    "sector": "企業・団体"
+  },
+  "title": "サーバーへの不正アクセスで会員情報と仮登録情報計約19,630件に漏えいのおそれ",
+  "summary": "運営サーバーへの不正アクセスを10月22日に確認した。会員約380人の登録情報と、登録を途中まで行った約19,250件のメールアドレス・パスワードが対象。パスワードは暗号化せずに保存していた。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-22",
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "第三者による不正アクセス。侵入手口の詳細は未公表。"
+  },
+  "impact": [
+    {
+      "count": 380,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "退会者を含む会員。"
+    },
+    {
+      "count": 19250,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "登録を途中まで行った利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ai-lab-225.com/news2?id=836",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

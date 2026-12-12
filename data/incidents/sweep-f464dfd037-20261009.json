@@ -1,0 +1,49 @@
+{
+  "id": "sweep-f464dfd037-20261009",
+  "organization": {
+    "name": "ベースフード（BASE FOOD Labo）",
+    "sector": "企業・団体"
+  },
+  "title": "コミュニティサービス「Commune」への不正アクセスで約1,500人分のコミュニティ会員情報に漏えいの可能性",
+  "summary": "利用するコミュニティサービス「Commune」が第三者による不正アクセスを受け、約1,500人分のコミュニティ会員情報が漏えいした可能性がある。対象はメールアドレス・アカウント名・ニックネーム・プロフィール。件数は推定。",
+  "published_on": "2026-10-09",
+  "first_published_on": "2026-10-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-05",
+  "detected_on": null,
+  "updated_on": "2026-10-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Commune」のシステム不備を突いた管理者へのなりすまし。"
+  },
+  "impact": [
+    {
+      "count": 1500,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある対象者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "アカウント名",
+    "ニックネーム",
+    "プロフィール"
+  ],
+  "related_vendor": "コミューン株式会社",
+  "sources": [
+    {
+      "url": "https://basefood.co.jp/news/4346",
+      "type": "official",
+      "title": "委託先システムへの不正アクセスに伴う、会員コミュニティ「BASE FOOD Labo」における個人情報漏えいの可能性に関するお詫びとご報告 完全栄養食 BASE FOOD（ベースフード）",
+      "published_on": "2026-10-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（commune-20261009）と対象が重複する。"
+}

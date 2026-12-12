@@ -1,0 +1,49 @@
+{
+  "id": "cs-4655b84a-20261016",
+  "organization": {
+    "name": "北陸鉄道",
+    "sector": "自治体"
+  },
+  "title": "高速バスの予約システム「発車オーライネット」への不正アクセスで998件の高速バスの予約者の情報に漏えいのおそれ",
+  "summary": "高速バスの予約システム「発車オーライネット」が第三者による不正アクセスを受けた。998件の高速バスの予約者の情報が漏えいした可能性がある。対象は氏名、電話番号、予約番号、予約便・乗車区間。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "高速バスの予約システム「発車オーライネット」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 998,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある高速バスの予約者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "予約番号",
+    "予約便・乗車区間"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "https://www.hokutetsu.co.jp/_wp/wp-content/uploads/2026/10/eebdf5152d5598e94d0e817b3998a2fb-2.pdf",
+      "type": "official",
+      "title": "高速バス予約システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（kobo-hasshaorai-20261015）と対象が重複する。"
+}

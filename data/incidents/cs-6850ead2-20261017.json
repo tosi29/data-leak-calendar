@@ -1,0 +1,49 @@
+{
+  "id": "cs-6850ead2-20261017",
+  "organization": {
+    "name": "海の公園どうぶつ病院",
+    "sector": "企業・団体"
+  },
+  "title": "ファインズの予約システムへの不正アクセスで予約者の情報に漏えいのおそれ",
+  "summary": "ファインズの予約システムが第三者による不正アクセスを受けた。予約者の情報が漏えいした可能性がある。対象は氏名、電話番号、メールアドレス、来院・予約履歴。",
+  "published_on": "2026-10-17",
+  "first_published_on": "2026-10-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ファインズの予約システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "来院・予約履歴"
+  ],
+  "related_vendor": "株式会社ファインズ",
+  "sources": [
+    {
+      "url": "https://uminokoen-animalclinic.com/2026/10/17/%E5%BD%93%E9%99%A2%E3%81%AEweb%E4%BA%88%E7%B4%84%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88/",
+      "type": "official",
+      "title": "当院のWEB予約システムにおける不正アクセスによる個人情報漏洩のお詫びとお知らせ",
+      "published_on": "2026-10-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（fines-20260925）と対象が重複する。"
+}

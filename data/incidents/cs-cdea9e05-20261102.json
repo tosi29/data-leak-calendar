@@ -1,0 +1,47 @@
+{
+  "id": "cs-cdea9e05-20261102",
+  "organization": {
+    "name": "袋井市（さとふる（Cuenote FC）",
+    "sector": "自治体"
+  },
+  "title": "ユミルリンクのメール配信サービス「Cuenote FC」への不正アクセスでメール配信先の情報が漏えい",
+  "summary": "ユミルリンクのメール配信サービス「Cuenote FC」が第三者による不正アクセスを受けた。メール配信先の情報の漏えいが確認された。対象はメールアドレス、配信本文。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ユミルリンクのメール配信サービス「Cuenote FC」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "配信本文"
+  ],
+  "related_vendor": "ユミルリンク株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/brand/brandkakari/furusatonouzei/15075.html",
+      "type": "official",
+      "title": "「さとふる」メール配信サービスへの不正アクセスによる情報漏えいについて／袋井市",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ymirlink-cuenote-20261019）と対象が重複する。"
+}

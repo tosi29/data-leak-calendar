@@ -1,0 +1,50 @@
+{
+  "id": "cm-25ac1cbb-20260803",
+  "organization": {
+    "name": "ブロードリーフ（SMS配信サービス連携）",
+    "sector": "企業・団体"
+  },
+  "title": "連携するメディア4uのSMS配信への不正アクセスで利用企業の担当者情報に漏えいの可能性",
+  "summary": "「.cシリーズ」などと連携するSMS配信サービスの管理情報が対象。配信先の車の所有者の電話番号や本文の漏えいは確認されていない。",
+  "published_on": "2026-08-03",
+  "first_published_on": "2026-08-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-08-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メディア4uのSMS配信システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "アカウントID",
+    "企業名・事業所名",
+    "氏名",
+    "郵便番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社メディア4u",
+  "sources": [
+    {
+      "url": "https://www.broadleaf.co.jp/company/news/news_detail/?itemid=363&dispmid=1001",
+      "type": "official",
+      "title": "連携するSMS配信サービスへの不正アクセスについて",
+      "published_on": "2026-08-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（media4u-sms-20260714）と対象が重複する。"
+}

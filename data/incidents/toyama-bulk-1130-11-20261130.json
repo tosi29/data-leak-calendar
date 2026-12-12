@@ -1,0 +1,46 @@
+{
+  "id": "toyama-bulk-1130-11-20261130",
+  "organization": {
+    "name": "富山県（補助金業務）",
+    "sector": "自治体"
+  },
+  "title": "申請書の記載誤りにより補助金関係のメールを第三者へ送信",
+  "summary": "補助金を申請した法人が書いたメールアドレスに誤りがあり、修正を求めるメールが別の人に届いた。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-26",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "申請書に記載されたメールアドレスの誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象者。"
+    }
+  ],
+  "data_types": [
+    "法人に勤務する者の氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/documents/58519/ikkatukouhyou1130.pdf",
+      "type": "official",
+      "title": "県の保有個人情報の漏えい等事案概要【令和8年度上半期分】",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

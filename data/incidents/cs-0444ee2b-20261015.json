@@ -1,0 +1,47 @@
+{
+  "id": "cs-0444ee2b-20261015",
+  "organization": {
+    "name": "羽幌町",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで82人の登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。82人の登録者の情報が漏えいした可能性がある。対象は氏名、メールアドレス。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 82,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.haboro.lg.jp/news/R8_news/2026-1015-1135-20.html",
+      "type": "official",
+      "title": "羽幌町防災情報伝達システムで利用するメール配信システムの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

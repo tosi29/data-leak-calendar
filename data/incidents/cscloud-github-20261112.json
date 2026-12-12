@@ -4,14 +4,14 @@
     "name": "サイバーセキュリティクラウド",
     "sector": "企業・団体"
   },
-  "title": "従業員のGitHub認証情報の流出と不審なアクセスで開発環境に保存していた顧客の企業名・氏名・メールアドレス等に漏えいのおそれ",
-  "summary": "従業員のGitHub認証情報の流出と不審なアクセスで開発環境に保存していた顧客の企業名・氏名・メールアドレス等に漏えいのおそれ。",
+  "title": "従業員のGitHub認証情報の流出と不審なアクセスで顧客・販売代理店の担当者の氏名等に漏えいのおそれ",
+  "summary": "従業員のGitHub認証情報の流出と不審なアクセスで、開発環境にあった顧客・販売代理店の一部担当者の氏名・メールアドレス・電話番号に漏えいのおそれがある。",
   "published_on": "2026-11-12",
   "first_published_on": "2026-11-12",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-12",
+  "updated_on": "2026-12-04",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -29,10 +29,9 @@
     }
   ],
   "data_types": [
-    "企業名",
     "氏名",
     "メールアドレス",
-    "通信関連情報"
+    "電話番号"
   ],
   "related_vendor": null,
   "sources": [
@@ -42,8 +41,21 @@
       "title": "当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第一報）",
       "published_on": "2026-11-12",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.cscloud.co.jp/news/info/20261204/",
+      "type": "official",
+      "title": "当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第二報）",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "summary": "第二報で、漏えいのおそれがあるのは現在・過去の顧客と販売代理店の一部担当者の氏名・メールアドレス・電話番号と公表。通信関連情報に個人データは含まれていなかった。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

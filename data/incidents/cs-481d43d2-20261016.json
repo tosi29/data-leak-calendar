@@ -1,0 +1,51 @@
+{
+  "id": "cs-481d43d2-20261016",
+  "organization": {
+    "name": "阿南市",
+    "sector": "自治体"
+  },
+  "title": "採用面接システム「ApplyNow」への不正アクセスで672件の採用応募者の情報が漏えい",
+  "summary": "採用面接システム「ApplyNow」が第三者による不正アクセスを受けた。672件の採用応募者の情報の漏えいが確認された。対象は氏名、電話番号、メールアドレス、生年月日、性別、パスワード。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "採用面接システム「ApplyNow」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 672,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした採用応募者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "パスワード"
+  ],
+  "related_vendor": "株式会社ApplyNow",
+  "sources": [
+    {
+      "url": "https://www.city.anan.tokushima.jp/docs/2026101600060/",
+      "type": "official",
+      "title": "職員採用試験録画面接システム事業者における個人情報の漏えいについて",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（applynow-20260909）と対象が重複する。"
+}

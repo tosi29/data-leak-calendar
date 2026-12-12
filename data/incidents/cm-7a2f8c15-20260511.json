@@ -1,0 +1,50 @@
+{
+  "id": "cm-7a2f8c15-20260511",
+  "organization": {
+    "name": "あいおいニッセイ同和損害保険（損害調査委託）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先の新日本検定協会へのサイバー攻撃で顧客情報56件が漏えい",
+  "summary": "損害調査などを委託する新日本検定協会から報告を受けた。不正使用は確認されていない。",
+  "published_on": "2026-05-11",
+  "first_published_on": "2026-05-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-05-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先の新日本検定協会へのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": 56,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした顧客情報。"
+    }
+  ],
+  "data_types": [
+    "証券番号",
+    "氏名",
+    "住所",
+    "電話番号",
+    "事故番号"
+  ],
+  "related_vendor": "一般社団法人新日本検定協会",
+  "sources": [
+    {
+      "url": "https://www.aioinissaydowa.co.jp/info/notice_dtl.aspx?notice_id=2026051100001",
+      "type": "official",
+      "title": "業務委託先へのサイバー攻撃による情報漏えいについて",
+      "published_on": "2026-05-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "委託先の事案（shinken-ransom-followup-20260511）と対象が重複する。"
+}

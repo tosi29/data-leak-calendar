@@ -1,0 +1,46 @@
+{
+  "id": "sweep-eb8bbdf307-20261013",
+  "organization": {
+    "name": "大分県（県民安全・安心メール）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスでメール配信の登録アドレス27,667件に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、メール配信の登録アドレス27,667件が漏えいした可能性がある。対象はメールアドレス。県は提供元の名称を公表しておらず、報道ではアルカディアの事案の影響とされる。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 27667,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.pref.oita.jp/soshiki/13550/bosaimeil.html",
+      "type": "official",
+      "title": "不正アクセスの疑いに伴う防災メール等配信システムの新規登録等停止について（１１月２７日追加）",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

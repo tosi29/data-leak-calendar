@@ -1,0 +1,46 @@
+{
+  "id": "cs-156df3ec-20261014",
+  "organization": {
+    "name": "芦屋市",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスで約600件の登録者の情報に漏えいのおそれ",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。約600件の登録者の情報が漏えいした可能性がある。対象はメールアドレス。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 600,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいのおそれがある登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.ashiya.lg.jp/bousai/jouhou/documents/system.html",
+      "type": "official",
+      "title": "芦屋市／【更新】防災情報配信システムに対する不正アクセスに関するお知らせ",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

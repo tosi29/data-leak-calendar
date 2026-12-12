@@ -1,0 +1,46 @@
+{
+  "id": "cs-4e14edfc-20261019",
+  "organization": {
+    "name": "島根県民会館",
+    "sector": "企業・団体"
+  },
+  "title": "チケット販売システム「GETTIIS」への不正アクセスでチケット購入者の会員情報が漏えい",
+  "summary": "チケット販売システム「GETTIIS」が第三者による不正アクセスを受けた。チケット購入者の会員情報の漏えいが確認された。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "チケット販売システム「GETTIIS」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "会員情報"
+  ],
+  "related_vendor": "株式会社リンクステーション",
+  "sources": [
+    {
+      "url": "https://www.cul-shimane.jp/hall/news/7245",
+      "type": "official",
+      "title": "「しまねキャッチナビ powerd by GETTIIS」 不正アクセスによるGETTIIS会員情報の漏えいに関するお知らせ（第一報）",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（linkstation-gettiis-20261019）と対象が重複する。"
+}

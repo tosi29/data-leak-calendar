@@ -1,0 +1,49 @@
+{
+  "id": "cm-72f8bc75-20261009",
+  "organization": {
+    "name": "カティグレイス（LUMIURGLAS＋）",
+    "sector": "企業・団体"
+  },
+  "title": "会員コミュニティへの不正アクセスで最大424名の情報に閲覧の可能性",
+  "summary": "利用する外部のコミュニティサービスで管理者になりすまされ、会員情報が閲覧・取得された可能性がある。10月6日夜にサービスを止めた。",
+  "published_on": "2026-10-09",
+  "first_published_on": "2026-10-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-06",
+  "detected_on": null,
+  "updated_on": "2026-10-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "外部コミュニティサービスで管理者になりすました不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 424,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "閲覧・取得された可能性がある会員。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ニックネーム・自己紹介",
+    "プロフィール回答",
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://lumiurglas.jp/blogs/news/20261009",
+      "type": "official",
+      "title": "【重要】会員制コミュニティ「LUMIURGLAS＋」への不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-10-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-7d4e55b5-20261006",
+  "organization": {
+    "name": "さいたま市民医療センター",
+    "sector": "医療・福祉"
+  },
+  "title": "手術や検体の画像約200枚を保存した記録媒体を紛失",
+  "summary": "検体の画像には患者IDを書いた紙が写っている。媒体はパスワードで保護されていなかった。",
+  "published_on": "2026-10-06",
+  "first_published_on": "2026-10-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-06",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "院内での電子記録媒体の紛失。"
+  },
+  "impact": [
+    {
+      "count": 200,
+      "unit": "images",
+      "qualifier": "approximate",
+      "description": "手術部位と検体の撮影画像。"
+    }
+  ],
+  "data_types": [
+    "手術部位・検体の画像",
+    "患者ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.scmc.or.jp/contents/wp-content/uploads/2026/10/5763ad0a659a6fd25698aef32192d6f9.pdf",
+      "type": "official",
+      "title": "個人情報を含む電子記録媒体の紛失に関するお知らせとお詫び",
+      "published_on": "2026-10-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sweep-42d039ee4e-20261023",
+  "organization": {
+    "name": "山梨県（やまなし Update!）",
+    "sector": "自治体"
+  },
+  "title": "「ブラストメール」への不正アクセスで約1,000人分のメール配信先情報に漏えいの可能性",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、約1,000人分のメール配信先情報が漏えいした可能性がある。対象は氏名・メールアドレス・所属・役職。ニューズレター「やまなし Update!」の配信先が対象。県担当職員の氏名とアドレスは漏えいを確認した。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-21",
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性があるニューズレター配信先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "役職"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.pref.yamanashi.jp/release/koucho/0810/koucho1023.html",
+      "type": "official",
+      "title": "山梨県／県政情報の配信に係る情報漏洩の可能性について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

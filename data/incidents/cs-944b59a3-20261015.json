@@ -1,0 +1,46 @@
+{
+  "id": "cs-944b59a3-20261015",
+  "organization": {
+    "name": "奈良交通",
+    "sector": "企業・団体"
+  },
+  "title": "高速バスの予約システム「発車オーライネット」への不正アクセスで134件の高速バスの予約者の情報に漏えいのおそれ",
+  "summary": "高速バスの予約システム「発車オーライネット」が第三者による不正アクセスを受けた。134件の高速バスの予約者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "高速バスの予約システム「発車オーライネット」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 134,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがある高速バスの予約者の情報。"
+    }
+  ],
+  "data_types": [
+    "予約情報"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "https://www.narakotsu.co.jp/news/general/34913/",
+      "type": "official",
+      "title": "バスチケット予約ポータルサイト「発車オーライネット」で発生したサーバーへの不正アクセスによる個人情報の流出について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（kobo-hasshaorai-20261015）と対象が重複する。"
+}

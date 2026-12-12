@@ -1,0 +1,49 @@
+{
+  "id": "cm-47eea67e-20261030",
+  "organization": {
+    "name": "東京電力ホールディングス（ハイヤー手配）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先日本交通への不正アクセスでハイヤー利用者の情報に漏えいの可能性",
+  "summary": "ハイヤーの手配を委託する日本交通のサーバーが不正アクセスを受けた。2006年8月ごろから2026年7月までに手配したハイヤーの利用者・申込者の情報が対象。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先日本交通の社内サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "役職名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "日本交通株式会社",
+  "sources": [
+    {
+      "url": "https://www.tepco.co.jp/press/news/2026/pdf/261030j0101.pdf",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（nihon-kotsu-system-20260713）と対象が重複する。"
+}

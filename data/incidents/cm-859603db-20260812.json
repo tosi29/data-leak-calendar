@@ -1,0 +1,46 @@
+{
+  "id": "cm-859603db-20260812",
+  "organization": {
+    "name": "エスケーアイマネージメント（葬儀会館ティア）",
+    "sector": "企業・団体"
+  },
+  "title": "業務用パソコンへの不正アクセスで約4,000ファイルが削除され個人情報に影響の可能性",
+  "summary": "葬儀会館「ティア」のフランチャイズ加盟企業。削除されたファイルの一部に個人情報が含まれる可能性があり、閲覧や流出の有無を調べている。",
+  "published_on": "2026-08-12",
+  "first_published_on": "2026-08-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-08-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "業務用パソコンへの第三者による不正アクセスの可能性。"
+  },
+  "impact": [
+    {
+      "count": 4000,
+      "unit": "documents",
+      "qualifier": "approximate",
+      "description": "削除されたファイル。個人情報の件数は確認中。"
+    }
+  ],
+  "data_types": [
+    "個人情報（内容は確認中）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tear.co.jp/company/pdf/20260812skimjyouhou.pdf",
+      "type": "official",
+      "title": "当社フランチャイズ加盟企業における不正アクセスについて",
+      "published_on": "2026-08-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

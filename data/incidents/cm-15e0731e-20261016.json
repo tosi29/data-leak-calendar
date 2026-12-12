@@ -1,0 +1,46 @@
+{
+  "id": "cm-15e0731e-20261016",
+  "organization": {
+    "name": "東京都（都営住宅の排水管清掃）",
+    "sector": "自治体"
+  },
+  "title": "都営住宅の自治会長宛て通知を誤配送 770名の氏名が他の居住者に",
+  "summary": "東京都住宅供給公社が郵送した1,997通のうち846通の宛先を誤り、770通が別の居住者に届いた。宛名リストの作成時に部屋番号を誤って引用した。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-28",
+  "detected_on": "2026-10-13",
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛名ラベル作成時の住棟・号室の引用誤り。"
+  },
+  "impact": [
+    {
+      "count": 770,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "氏名が別の居住者に伝わった自治会長。"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "東京都住宅供給公社",
+  "sources": [
+    {
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026101605",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

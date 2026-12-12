@@ -1,0 +1,47 @@
+{
+  "id": "sweep-df8adcaa1f-20261031",
+  "organization": {
+    "name": "スターツ証券",
+    "sector": "企業・団体"
+  },
+  "title": "不動産デジタル証券の管理基盤（Securitize）への不正アクセスで投資家の情報に漏えいの可能性",
+  "summary": "利用する不動産デジタル証券の管理基盤（Securitize）が第三者による不正アクセスを受け、投資家の情報が漏えいした可能性がある。対象は氏名・保有口数。不動産セキュリティ・トークンの管理基盤が侵害されたもので、住所や認証情報への不正アクセスは確認されていない。",
+  "published_on": "2026-10-31",
+  "first_published_on": "2026-10-31",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-10-31",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "管理基盤を提供するSecuritizeのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "保有口数"
+  ],
+  "related_vendor": "Securitize",
+  "sources": [
+    {
+      "url": "https://www.starts-sc.com/info/20261031.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報流出の可能性に関するお知らせ",
+      "published_on": "2026-10-31",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sweep-ec77092fda-20261013",
+  "organization": {
+    "name": "新潟市（行政苦情審査会）",
+    "sector": "自治体"
+  },
+  "title": "開示した電子データの黒塗りに不備があり17人分の個人情報が確認できる状態に",
+  "summary": "行政苦情審査会に関する開示請求に応じた電子データで、黒塗りした箇所を特定の操作で確認できる状態だった。受け取った1人に差し替えと破棄を依頼した。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "redaction_error",
+    "certainty": "confirmed",
+    "detail": "電子データの黒塗り処理の不備。"
+  },
+  "impact": [
+    {
+      "count": 17,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "処理に不備があった対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202610.files/261013_3.pdf",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

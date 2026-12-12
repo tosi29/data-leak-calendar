@@ -1,0 +1,46 @@
+{
+  "id": "cs-1e802041-20261022",
+  "organization": {
+    "name": "ユウクリ",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで80件のフォーム送信情報に漏えいのおそれ",
+  "summary": "ウェブサイト制作サービス「Studio」が第三者による不正アクセスを受けた。80件のフォーム送信情報が漏えいした可能性がある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 80,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがあるフォーム送信情報。"
+    }
+  ],
+  "data_types": [
+    "フォーム送信情報"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.y-create.co.jp/blog/recruitment/1990.html",
+      "type": "official",
+      "title": "【重要】外部ウェブサイト制作サービス「Studio」不正アクセスに伴う個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cs-c57c7532-20261022",
+  "organization": {
+    "name": "テラス",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで15,963件のメール配信先の情報に漏えいのおそれ",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。15,963件のメール配信先の情報が漏えいした可能性がある。対象は氏名、メールアドレス。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15963,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいのおそれがあるメール配信先の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.teras2024.co.jp/post_news/%E5%BD%93%E7%A4%BE%E9%A1%A7%E5%AE%A2%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E6%B4%A9%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8/",
+      "type": "official",
+      "title": "当社顧客情報の漏洩のおそれに関するお知らせとお詫び",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

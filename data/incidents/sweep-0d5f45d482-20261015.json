@@ -1,0 +1,54 @@
+{
+  "id": "sweep-0d5f45d482-20261015",
+  "organization": {
+    "name": "高山市（NET119）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアの配信・通報システムへの不正アクセスでNET119登録者の情報に漏えいの可能性",
+  "summary": "利用するアルカディアの配信・通報システムが第三者による不正アクセスを受け、NET119登録者の情報が漏えいした可能性がある。対象は氏名・性別・住所・生年月日・メールアドレス・電話番号など。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アルカディアのサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "住所",
+    "生年月日",
+    "メールアドレス",
+    "電話番号",
+    "既往歴",
+    "緊急連絡先",
+    "かかりつけ医療機関"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.takayama.lg.jp/kurashi/1000013/1000082/1019700/1024000.html",
+      "type": "official",
+      "title": "高山市消防本部が利用する情報配信システム運営事業者への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+}

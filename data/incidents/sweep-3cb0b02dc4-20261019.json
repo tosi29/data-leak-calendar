@@ -1,0 +1,54 @@
+{
+  "id": "sweep-3cb0b02dc4-20261019",
+  "organization": {
+    "name": "湯沢町（移住定住ポータル）",
+    "sector": "自治体"
+  },
+  "title": "ウェブサイト制作サービス「Studio」への不正アクセスで202人分のフォーム送信情報に漏えいの可能性",
+  "summary": "利用するウェブサイト制作サービス「Studio」が第三者による不正アクセスを受け、202人分のフォーム送信情報が漏えいした可能性がある。対象は氏名・性別・住所・生年月日・電話番号・メールアドレスなど。移住定住ポータルなどの問い合わせが対象。管理者用アカウントのパスワードも含む。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Studioの一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 202,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "メールアドレス",
+    "パスワード",
+    "職業",
+    "家族構成"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.yuzawa.lg.jp/soshikikarasagasu/kikkakusangyoukankoubu/kikakukankouka/4/4/8110.html",
+      "type": "official",
+      "title": "湯沢町移住定住ポータルサイト及びYuzaWorkへの不正アクセスによる個人情報漏えいのおそれについて／湯沢町公式ホームページ",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
+}

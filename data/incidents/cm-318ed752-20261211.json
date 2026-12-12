@@ -1,0 +1,49 @@
+{
+  "id": "cm-318ed752-20261211",
+  "organization": {
+    "name": "オリックス・ホテルマネジメント",
+    "sector": "企業・団体"
+  },
+  "title": "受付フォームに使う「talkappi」への不正アクセスで最大67,916件の宿泊客などの情報に漏えいのおそれ",
+  "summary": "運営する宿泊施設の問い合わせや予約の受付フォームが対象。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アクティバリューズの「talkappi INQUIRY/ORDER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 67916,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれがあるフォームの送信情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "フォームの入力内容"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.orix-realestate.co.jp/hotelmanagement/info/2026/12/article_003275.html",
+      "type": "official",
+      "title": "お客さま情報の漏洩のおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（activalues-talkappi-20261208）と対象が重複する。"
+}

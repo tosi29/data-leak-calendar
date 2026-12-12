@@ -1,0 +1,46 @@
+{
+  "id": "sweep-6bc815dfbb-20261005",
+  "organization": {
+    "name": "千葉市（夜間応急診療の診療録）",
+    "sector": "自治体"
+  },
+  "title": "保存期間中の紙の診療録5,825件を誤廃棄",
+  "summary": "夜間応急診療で作成した令和3年度の紙カルテを、保存期間の満了前に廃棄した。廃棄の過程で個人情報の流出はないとしている。",
+  "published_on": "2026-10-05",
+  "first_published_on": "2026-10-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-05",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "保存期限の記載と確認の誤りによる誤廃棄。"
+  },
+  "impact": [
+    {
+      "count": 5825,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤廃棄した診療録。"
+    }
+  ],
+  "data_types": [
+    "診療録の記載内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/hisho/hodo/documents/261005-6.pdf",
+      "type": "official",
+      "title": "保存文書の誤廃棄について",
+      "published_on": "2026-10-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cs-25fb198f-20261016",
+  "organization": {
+    "name": "一畑バス",
+    "sector": "企業・団体"
+  },
+  "title": "高速バスの予約システム「発車オーライネット」への不正アクセスで高速バスの予約者の情報が漏えい",
+  "summary": "高速バスの予約システム「発車オーライネット」が第三者による不正アクセスを受けた。高速バスの予約者の情報の漏えいが確認された。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "高速バスの予約システム「発車オーライネット」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "予約情報"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "https://bus.ichibata.co.jp/m_news/%e3%80%8c%e7%99%ba%e8%bb%8a%e3%82%aa%e3%83%bc%e3%83%a9%e3%82%a4%e3%83%8d%e3%83%83%e3%83%88%e3%80%8d%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b/",
+      "type": "official",
+      "title": "「発車オーライネット」への不正アクセスによるお客様情報の流出に関するお知らせ",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（kobo-hasshaorai-20261015）と対象が重複する。"
+}
