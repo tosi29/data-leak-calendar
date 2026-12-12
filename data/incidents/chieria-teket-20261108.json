@@ -1,0 +1,47 @@
+{
+  "id": "chieria-teket-20261108",
+  "organization": {
+    "name": "札幌市生涯学習振興財団（ちえりあ）",
+    "sector": "自治体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスでコンサートのチケット購入者の情報が漏えい",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、コンサートのチケット購入者の情報が漏えいした。対象は氏名・メールアドレス。",
+  "published_on": "2026-11-08",
+  "first_published_on": "2026-11-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-11-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "http://chieria.slp.or.jp/news/2026/2026-1108-1923-18.html",
+      "type": "official",
+      "title": "電子チケット販売・管理サービス『teket』への不正アクセスによる情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

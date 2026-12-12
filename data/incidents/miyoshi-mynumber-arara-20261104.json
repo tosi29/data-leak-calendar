@@ -1,0 +1,46 @@
+{
+  "id": "miyoshi-mynumber-arara-20261104",
+  "organization": {
+    "name": "三芳町",
+    "sector": "自治体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレス617件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレス617件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "システム提供事業者TKCが使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 617,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.saitama-miyoshi.lg.jp/life/mynumber/huseiakusesu.html",
+      "type": "official",
+      "title": "不正アクセスによるマイナンバーカード交付予約システムに係るメール配信サービスの停止",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（tkc-arara-20261102）と対象が重複する。"
+}

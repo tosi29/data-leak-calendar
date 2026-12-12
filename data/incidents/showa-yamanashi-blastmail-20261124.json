@@ -1,0 +1,47 @@
+{
+  "id": "showa-yamanashi-blastmail-20261124",
+  "organization": {
+    "name": "昭和町（山梨県）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで登録者の情報が漏えい",
+  "summary": "防災無線・消費生活情報の配信に使う「ブラストメール」が第三者による不正アクセスを受け、登録者名とメールアドレスが流出した。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ラクスライトクラウドの「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "登録者名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.town.showa.yamanashi.jp/soshiki/4/15080.html",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
+}

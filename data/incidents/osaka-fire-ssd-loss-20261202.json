@@ -1,0 +1,46 @@
+{
+  "id": "osaka-fire-ssd-loss-20261202",
+  "organization": {
+    "name": "大阪市消防局",
+    "sector": "自治体"
+  },
+  "title": "119番通報の情報を含む車載端末のSSDを委託先が紛失",
+  "summary": "廃棄を依頼した車載端末の故障したSSD1台を委託先が紛失した。119番通報に関する個人情報が保存されていたが、暗号化されており、漏えいは確認されていない。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "廃棄処理中の委託先での紛失。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "119番通報に関する個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/shobo/0000692983.html",
+      "type": "official",
+      "title": "大阪市：報道発表資料 消防局の消防情報システムの運用保守業務における個人情報を含むSSDの紛失について",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

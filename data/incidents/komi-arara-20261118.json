@@ -1,0 +1,46 @@
+{
+  "id": "komi-arara-20261118",
+  "organization": {
+    "name": "コーミ",
+    "sector": "企業・団体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレス1,040件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレス1,040件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1040,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.komi.co.jp/news/6247",
+      "type": "official",
+      "title": "当社利用の外部メール配信サービスにおける個人情報漏洩に関するお詫びとお知らせ （お知らせ）",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

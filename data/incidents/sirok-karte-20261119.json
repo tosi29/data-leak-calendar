@@ -1,0 +1,49 @@
+{
+  "id": "sirok-karte-20261119",
+  "organization": {
+    "name": "シロク",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで顧客情報が漏えい",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、顧客情報が漏えいした。対象はお客様ID・購入商品名・ハッシュ化されたメールアドレス・電話番号・誕生月。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "お客様ID",
+    "購入商品名",
+    "ハッシュ化されたメールアドレス・電話番号",
+    "誕生月"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://sirok.jp/1503",
+      "type": "official",
+      "title": "【重要】委託先提供サービス「KARTE」への不正アクセスによるお客様情報漏えいのお詫びとご報告",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

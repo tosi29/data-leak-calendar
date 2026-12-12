@@ -1,0 +1,47 @@
+{
+  "id": "tokyo-singapore-cc-20261125",
+  "organization": {
+    "name": "東京都（シンガポール派遣事業）",
+    "sector": "自治体"
+  },
+  "title": "参加者らへのメールを宛先が見える状態で送信し6人のアドレスが漏えい",
+  "summary": "派遣プログラムの運営者が、オンラインセミナーの案内メールを他の宛先のメールアドレスが見える状態で送信した。都の事業に参加する担当者6人の氏名とメールアドレスが漏えいした。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-23",
+  "detected_on": "2026-11-24",
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCで送るべき宛先をCCに入力。"
+  },
+  "impact": [
+    {
+      "count": 6,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "参加企業の担当者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "NUSX",
+  "sources": [
+    {
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112513",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

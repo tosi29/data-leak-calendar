@@ -1,0 +1,47 @@
+{
+  "id": "vlm-admin-account-20261123",
+  "organization": {
+    "name": "バーチャルライフマガジン",
+    "sector": "企業・団体"
+  },
+  "title": "関係者アカウントの不正利用で21人のメールアドレス等が閲覧",
+  "summary": "運営関係者1人のアカウントが第三者に使われて管理画面にログインされ、関係者21人のアカウント名とメールアドレスが閲覧された。記事の改ざんもあった。",
+  "published_on": "2026-11-23",
+  "first_published_on": "2026-11-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "関係者アカウントの不正利用。"
+  },
+  "impact": [
+    {
+      "count": 21,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "運営関係者。"
+    }
+  ],
+  "data_types": [
+    "アカウント名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://vr-lifemagazine.com/20261123-2/",
+      "type": "official",
+      "title": "サイトへの不正アクセスについて",
+      "published_on": "2026-11-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

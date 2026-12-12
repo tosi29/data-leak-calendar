@@ -1,0 +1,50 @@
+{
+  "id": "saitama-kikenbutsu-menjo-20261112",
+  "organization": {
+    "name": "埼玉県（危険物取扱者免状）",
+    "sector": "自治体"
+  },
+  "title": "危険物取扱者免状の裏面に別の申請者1人の情報を誤印刷",
+  "summary": "免状の発行を委託する消防試験研究センターが、申請者の免状の裏面に別の申請者1人の氏名・生年月日・本籍・顔写真などを印刷して送付した。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-11",
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "免状の作成時の印刷誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "情報を誤って印刷された申請者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "本籍",
+    "顔写真",
+    "免状番号"
+  ],
+  "related_vendor": "一般財団法人消防試験研究センター",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/a0404/news/page/news2026111201.html",
+      "type": "official",
+      "title": "危険物取扱者免状発行業務における個人情報の漏えいについて",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

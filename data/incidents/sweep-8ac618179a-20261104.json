@@ -4,16 +4,16 @@
     "name": "伊丹市",
     "sector": "自治体"
   },
-  "title": "市のサービスのシステム提供事業者が使うアララへの不正アクセスで利用者の情報に漏えいの可能性",
-  "summary": "市のサービスのシステム提供事業者が使うアララへの不正アクセスで利用者の情報に漏えいの可能性。",
+  "title": "市のサービスのシステム提供事業者が使うアララへの不正アクセスでメールアドレス27,383件が漏えい",
+  "summary": "市のサービスのシステム提供事業者が使うアララへの不正アクセスで、メールマガジン利用者のメールアドレス12,813件、オンライン申請の利用者のメールアドレス14,570件が漏えいした。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-09",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 12813,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "メールマガジン利用者のメールアドレス。"
+    },
+    {
+      "count": 14570,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "オンライン申請の利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +44,15 @@
       "type": "official",
       "title": "伊丹市が提供するサービスにかかる不正アクセスによる情報漏えいの可能性について",
       "published_on": "2026-11-04",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "調査の結果、メールマガジン利用者のメールアドレス12,813件、オンライン申請の利用者のメールアドレス14,570件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

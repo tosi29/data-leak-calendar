@@ -1,0 +1,46 @@
+{
+  "id": "afc-ec-20261126",
+  "organization": {
+    "name": "エーエフシー",
+    "sector": "企業・団体"
+  },
+  "title": "ECサイトの管理用アカウントへの不正ログインで顧客302,580人の情報に漏えいの可能性",
+  "summary": "ECプラットフォームの管理用アカウントに第三者が不正ログインし、顧客情報の閲覧とデータのダウンロードが行われた。漏えいした可能性がある顧客は302,580人。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-22",
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "ECプラットフォームの管理用アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 302580,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある顧客。"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://464981.com/shop/pages/important-notice-20261126",
+      "type": "official",
+      "title": "エーエフシー（AFC）公式オンラインショップ-健康食品と化粧品のエーエフシー公式オンラインショップ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "peach-karte-20261126",
+  "organization": {
+    "name": "Peach Aviation",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで搭乗者・会員の情報最大約944万件が漏えい",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、搭乗者・会員の情報最大約944万件が漏えいした。対象は氏名・生年月日・郵便番号・住所・電話番号・メールアドレス。2025年8月まで利用していた期間のデータが対象。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9440000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいした情報（のべ）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "郵便番号",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.flypeach.com/application/files/3617/9568/1472/20261126_INFO_JP.pdf",
+      "type": "official",
+      "title": "「KARTE」への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

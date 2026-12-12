@@ -1,0 +1,47 @@
+{
+  "id": "medley-melmo-karte-20261124",
+  "organization": {
+    "name": "メドレー（melmo）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで患者向けアプリ利用者の情報が漏えい",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、患者向けアプリ利用者の情報が漏えいした。対象は内部識別子・都道府県。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "内部識別子",
+    "都道府県"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.melmo-support.com/hc/ja/articles/64493889207577",
+      "type": "official",
+      "title": "「KARTE」への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

@@ -4,14 +4,14 @@
     "name": "海南市",
     "sector": "自治体"
   },
-  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスが漏えい",
-  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスが漏えい。",
+  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスでメールアドレス32件が漏えい",
+  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで、予約システム利用者のメールアドレス32件が漏えいした。",
   "published_on": "2026-11-05",
   "first_published_on": "2026-11-05",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-12-09",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 32,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "予約システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "不正アクセスに伴うメールアドレス漏えいの可能性と一部サービスの停止について",
       "published_on": "2026-11-05",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "調査の結果、予約システム利用者のメールアドレス32件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

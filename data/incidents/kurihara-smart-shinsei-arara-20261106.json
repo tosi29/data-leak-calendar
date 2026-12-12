@@ -4,16 +4,16 @@
     "name": "栗原市",
     "sector": "自治体"
   },
-  "title": "スマート申請システムの外部メール送信サービスへの不正アクセスで登録者のメールアドレスに漏えいのおそれ",
-  "summary": "スマート申請システムの外部メール送信サービスへの不正アクセスで登録者のメールアドレスに漏えいのおそれ。",
+  "title": "スマート申請システムの外部メール送信サービスへの不正アクセスでメールアドレス490件が漏えい",
+  "summary": "スマート申請システムの外部メール送信サービスへの不正アクセスで、申請システム利用者のメールアドレス490件が漏えいした。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-04",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 490,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "町・市の利用者分が含まれるかは調査中。"
+      "qualifier": "exact",
+      "description": "申請システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "【重要】スマート申請システムが利用する外部メール送信サービスへの不正アクセス及びメールアドレス漏えいのおそれについて",
       "published_on": "2026-11-06",
-      "checked_on": "2026-11-08"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "summary": "調査の結果、申請システム利用者のメールアドレス490件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "ページの更新日11月6日を公表日とした（初出日は未確認）。"
 }

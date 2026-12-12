@@ -1,0 +1,46 @@
+{
+  "id": "sapporo-shinkotoni-nishi-share-20261127",
+  "organization": {
+    "name": "札幌市教育委員会",
+    "sector": "自治体"
+  },
+  "title": "小学校の児童77人の個人情報を他校の児童らが閲覧できる状態に",
+  "summary": "報道によると、市立小学校の教頭が校長に児童の個人情報を共有する際に設定を誤り、児童77人の情報を他校の児童・生徒ら38人が閲覧した。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "ファイル共有の設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 77,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "児童。"
+    }
+  ],
+  "data_types": [
+    "児童の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261127de82558",
+      "type": "news",
+      "title": "札幌市立小学校の児童の個人情報の共有設定誤りに関する報道",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

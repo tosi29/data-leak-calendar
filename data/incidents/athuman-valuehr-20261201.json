@@ -1,0 +1,46 @@
+{
+  "id": "athuman-valuehr-20261201",
+  "organization": {
+    "name": "ヒューマンホールディングス",
+    "sector": "企業・団体"
+  },
+  "title": "健診予約の委託先バリューHRへの不正アクセスで75人の情報が漏えい",
+  "summary": "従業員等の健康診断予約を委託するバリューHRのシステムが第三者による不正アクセスを受け、計75人の予約情報が漏えいした。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先バリューHRの健診予約システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 75,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象の予約者。"
+    }
+  ],
+  "data_types": [
+    "健康診断の予約情報"
+  ],
+  "related_vendor": "株式会社バリューHR",
+  "sources": [
+    {
+      "url": "https://www.athuman.com/news/2026/29487/",
+      "type": "official",
+      "title": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（valuehr-kenshin-20261125）と対象が重複する。"
+}

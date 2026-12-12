@@ -1,0 +1,52 @@
+{
+  "id": "opro-notion-fireworks-20261125",
+  "organization": {
+    "name": "オプロ",
+    "sector": "企業・団体"
+  },
+  "title": "「Notion AI」の処理委託先Fireworks AIへの不正アクセスで110人分の業務で入力した情報に漏えいの可能性",
+  "summary": "利用する「Notion AI」の処理委託先Fireworks AIが第三者による不正アクセスを受け、110人分の業務で入力した情報が漏えいした可能性がある。対象はNotion AIに入力した文章と回答の一部。対象は主に10月5日から24日に入力した内容。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "Notion AIの処理委託先Fireworks AIのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 110,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象の個人。"
+    },
+    {
+      "count": 126,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "対象の企業。"
+    }
+  ],
+  "data_types": [
+    "Notion AIに入力した文章と回答の一部"
+  ],
+  "related_vendor": "Notion Labs／Fireworks AI",
+  "sources": [
+    {
+      "url": "https://corp.opro.net/news/2026/11/cloud-service-notice.html",
+      "type": "official",
+      "title": "業務で利用するクラウドサービスの委託先への不正アクセスに伴うお客様情報の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

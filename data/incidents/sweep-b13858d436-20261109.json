@@ -4,16 +4,16 @@
     "name": "青梅市（マイナンバーカード交付予約・管理システム）",
     "sector": "自治体"
   },
-  "title": "マイナンバーカード交付予約・管理システムのメール送信に使う「アララメッセージ」への不正アクセスで予約者のメールアドレスに漏えいの可能性",
-  "summary": "マイナンバーカード交付予約・管理システムのメール送信に使う「アララメッセージ」への不正アクセスで予約者のメールアドレスに漏えいの可能性。",
+  "title": "マイナンバーカード交付予約・管理システムのメール送信に使う「アララメッセージ」への不正アクセスでメールアドレス2,778件が漏えい",
+  "summary": "マイナンバーカード交付予約・管理システムのメール送信に使う「アララメッセージ」への不正アクセスで、予約システム利用者のメールアドレス2,778件が漏えいした。",
   "published_on": "2026-11-09",
   "first_published_on": "2026-11-09",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-09",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2778,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は調査中。"
+      "qualifier": "exact",
+      "description": "予約システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "「青梅市マイナンバーカード交付予約・管理システム」に伴う不正アクセスによるメールアドレス漏えいについて",
       "published_on": "2026-11-09",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "調査の結果、予約システム利用者のメールアドレス2,778件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "公表索引では11月4日公表とされるが、確認できたページは更新後の版のため、本文の更新日を掲載日とした。"
 }

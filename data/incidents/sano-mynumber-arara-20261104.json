@@ -1,0 +1,52 @@
+{
+  "id": "sano-mynumber-arara-20261104",
+  "organization": {
+    "name": "佐野市",
+    "sector": "自治体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレス244件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレス244件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "システム提供事業者TKCが使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 244,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.sano.lg.jp/soshikiichiran/shimin/shiminka/oshirase/29535.html",
+      "type": "official",
+      "title": "マイナンバーカード交付予約・管理システムのメール配信システムへの不正アクセスについて（第3報）／佐野市",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "第3報で漏えいしたメールアドレスを244件と公表し、対象者への通知を12月1日に送付。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（tkc-arara-20261102）と対象が重複する。"
+}

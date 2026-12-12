@@ -1,0 +1,46 @@
+{
+  "id": "aichi-aviation-class-mail-20261126",
+  "organization": {
+    "name": "愛知県（あいち・なごやエアロスペースコンソーシアム）",
+    "sector": "自治体"
+  },
+  "title": "航空教室の落選通知メールで14人のアドレスを誤表示",
+  "summary": "受託事業者の中部航空宇宙産業センターが、落選者14人への通知メールを他の宛先のメールアドレスが見える状態で送信した。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCで送るべき宛先をTOに入力。"
+  },
+  "impact": [
+    {
+      "count": 14,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "落選者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "一般社団法人中部航空宇宙産業センター",
+  "sources": [
+    {
+      "url": "https://www.pref.aichi.jp/press-release/20261126anac.html",
+      "type": "official",
+      "title": "航空宇宙産業次世代人材育成事業「航空教室」における電子メールアドレスの漏えいについて",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

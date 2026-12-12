@@ -1,0 +1,56 @@
+{
+  "id": "pizzarevo-goq-20261113",
+  "organization": {
+    "name": "PIZZAREVO",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで919人分の注文者等の情報が漏えい",
+  "summary": "利用する受注管理システム「GoQSystem」が第三者による不正アクセスを受け、919人分の注文者等の情報が漏えいした。対象は氏名・住所・電話番号・メールアドレス・注文内容。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-10",
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "GoQSystemのお問い合わせフォームの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 919,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "注文834件に含まれる対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.pizzarevo.com/view/page/20261113",
+      "type": "official",
+      "title": "受注管理システム「GoQSystem」への不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "対象を注文834件・919名と公表。別件のメール配信サービスでもメールアドレス6,838件の流出を公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（goq-system-20261112）と対象が重複する。メール配信の「MakeRepeater」（アララ経由）で流出したメールアドレス6,838件は、この件数に含めていない。"
+}

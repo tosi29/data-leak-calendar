@@ -4,16 +4,16 @@
     "name": "寝屋川市（メールねやがわ）",
     "sector": "自治体"
   },
-  "title": "「メールねやがわ」の提供事業者ウイングアークNEXが使うアララへの不正アクセスで利用者のメールアドレスに漏えいのおそれ",
-  "summary": "「メールねやがわ」の提供事業者ウイングアークNEXが使うアララへの不正アクセスで利用者のメールアドレスに漏えいのおそれ。",
+  "title": "「メールねやがわ」の提供事業者ウイングアークNEXが使うアララへの不正アクセスでメールアドレス27,982件が漏えい",
+  "summary": "「メールねやがわ」の提供事業者ウイングアークNEXが使うアララへの不正アクセスで、「メールねやがわ」登録者のメールアドレス27,982件が漏えいした。",
   "published_on": "2026-11-10",
   "first_published_on": "2026-11-10",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-12",
+  "updated_on": "2026-11-18",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 27982,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "メールねやがわ利用者のメールアドレス。"
+      "qualifier": "exact",
+      "description": "「メールねやがわ」登録者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "メールねやがわシステムにおける情報漏えいのおそれについて",
       "published_on": "2026-11-12",
-      "checked_on": "2026-11-12"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-18",
+      "summary": "調査の結果、「メールねやがわ」登録者のメールアドレス27,982件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "11月12日18時時点で市の利用者に関する漏えいの事実は確認されていない。"
 }

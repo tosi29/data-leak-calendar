@@ -4,8 +4,8 @@
     "name": "ロイヤルカナン ジャポン（マイ ロイヤルカナン）",
     "sector": "企業・団体"
   },
-  "title": "利用するプレイドの「KARTE」への不正アクセスで、顧客情報の一部が漏えいした可能性があるとプレイドから報告を受けた",
-  "summary": "利用するプレイドの「KARTE」への不正アクセスで、顧客情報の一部が漏えいした可能性があるとプレイドから報告を受けた。影響範囲を確認している。 対象情報：E-Mailアドレス。",
+  "title": "「KARTE」への不正アクセスでメールアドレス延べ186,211件に漏えいの可能性",
+  "summary": "利用するプレイドの「KARTE」が第三者による不正アクセスを受け、登録されたメールアドレス延べ186,211名分が漏えいした可能性がある。",
   "published_on": "2026-11-18",
   "first_published_on": "2026-11-18",
   "publication_kind": "initial",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "E-Mailアドレス 延べ126,211名分（プレイドからの報告。詳細は確定していない）。"
+      "count": 186211,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "3サービスの登録者（延べ）。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "ロイヤルカナン ジャポン（マイ ロイヤルカナン）のお知らせ",
       "published_on": "2026-11-18",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://royalcanin.jp/media/uploads/2026/11/Notice_and_Apology_20261118.pdf",
+      "type": "official",
+      "title": "不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-18",
+      "summary": "公式PDFで、マイロイヤルカナンなど3サービスに登録されたメールアドレス延べ186,211名分が対象と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

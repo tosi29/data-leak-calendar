@@ -1,0 +1,46 @@
+{
+  "id": "fppartner-securesamba-20261126",
+  "organization": {
+    "name": "FPパートナー（マネードクター）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先のクラウドストレージの設定不備で契約者の情報が閲覧可能な状態に",
+  "summary": "契約者への連絡業務を委託するアライブネットが使う「セキュアSAMBA」で、一部利用者のIDとパスワード等がインターネット上で閲覧できる状態だった。保存ファイルへの不正アクセスは確認されていない。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "委託先のクラウドストレージ利用における設定不備。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "契約者の個人情報"
+  ],
+  "related_vendor": "アライブネット",
+  "sources": [
+    {
+      "url": "https://www.fpp.jp/articles/release-jp/detail_896.html",
+      "type": "official",
+      "title": "当社委託先におけるお客さま情報の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

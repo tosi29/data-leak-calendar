@@ -1,0 +1,48 @@
+{
+  "id": "higashiomi-teket-20261120",
+  "organization": {
+    "name": "東近江市",
+    "sector": "自治体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスで86人分のチケット購入者等の情報が漏えい",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、86人分のチケット購入者等の情報が漏えいした。対象は氏名・メールアドレス・チケット情報。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 86,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "3公演の購入者（39人・22人・25人）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "チケット情報"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/geijutsu_bunka/1003306/1012965.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の流出について【11月20日更新】",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

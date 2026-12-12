@@ -1,0 +1,50 @@
+{
+  "id": "cosmetat-openlogi-20261112",
+  "organization": {
+    "name": "LUCENA（cosmetat）",
+    "sector": "企業・団体"
+  },
+  "title": "物流委託先オープンロジのシステムへの不正アクセスで購入者等の情報に漏えいの可能性",
+  "summary": "利用する物流委託先オープンロジのシステムが第三者による不正アクセスを受け、購入者等の情報が漏えいした可能性がある。対象は氏名・住所・電話番号・メールアドレス・商品情報。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "物流委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "商品情報"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.cosmetat.jp/blogs/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E7%89%A9%E6%B5%81%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3",
+      "type": "official",
+      "title": "物流委託先への不正アクセスに伴うお客様情報漏えいの可能性に関するお知らせとお詫び",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（openlogi-system-20261111）と対象が重複する。"
+}

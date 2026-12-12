@@ -1,0 +1,49 @@
+{
+  "id": "salomon-karte-20261127",
+  "organization": {
+    "name": "アメアスポーツジャパン（サロモン）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで4,456人分の顧客情報が漏えい",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、4,456人分の顧客情報が漏えいした。対象は氏名・住所・電話番号・メールアドレス。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4456,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://salomon.jp/blogs/news/2611-karte",
+      "type": "official",
+      "title": "当社利用の外部サービス「KARTE」への不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

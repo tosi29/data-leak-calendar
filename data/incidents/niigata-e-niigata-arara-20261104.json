@@ -4,16 +4,16 @@
     "name": "新潟市（e-NIIGATA）",
     "sector": "自治体"
   },
-  "title": "オンライン申請システムの外部メール送信サービス（アララ）への不正アクセスで利用者のメールアドレスに漏えいの可能性",
-  "summary": "オンライン申請システムの外部メール送信サービス（アララ）への不正アクセスで利用者のメールアドレスに漏えいの可能性。",
+  "title": "オンライン申請システムの外部メール送信サービス（アララ）への不正アクセスでメールアドレス37,931件が漏えい",
+  "summary": "オンライン申請システムの外部メール送信サービス（アララ）への不正アクセスで、申請システム利用者のメールアドレス37,931件が漏えいした。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "unknown",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-08",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 37931,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "市の利用者分の漏えい有無は調査中。"
+      "qualifier": "exact",
+      "description": "申請システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "新潟市オンライン申請システム（e-NIIGATA）の外部メール送信サービスへの不正アクセスに伴う影響について",
       "published_on": "2026-11-04",
-      "checked_on": "2026-11-09"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "summary": "調査の結果、申請システム利用者のメールアドレス37,931件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "ページの最終更新日（11月4日）を公表日とした。初回掲載日は未確認。メール本文・マイナンバー・申請情報は対象外。"
 }

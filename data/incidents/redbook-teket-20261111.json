@@ -1,0 +1,47 @@
+{
+  "id": "redbook-teket-20261111",
+  "organization": {
+    "name": "レッドブック",
+    "sector": "企業・団体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスで公演チケット購入者の情報への影響を調査中",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、公演チケット購入者の情報に影響があるかを調査している。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は確認中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://note.com/redbook_jp/n/n8fb7b20a438c",
+      "type": "official",
+      "title": "電子チケット販売・管理サービスサイト「teket」における第三者からの不正アクセスについて",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

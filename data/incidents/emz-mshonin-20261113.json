@@ -1,0 +1,66 @@
+{
+  "id": "emz-mshonin-20261113",
+  "organization": {
+    "name": "イー・エム・ズィー（メール商人）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信システム「メール商人」への不正アクセスで約11万1千件のメールアドレス等が漏えい",
+  "summary": "メール配信システム「メール商人」が第三者による不正アクセスを受け、自社と利用企業7社のメールアドレス等約11万1千件と、170社の管理画面のIDとパスワードが取得された。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「メール商人」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 111000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "自社約64,500件、利用企業7社約46,700件。"
+    },
+    {
+      "count": 170,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "管理画面のIDとパスワードが対象の利用企業。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "管理画面のID・パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://mshonin.com/report_20261113/",
+      "type": "official",
+      "title": "不正アクセスに関する調査状況および対応のご報告（第2報）",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://mshonin.com/report_20261118/",
+      "type": "official",
+      "title": "不正アクセスに関する調査状況の更新と、これまでのご報告内容の訂正について（第3報）",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-18",
+      "summary": "第3報で、情報の外部への持ち出しを確認したと公表。件数は調査中。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -4,16 +4,16 @@
     "name": "ソニー損害保険",
     "sector": "企業・団体"
   },
-  "title": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで契約者情報への影響を確認中",
-  "summary": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで契約者情報への影響を確認中。",
+  "title": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで約95万件の情報に漏えいの可能性",
+  "summary": "ロードサービスの委託先プレステージ・コアソリューションの業務システムへの不正アクセスで、氏名・住所・電話番号・車両情報など約95万件が漏えいした可能性がある。一部は口座情報を含む。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-11-24",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,13 +22,19 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "契約者情報の持ち出しの有無は委託先が確認中。"
+      "count": 950000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある情報。"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "車両情報",
+    "口座情報（一部）"
+  ],
   "related_vendor": "プレステージ・コアソリューション",
   "sources": [
     {
@@ -37,8 +43,21 @@
       "title": "当社の委託会社の業務システムへの不正アクセスについて",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://from.sonysonpo.co.jp/topics/information/24112026_288522.html",
+      "type": "official",
+      "title": "当社の委託会社の業務システムへの不正アクセスについて（第二報）",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-24",
+      "summary": "第二報で、漏えいした可能性がある情報を約95万件と公表。氏名・住所・電話番号・車両情報のほか、一部は口座情報を含む。",
+      "source_index": 1
+    }
+  ],
   "notes": "影響の可能性はロードサービスを同社に委託した案件のみ。ロードサービスデスクへの電話がつながりにくい状況。"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "ryobi-tours-rikisha-20261130",
+  "organization": {
+    "name": "両備ホールディングス（両備ツアーズ）",
+    "sector": "企業・団体"
+  },
+  "title": "予約手配システム「Rikisha Easy REZ!」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "予約手配に使うアップルワールドの「Rikisha Easy REZ!」が不正アクセスを受け、利用者の情報が漏えいした可能性がある。件数は公表されていない。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "アップルワールドのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "旅行の予約・手配に関する情報"
+  ],
+  "related_vendor": "株式会社アップルワールド",
+  "sources": [
+    {
+      "url": "https://www.ryobi-tours.jp/12151/",
+      "type": "official",
+      "title": "旅行予約サービス提供元における不正アクセスに関するお知らせとお詫び（12月7日更新）",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "summary": "利用者の情報が漏えいした可能性があると更新。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（appleworld-rikisha-20261113）と対象が重複する。"
+}

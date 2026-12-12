@@ -1,0 +1,51 @@
+{
+  "id": "gifu-nurse-manaable-20261204",
+  "organization": {
+    "name": "岐阜県",
+    "sector": "自治体"
+  },
+  "title": "研修管理システム「manaable」への不正アクセスで看護職員向け研修受講者の情報に漏えいの可能性",
+  "summary": "利用する研修管理システム「manaable」が第三者による不正アクセスを受け、看護職員向け研修受講者の情報が漏えいした可能性がある。対象は氏名・メールアドレス・電話番号・生年月日・性別・住所。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「manaable」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象数は確認中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
+      "type": "official",
+      "title": "manaable株式会社で発生した不正アクセスに伴う個人情報等の漏えいの可能性について",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（manaable-platform-20261202）と対象が重複する。"
+}

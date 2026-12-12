@@ -1,0 +1,46 @@
+{
+  "id": "sekido-mail-20261120",
+  "organization": {
+    "name": "セキド",
+    "sector": "企業・団体"
+  },
+  "title": "外部メール配信サービスへの不正アクセスで会員・注文者のメールアドレス24,779件が漏えい",
+  "summary": "メールマガジン等に使う外部メール配信サービスが第三者による不正アクセスを受け、会員・注文者のメールアドレス24,779件が外部に流出した。サービス名は公表されていない。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "外部メール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 24779,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://sekidocorp.com/20261130_36084/",
+      "type": "official",
+      "title": "外部メール配信サービスへの不正アクセスによるメールアドレス流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,14 +4,14 @@
     "name": "美十（おたべ・京ばあむオンラインショップ）",
     "sector": "企業・団体"
   },
-  "title": "GMOメイクショップ「MakeRepeater」が連携する「アララメッセージ」への不正アクセスで最大約11万4千件のメールアドレスが漏えいの対象",
-  "summary": "GMOメイクショップ「MakeRepeater」が連携する「アララメッセージ」への不正アクセスで最大約11万4千件のメールアドレスが漏えいの対象。",
+  "title": "GMOメイクショップ「MakeRepeater」が連携する「アララメッセージ」への不正アクセスでメールアドレス105,497件が漏えい",
+  "summary": "GMOメイクショップの「MakeRepeater」が連携する「アララメッセージ」への不正アクセスで、登録されたメールアドレス105,497件が漏えいした。",
   "published_on": "2026-11-11",
   "first_published_on": "2026-11-11",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-11",
+  "updated_on": "2026-11-13",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 114000,
+      "count": 105497,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "2026年7月1日～10月28日に送信先として登録していたメールアドレスの累計。実際の流出件数は調査中。"
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "業務委託先が利用するメール配信サービスへの不正アクセスによる お客さまメールアドレスの漏えいに関するお詫びとお知らせ",
       "published_on": "2026-11-11",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.otabe.jp/view/news/20261113142303",
+      "type": "official",
+      "title": "メールアドレス漏えいに関するお知らせ",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-13",
+      "summary": "漏えいしたメールアドレスを105,497件と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

@@ -1,0 +1,52 @@
+{
+  "id": "yuenbettei-daita-temairazu-20261001",
+  "organization": {
+    "name": "由縁別邸 代田",
+    "sector": "企業・団体"
+  },
+  "title": "予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約情報に漏えいの可能性",
+  "summary": "利用する予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受け、宿泊予約情報が閲覧・取得された可能性がある。施設別の件数は公表されていない。",
+  "published_on": "2026-10-01",
+  "first_published_on": "2026-10-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "手間いらずの「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "施設別の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://www.uds-hotels.com/yuenbettei/daita/news/news/25754/",
+      "type": "official",
+      "title": "【重要なお知らせ】【最終報告】当ホテルが利用する予約管理システムへの不正アクセスに関する調査結果のお知らせ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "最終報告で、提供元全体の対象者が最大約445万人から最大約100万人に修正されたと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（temairazu-20260928）と対象が重複する。"
+}

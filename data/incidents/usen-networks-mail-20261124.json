@@ -1,0 +1,46 @@
+{
+  "id": "usen-networks-mail-20261124",
+  "organization": {
+    "name": "USEN NETWORKS",
+    "sector": "企業・団体"
+  },
+  "title": "販売代理店へのメール誤送信で顧客情報4,548件が漏えい",
+  "summary": "業務メールを送信する際に誤って顧客情報を含む社内ファイルのリンクを添付し、販売代理店4社に4,548件の情報が渡った。4社はファイルを削除した。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "顧客情報を含む社内ファイルのリンクをメールに誤って添付。"
+  },
+  "impact": [
+    {
+      "count": 4548,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客情報。"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://usen-networks.co.jp/news/pkobo_news/upload/104-0link_file.pdf",
+      "type": "official",
+      "title": "メール誤送信による顧客情報の漏えいについて",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "kumamoto-pref-teket-20261204",
+  "organization": {
+    "name": "熊本県",
+    "sector": "自治体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスで48人分の主催イベント申込者の情報に漏えいの可能性",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、48人分の主催イベント申込者の情報が漏えいした可能性がある。対象は氏名・メールアドレス。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 48,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "イベント5件の申込者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.wacoca.com/news/3002235",
+      "type": "news",
+      "title": "熊本県主催イベントの申込に使われた「teket」への不正アクセスの報道",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

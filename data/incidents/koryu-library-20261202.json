@@ -1,0 +1,52 @@
+{
+  "id": "koryu-library-20261202",
+  "organization": {
+    "name": "日本台湾交流協会",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページへの不正アクセスで図書室利用者・問い合わせ者の約5万件が漏えい",
+  "summary": "ホームページのサーバーが不正アクセスを受け、図書室の利用者と問い合わせ者のメールアドレス・氏名など約5万件が漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-17",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "ホームページのサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 50000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした個人情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "国籍"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.koryu.or.jp/news/kojinjyoho-202612.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "nhk-cul-members-20261129",
+  "organization": {
+    "name": "NHK文化センター",
+    "sector": "企業・団体"
+  },
+  "title": "不正アクセスで受講者約121万人の情報が漏えい",
+  "summary": "システムが不正アクセスを受け、受講者約121万人の個人情報が外部にダウンロードされて漏えいした。",
+  "published_on": "2026-11-29",
+  "first_published_on": "2026-11-29",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "同社のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1210000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "受講者。"
+    }
+  ],
+  "data_types": [
+    "受講者の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nhk-cul-online.jp/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "第2報を公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

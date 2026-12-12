@@ -1,0 +1,46 @@
+{
+  "id": "tsukuba-seiho-redaction-20261126",
+  "organization": {
+    "name": "つくば市",
+    "sector": "自治体"
+  },
+  "title": "生活保護費の返還対象者308人の情報が黒塗り不備で漏えい",
+  "summary": "報道によると、情報公開請求に対して送付した電子ファイルの黒塗りが不十分で、生活保護費の返還対象者308人の個人情報が漏えいした。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "redaction_error",
+    "certainty": "confirmed",
+    "detail": "開示した電子ファイルの黒塗り処理の不備。"
+  },
+  "impact": [
+    {
+      "count": 308,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "返還対象者。"
+    }
+  ],
+  "data_types": [
+    "生活保護費の返還に関する個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tokyo-np.co.jp/article/531279",
+      "type": "news",
+      "title": "つくば市の情報公開での個人情報漏えいに関する報道",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

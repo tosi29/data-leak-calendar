@@ -1,0 +1,50 @@
+{
+  "id": "clubtourism-karte-20261117",
+  "organization": {
+    "name": "クラブツーリズム",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスでインターネット会員の情報約406万件に漏えいの可能性",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、インターネット会員の情報約406万件が漏えいした可能性がある。対象は会員番号（変換済み）・顧客番号・性別・年齢・生年月日。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4060000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした可能性がある会員情報。"
+    }
+  ],
+  "data_types": [
+    "会員番号（変換済み）",
+    "顧客番号",
+    "性別",
+    "年齢",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.club-t.com/ct/news/2026/1117_1/",
+      "type": "official",
+      "title": "株式会社プレイドで発生した不正アクセスによる 個人情報漏えいの可能性に関するお詫びとお知らせ│クラブツーリズム",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。同社が10月31日に公表した自社サーバーへの不正アクセスとは別の事案。"
+}

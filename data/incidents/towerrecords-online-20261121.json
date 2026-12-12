@@ -1,0 +1,66 @@
+{
+  "id": "towerrecords-online-20261121",
+  "organization": {
+    "name": "タワーレコード",
+    "sector": "企業・団体"
+  },
+  "title": "「タワーレコードオンライン」への不正アクセスで約1,310万件の会員情報等が漏えい",
+  "summary": "ECサイトが不正アクセスを受け、会員のメールアドレス・会員ID・ハッシュ化されたパスワード・氏名・生年月日・性別・住所・電話番号など約1,310万件が漏えいした。カード名義2,906件も含む。",
+  "published_on": "2026-11-21",
+  "first_published_on": "2026-11-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-19",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「タワーレコードオンライン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 13100000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいした情報。"
+    },
+    {
+      "count": 2906,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "クレジットカードの名義。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID",
+    "ハッシュ化されたパスワード",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "カード名義（一部）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://tower.jp/",
+      "type": "official",
+      "title": "「タワーレコード オンライン」への不正アクセスおよび個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "漏えいした情報の件数を約1,310万件に訂正。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

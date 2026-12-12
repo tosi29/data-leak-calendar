@@ -1,0 +1,46 @@
+{
+  "id": "maizuru-taisofuku-file-20261120",
+  "organization": {
+    "name": "舞鶴市",
+    "sector": "自治体"
+  },
+  "title": "保護者向け連絡の添付ファイルに児童154人の個人情報が混入",
+  "summary": "報道によると、保護者連絡システムで送った体操服のサイズ調査票に削除すべきデータが残り、3小学校の児童154人の個人情報が流出した。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "削除すべきデータを含むファイルを保護者へ送信。"
+  },
+  "impact": [
+    {
+      "count": 154,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "3小学校の児童。"
+    }
+  ],
+  "data_types": [
+    "児童の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kyoto-np.co.jp/articles/-/1830198",
+      "type": "news",
+      "title": "舞鶴市の小学校児童の個人情報流出に関する報道",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

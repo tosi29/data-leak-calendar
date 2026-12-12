@@ -4,16 +4,16 @@
     "name": "桑名市",
     "sector": "自治体"
   },
-  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性",
-  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性。",
+  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスでメールアドレス540件が漏えい",
+  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで、予約システム利用者のメールアドレス540件が漏えいした。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-09",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 540,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "予約システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "不正アクセスに伴うメールアドレス漏洩の可能性と一部サービスの停止",
       "published_on": "2026-11-06",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "調査の結果、予約システム利用者のメールアドレス540件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

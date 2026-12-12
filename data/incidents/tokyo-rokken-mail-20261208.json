@@ -1,0 +1,47 @@
+{
+  "id": "tokyo-rokken-mail-20261208",
+  "organization": {
+    "name": "東京都（第六建設事務所）",
+    "sector": "自治体"
+  },
+  "title": "メール誤送信で1人の個人情報が漏えい",
+  "summary": "第六建設事務所が問い合わせへの回答を別の問い合わせ者に送信し、1人の氏名と問い合わせ内容が漏えいした。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-18",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールの誤送信。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "問い合わせ者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120803",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

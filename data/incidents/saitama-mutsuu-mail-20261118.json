@@ -1,0 +1,46 @@
+{
+  "id": "saitama-mutsuu-mail-20261118",
+  "organization": {
+    "name": "埼玉県",
+    "sector": "自治体"
+  },
+  "title": "無痛分娩勉強会の申込者239人へのメールでアドレスを誤表示",
+  "summary": "県の事業を受託する埼玉医科大学総合医療センターが、勉強会の申込者239人への事後アンケートのメールを、他の宛先のメールアドレスが見える状態で送信した。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": "2026-11-18",
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールの宛先の設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 239,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "勉強会の申込者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "埼玉医科大学総合医療センター",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/a0703/news/page/news20261118.html",
+      "type": "official",
+      "title": "電子メールの誤送信について",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

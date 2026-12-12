@@ -4,16 +4,16 @@
     "name": "北本市",
     "sector": "自治体"
   },
-  "title": "メール配信サービスの提供元ウイングアークNEXが使うアララへの不正アクセスで登録者のメールアドレスに流出の可能性",
-  "summary": "メール配信サービスの提供元ウイングアークNEXが使うアララへの不正アクセスで登録者のメールアドレスに流出の可能性。",
+  "title": "メール配信サービスの提供元ウイングアークNEXが使うアララへの不正アクセスでメールアドレス3,436件が漏えい",
+  "summary": "メール配信サービスの提供元ウイングアークNEXが使うアララへの不正アクセスで、メール配信サービスの登録者・退会者などのメールアドレス3,436件が漏えいした。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-11-17",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 3436,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "メール配信サービスの登録者・退会者などのメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "北本メール配信の一時停止について（第2報・注意喚起）",
       "published_on": "2026-11-02",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-17",
+      "summary": "調査の結果、メール配信サービスの登録者・退会者などのメールアドレス3,436件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

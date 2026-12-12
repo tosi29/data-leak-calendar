@@ -1,0 +1,58 @@
+{
+  "id": "lifull-internal-tool-20261119",
+  "organization": {
+    "name": "LIFULL",
+    "sector": "企業・団体"
+  },
+  "title": "社内業務管理ツールへの不正アクセスで取引先・従業員等の情報に漏えいの可能性",
+  "summary": "社内の業務管理ツールで管理者権限が奪取され、不正プログラムが設置された。一部の情報が持ち出され、取引先・従業員・一般の人の情報が含まれる可能性がある。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-14",
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "社内業務管理ツールの管理者権限の奪取と不正プログラムの設置。"
+  },
+  "impact": [
+    {
+      "count": 101,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "一般の人。"
+    },
+    {
+      "count": 3597,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "取引先。"
+    },
+    {
+      "count": 2165,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "従業員。"
+    }
+  ],
+  "data_types": [
+    "一般・取引先・従業員の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://lifull.com/news/51226/",
+      "type": "official",
+      "title": "社内用業務管理ツールへの不正アクセスによる情報漏洩についてのお知らせとお詫び",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

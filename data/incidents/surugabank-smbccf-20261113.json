@@ -1,0 +1,46 @@
+{
+  "id": "surugabank-smbccf-20261113",
+  "organization": {
+    "name": "スルガ銀行",
+    "sector": "企業・団体"
+  },
+  "title": "保証委託先SMBCコンシューマーファイナンスへの不正アクセスで顧客情報が漏えい",
+  "summary": "保証業務を委託するSMBCコンシューマーファイナンスへの不正アクセスで外部に送信されたデータに、同行の顧客の個人情報が含まれていた。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "保証委託先のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "保証業務に関する顧客の個人情報"
+  ],
+  "related_vendor": "SMBCコンシューマーファイナンス株式会社",
+  "sources": [
+    {
+      "url": "https://www.surugabank.co.jp/surugabank/kojin/topics/261113.html",
+      "type": "official",
+      "title": "保証業務委託先への不正アクセスに伴う個人情報の漏えいについて",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（smbccf-guarantee-system-20261105）と対象が重複する。"
+}

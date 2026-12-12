@@ -1,0 +1,47 @@
+{
+  "id": "nakano-birthday-ringbell-20261126",
+  "organization": {
+    "name": "中野区",
+    "sector": "自治体"
+  },
+  "title": "再委託先リンベルのシステムから子育て支援事業の申請者等5,134件の情報に漏えいの可能性",
+  "summary": "「ファーストバースデーサポート事業」の再委託先リンベルから、申請者と子どもの個人情報5,134件が漏えいした可能性がある。電子ギフト交換用コードの流出も判明した。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "再委託先リンベルのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5134,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "申請者・子どもの情報。"
+    }
+  ],
+  "data_types": [
+    "申請者・子どもの個人情報",
+    "電子ギフト交換用コード"
+  ],
+  "related_vendor": "リンベル株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.tokyo-nakano.lg.jp/kusei/public/houdou/2026/press261126.html",
+      "type": "official",
+      "title": "「ファーストバースデーサポート事業」再委託先における個人情報漏えいのおそれについて",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（ringbell-online-store-20261120）と関連する。"
+}

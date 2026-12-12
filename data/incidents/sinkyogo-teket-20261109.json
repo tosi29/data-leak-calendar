@@ -1,0 +1,47 @@
+{
+  "id": "sinkyogo-teket-20261109",
+  "organization": {
+    "name": "新潟県教職員互助会",
+    "sector": "企業・団体"
+  },
+  "title": "電子チケットサービス「teket」への不正アクセスで最大3,058人分の2事業の申込者の情報に漏えいの可能性",
+  "summary": "利用する電子チケットサービス「teket」が第三者による不正アクセスを受け、最大3,058人分の2事業の申込者の情報が漏えいした可能性がある。対象は氏名・メールアドレス。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-05",
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3058,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "2事業の申込人数の計。teketの利用者はこの一部。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.sinkyogo.com/%E4%BA%92%E5%8A%A9%E4%BC%9A%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-1/%E5%A0%B1%E9%81%93%E7%99%BA%E8%A1%A8/",
+      "type": "official",
+      "title": "一般財団法人新潟県教職員互助会",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（teket-member-system-20261108）と対象が重複する。"
+}

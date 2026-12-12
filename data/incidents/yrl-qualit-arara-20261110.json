@@ -1,0 +1,52 @@
+{
+  "id": "yrl-qualit-arara-20261110",
+  "organization": {
+    "name": "横河レンタ・リース（Qualit・速納.com）",
+    "sector": "企業・団体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレスが漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレスが漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.yrl.com/news/2026/detail_261120_2.html",
+      "type": "official",
+      "title": "(11/20更新) メール配信サービスへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "調査結果を公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

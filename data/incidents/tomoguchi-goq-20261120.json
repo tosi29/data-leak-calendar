@@ -1,0 +1,50 @@
+{
+  "id": "tomoguchi-goq-20261120",
+  "organization": {
+    "name": "友口（もぐーぐ。）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで注文者等の情報7,330件に漏えいの可能性",
+  "summary": "利用する受注管理システム「GoQSystem」が第三者による不正アクセスを受け、注文者等の情報7,330件が漏えいした可能性がある。対象は氏名・住所・電話番号・メールアドレス・注文内容。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-10",
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "GoQSystemのお問い合わせフォームの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7330,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象の注文。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://tomoguchi.co.jp/blog/2026/11/20/%E5%A7%94%E8%A8%97%E5%85%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1/",
+      "type": "official",
+      "title": "おつまみ（ナッツ・豆菓子・珍味・ドライフルーツ）のことなら北九州の株式会社友口へ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（goq-system-20261112）と対象が重複する。"
+}

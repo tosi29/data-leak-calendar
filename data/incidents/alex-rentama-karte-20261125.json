@@ -1,0 +1,48 @@
+{
+  "id": "alex-rentama-karte-20261125",
+  "organization": {
+    "name": "アレックス（レンタマ）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで利用者の情報7,069件に漏えいの可能性",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、利用者の情報7,069件が漏えいした可能性がある。対象は氏名・メールアドレス・ID。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7069,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うち2,902件は氏名・メールアドレス・ID、4,167件はIDのみ。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://rentama.jp/news/1",
+      "type": "official",
+      "title": "当社が利用していた「KARTE」への不正アクセスによるお客様情報漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

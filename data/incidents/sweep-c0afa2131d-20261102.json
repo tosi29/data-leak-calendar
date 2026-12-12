@@ -4,16 +4,16 @@
     "name": "志木市",
     "sector": "自治体"
   },
-  "title": "マイナンバーカード交付予約システムの受託業者が使う外部メール送信システムへの不正アクセスで利用者のメールアドレスに漏えいの可能性",
-  "summary": "マイナンバーカード交付予約システムの受託業者が使う外部メール送信システムへの不正アクセスで利用者のメールアドレスに漏えいの可能性。",
+  "title": "マイナンバーカード交付予約システムの受託業者が使う外部メール送信システムへの不正アクセスでメールアドレス1,285件が漏えい",
+  "summary": "マイナンバーカード交付予約システムの受託業者が使う外部メール送信システムへの不正アクセスで、予約システム利用者のメールアドレス1,285件が漏えいした。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 1285,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "市の利用者分の件数は未公表。受託業者全体では最大2,230,812件。"
+      "qualifier": "exact",
+      "description": "予約システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "不正アクセスによるマイナンバーカード交付予約システムに係るメールアドレス漏えいの可能性について",
       "published_on": "2026-11-02",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "調査の結果、予約システム利用者のメールアドレス1,285件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

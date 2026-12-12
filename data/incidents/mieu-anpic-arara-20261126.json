@@ -1,0 +1,46 @@
+{
+  "id": "mieu-anpic-arara-20261126",
+  "organization": {
+    "name": "三重大学",
+    "sector": "教育・研究"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレス14,074件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレス14,074件が漏えいした。対象はメールアドレス。安否確認システム「ANPIC」からの送信先が対象。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14074,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "学生のもの・教職員のもの（教職員2,291件）の合計。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html",
+      "type": "official",
+      "title": "安否確認システム（ANPIC）におけるメールアドレスの情報漏えいについて",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

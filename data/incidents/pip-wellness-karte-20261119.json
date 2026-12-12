@@ -1,0 +1,48 @@
+{
+  "id": "pip-wellness-karte-20261119",
+  "organization": {
+    "name": "ピップ（ウエルネス通販）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで16,070人分の顧客情報が漏えい",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、16,070人分の顧客情報が漏えいした。対象は氏名・メールアドレス・その他の顧客情報。利用は2025年5月に終了していたが、連携データの一部が残っていた。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 16070,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした顧客。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "その他の顧客情報"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.pipjapan.co.jp/important/20261119.html",
+      "type": "official",
+      "title": "【重要】外部システムの不正アクセスに伴うお客様情報漏えいのお詫びとご報告 （ピップ ウエルネス通販）",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

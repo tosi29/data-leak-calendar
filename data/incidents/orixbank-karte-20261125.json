@@ -1,0 +1,46 @@
+{
+  "id": "orixbank-karte-20261125",
+  "organization": {
+    "name": "オリックス銀行",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで利用者の識別子最大164件が漏えい",
+  "summary": "利用する「KARTE」が第三者による不正アクセスを受け、利用者の識別子最大164件が漏えいした。対象は識別子。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」のサーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 164,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいした識別子。"
+    }
+  ],
+  "data_types": [
+    "識別子"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.orixbank.co.jp/contents/news/assets/press_orixbank_20261125.pdf",
+      "type": "official",
+      "title": "「KARTE」への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（plaid-karte-20261113）と対象が重複する。"
+}

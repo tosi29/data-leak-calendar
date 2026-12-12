@@ -1,0 +1,49 @@
+{
+  "id": "nagasaki-jido-fuyo-misdelivery-20261118",
+  "organization": {
+    "name": "長崎市",
+    "sector": "自治体"
+  },
+  "title": "児童扶養手当の支給停止通知書1人分を別人への文書に同封",
+  "summary": "報道によると、児童扶養手当の支給停止通知書1人分を別の受給者への文書に同封して発送し、氏名・住所・支給停止の理由や金額などが漏えいした。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": "2026-11-02",
+  "updated_on": "2026-11-18",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "発送時の封入誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "通知書の対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "証書番号",
+    "手当の支給停止に関する情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56937.html",
+      "type": "news",
+      "title": "長崎市の児童扶養手当支給停止通知書の誤送付に関する報道",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "namefree-goq-20261119",
+  "organization": {
+    "name": "SSS（楽天市場店）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで654人分の注文者等の情報が漏えい",
+  "summary": "利用する受注管理システム「GoQSystem」が第三者による不正アクセスを受け、654人分の注文者等の情報が漏えいした。対象は氏名・住所・電話番号・メールアドレス・注文内容。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-10",
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "GoQSystemのお問い合わせフォームの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 654,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "注文628件に含まれる対象者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.rakuten.co.jp/namefree/contents/topics/goqinfo/",
+      "type": "official",
+      "title": "【重要】GoQSystemへの不正アクセスによる個人情報漏えいのお詫びとお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（goq-system-20261112）と対象が重複する。"
+}

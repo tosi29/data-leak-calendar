@@ -1,0 +1,46 @@
+{
+  "id": "rihga-arara-20261113",
+  "organization": {
+    "name": "ロイヤルホテル（オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレス約8,000件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレス約8,000件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.rihga.co.jp/hubfs/assets/pdf/group/notice-20261113.pdf",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスに伴うメールアドレスの漏えいについて",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

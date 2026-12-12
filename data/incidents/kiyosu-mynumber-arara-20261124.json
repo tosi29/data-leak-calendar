@@ -1,0 +1,46 @@
+{
+  "id": "kiyosu-mynumber-arara-20261124",
+  "organization": {
+    "name": "清須市",
+    "sector": "自治体"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレス711件が漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレス711件が漏えいした。対象はメールアドレス。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "システム提供事業者TKCが使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 711,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kiyosu.aichi.jp/kurashi_joho/shakaihosho_zeibango/rouei.html",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスに伴うメールアドレスの漏えいについて",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（tkc-arara-20261102）と対象が重複する。"
+}

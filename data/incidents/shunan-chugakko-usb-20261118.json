@@ -1,0 +1,53 @@
+{
+  "id": "shunan-chugakko-usb-20261118",
+  "organization": {
+    "name": "周南市教育委員会",
+    "sector": "自治体"
+  },
+  "title": "中学校職員が生徒約360人の情報を含む私物USBメモリを紛失",
+  "summary": "市立中学校の職員が印刷作業に使った私物USBメモリを紛失した。生徒約360人の情報と写真約150枚が保存されていた。暗号化やパスワードの設定はなかった。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "私物USBメモリの紛失。"
+  },
+  "impact": [
+    {
+      "count": 360,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "生徒。"
+    },
+    {
+      "count": 150,
+      "unit": "images",
+      "qualifier": "approximate",
+      "description": "写真。"
+    }
+  ],
+  "data_types": [
+    "生徒の個人情報",
+    "写真"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.shunan.lg.jp/soshiki/58/155109.html",
+      "type": "official",
+      "title": "市立中学校における個人情報（生徒の氏名等）が保存されたＵＳＢメモリの紛失について(お詫び）",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,16 +4,16 @@
     "name": "下野市",
     "sector": "自治体"
   },
-  "title": "しもつけオンラインサービスが使うアララメッセージへの不正アクセスで利用者のメールアドレスに漏えいのおそれ",
-  "summary": "しもつけオンラインサービスが使うアララメッセージへの不正アクセスで利用者のメールアドレスに漏えいのおそれ。",
+  "title": "しもつけオンラインサービスが使うアララメッセージへの不正アクセスでメールアドレス2,181件が漏えい",
+  "summary": "しもつけオンラインサービスが使うアララメッセージへの不正アクセスで、オンラインサービス利用者のメールアドレス2,181件が漏えいした。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "unknown",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-07",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2181,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は調査中。"
+      "qualifier": "exact",
+      "description": "オンラインサービス利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "しもつけオンラインサービスが利用する外部メール送信サービスへの不正アクセス及び個人情報の漏えいのおそれについて（１１月６日時点）",
       "published_on": "2026-11-06",
-      "checked_on": "2026-11-09"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "summary": "調査の結果、オンラインサービス利用者のメールアドレス2,181件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "11月6日時点の更新版で確認。初回公表日は未確認。氏名・メール本文は漏えいしていない。"
 }

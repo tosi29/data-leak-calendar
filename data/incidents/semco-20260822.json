@@ -10,7 +10,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-11-16",
   "incident_type": "attack",
   "leak_status": "suspected",
   "summary": "通販サイトの決済ページに不正プログラムが設置され、購入者情報と一部のカード情報が取得された可能性がある。",
@@ -42,10 +42,23 @@
       "title": "虫退治ドットコムへの不正プログラム設置",
       "published_on": "2026-08-22",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.mushi-taiji.com/news/202611/index.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-13"
     }
   ],
   "notes": "カード情報の対象6人は購入者15人の内数。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-16",
+      "summary": "調査結果で、購入者15件の個人情報と、うち6件のカード情報が漏えいした可能性があると公表。管理者権限は8月11日に取得されたとみられる。",
+      "source_index": 1
+    }
+  ],
   "verification": "official",
   "related_vendor": null
 }

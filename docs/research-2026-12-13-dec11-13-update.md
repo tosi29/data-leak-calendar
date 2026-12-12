@@ -12,7 +12,7 @@
 | 2026-09-16 | GMOグローバルサイン（GMOトラスト・ログイン） | [クラウドストレージの設定不備で2,492社・45,030人の情報が外部に取得](../data/incidents/gmo-trustlogin-storage-20260916.json) |
 | 2026-10-15 | 岸和田市（情報配信サービス・NET119） | [委託先アルカディアの情報配信サービスへの不正アクセスで約3,600件の個人情報が漏えいした可能性](../data/incidents/kishiwada-arcadia-20261015.json) |
 | 2026-10-22 | 南日本新聞社（みなみパス） | [メール配信サービス「ブラストメール」への不正アクセスで会員最大約66,500人の情報が漏えいした可能性](../data/incidents/minaminippon-minamipass-blastmail-20261022.json) |
-| 2026-11-05 | いわき市（マイナンバーカード交付予約・管理システム） | [マイナンバーカード交付予約システムのメール配信に使う「アララメッセージ」への不正アクセスで114件のメールアドレスが漏えい](../data/incidents/iwaki-mynumber-arara-20261105.json) |
+| 2026-11-05 | いわき市（マイナンバーカード交付予約・管理システム） | [マイナンバーカード交付予約システムのメール配信に使う「アララメッセージ」への不正アクセスで114件のメールアドレスが漏えい](../data/incidents/sweep-7045eb10c5-20261105.json) |
 | 2026-11-19 | サントリーウエルネス（Comado・KARTE） | [アプリ「Comado」で使う「KARTE」への不正アクセスで最大947,667件の情報が漏えい](../data/incidents/suntory-wellness-comado-karte-20261119.json) |
 | 2026-11-20 | Peach Aviation（Cuenote FC） | [メール配信サービス「Cuenote FC」への不正アクセスで顧客情報8,997,106件が漏えい](../data/incidents/peach-cuenote-20261120.json) |
 | 2026-11-30 | cocoloni（メールマガジン・購入履歴） | [管理システムへの不正アクセスで利用者のメールアドレス・購入履歴などが流出](../data/incidents/cocoloni-mail-20261130.json) |

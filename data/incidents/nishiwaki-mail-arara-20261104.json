@@ -4,16 +4,16 @@
     "name": "西脇市",
     "sector": "自治体"
   },
-  "title": "市のメール配信サービスとマイナンバーカード交付予約システムの配信委託先アララへの不正アクセスで登録メールアドレスに漏えいの可能性",
-  "summary": "市のメール配信サービスとマイナンバーカード交付予約システムの配信委託先アララへの不正アクセスで登録メールアドレスに漏えいの可能性。",
+  "title": "市のメール配信サービスとマイナンバーカード交付予約システムの配信委託先アララへの不正アクセスでメールアドレス1,978件が漏えい",
+  "summary": "市のメール配信サービスとマイナンバーカード交付予約システムの配信委託先アララへの不正アクセスで、メール配信サービス登録者のメールアドレス1,742件、予約システム利用者のメールアドレス236件が漏えいした。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-07",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は調査中。"
+      "count": 1742,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メール配信サービス登録者のメールアドレス。"
+    },
+    {
+      "count": 236,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "予約システム利用者のメールアドレス。"
     }
   ],
   "data_types": [
@@ -38,9 +44,15 @@
       "type": "official",
       "title": "委託先における不正アクセスに伴うメールアドレス漏えいの可能性と一部サービスの停止について",
       "published_on": "2026-11-04",
-      "checked_on": "2026-11-10"
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "summary": "調査の結果、メール配信サービス登録者のメールアドレス1,742件、予約システム利用者のメールアドレス236件の漏えいが確認されたと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "公表日はページの更新日。マイナンバーは使用していない。メール配信機能は一時停止。"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "matsumotou-anpic-arara-20261105",
+  "organization": {
+    "name": "松本大学",
+    "sector": "教育・研究"
+  },
+  "title": "「アララメッセージ」への不正アクセスでメールアドレスが漏えい",
+  "summary": "利用する「アララメッセージ」が第三者による不正アクセスを受け、メールアドレスが漏えいした。対象はメールアドレス。安否確認システム「ANPIC」からの送信先が対象。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "メール配信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.matsumoto-u.ac.jp/news2026/11/37140.php",
+      "type": "official",
+      "title": "【重要】安否確認システム「ANPIC」委託先への不正アクセスによるメールアドレス漏えいについて（注意喚起）",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
+}

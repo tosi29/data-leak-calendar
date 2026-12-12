@@ -4,16 +4,16 @@
     "name": "大阪市（プレミアム付商品券2026事業）",
     "sector": "自治体"
   },
-  "title": "プレミアム付商品券事業の受注事業者が使うアララへの不正アクセスで利用者・参加店舗のメールアドレスに漏えいの可能性",
-  "summary": "プレミアム付商品券事業の受注事業者が使うアララへの不正アクセスで利用者・参加店舗のメールアドレスに漏えいの可能性。",
+  "title": "プレミアム付商品券事業の受注事業者が使うアララへの不正アクセスでメールアドレス48,537件が漏えい",
+  "summary": "プレミアム付商品券事業の受注事業者が使うアララへの不正アクセスで、商品券利用者のメールアドレス33,868件、参加店舗のメールアドレス14,669件が漏えいした。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-11-13",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 33868,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "2026年7月1日以降の配信先。件数は確認中。"
+      "qualifier": "exact",
+      "description": "商品券利用者のメールアドレス。"
+    },
+    {
+      "count": 14669,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "参加店舗のメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +45,21 @@
       "title": "大阪市プレミアム付商品券2026事業において利用するメール配信サービスでの情報漏えいの可能性について（第1報）",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000691292.html",
+      "type": "official",
+      "title": "大阪市プレミアム付商品券2026事業において利用するメール配信サービスでの情報漏えいについて（終報）",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-13",
+      "summary": "調査の結果、商品券利用者のメールアドレス33,868件、参加店舗のメールアドレス14,669件の漏えいが確認されたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "利用者・参加店舗を管理するシステムへの不正アクセスは確認されていない。"
 }

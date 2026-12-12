@@ -1,0 +1,52 @@
+{
+  "id": "niigata-city-school-chat-20261208",
+  "organization": {
+    "name": "新潟市教育委員会",
+    "sector": "自治体"
+  },
+  "title": "職員用の公開型グループチャットから児童4人・職員32人の氏名が流出",
+  "summary": "報道によると、市立小学校の職員間の情報共有に使った公開型グループチャットに第三者が書き込み、児童4人と職員32人の氏名が流出した。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "外部から参加できる公開型グループチャットの利用。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "児童。"
+    },
+    {
+      "count": 32,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "職員。"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.niigata-nippo.co.jp/articles/-/957387",
+      "type": "news",
+      "title": "新潟市立小学校のグループチャットからの氏名流出に関する報道",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
