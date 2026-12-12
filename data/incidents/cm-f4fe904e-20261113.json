@@ -1,0 +1,52 @@
+{
+  "id": "cm-f4fe904e-20261113",
+  "organization": {
+    "name": "小平市（スクールメール）",
+    "sector": "自治体"
+  },
+  "title": "スクールメールの委託先アララへの不正アクセスで27,748件のメールアドレスが流出",
+  "summary": "学童クラブと市立学校のスクールメールの配信を委託するアララが不正アクセスを受け、6月30日から10月28日までに配信した宛先のメールアドレスが流出した。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7040,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "学童クラブ利用者のメールアドレス。"
+    },
+    {
+      "count": 20708,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "市立学校の保護者などのメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kodaira.tokyo.jp/kurashi/131/131123.html",
+      "type": "official",
+      "title": "小平市：スクールメールの委託先アララへの不正アクセスで27,748件のメールアドレスが流出",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

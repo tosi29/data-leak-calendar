@@ -1,0 +1,48 @@
+{
+  "id": "cm-36824303-20261211",
+  "organization": {
+    "name": "茨城県立こころの医療センター",
+    "sector": "医療・福祉"
+  },
+  "title": "患者1人の次回予約票を別の患者に誤交付",
+  "summary": "医事業務の委託先の社員が、会計窓口で別の患者の「次回予約票」を混ぜて渡した。書類は回収した。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "窓口での書類の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "予約票の患者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "患者ID"
+  ],
+  "related_vendor": "株式会社ソラスト",
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261211keieikanri.pdf",
+      "type": "official",
+      "title": "茨城県立こころの医療センター：患者1人の次回予約票を別の患者に誤交付",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

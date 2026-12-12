@@ -1,0 +1,48 @@
+{
+  "id": "cm-3cfee451-20261120",
+  "organization": {
+    "name": "ツナググループ・ホールディングス（ショットワークス）",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで利用者の情報が漏えい",
+  "summary": "案内配信や利用分析に使う「KARTE」が第三者の不正アクセスを受け、利用者の情報が漏えいした。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "生年月日",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://aevus.jp/blog/karte-plaid-unauthorized-access-affected-companies-2026.html",
+      "type": "news",
+      "title": "KARTEへの不正アクセスの影響を公表した企業・団体の一覧",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

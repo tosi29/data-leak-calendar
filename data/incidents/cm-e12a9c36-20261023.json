@@ -1,0 +1,65 @@
+{
+  "id": "cm-e12a9c36-20261023",
+  "organization": {
+    "name": "西宮市（旧市立中央病院）",
+    "sector": "医療・福祉"
+  },
+  "title": "旧市立中央病院の廃棄書類が運搬中に飛散、患者と職員594人分の個人情報",
+  "summary": "旧市立中央病院の廃棄書類が運搬中の車両から落ちて尼崎市内に飛散した。387点を回収し、患者472人と職員122人の個人情報を確認した。すべてを回収できたとは言い切れないとしている。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-22",
+  "detected_on": "2026-10-22",
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "収集運搬業者の積載方法の違反と車両の整備不良。"
+  },
+  "impact": [
+    {
+      "count": 594,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "回収した書類で確認できた患者と職員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "年齢",
+    "患者ID",
+    "処方内容",
+    "検査・手術内容",
+    "職員の健康診断問診票"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nishi.or.jp/shisei/koho/kishahappyoshiryo/2026/202610/R081023_tyubyou.files/R081023_tyubyoushorui.pdf",
+      "type": "official",
+      "title": "西宮市：旧市立中央病院の廃棄書類が運搬中に飛散、患者と職員594人分の個人情報",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.nishi.or.jp/shisei/koho/kishahappyoshiryo/2026/202610/R081030_tyuubyou.files/R081030_tyuubyousaishuu.pdf",
+      "type": "official",
+      "title": "中央病院廃棄書類（個人情報含む）の飛散の件について（最終報）",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-10-30",
+      "summary": "最終報で、回収した387点から患者472人と職員122人の個人情報を確認したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-60edff89-20261016",
+  "organization": {
+    "name": "八王子市（消防団員へのメール配信）",
+    "sector": "自治体"
+  },
+  "title": "消防団員向けメールに使うアルカディアの「119RAIDEN」で1,141人の情報に漏えいの可能性",
+  "summary": "提供元アルカディアの別サービスへの不正アクセスを受け、消防団員へのメール配信に使う「119RAIDEN」の登録者1,141人の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1141,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "登録された消防団員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属分団"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/shisei/001/001/009/001/p033364_d/fil/081016a.pdf",
+      "type": "official",
+      "title": "八王子市：消防団員向けメールに使うアルカディアの「119RAIDEN」で1,141人の情報に漏えいの可能性",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

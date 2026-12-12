@@ -1,0 +1,47 @@
+{
+  "id": "cm-74d50107-20261118",
+  "organization": {
+    "name": "SBI新生銀行（マネックス証券の金融商品仲介）",
+    "sector": "企業・団体"
+  },
+  "title": "仲介先マネックス証券の口座開設システムへの不正アクセスで顧客情報に漏えいの可能性",
+  "summary": "金融商品仲介先のマネックス証券が使う外部の口座開設システムが不正アクセスを受け、銀行の仲介サービスを通じた顧客の情報も漏えいのおそれの対象に含まれる可能性がある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "マネックス証券の委託先システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "本人確認書類の画像"
+  ],
+  "related_vendor": "マネックス証券株式会社",
+  "sources": [
+    {
+      "url": "https://www.sbishinseibank.co.jp/info/news2611_monex.html",
+      "type": "official",
+      "title": "SBI新生銀行：仲介先マネックス証券の口座開設システムへの不正アクセスで顧客情報に漏えいの可能性",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

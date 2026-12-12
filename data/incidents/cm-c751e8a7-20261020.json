@@ -1,0 +1,46 @@
+{
+  "id": "cm-c751e8a7-20261020",
+  "organization": {
+    "name": "長崎市（電子回覧板アプリ「いちのいち」）",
+    "sector": "自治体"
+  },
+  "title": "電子回覧板アプリの問い合わせフォーム12件に漏えいの可能性",
+  "summary": "電子回覧板アプリ「いちのいち」の提供事業者が不正アクセスを受け、問い合わせフォームに入力された12件の個人情報が漏えいした可能性がある。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "提供事業者のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 12,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "フォームに入力された項目"
+  ],
+  "related_vendor": "「いちのいち」の提供事業者",
+  "sources": [
+    {
+      "url": "https://www.fnn.jp/articles/-/1136933",
+      "type": "news",
+      "title": "長崎市：電子回覧板アプリの問い合わせフォーム12件に漏えいの可能性",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

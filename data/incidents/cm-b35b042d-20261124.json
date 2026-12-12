@@ -1,0 +1,74 @@
+{
+  "id": "cm-b35b042d-20261124",
+  "organization": {
+    "name": "えりも町",
+    "sector": "自治体"
+  },
+  "title": "林地台帳データを預けた開発会社のマルウェア感染で山林所有者の情報に流出の可能性",
+  "summary": "林地台帳データの動作検証のため委託先GIS北海道がリムゲートに渡していた令和3年度のデータが、マルウェアに感染した機器に残っていた。流出は確認されていないが、可能性を否定できないとしている。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-04",
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "suspected",
+    "detail": "再委託先の機器のマルウェア感染。"
+  },
+  "impact": [
+    {
+      "count": 741,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "森林所有者の登記情報。"
+    },
+    {
+      "count": 545,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "森林調査簿。"
+    },
+    {
+      "count": 545,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "システム取り込み用に加工した森林調査簿情報。"
+    },
+    {
+      "count": 112,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登記共有者情報。"
+    },
+    {
+      "count": 29,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "現に共有する人の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "所在地番",
+    "所有者番号",
+    "林小班番号"
+  ],
+  "related_vendor": "株式会社GIS北海道（再委託先：有限会社リムゲート）",
+  "sources": [
+    {
+      "url": "https://www.town.erimo.lg.jp/section/sangyou/sg6h94000000hc54.html",
+      "type": "official",
+      "title": "えりも町：林地台帳データを預けた開発会社のマルウェア感染で山林所有者の情報に流出の可能性",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。項目間で同じ所有者が重複する。"
+}

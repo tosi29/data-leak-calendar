@@ -1,0 +1,46 @@
+{
+  "id": "cm-ce4c63a9-20261111",
+  "organization": {
+    "name": "海津市",
+    "sector": "自治体"
+  },
+  "title": "委託先が取扱店260店のメールアドレスを表示して送信",
+  "summary": "委託先がアンケート依頼のメールを送る際、取扱店260店のアドレスを他の受信者に見える形で送った。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-10",
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCを使うべき宛先の設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 260,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "送信先の取扱店。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kaizu.lg.jp/shisei/0000004866.html",
+      "type": "official",
+      "title": "海津市：委託先が取扱店260店のメールアドレスを表示して送信",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

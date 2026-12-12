@@ -1,0 +1,50 @@
+{
+  "id": "cm-3dd0fb1f-20261006",
+  "organization": {
+    "name": "柏市（高額介護合算療養費）",
+    "sector": "自治体"
+  },
+  "title": "療養費の支給対象者3人分の書類を郵便局に誤提出",
+  "summary": "支給通知書の発送で、市が保管する送付リストなど3枚を誤って郵便局に提出し、3人の個人情報が伝わった。",
+  "published_on": "2026-10-06",
+  "first_published_on": "2026-10-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "郵便物の差出票への書類の混入。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "書類に記載された人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "保険番号",
+    "宛名番号",
+    "振込日",
+    "重度心身障害者であること"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kashiwa.lg.jp/koho/pressrelease/r8houdou/10gatsu/r8100601.html",
+      "type": "official",
+      "title": "柏市：療養費の支給対象者3人分の書類を郵便局に誤提出",
+      "published_on": "2026-10-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

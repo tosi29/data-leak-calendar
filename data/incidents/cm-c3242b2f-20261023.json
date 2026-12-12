@@ -1,0 +1,49 @@
+{
+  "id": "cm-c3242b2f-20261023",
+  "organization": {
+    "name": "柏市（障害支援区分認定調査）",
+    "sector": "自治体"
+  },
+  "title": "障害支援区分の申請書類を別の医療機関へ誤送付",
+  "summary": "認定調査の申請者1人の書類を、名称が似た別の医療機関に送った。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-14",
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "類似名称の医療機関の取り違え。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "認定調査の申請者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "主治医の氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kashiwa.lg.jp/koho/pressrelease/r8houdou/10gatsu/r8102301.html",
+      "type": "official",
+      "title": "柏市：障害支援区分の申請書類を別の医療機関へ誤送付",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

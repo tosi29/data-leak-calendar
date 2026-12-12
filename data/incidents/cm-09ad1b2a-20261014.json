@@ -1,0 +1,48 @@
+{
+  "id": "cm-09ad1b2a-20261014",
+  "organization": {
+    "name": "長岡市（ながおかDメールプラスなど）",
+    "sector": "自治体"
+  },
+  "title": "登録制メールなどの配信に使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報延べ15,608件に漏えいの可能性",
+  "summary": "登録制メールなどの配信に使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、登録者の情報延べ15,608件が漏えいした可能性がある。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15608,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "延べ件数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.nagaoka.niigata.jp/shisei/cate02/houdou-shiryou/file/20261014-01.pdf",
+      "type": "official",
+      "title": "長岡市：登録制メールなどの配信に使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報延べ15,608件に漏えいの可能性",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

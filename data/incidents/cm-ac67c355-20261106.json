@@ -1,0 +1,46 @@
+{
+  "id": "cm-ac67c355-20261106",
+  "organization": {
+    "name": "福生市（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "交付予約・管理システムが使う「アララメッセージ」への不正アクセスで予約者のメールアドレスが漏えい",
+  "summary": "交付予約・管理システムが使う「アララメッセージ」が第三者の不正アクセスを受け、予約者のメールアドレスが漏えいした。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社TKC（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.fussa.tokyo.jp/life/resident/1008515/1021872.html",
+      "type": "official",
+      "title": "福生市：交付予約・管理システムが使う「アララメッセージ」への不正アクセスで予約者のメールアドレスが漏えい",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

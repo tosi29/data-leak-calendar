@@ -1,0 +1,59 @@
+{
+  "id": "cm-a78e6900-20261127",
+  "organization": {
+    "name": "白岡市（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "交付予約・管理システムが使う「アララメッセージ」への不正アクセスで予約者のメールアドレス290件が漏えい",
+  "summary": "交付予約・管理システムが使う「アララメッセージ」が第三者の不正アクセスを受け、予約者のメールアドレス290件が漏えいした。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 290,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "予約者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社TKC（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.shiraoka.lg.jp/material/files/group/1/fuseiaccess.pdf",
+      "type": "official",
+      "title": "白岡市：交付予約・管理システムが使う「アララメッセージ」への不正アクセスで予約者のメールアドレス290件が漏えい",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.city.shiraoka.lg.jp/material/files/group/1/1211.pdf",
+      "type": "official",
+      "title": "外部メール送信サービスへの不正アクセス及び個人情報の漏えいについて（第2報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "第2報で、オンライン申請システムの利用者55件の漏えいも判明し、合計290件になったと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "提供元の事案と対象が重複する。"
+}

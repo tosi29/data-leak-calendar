@@ -1,0 +1,63 @@
+{
+  "id": "cm-242d52b6-20261030",
+  "organization": {
+    "name": "茨城県（デジタル里山アドベンチャー事業）",
+    "sector": "自治体"
+  },
+  "title": "ARイベントの再委託先palanへの不正アクセスで参加者2,776人のメールアドレスなどが漏えい",
+  "summary": "2025年度のARフォトラリーで、再委託先palanの分析ツール「Metabase」が不正アクセスを受け、参加者のメールアドレスなどが漏えいした。氏名と電話番号は登録していない。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-09",
+  "detected_on": "2026-10-22",
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "分析ツール「Metabase」のパスワードリセット機能の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2776,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスが漏えいした参加者。"
+    },
+    {
+      "count": 2586,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "年代・性別・属性・居住地が漏えいした参加者。"
+    },
+    {
+      "count": 757,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アンケートの回答。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "年代",
+    "性別",
+    "同行者の属性",
+    "居住地の都道府県",
+    "アンケートの回答"
+  ],
+  "related_vendor": "株式会社JTB（再委託先：株式会社palan）",
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261030kenpoku.pdf",
+      "type": "official",
+      "title": "茨城県：ARイベントの再委託先palanへの不正アクセスで参加者2,776人のメールアドレスなどが漏えい",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

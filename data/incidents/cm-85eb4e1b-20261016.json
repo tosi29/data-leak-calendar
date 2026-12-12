@@ -1,0 +1,48 @@
+{
+  "id": "cm-85eb4e1b-20261016",
+  "organization": {
+    "name": "葛飾区（災害情報発信システム）",
+    "sector": "自治体"
+  },
+  "title": "災害情報の発信に使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報333件への影響を調査",
+  "summary": "災害情報の発信に使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、登録者の情報333件に影響がないか確認している。公表時点で区の情報の漏えいは確認されていない。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 333,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "ファクス番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.katsushika.lg.jp/kurashi/1004028/1000063/1043771.html",
+      "type": "official",
+      "title": "葛飾区：災害情報の発信に使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報333件への影響を調査",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

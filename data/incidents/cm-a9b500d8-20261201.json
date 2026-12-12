@@ -1,0 +1,52 @@
+{
+  "id": "cm-a9b500d8-20261201",
+  "organization": {
+    "name": "牛久市（牛久シティマラソン）",
+    "sector": "自治体"
+  },
+  "title": "エントリーの受付に使う「RUNNET」への不正アクセスで大会参加者の情報への影響を調査",
+  "summary": "エントリーの受付に使う「RUNNET」が第三者の不正アクセスを受け、大会参加者の情報に影響がないか確認している。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ランニング情報サイト「RUNNET」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "都道府県",
+    "コミュニティ機能の利用内容"
+  ],
+  "related_vendor": "株式会社アールビーズ",
+  "sources": [
+    {
+      "url": "https://www.city.ushiku.lg.jp/data/doc/1796110383_doc_144_0.pdf",
+      "type": "official",
+      "title": "牛久市：エントリーの受付に使う「RUNNET」への不正アクセスで大会参加者の情報への影響を調査",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

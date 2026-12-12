@@ -1,0 +1,54 @@
+{
+  "id": "cm-e41a28b6-20261202",
+  "organization": {
+    "name": "津市（津市産業・スポーツセンター）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者が施設の運営管理に使う「BIZ MANAGER」への不正アクセスで利用者の情報4件が漏えい",
+  "summary": "指定管理者が施設の運営管理に使う「BIZ MANAGER」が第三者の不正アクセスを受け、利用者の情報4件が漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "年齢",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "施設利用履歴",
+    "料金・契約に関する情報"
+  ],
+  "related_vendor": "ミズノ株式会社／ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://www.info.city.tsu.mie.jp/shisei/kouhou_kouchou_kouhou/1005965/1007586/1010639/1014225/1014368.html",
+      "type": "official",
+      "title": "津市：指定管理者が施設の運営管理に使う「BIZ MANAGER」への不正アクセスで利用者の情報4件が漏えい",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-6b2de5d5-20261005",
+  "organization": {
+    "name": "千代田区（スタディサプリ）",
+    "sector": "自治体"
+  },
+  "title": "「スタディサプリ」で児童・生徒8人のメールアドレスの登録状況が確認された可能性",
+  "summary": "区立学校が使う「スタディサプリ」で、児童・生徒8人が登録したメールアドレスについて、登録の有無が第三者の操作で特定された可能性がある。",
+  "published_on": "2026-10-05",
+  "first_published_on": "2026-10-05",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不適切な操作。"
+  },
+  "impact": [
+    {
+      "count": 8,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "区内の児童・生徒。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社リクルート",
+  "sources": [
+    {
+      "url": "https://www.city.chiyoda.lg.jp/koho/kosodate/kyoikuinkai/studysapuri-roei.html",
+      "type": "official",
+      "title": "千代田区：「スタディサプリ」で児童・生徒8人のメールアドレスの登録状況が確認された可能性",
+      "published_on": "2026-10-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -4,14 +4,14 @@
     "name": "東北大学生活協同組合",
     "sector": "教育・研究"
   },
-  "title": "個人情報を含むファイルが閲覧できる状態になっていた",
+  "title": "自動車学校の申込者2,866人の個人情報を含むファイルが閲覧できる状態になっていた",
   "summary": "申込者の個人情報を含むファイルが、2021年4月7日から2026年11月25日まで外部から閲覧できる状態だった可能性がある。",
   "published_on": "2026-11-26",
   "first_published_on": "2026-11-26",
   "publication_kind": "initial",
   "occurred_on": "2021-04-07",
   "detected_on": "2026-11-25",
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-12-02",
   "verification": "official",
   "leak_status": "exposed",
   "incident_type": "accident",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2866,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "qualifier": "exact",
+      "description": "自動車学校の申込手続きをした組合員。"
     }
   ],
   "data_types": [
@@ -47,8 +47,21 @@
       "title": "個人情報含むファイルが閲覧できる状態となっていたことに関するお知らせとお詫び",
       "published_on": "2026-11-26",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.tohoku.u-coop.or.jp/home/news/20261202/",
+      "type": "official",
+      "title": "個人情報含むファイルが閲覧できる状態となっていたことに関するお知らせとお詫び（第2報）",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
-  "notes": ""
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "第2報で、閲覧できる状態だった組合員は2,866人と公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "大学生協事業連合の記録と対象が重複する。"
 }

@@ -1,0 +1,59 @@
+{
+  "id": "cm-9cedd716-20261014",
+  "organization": {
+    "name": "岩見沢地区消防事務組合",
+    "sector": "自治体"
+  },
+  "title": "緊急通報と災害情報配信に使うアルカディアのシステムで登録者の情報に漏えいの可能性",
+  "summary": "提供元アルカディアがサイバー攻撃を受け、NET119緊急通報システムと災害情報配信サービスの登録者の情報が漏えいした可能性がある。公表時点で実際の漏えいは確認されていない。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 19,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "NET119緊急通報システムの登録者。"
+    },
+    {
+      "count": 265,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "災害情報配信サービスの登録者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "緊急連絡先",
+    "ファクス番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.tsukigata.hokkaido.jp/uploaded/life/8064_8920_misc.pdf",
+      "type": "official",
+      "title": "岩見沢地区消防事務組合：緊急通報と災害情報配信に使うアルカディアのシステムで登録者の情報に漏えいの可能性",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

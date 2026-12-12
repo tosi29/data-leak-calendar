@@ -1,0 +1,46 @@
+{
+  "id": "cm-eaec599b-20261002",
+  "organization": {
+    "name": "国税庁（e-Tax）",
+    "sector": "国・公的機関"
+  },
+  "title": "e-Taxの不具合で申告書などが別の利用者から閲覧可能に、203人分",
+  "summary": "e-Taxの不具合で、9月24日から25日にかけて79人分の贈与税申告書などを別の利用者が閲覧できる状態になった。記載された人を含め203人分の個人情報が対象で、流出は確認されていない。",
+  "published_on": "2026-10-02",
+  "first_published_on": "2026-10-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-24",
+  "detected_on": null,
+  "updated_on": "2026-10-02",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "システムの不具合。"
+  },
+  "impact": [
+    {
+      "count": 203,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "申告書などに記載された人。"
+    }
+  ],
+  "data_types": [
+    "申告書の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sankei.com/article/20261002-6NUUDLKEIVPUPLB3YKXYDBMZEY/",
+      "type": "news",
+      "title": "国税庁：e-Taxの不具合で申告書などが別の利用者から閲覧可能に、203人分",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

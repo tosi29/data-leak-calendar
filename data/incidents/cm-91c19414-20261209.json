@@ -1,0 +1,46 @@
+{
+  "id": "cm-91c19414-20261209",
+  "organization": {
+    "name": "高槻市（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "交付予約・管理システムが使う「アララメッセージ」への不正アクセスで予約者のメールアドレスが漏えい",
+  "summary": "交付予約・管理システムが使う「アララメッセージ」が第三者の不正アクセスを受け、予約者のメールアドレスが漏えいした。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社TKC（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/23/156948.html",
+      "type": "official",
+      "title": "高槻市：交付予約・管理システムが使う「アララメッセージ」への不正アクセスで予約者のメールアドレスが漏えい",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

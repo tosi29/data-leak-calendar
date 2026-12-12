@@ -1,0 +1,48 @@
+{
+  "id": "cm-0bcad575-20261104",
+  "organization": {
+    "name": "牛久市（保育課）",
+    "sector": "自治体"
+  },
+  "title": "保育の給付認定決定通知書を別の保育施設へ誤送付",
+  "summary": "保育施設に郵送した教育・保育給付認定の決定通知書に、別の施設の児童の分を入れて送った。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-26",
+  "detected_on": "2026-10-30",
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "封入時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤って送った通知書。"
+    }
+  ],
+  "data_types": [
+    "児童と保護者の氏名",
+    "生年月日",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.ushiku.lg.jp/data/doc/1793779338_doc_144_0.pdf",
+      "type": "official",
+      "title": "牛久市：保育の給付認定決定通知書を別の保育施設へ誤送付",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm-4ba1ba96-20261030",
+  "organization": {
+    "name": "雲南市（胃内視鏡検診）",
+    "sector": "自治体"
+  },
+  "title": "検診機関のアカウント誤用で受診者の検査画像などが他市から閲覧可能に",
+  "summary": "検診実施機関が他市用の医師アカウントで胃内視鏡検診の画像や結果を登録し、他市の担当職員や判定医師が閲覧できる状態になった。画像は削除した。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "他市用アカウントの誤使用。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "性別",
+    "問診内容",
+    "撮影画像",
+    "検査結果"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.unnan.shimane.jp/unnan/shiseijouhou/jouhoukoukai/files/20261030_089.pdf",
+      "type": "official",
+      "title": "雲南市：検診機関のアカウント誤用で受診者の検査画像などが他市から閲覧可能に",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

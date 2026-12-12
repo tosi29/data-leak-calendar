@@ -1,0 +1,53 @@
+{
+  "id": "cm-5ba8f704-20261117",
+  "organization": {
+    "name": "山形市",
+    "sector": "自治体"
+  },
+  "title": "コンビニ交付で別の人の住民票を発行",
+  "summary": "コンビニの証明書交付サービスで、プログラムの不具合により別の人の住民票が発行された。サービスを停止し、20日に再開した。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "証明書交付システムのプログラムの不具合。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "住民票の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fnn.jp/articles/-/1154161",
+      "type": "news",
+      "title": "山形市：コンビニ交付で別の人の住民票を発行",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.fnn.jp/articles/-/1156688",
+      "type": "news",
+      "title": "山形市のコンビニ交付サービス再開",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

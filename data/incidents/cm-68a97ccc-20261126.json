@@ -1,0 +1,46 @@
+{
+  "id": "cm-68a97ccc-20261126",
+  "organization": {
+    "name": "名古屋市（航空教室）",
+    "sector": "自治体"
+  },
+  "title": "航空教室の落選通知で14人のメールアドレスを表示",
+  "summary": "委託事業者の中部航空宇宙産業センターが、落選者への一斉メールでアドレスを他の受信者に見える形で送った。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCを使うべき宛先の設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 14,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "落選通知の送信先。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "一般社団法人中部航空宇宙産業センター",
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006487.html",
+      "type": "official",
+      "title": "名古屋市：航空教室の落選通知で14人のメールアドレスを表示",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-d8515dda-20261116",
+  "organization": {
+    "name": "高石市（電子申請システム）",
+    "sector": "自治体"
+  },
+  "title": "電子申請システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレスが漏えい",
+  "summary": "電子申請システムが使う「アララメッセージ」が第三者の不正アクセスを受け、利用者のメールアドレスが漏えいした。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.takaishi.lg.jp/pressrelease/5681.html",
+      "type": "official",
+      "title": "高石市：電子申請システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレスが漏えい",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

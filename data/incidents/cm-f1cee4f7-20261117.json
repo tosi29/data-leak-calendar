@@ -1,0 +1,51 @@
+{
+  "id": "cm-f1cee4f7-20261117",
+  "organization": {
+    "name": "大阪母子医療センター",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の相談判定情報提供書を誤って交付",
+  "summary": "患者に渡した書類に、別の患者1人の市町村発行の相談判定情報提供書が混入していた。書類は返却された。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-24",
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "書類交付時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "書類の対象の患者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "検査結果",
+    "治療内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.wch.opho.jp/data/media/opho/page/news/notice/pdf/20261117.pdf",
+      "type": "official",
+      "title": "大阪母子医療センター：別の患者の相談判定情報提供書を誤って交付",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

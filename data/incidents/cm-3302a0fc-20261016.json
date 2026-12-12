@@ -1,0 +1,47 @@
+{
+  "id": "cm-3302a0fc-20261016",
+  "organization": {
+    "name": "嬉野市（防災メール）",
+    "sector": "自治体"
+  },
+  "title": "防災メールの配信に使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報最大1,099件に漏えいの可能性",
+  "summary": "防災メールの配信に使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、登録者の情報最大1,099件が漏えいした可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1099,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/6385/126101617036.pdf",
+      "type": "official",
+      "title": "嬉野市：防災メールの配信に使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報最大1,099件に漏えいの可能性",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

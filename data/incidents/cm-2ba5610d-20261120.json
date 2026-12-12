@@ -1,0 +1,51 @@
+{
+  "id": "cm-2ba5610d-20261120",
+  "organization": {
+    "name": "内野（UCHINO Online Shop）",
+    "sector": "企業・団体"
+  },
+  "title": "案内配信や利用分析に使う「KARTE」への不正アクセスで会員の情報約210,000件が漏えい",
+  "summary": "案内配信や利用分析に使う「KARTE」が第三者の不正アクセスを受け、会員の情報約210,000件が漏えいした。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 210000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "会員の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "性別",
+    "生年月日",
+    "年齢",
+    "会員ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://aevus.jp/blog/karte-plaid-unauthorized-access-affected-companies-2026.html",
+      "type": "news",
+      "title": "KARTEへの不正アクセスの影響を公表した企業・団体の一覧",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

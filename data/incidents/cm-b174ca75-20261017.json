@@ -1,0 +1,46 @@
+{
+  "id": "cm-b174ca75-20261017",
+  "organization": {
+    "name": "須崎市",
+    "sector": "自治体"
+  },
+  "title": "同姓同名の別人に書類を誤送付",
+  "summary": "1人分の個人情報が載った書類を、同姓同名の別の人に誤って送付した。",
+  "published_on": "2026-10-17",
+  "first_published_on": "2026-10-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-17",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "同姓同名の別人への誤送付。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "書類の対象者。"
+    }
+  ],
+  "data_types": [
+    "書類の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kochinews.co.jp/article/detail/1054560",
+      "type": "news",
+      "title": "須崎市：同姓同名の別人に書類を誤送付",
+      "published_on": "2026-10-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

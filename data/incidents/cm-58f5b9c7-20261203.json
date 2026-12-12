@@ -1,0 +1,54 @@
+{
+  "id": "cm-58f5b9c7-20261203",
+  "organization": {
+    "name": "有田市（有田市民水泳場）",
+    "sector": "自治体"
+  },
+  "title": "指定管理者が施設の運営管理に使う「BIZ MANAGER」への不正アクセスで自主事業の登録者の情報622件に漏えいの可能性",
+  "summary": "指定管理者が施設の運営管理に使う「BIZ MANAGER」が第三者の不正アクセスを受け、自主事業の登録者の情報622件が漏えいした可能性がある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 622,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "自主事業の登録者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保護者氏名",
+    "学校名",
+    "施設利用履歴",
+    "料金・契約に関する情報"
+  ],
+  "related_vendor": "ミズノ株式会社／ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/005/530/20261203-3.pdf",
+      "type": "official",
+      "title": "有田市：指定管理者が施設の運営管理に使う「BIZ MANAGER」への不正アクセスで自主事業の登録者の情報622件に漏えいの可能性",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

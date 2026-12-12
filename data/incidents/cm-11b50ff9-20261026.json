@@ -1,0 +1,52 @@
+{
+  "id": "cm-11b50ff9-20261026",
+  "organization": {
+    "name": "香南市（ネット119）",
+    "sector": "自治体"
+  },
+  "title": "高知県消防長会のネット119に使う「SpeeCAN RAIDEN」への不正アクセスで登録者と関係者の情報に漏えいの可能性",
+  "summary": "高知県消防長会のネット119に使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、登録者と関係者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-26",
+  "first_published_on": "2026-10-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "登録者との関係"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.kochi-konan.lg.jp/important_notice/13622.html",
+      "type": "official",
+      "title": "香南市：高知県消防長会のネット119に使う「SpeeCAN RAIDEN」への不正アクセスで登録者と関係者の情報に漏えいの可能性",
+      "published_on": "2026-10-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

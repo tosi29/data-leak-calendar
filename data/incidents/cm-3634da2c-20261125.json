@@ -1,0 +1,55 @@
+{
+  "id": "cm-3634da2c-20261125",
+  "organization": {
+    "name": "ニッセン",
+    "sector": "企業・団体"
+  },
+  "title": "利用を終えた「KARTE」に残っていたデータ約618万件が漏えい",
+  "summary": "過去に使っていたプレイドの「KARTE」が不正アクセスを受け、利用終了後も消去されていなかったデータが漏えいした。氏名・住所・電話番号・カード情報は含まれない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5280850,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "年齢・生年月と訪問者ID。"
+    },
+    {
+      "count": 899408,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレスと訪問者ID。"
+    }
+  ],
+  "data_types": [
+    "年齢",
+    "生年月",
+    "メールアドレス",
+    "訪問者ID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.nissen.co.jp/oshirase/261125/",
+      "type": "official",
+      "title": "ニッセン：利用を終えた「KARTE」に残っていたデータ約618万件が漏えい",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

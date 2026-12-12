@@ -1,0 +1,48 @@
+{
+  "id": "cm-5c85e1bd-20261202",
+  "organization": {
+    "name": "茨城県（食べチョク）",
+    "sector": "自治体"
+  },
+  "title": "「食べチョク」への不正アクセスで県への寄附者などの情報に漏えいのおそれ",
+  "summary": "ふるさと納税サイトなどを運営するビビッドガーデンのシステムが不正アクセスを受け、県への寄附申込や県産品の販売事業に関する個人情報が漏えいしたおそれがある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「食べチョク」のソフトウェアの脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社ビビッドガーデン",
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261202zeimu.pdf",
+      "type": "official",
+      "title": "茨城県：「食べチョク」への不正アクセスで県への寄附者などの情報に漏えいのおそれ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

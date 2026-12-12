@@ -1,0 +1,46 @@
+{
+  "id": "cm-df2de839-20261210",
+  "organization": {
+    "name": "水俣市立総合医療センター",
+    "sector": "医療・福祉"
+  },
+  "title": "患者2人の書類をファクスで誤送信",
+  "summary": "患者2人の個人情報が載った書類をファクスで別の宛先に誤って送った。送信先で破棄を確認した。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "ファクスの誤送信。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象の患者。"
+    }
+  ],
+  "data_types": [
+    "書類の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kumanichi.com/articles/2067291",
+      "type": "news",
+      "title": "水俣市立総合医療センター：患者2人の書類をファクスで誤送信",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

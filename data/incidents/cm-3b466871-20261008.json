@@ -1,0 +1,50 @@
+{
+  "id": "cm-3b466871-20261008",
+  "organization": {
+    "name": "茨城県（水戸県税事務所）",
+    "sector": "自治体"
+  },
+  "title": "不動産取得税の納付書を別法人の納付書に混入",
+  "summary": "催告の納付書を誤って2枚印刷し、別の法人あての封筒に混ぜて郵送した。納付書は回収した。",
+  "published_on": "2026-10-08",
+  "first_published_on": "2026-10-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-05",
+  "updated_on": "2026-10-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "封入時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "納付書の対象法人。"
+    }
+  ],
+  "data_types": [
+    "法人名",
+    "所在地",
+    "課税年度",
+    "税額",
+    "延滞金額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261008zeimu.pdf",
+      "type": "official",
+      "title": "茨城県：不動産取得税の納付書を別法人の納付書に混入",
+      "published_on": "2026-10-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

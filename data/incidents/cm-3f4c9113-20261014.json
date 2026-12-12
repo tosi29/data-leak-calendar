@@ -1,0 +1,46 @@
+{
+  "id": "cm-3f4c9113-20261014",
+  "organization": {
+    "name": "茨城県（産地振興課）",
+    "sector": "自治体"
+  },
+  "title": "ほしいも事業者19件のメールアドレスを表示して送信",
+  "summary": "補助事業の案内メールで、事業者19件のアドレスを他の受信者に見える形で送った。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-09",
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCを使うべき宛先の設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 19,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "事業者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261014santisinko.pdf",
+      "type": "official",
+      "title": "茨城県：ほしいも事業者19件のメールアドレスを表示して送信",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

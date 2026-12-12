@@ -1,0 +1,50 @@
+{
+  "id": "cm-b952d402-20261112",
+  "organization": {
+    "name": "名古屋市（スタートアップ支援事業）",
+    "sector": "自治体"
+  },
+  "title": "委託先2社が申込フォームに使った「Studio」への不正アクセスで相談・応募フォームの利用者情報324件に漏えいの可能性",
+  "summary": "委託先2社が申込フォームに使った「Studio」が第三者の不正アクセスを受け、相談・応募フォームの利用者情報324件が漏えいした可能性がある。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 324,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2事業の合計（25件と299件）。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "組織名",
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006349.html",
+      "type": "official",
+      "title": "名古屋市：委託先2社が申込フォームに使った「Studio」への不正アクセスで相談・応募フォームの利用者情報324件に漏えいの可能性",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

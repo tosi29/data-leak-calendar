@@ -1,0 +1,46 @@
+{
+  "id": "cm-3ff9d4a4-20261210",
+  "organization": {
+    "name": "神奈川県議会局",
+    "sector": "自治体"
+  },
+  "title": "債務者2人分の個人情報を黒塗りせずに公開",
+  "summary": "債務者2人分の個人情報を黒塗りしないまま資料を公開した。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "redaction_error",
+    "certainty": "confirmed",
+    "detail": "公開資料の黒塗り漏れ。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "資料に記載された債務者。"
+    }
+  ],
+  "data_types": [
+    "資料の記載情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kanaloco.jp/news/government/article-1327850.html",
+      "type": "news",
+      "title": "神奈川県議会局：債務者2人分の個人情報を黒塗りせずに公開",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

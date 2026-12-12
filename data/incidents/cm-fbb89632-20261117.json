@@ -1,0 +1,46 @@
+{
+  "id": "cm-fbb89632-20261117",
+  "organization": {
+    "name": "氷見市（氷見市お知らせメール）",
+    "sector": "自治体"
+  },
+  "title": "お知らせメールの配信に使う「アララメッセージ」への不正アクセスで登録者のメールアドレス1,023件が漏えい",
+  "summary": "お知らせメールの配信に使う「アララメッセージ」が第三者の不正アクセスを受け、登録者のメールアドレス1,023件が漏えいした。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1023,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.himi.toyama.jp/emergency/15355.html",
+      "type": "official",
+      "title": "氷見市：お知らせメールの配信に使う「アララメッセージ」への不正アクセスで登録者のメールアドレス1,023件が漏えい",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}
