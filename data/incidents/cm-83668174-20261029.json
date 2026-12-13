@@ -1,0 +1,64 @@
+{
+  "id": "cm-83668174-20261029",
+  "organization": {
+    "name": "トレジャー・ファクトリー（ピックアップジャパン・GKファクトリー）",
+    "sector": "企業・団体"
+  },
+  "title": "子会社2社が使う「WASABI SWITCH」への不正アクセスで注文・買取情報が流出",
+  "summary": "子会社のピックアップジャパンとGKファクトリーが受注・在庫管理に使う「WASABI SWITCH」が第三者の不正アクセスを受け、2社の顧客情報が流出した。",
+  "published_on": "2026-10-29",
+  "first_published_on": "2026-10-29",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-14",
+  "detected_on": null,
+  "updated_on": "2026-10-29",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "EC一元管理サービス「WASABI SWITCH」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2026,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ピックアップジャパンの注文情報。"
+    },
+    {
+      "count": 253,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "GKファクトリーの注文情報。"
+    },
+    {
+      "count": 63,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "GKファクトリーの買取情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容",
+    "購入金額",
+    "支払方法"
+  ],
+  "related_vendor": "株式会社ワサビ",
+  "sources": [
+    {
+      "url": "https://www.treasure-f.com/info/detail/st831/",
+      "type": "official",
+      "title": "当社グループ会社が利用する外部システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-10-29",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。10月23日に公表した案件管理システムの事案とは別。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-ca534e47-20261102",
+  "organization": {
+    "name": "アルバイトタイムス",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「アララメッセージ」への不正アクセスでサービス登録者のメールアドレス26,127件に漏えいの可能性",
+  "summary": "メール配信に使う「アララメッセージ」が第三者の不正アクセスを受け、サービス登録者のメールアドレス26,127件が漏えいした可能性がある。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 26127,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サービス登録者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.atimes.co.jp/news/pr_20261102_1.pdf",
+      "type": "official",
+      "title": "アルバイトタイムス：メール配信に使う「アララメッセージ」への不正アクセスでサービス登録者のメールアドレス26,127件に漏えいの可能性",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

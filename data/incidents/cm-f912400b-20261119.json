@@ -1,0 +1,52 @@
+{
+  "id": "cm-f912400b-20261119",
+  "organization": {
+    "name": "小田急不動産（取引情報）",
+    "sector": "企業・団体"
+  },
+  "title": "取引した顧客の情報が外部から閲覧できる状態",
+  "summary": "過去に取引した顧客の情報を含むファイルが、設定の不足により外部から閲覧できる状態だった。カード情報・口座番号・本人確認書類の画像は含まれない。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "ファイルのアクセス設定の不足。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "売買物件の情報",
+    "取引内容",
+    "生年月日",
+    "職業"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.odakyu-fudosan.co.jp/_wp/wp-content/uploads/2026/12/bb23b4b4a3082c44a68fc494aaf38223.pdf",
+      "type": "official",
+      "title": "小田急不動産：取引した顧客の情報が外部から閲覧できる状態",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

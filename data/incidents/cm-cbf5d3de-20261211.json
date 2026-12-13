@@ -1,0 +1,47 @@
+{
+  "id": "cm-cbf5d3de-20261211",
+  "organization": {
+    "name": "ニッスイ（海の元気倶楽部）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービスへの不正アクセスで通販会員の配信先情報に漏えいの可能性",
+  "summary": "通販「海の元気倶楽部」のメール配信に使うNHNテコラスのサービスが第三者の不正アクセスを受け、配信先のアドレスと最終購入日が漏えいした可能性がある。対象範囲は確認中で、登録は直近で約96万件。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NHNテコラスのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象範囲は確認中。約96万件は登録の総数で、漏えいの件数ではない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "最終購入日"
+  ],
+  "related_vendor": "NHNテコラス株式会社",
+  "sources": [
+    {
+      "url": "https://www.nissui.co.jp/news/20261211.html",
+      "type": "official",
+      "title": "公式通販ショップにおけるメールアドレス漏えいの可能性について",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

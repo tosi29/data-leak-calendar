@@ -1,0 +1,50 @@
+{
+  "id": "cm-aa3c6f5f-20261208",
+  "organization": {
+    "name": "ホテルオークラ東京ベイ",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで忘れ物・宴会場の問い合わせをした人の情報53件に漏えいの可能性",
+  "summary": "問い合わせの受付に使う「talkappi INQUIRY/ORDER」が第三者の不正アクセスを受け、忘れ物・宴会場の問い合わせをした人の情報53件が漏えいした可能性がある。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 53,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "忘れ物・宴会場の問い合わせをした人の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "フォームの入力内容"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.okuratokyobay.net/info/783/",
+      "type": "official",
+      "title": "【お詫びとお知らせ】外部委託先への不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

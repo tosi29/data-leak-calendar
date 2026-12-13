@@ -1,0 +1,53 @@
+{
+  "id": "cm-c8fe39ae-20261112",
+  "organization": {
+    "name": "ソニックムーブ（COMSBI SaaS版）",
+    "sector": "企業・団体"
+  },
+  "title": "LINE連携サービス「COMSBI（SaaS版）」への不正アクセスで利用企業の顧客情報が漏えい",
+  "summary": "「COMSBI（SaaS版）」が自社アカウントの認証情報を悪用した不正アクセスを受け、一部の利用企業・団体が持つ利用者の登録情報とLINE公式アカウントの友だち情報が漏えいした。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "自社アカウントの認証情報を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "生年月日",
+    "性別",
+    "LINE表示名",
+    "LINEユーザーID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://sonicmoov.com/news/5ttj9ndzh",
+      "type": "official",
+      "title": "「COMSBI（SaaS版）」への不正アクセスによる個人情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "10月26日に公表したエンタープライズ基盤の事案とは別。利用企業の公表分と対象が重複する。"
+}

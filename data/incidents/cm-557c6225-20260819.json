@@ -1,0 +1,56 @@
+{
+  "id": "cm-557c6225-20260819",
+  "organization": {
+    "name": "ワンオール（ふみいろ年賀状）",
+    "sector": "企業・団体"
+  },
+  "title": "「ふみいろ年賀状」への不正アクセスで会員最大約56,700人の情報に漏えいの可能性",
+  "summary": "Webアプリケーションの脆弱性を悪用した不正アクセスで、会員情報が読み出された。対象は2020年11月29日から2021年11月14日までに登録した会員。カード情報は含まれない。",
+  "published_on": "2026-08-19",
+  "first_published_on": "2026-08-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Webアプリケーションの脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 56700,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "対象期間に登録した会員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "顧客管理番号",
+    "パスワード（ハッシュ化）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://nenga.fumiiro.jp/topics/t_20261203/",
+      "type": "official",
+      "title": "「ふみいろ年賀状」「ふみいろ喪中はがき」における個人情報漏洩の可能性に関するお詫びとご報告（続報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "調査の完了を受けて対象期間を広げ、最大約56,700人とした。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

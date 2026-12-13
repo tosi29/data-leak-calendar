@@ -1,0 +1,52 @@
+{
+  "id": "cm-af88bfd6-20261211",
+  "organization": {
+    "name": "雲仙みかどホテル（ミカド観光センター）",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで申込・問い合わせをした人の情報3,212件が漏えい",
+  "summary": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」が第三者の不正アクセスを受け、申込・問い合わせをした人の情報3,212件が漏えいした。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3212,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "申込・問い合わせをした人の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "フォームの入力内容",
+    "利用日時",
+    "部屋番号"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.unzen-mikado.net/news/detail.php?id=17881",
+      "type": "official",
+      "title": "【お詫びとお知らせ】外部システムへの不正アクセスによるお客様の個人情報漏えいについて│雲仙みかどホテル",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

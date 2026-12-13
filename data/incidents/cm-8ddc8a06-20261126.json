@@ -1,0 +1,46 @@
+{
+  "id": "cm-8ddc8a06-20261126",
+  "organization": {
+    "name": "藤久（クラフトハートトーカイドットコム）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトのメール配信に使う「アララメッセージ」への不正アクセスで顧客のメールアドレス3,626件が漏えい",
+  "summary": "通販サイトのメール配信に使う「アララメッセージ」が第三者の不正アクセスを受け、顧客のメールアドレス3,626件が漏えいした。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3626,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.fujikyu-corp.co.jp/wordpress/wp-content/uploads/2026/11/261126arara.pdf",
+      "type": "official",
+      "title": "藤久：通販サイトのメール配信に使う「アララメッセージ」への不正アクセスで顧客のメールアドレス3,626件が漏えい",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

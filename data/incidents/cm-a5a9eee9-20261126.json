@@ -1,0 +1,56 @@
+{
+  "id": "cm-a5a9eee9-20261126",
+  "organization": {
+    "name": "メディカルシステムネットワーク（なの花東日本・ヘルスケアコヤマ）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理に使う「GoQSystem」への不正アクセスで通販の注文情報42,574件に流出の可能性",
+  "summary": "グループのなの花東日本が通販「ヘルスケアコヤマ」の受注管理に使う「GoQSystem」が第三者の不正アクセスを受け、注文者と届け先の情報が流出した可能性がある。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 42574,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "注文情報。"
+    },
+    {
+      "count": 43574,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "注文者と届け先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.msnw.co.jp/Portals/0/data/pdf/2026/11/26/20261126-news.pdf",
+      "type": "official",
+      "title": "メディカルシステムネットワーク：受注管理に使う「GoQSystem」への不正アクセスで通販の注文情報42,574件に流出の可能性",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "cm-9b59beab-20261116",
+  "organization": {
+    "name": "大和リース",
+    "sector": "企業・団体"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスで5商業施設の顧客情報最大48,174件に漏えいのおそれ",
+  "summary": "BiVi・BRANCHの5施設で使う「COMSBI」が第三者の不正アクセスを受け、利用者のLINEの情報と、一部の施設では住所・氏名・電話番号や生年月日が漏えいした可能性がある。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ソニックムーブの「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 48174,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "5施設の合計。施設間の重複を含み得る。"
+    }
+  ],
+  "data_types": [
+    "LINEユーザーID",
+    "LINE表示名",
+    "プロフィール画像",
+    "氏名",
+    "住所",
+    "電話番号",
+    "郵便番号",
+    "生年月日"
+  ],
+  "related_vendor": "株式会社ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.daiwalease.co.jp/press/261116.pdf",
+      "type": "official",
+      "title": "大和リース：LINE連携サービス「COMSBI」への不正アクセスで5商業施設の顧客情報最大48,174件に漏えいのおそれ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

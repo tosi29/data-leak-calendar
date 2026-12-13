@@ -1,0 +1,54 @@
+{
+  "id": "cm-d14bc19c-20261211",
+  "organization": {
+    "name": "manaby",
+    "sector": "医療・福祉"
+  },
+  "title": "サイトへの不正アクセスで問い合わせをした1,597件の情報に漏えいのおそれ",
+  "summary": "第三者の不正アクセスを受け、2017年12月から2020年11月までにサイトの問い合わせフォームから送信された情報が漏えいした可能性がある。障害に関する情報も含まれる。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1597,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームから送信された情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "性別",
+    "生年月日",
+    "住所",
+    "学歴・職歴",
+    "問い合わせ内容",
+    "障害に関する情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://manaby.co.jp/news/20261211/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報等の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

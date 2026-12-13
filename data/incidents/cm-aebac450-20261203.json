@@ -1,0 +1,46 @@
+{
+  "id": "cm-aebac450-20261203",
+  "organization": {
+    "name": "アイフル",
+    "sector": "企業・団体"
+  },
+  "title": "利用を終えた「KARTE」に残っていた個人情報識別コード最大約12万件が漏えい",
+  "summary": "2025年3月に利用を終えたプレイドの「KARTE」が第三者の不正アクセスを受け、残っていた識別コードが漏えいした。第三者が顧客を特定したり連絡したりできる情報は含まれない。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 120000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "社内で使う個人情報識別コード。"
+    }
+  ],
+  "data_types": [
+    "個人情報識別コード"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.aiful.co.jp/notice/a2026113001/",
+      "type": "official",
+      "title": "当社が利用していた外部サービス「KARTE」への不正アクセスについて",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

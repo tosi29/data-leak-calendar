@@ -1,0 +1,49 @@
+{
+  "id": "cm-f4654a8b-20261210",
+  "organization": {
+    "name": "船昌商事",
+    "sector": "企業・団体"
+  },
+  "title": "社員1人のアカウントの不正利用で取引先の担当者情報などが閲覧・取得される",
+  "summary": "9月29日以降、第三者が社員1人のクラウドサービスのアカウントを不正に使い、一部のメールや添付ファイルを閲覧・取得していた。グループ会社の通販サイトの注文メール1通の閲覧も確認された。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-29",
+  "detected_on": "2026-11-28",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クラウドサービスのアカウントの第三者による不正利用。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "グループ会社の通販サイトの顧客。取引先の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "取引先担当者の氏名",
+    "会社名",
+    "連絡先",
+    "注文内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.funasho-s.co.jp/2026/12/post-2558/",
+      "type": "official",
+      "title": "当社クラウドサービスへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

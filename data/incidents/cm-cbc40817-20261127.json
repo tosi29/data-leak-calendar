@@ -1,0 +1,53 @@
+{
+  "id": "cm-cbc40817-20261127",
+  "organization": {
+    "name": "東京海上ダイレクト損害保険（KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで顧客情報261件と関係者130件が漏えい",
+  "summary": "サイトの案内に使うプレイドの「KARTE」が第三者の不正アクセスを受け、社内で使う顧客番号などと、社員を含む関係者の個人情報が漏えいした。証券番号・氏名・連絡先・口座情報などの顧客情報は含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 261,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客に関する情報。"
+    },
+    {
+      "count": 130,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "社員を含む関係者の個人情報。"
+    }
+  ],
+  "data_types": [
+    "顧客番号",
+    "関係者の個人情報"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.e-design.net/company/news/2026/2026_11_27.html",
+      "type": "official",
+      "title": "当社が利用する外部サービス「KARTE」への不正アクセスによる情報漏えいについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

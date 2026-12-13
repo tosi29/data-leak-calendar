@@ -1,0 +1,46 @@
+{
+  "id": "cm-a4acdd2e-20261109",
+  "organization": {
+    "name": "日本製紙（IRメールマガジン）",
+    "sector": "企業・団体"
+  },
+  "title": "IRメールマガジンの配信に使う「アララメッセージ」への不正アクセスでIRメールマガジン登録者のメールアドレス1,359件が漏えい",
+  "summary": "IRメールマガジンの配信に使う「アララメッセージ」が第三者の不正アクセスを受け、IRメールマガジン登録者のメールアドレス1,359件が漏えいした。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1359,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "IRメールマガジン登録者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "トライベック株式会社（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.nipponpapergroup.com/news/2026/info261109145930.html",
+      "type": "official",
+      "title": "当社メール配信サービスにおける不正アクセスについて",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

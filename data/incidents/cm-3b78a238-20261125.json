@@ -1,0 +1,51 @@
+{
+  "id": "cm-3b78a238-20261125",
+  "organization": {
+    "name": "日産富山",
+    "sector": "企業・団体"
+  },
+  "title": "委託先プレステージ・コアソリューションへの不正アクセスでロードサービス利用者の情報に漏えいの可能性",
+  "summary": "ロードサービスなどの受付・手配を担うプレステージ・コアソリューションの業務システムが第三者の不正アクセスを受け、ロードサービス利用者の情報が外部に持ち出された可能性がある。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先プレステージ・コアソリューションの業務システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "車両情報",
+    "事故・故障の受付情報"
+  ],
+  "related_vendor": "株式会社プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://ns-toyama.nissan-dealer.jp/content/dam/nissan/1480_%E6%97%A5%E7%94%A3%E5%AF%8C%E5%B1%B1%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/PCS%E7%A4%BE%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6%E3%81%AE%E6%A1%88%E5%86%85%E6%96%87.pdf",
+      "type": "official",
+      "title": "日産富山：委託先プレステージ・コアソリューションへの不正アクセスでロードサービス利用者の情報に漏えいの可能性",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

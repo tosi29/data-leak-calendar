@@ -1,0 +1,50 @@
+{
+  "id": "cm-25132eab-20261020",
+  "organization": {
+    "name": "ピーシーデポコーポレーション（PCデポ）",
+    "sector": "企業・団体"
+  },
+  "title": "一部サイトの制作に使う「Studio」への不正アクセスでフォームから送信された情報13件に漏えいの可能性",
+  "summary": "一部サイトの制作に使う「Studio」が第三者の不正アクセスを受け、フォームから送信された情報13件が漏えいした可能性がある。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 13,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "フォームから送信された情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.pcdepot.co.jp/info/information_261020.html",
+      "type": "official",
+      "title": "当社が利用するWEBサービスにおける不正アクセスに関するお知らせ",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

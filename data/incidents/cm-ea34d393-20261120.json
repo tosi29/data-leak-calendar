@@ -1,0 +1,47 @@
+{
+  "id": "cm-ea34d393-20261120",
+  "organization": {
+    "name": "三菱地所レジデンス（BuddySupport）",
+    "sector": "企業・団体"
+  },
+  "title": "「BuddySupport」で使う「KARTE」への不正アクセスで「BuddySupport」利用者の情報904件が漏えい",
+  "summary": "「BuddySupport」で使う「KARTE」が第三者の不正アクセスを受け、「BuddySupport」利用者の情報904件が漏えいした。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 904,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「BuddySupport」利用者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.mec-r.com/pdf/karte-unauthorized-access.pdf",
+      "type": "official",
+      "title": "三菱地所レジデンス：「BuddySupport」で使う「KARTE」への不正アクセスで「BuddySupport」利用者の情報904件が漏えい",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-97bfa43a-20261007",
+  "organization": {
+    "name": "ノーガホテル秋葉原東京",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。9月21日までに成立した予約が対象とされる。",
+  "published_on": "2026-10-07",
+  "first_published_on": "2026-10-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://www.nohgahotel.com/akihabara/news/detail/003390.html",
+      "type": "official",
+      "title": "（続報）当ホテルを装った不審なメール等に関するお知らせ",
+      "published_on": "2026-10-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

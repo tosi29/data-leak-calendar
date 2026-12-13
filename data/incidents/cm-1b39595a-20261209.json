@@ -1,0 +1,52 @@
+{
+  "id": "cm-1b39595a-20261209",
+  "organization": {
+    "name": "カメリアライン",
+    "sector": "企業・団体"
+  },
+  "title": "貨物業務システム提供元への不正アクセスで取引先・社員など約300人の情報に漏えいの可能性",
+  "summary": "貨物業務システムを提供する韓国のCyberLogitecが第三者の不正アクセスを受け、取引先の従業員と社員・退職者の情報を含むデータが外部に持ち出された可能性がある。旅客事業の個人情報は含まれない。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "貨物業務システム提供元CyberLogitecへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 300,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "取引先の従業員、社員・退職者など。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "部署名",
+    "住所",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "CyberLogitec",
+  "sources": [
+    {
+      "url": "https://www.camellia-line.co.jp/cargo_post/%E8%B2%A8%E7%89%A9%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99/",
+      "type": "official",
+      "title": "貨物事業における個人情報漏えいの可能性に関するお知らせ│貨物最新情報│アミューズメントフェリー・ニューかめりあ",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

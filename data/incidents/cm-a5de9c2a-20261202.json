@@ -1,0 +1,52 @@
+{
+  "id": "cm-a5de9c2a-20261202",
+  "organization": {
+    "name": "ケーズホールディングス",
+    "sector": "企業・団体"
+  },
+  "title": "アプリと通販サイトの設定誤りで会員情報最大317件が他人に表示された可能性",
+  "summary": "アクセス集中への対策でページを一時保存する設定を変えた際、ログイン中のページも保存対象に含めていた。12月1日16時41分から17時43分まで、別の会員の登録情報が表示される状態だった。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-01",
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "ページを一時保存する設定の誤り。"
+  },
+  "impact": [
+    {
+      "count": 317,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "氏名のみ155件、氏名・住所・電話番号など162件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "会員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ksdenki.co.jp/news/cms-assets/2026/12/02/newsrelease_20261202_01.pdf",
+      "type": "official",
+      "title": "ケーズホールディングス：アプリと通販サイトの設定誤りで会員情報最大317件が他人に表示された可能性",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

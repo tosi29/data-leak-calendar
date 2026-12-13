@@ -1,0 +1,49 @@
+{
+  "id": "cm-e382c5f9-20261116",
+  "organization": {
+    "name": "イトーヨーカ堂（オーダースーツ）",
+    "sector": "企業・団体"
+  },
+  "title": "オーダースーツの受注システムへの不正アクセスで21店舗の顧客情報2,140件が漏えい",
+  "summary": "オーダースーツの受注システムが第三者の不正アクセスを受け、21店舗の顧客の氏名（フリガナ）や採寸情報、注文内容が漏えいした。住所・電話番号・メールアドレス・決済情報は含まれない。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "オーダースーツの受注システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2140,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "21店舗の顧客情報。"
+    }
+  ],
+  "data_types": [
+    "氏名（フリガナ）",
+    "刺繍の文字",
+    "採寸・体型の情報",
+    "注文内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.itoyokado.co.jp/__resources__/8c52e64e-0e1d-47ec-959b-9837fcb1485e.pdf",
+      "type": "official",
+      "title": "イトーヨーカ堂：オーダースーツの受注システムへの不正アクセスで21店舗の顧客情報2,140件が漏えい",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

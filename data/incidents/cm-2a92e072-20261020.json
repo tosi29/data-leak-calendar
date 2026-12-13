@@ -1,0 +1,49 @@
+{
+  "id": "cm-2a92e072-20261020",
+  "organization": {
+    "name": "ヤマトインターナショナル",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンの応募受付に使う「Studio」への不正アクセスでキャンペーン応募者の情報1,424人に漏えいの可能性",
+  "summary": "キャンペーンの応募受付に使う「Studio」が第三者の不正アクセスを受け、キャンペーン応募者の情報1,424人が漏えいした可能性がある。応募は延べ3,342件。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1424,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "キャンペーン応募者の情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "パスワード",
+    "希望サイズ"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.yamatointr.co.jp/press/9193",
+      "type": "official",
+      "title": "外部ウェブサイト制作サービス「Studio」不正アクセスに伴う個人情報流出の可能性に関するお知らせ",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

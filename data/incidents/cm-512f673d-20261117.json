@@ -1,0 +1,47 @@
+{
+  "id": "cm-512f673d-20261117",
+  "organization": {
+    "name": "ビジネスエンジニアリング（Notion AI）",
+    "sector": "企業・団体"
+  },
+  "title": "業務で使う「Notion AI」への不正アクセスでチャット記録の一部に漏えいの可能性",
+  "summary": "業務で使う「Notion AI」が第三者の不正アクセスを受け、チャット記録の一部が漏えいした可能性がある。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理を委託されたFireworks AIの環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "Notion",
+    "AIのチャット記録"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://www.b-en-g.co.jp/jp/news/2026-11-17-news.html",
+      "type": "official",
+      "title": "当社が利用する外部クラウドサービス「Notion」のAI機能に関する、チャット記録の一部流出のおそれについてのお詫びとお知らせ",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cm-058d9e0b-20261201",
+  "organization": {
+    "name": "リクルート（ゼクシィ zebra）",
+    "sector": "企業・団体"
+  },
+  "title": "取引先向けサイト「zebra」への不正アクセスで担当者の情報最大16,420件に漏えいの可能性",
+  "summary": "11月25日に「zebra」への第三者の不正アクセスを検知した。登録された担当者の情報が漏えいした可能性がある。関連して、リクルートIDの一部機能への不正アクセスも確認された。決済情報とパスワードは含まれない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "取引先向けサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 16420,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "「zebra」に登録された担当者の情報。"
+    },
+    {
+      "count": 238,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "関連する不正アクセスで確認された、リクルートIDの登録に関する情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "部署名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "ID情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cszebra.zexy.net/id/login/",
+      "type": "official",
+      "title": "リクルート：取引先向けサイト「zebra」への不正アクセスで担当者の情報最大16,420件に漏えいの可能性",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

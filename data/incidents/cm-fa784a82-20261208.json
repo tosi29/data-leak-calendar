@@ -1,0 +1,46 @@
+{
+  "id": "cm-fa784a82-20261208",
+  "organization": {
+    "name": "大阪教育大学（安否確認システムANPIC）",
+    "sector": "教育・研究"
+  },
+  "title": "安否確認システム「ANPIC」が使う「アララメッセージ」への不正アクセスで学生・教職員のメールアドレス7,386件が漏えい",
+  "summary": "安否確認システム「ANPIC」が使う「アララメッセージ」が第三者の不正アクセスを受け、学生・教職員のメールアドレス7,386件が漏えいした。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7386,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "学生・教職員のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://osaka-kyoiku.ac.jp/news/detail.html?itemid=9907&dispmid=5662",
+      "type": "official",
+      "title": "「ANPIC」外部メール配信サービスへの不正アクセスに伴うメールアドレスの漏えいについて",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

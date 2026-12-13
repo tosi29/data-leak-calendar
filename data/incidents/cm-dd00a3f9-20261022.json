@@ -1,0 +1,49 @@
+{
+  "id": "cm-dd00a3f9-20261022",
+  "organization": {
+    "name": "伊藤忠アーバンコミュニティ",
+    "sector": "企業・団体"
+  },
+  "title": "仲介会社・居住者向けの配信に使う「ブラストメール」への不正アクセスで仲介会社と居住者のメールアドレスなどに漏えいの可能性",
+  "summary": "仲介会社・居住者向けの配信に使う「ブラストメール」が第三者の不正アクセスを受け、仲介会社と居住者のメールアドレスなどが漏えいした可能性がある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "担当者名",
+    "マンション名",
+    "部屋番号"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.itc-uc.co.jp/news/detail/20261022_000569.html",
+      "type": "official",
+      "title": "【重要】メール配信サービスへの不正アクセスに伴う情報漏えいの可能性について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

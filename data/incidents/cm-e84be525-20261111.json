@@ -1,0 +1,46 @@
+{
+  "id": "cm-e84be525-20261111",
+  "organization": {
+    "name": "Cocolive（KASIKA）",
+    "sector": "企業・団体"
+  },
+  "title": "営業支援サービス「KASIKA」のWebサーバーへの不正アクセスで個人情報に漏えいのおそれ",
+  "summary": "11月7日に「KASIKA」のWebサーバーへの不正アクセスを検知した。個人情報を保管するデータベースへの不正アクセスや漏えいの痕跡は確認されていないが、可能性を完全には否定できない。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-07",
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Webサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "利用企業が登録した個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cocolive.co.jp/news/9831/",
+      "type": "official",
+      "title": "弊社サービス「KASIKA」WEBサーバへの不正アクセスに関する調査結果のご報告（第八報）",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "利用企業の公表分と対象が重複する。"
+}

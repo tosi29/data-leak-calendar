@@ -1,0 +1,46 @@
+{
+  "id": "cm-450e905c-20261116",
+  "organization": {
+    "name": "京丹後市（オンライン予約システム）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカードの交付予約システムが使う「アララメッセージ」への不正アクセスでオンライン予約をした人のメールアドレス255件が漏えい",
+  "summary": "マイナンバーカードの交付予約システムが使う「アララメッセージ」が第三者の不正アクセスを受け、オンライン予約をした人のメールアドレス255件が漏えいした。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 255,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "オンライン予約をした人のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ケーケーシー情報システム（委託先：株式会社TKC・アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.kyotango.lg.jp/top/kurashi/todoke/1/23560.html",
+      "type": "official",
+      "title": "【重要】マイナンバーカード交付予約システムにおける外部メール配信サービスへの不正アクセスによる情報漏洩のおそれについて",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

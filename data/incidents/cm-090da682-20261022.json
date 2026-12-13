@@ -1,0 +1,46 @@
+{
+  "id": "cm-090da682-20261022",
+  "organization": {
+    "name": "薩摩川内市（いくか（行暮買）メール）",
+    "sector": "自治体"
+  },
+  "title": "シティセールスメールマガジンの配信に使う「ブラストメール」への不正アクセスでメール配信先の情報への影響を調査",
+  "summary": "シティセールスメールマガジンの配信に使う「ブラストメール」が第三者の不正アクセスを受け、メール配信先の情報に影響がないか確認している。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/kankojoho/21459.html",
+      "type": "official",
+      "title": "薩摩川内市シティセールスメールマガジン「いくか（行暮買）メール」の個人情報の外部への漏えいについてお知らせします／薩摩川内市",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-804c86c9-20261022",
+  "organization": {
+    "name": "横須賀市（自然・人文博物館）",
+    "sector": "自治体"
+  },
+  "title": "メールマガジンの配信に使う「ブラストメール」への不正アクセスでメールマガジン登録者のアドレス約1,000件に漏えいの可能性",
+  "summary": "メールマガジンの配信に使う「ブラストメール」が第三者の不正アクセスを受け、メールマガジン登録者のアドレス約1,000件が漏えいした可能性がある。市の契約情報は漏えいした。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "メールマガジン登録者のアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.city.yokosuka.kanagawa.jp/8161/nagekomi/20261022.html",
+      "type": "official",
+      "title": "横須賀市自然・人文博物館メール配信サービスにおける不正アクセスに伴う個人情報の漏えいのおそれについて",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

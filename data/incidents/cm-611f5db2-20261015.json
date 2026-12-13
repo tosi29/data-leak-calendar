@@ -1,0 +1,47 @@
+{
+  "id": "cm-611f5db2-20261015",
+  "organization": {
+    "name": "東京都府中市（119RAIDEN）",
+    "sector": "自治体"
+  },
+  "title": "消防団への連絡に使う「119RAIDEN」への不正アクセスで団員・職員など456件に漏えいのおそれ",
+  "summary": "消防団員向けのメール配信に使うアルカディアの「119RAIDEN」が第三者の不正アクセスを受け、登録された氏名とメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 456,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "消防団員409件、市職員25件、消防署員22件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.fuchu.tokyo.jp/bosaibohan/119raiden.html",
+      "type": "official",
+      "title": "メール配信サービス「119RAIDEN」への不正アクセスによる個人情報漏洩の可能性について 東京都府中市ホームページ",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

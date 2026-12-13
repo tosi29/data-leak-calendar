@@ -1,0 +1,54 @@
+{
+  "id": "cm-e80065ea-20261106",
+  "organization": {
+    "name": "東北銀行",
+    "sector": "企業・団体"
+  },
+  "title": "保証提携先SMBCコンシューマーファイナンスへの不正アクセスでカードローンなどの顧客情報が漏えい",
+  "summary": "保証業務で提携するSMBCコンシューマーファイナンスのシステムが第三者の不正アクセスを受け、カードローンなど「夢ポケット」「イーノス」の顧客情報が漏えいした。対象者と件数は確認中。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "提携先SMBCコンシューマーファイナンスの保証業務システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "運転免許証番号",
+    "勤務先情報",
+    "契約情報"
+  ],
+  "related_vendor": "SMBCコンシューマーファイナンス株式会社",
+  "sources": [
+    {
+      "url": "https://www.tohoku-bank.co.jp/showimage/pdf?fileNo=2004",
+      "type": "official",
+      "title": "東北銀行：保証提携先SMBCコンシューマーファイナンスへの不正アクセスでカードローンなどの顧客情報が漏えい",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "cm-afe0d480-20261105",
+  "organization": {
+    "name": "DIADORA JAPAN ONLINE STORE（チンクエステッレジャパン）",
+    "sector": "企業・団体"
+  },
+  "title": "在庫管理に使う「One'sCloset」への不正アクセスで顧客と卸取引先の情報に漏えいの可能性",
+  "summary": "在庫管理に使う「One'sCloset」が第三者の不正アクセスを受け、注文した顧客と卸取引先の情報が漏えいした可能性がある。対象に含まれるかは判明していない。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-02",
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "業務システム「One'sCloset」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "購入者名",
+    "配送先",
+    "電話番号",
+    "卸取引先の情報",
+    "取引履歴"
+  ],
+  "related_vendor": "株式会社フレイトリンクスジャパン",
+  "sources": [
+    {
+      "url": "https://cinquestellejapan.com/blogs/news/unauthorized_access",
+      "type": "official",
+      "title": "【お詫び】当社取引先システムへの不正アクセスに関するご報告-第一報",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://cinquestellejapan.com/en/blogs/news/unauthorized_access_2",
+      "type": "official",
+      "title": "DIADORA JAPAN：不正アクセスに関するご報告（第二報）",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

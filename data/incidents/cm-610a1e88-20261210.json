@@ -1,0 +1,53 @@
+{
+  "id": "cm-610a1e88-20261210",
+  "organization": {
+    "name": "アイジーエー（axes femme）",
+    "sector": "企業・団体"
+  },
+  "title": "テスト環境への不正アクセスで会員情報約50万件に流出の可能性",
+  "summary": "通販サイトのシステムのテスト環境が第三者の不正アクセスを受けた。削除すべき2019年2月時点の会員情報のファイルが暗号化されないまま残っており、流出した可能性がある。カード情報は含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "テスト環境への第三者による不正アクセス。会員情報のファイルが消去されずに残っていた。"
+  },
+  "impact": [
+    {
+      "count": 500000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "2019年2月時点の会員情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "会員登録日",
+    "保有ポイント",
+    "ログインパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://shop.axesfemme.com/femme/brandtop/femme/",
+      "type": "official",
+      "title": "アイジーエー：テスト環境への不正アクセスで会員情報約50万件に流出の可能性",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,54 @@
+{
+  "id": "cm-0385211a-20261201",
+  "organization": {
+    "name": "TGM（COMSBI・WASABI SWITCH）",
+    "sector": "企業・団体"
+  },
+  "title": "「COMSBI」への不正アクセスでLINE公式アカウントの友だち情報などが流出",
+  "summary": "LINE公式アカウントで使う「COMSBI」が第三者の不正アクセスを受け、友だち情報と一部の顧客の登録情報が流出した。受注管理に使う「WASABI SWITCH」も不正アクセスを受けている。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「COMSBI」「WASABI SWITCH」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "LINE表示名",
+    "プロフィール画像",
+    "LINEユーザーID",
+    "氏名",
+    "電話番号",
+    "住所",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "株式会社ソニックムーブ／株式会社ワサビ",
+  "sources": [
+    {
+      "url": "https://tgminc.co.jp/news/security-incident",
+      "type": "official",
+      "title": "【重要】外部委託先への不正アクセスに関するお詫びとお知らせ（COMSBI・WASABI SWITCH）",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

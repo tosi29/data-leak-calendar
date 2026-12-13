@@ -1,0 +1,50 @@
+{
+  "id": "cm-30536445-20261201",
+  "organization": {
+    "name": "南海電気鉄道",
+    "sector": "企業・団体"
+  },
+  "title": "「スルッとQRtto」の基盤への不正アクセスで会員1人の情報に漏えいの可能性",
+  "summary": "「スルッとQRtto」の基盤を提供するウェルネットのシステムが不正アクセスを受け、南海デジタルきっぷ会員1人の情報が漏えいした可能性がある。決済情報は含まれない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェルネットのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "南海デジタルきっぷの会員。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "生年",
+    "性別",
+    "国・地域",
+    "会員番号"
+  ],
+  "related_vendor": "株式会社スルッとKANSAI／ウェルネット株式会社",
+  "sources": [
+    {
+      "url": "https://www.nankai.co.jp/lib/traffic/information/pdf/261201.pdf",
+      "type": "official",
+      "title": "南海電気鉄道：「スルッとQRtto」の基盤への不正アクセスで会員1人の情報に漏えいの可能性",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

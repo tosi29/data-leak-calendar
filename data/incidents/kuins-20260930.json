@@ -4,16 +4,16 @@
     "name": "関西国際大学",
     "sector": "教育"
   },
-  "title": "学内システムの不正アクセスを確認し接続を停止",
+  "title": "学内システムへの不正アクセスで卒業生の情報が漏えい",
   "published_on": "2026-09-30",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-17",
   "first_published_on": "2026-09-30",
   "publication_kind": "initial",
   "verification": "official",
-  "leak_status": "suspected",
-  "summary": "学内システムの不正アクセスを確認し接続を停止。情報漏えいの有無と影響範囲を調査中。",
+  "leak_status": "confirmed",
+  "summary": "学内システムが不正アクセスを受け、2003年度から2023年度までに在籍した卒業生の氏名・学籍番号・履修情報などの漏えいが確認された。人数は調査中。",
   "impact": [
     {
       "count": null,
@@ -22,7 +22,14 @@
       "description": "対象規模は確認した出典に記載なし・調査中"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "利用者ID",
+    "氏名",
+    "学籍番号",
+    "メールアドレス",
+    "履修情報",
+    "学修記録"
+  ],
   "cause": {
     "category": "unauthorized_access",
     "detail": "第三者による不正アクセス。具体的な侵入手法は未公表。",
@@ -43,14 +50,26 @@
       "title": "情報外部流出とシステム停止（第2報）",
       "published_on": "2026-10-06",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://www.kuins.ac.jp/news/2026/11/post_1471.html",
+      "type": "official",
+      "title": "学内システムへの不正アクセスに関するお知らせ【第3報】",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
     }
   ],
-  "notes": "個人情報の項目・規模は未公表。漏えい確認済みとは扱わない。",
+  "notes": "人数は公表されていない。",
   "updates": [
     {
       "date": "2026-10-06",
       "source_index": 1,
       "summary": "eポートフォリオの文字情報を外部取得されたと判断。氏名等を含むかは確認中。"
+    },
+    {
+      "date": "2026-11-17",
+      "summary": "第3報で、2003年度から2023年度までに在籍した卒業生の情報の漏えいを確認したと公表した。",
+      "source_index": 2
     }
   ],
   "incident_type": "attack",
@@ -65,6 +84,10 @@
       },
       {
         "source_index": 1,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 2,
         "status": "reviewed"
       }
     ]

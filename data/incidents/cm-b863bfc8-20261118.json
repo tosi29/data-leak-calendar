@@ -1,0 +1,47 @@
+{
+  "id": "cm-b863bfc8-20261118",
+  "organization": {
+    "name": "くふう住まい（くらすマッチ）",
+    "sector": "企業・団体"
+  },
+  "title": "不動産会社向け「くらすマッチ」への不正アクセスで利用企業462社の添付ファイルが流出",
+  "summary": "通常は閲覧できない経路から添付ファイルを取得できる状態になっており、2月22日・7月12日・11月3日に第三者が一部を閲覧・取得した。多くは物件の図面や写真で、一部に個人情報を含む資料がある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-22",
+  "detected_on": "2026-11-10",
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "添付ファイルを外部から取得できる経路を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "利用企業462社が添付したファイルの一部。個人情報の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "物件の図面・写真",
+    "個人情報を含む資料"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kufusumai.co.jp/news/pcle_0p6lfl",
+      "type": "official",
+      "title": "【重要】当社サービス「くらすマッチ」における情報流出に関するお詫びとお知らせ（第一報）",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

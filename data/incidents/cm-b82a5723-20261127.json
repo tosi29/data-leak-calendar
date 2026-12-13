@@ -1,0 +1,51 @@
+{
+  "id": "cm-b82a5723-20261127",
+  "organization": {
+    "name": "イータリー・アジア・パシフィック（EATALY）",
+    "sector": "企業・団体"
+  },
+  "title": "利用を終えた「KARTE」に残っていた会員情報最大30,860件が漏えい",
+  "summary": "2025年3月に連携を終えたプレイドの「KARTE」が第三者の不正アクセスを受け、契約終了後も残っていた会員の情報が漏えいした。カード番号とパスワードは含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30860,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "会員の情報。"
+    }
+  ],
+  "data_types": [
+    "会員識別ID",
+    "住所",
+    "年齢",
+    "生年月日",
+    "性別",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://eataly.co.jp/pages/20261127",
+      "type": "official",
+      "title": "【重要】当社委託先が提供するサービスへの不正アクセスについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

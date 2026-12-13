@@ -1,0 +1,54 @@
+{
+  "id": "cm-730f51fa-20261110",
+  "organization": {
+    "name": "ジュンテンドー",
+    "sector": "企業・団体"
+  },
+  "title": "商品の受発注システムが使う「アララメッセージ」への不正アクセスで仕入先と社員のメールアドレスなどに漏えいの可能性",
+  "summary": "商品の受発注システムが使う「アララメッセージ」が第三者の不正アクセスを受け、仕入先と社員のメールアドレスなどが漏えいした可能性がある。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "社員。"
+    },
+    {
+      "count": 383,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "仕入先の会社数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "メールアドレス"
+  ],
+  "related_vendor": "商品受発注システムの委託会社（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.juntendo.co.jp/article_source/data/news/files/01929479a72feaec649e317179b7733bc67e6570.pdf",
+      "type": "official",
+      "title": "ジュンテンドー：商品の受発注システムが使う「アララメッセージ」への不正アクセスで仕入先と社員のメールアドレスなどに漏えいの可能性",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

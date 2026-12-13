@@ -1,0 +1,51 @@
+{
+  "id": "cm-ed3c9cfb-20261020",
+  "organization": {
+    "name": "オロ（Studio）",
+    "sector": "企業・団体"
+  },
+  "title": "サイトのフォーム管理に使う「Studio」への不正アクセスでサイトのフォームに入力された情報1,074件に漏えいの可能性",
+  "summary": "サイトのフォーム管理に使う「Studio」が第三者の不正アクセスを受け、サイトのフォームに入力された情報1,074件が漏えいした可能性がある。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1074,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サイトのフォームに入力された情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "部署名",
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.oro.com/ja/pressrelease/2026/20261020.html",
+      "type": "official",
+      "title": "ノーコードWebサイトプラットフォーム「Studio」への不正アクセスに伴う、情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

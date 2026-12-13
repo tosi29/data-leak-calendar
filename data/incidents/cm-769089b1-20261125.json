@@ -1,0 +1,49 @@
+{
+  "id": "cm-769089b1-20261125",
+  "organization": {
+    "name": "ソウルドアウト",
+    "sector": "企業・団体"
+  },
+  "title": "「Notion AI」の委託先への不正アクセスで取引先や応募者などの情報に漏えいの可能性",
+  "summary": "業務で使う「Notion AI」の処理を委託されたFireworks AIが第三者の不正アクセスを受け、従業員が入力した文章とAIの回答の一部が取得された可能性がある。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理を委託されたFireworks AIの環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "業務・取引情報",
+    "取引先担当者の情報",
+    "採用応募者の情報",
+    "従業員の情報"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://www.sold-out.co.jp/news/topic_20261125",
+      "type": "official",
+      "title": "ソウルドアウトが利用するクラウドサービス提供会社の委託先における不正アクセスに伴う情報漏えいの可能性について",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-061fae8e-20261029",
+  "organization": {
+    "name": "フクビ化学工業",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイトの改ざんで管理者3人のアカウント情報に漏えいの可能性",
+  "summary": "ウェブサイトが不正アクセスを受け、攻撃者が管理者3人のプロフィール画面を表示した形跡が確認された。顧客や取引先の個人情報はサイトに保存していなかった。",
+  "published_on": "2026-10-29",
+  "first_published_on": "2026-10-29",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-29",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "サイトの管理者。"
+    }
+  ],
+  "data_types": [
+    "ログイン名",
+    "表示名",
+    "メールアドレス",
+    "パスワードのハッシュ値"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fukuvi.co.jp/news/information/2026102901",
+      "type": "official",
+      "title": "第三者の不正アクセスによるシステム障害に関するお知らせ【最終報】",
+      "published_on": "2026-10-29",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "初報は9月で、掲載日は最終報の日付。"
+}

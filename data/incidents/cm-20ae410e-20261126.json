@@ -1,0 +1,46 @@
+{
+  "id": "cm-20ae410e-20261126",
+  "organization": {
+    "name": "東邦銀行（JCBカード）",
+    "sector": "企業・団体"
+  },
+  "title": "JCBが委託する「KARTE」への不正アクセスでJCBカード利用者の管理コードが漏えい",
+  "summary": "JCBの委託先プレイドの「KARTE」が第三者の不正アクセスを受け、東邦銀行のJCBカードを使う一部の顧客について、JCBが内部で使う管理コードが漏えいした。カード番号・氏名・連絡先は含まれない。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "管理コード"
+  ],
+  "related_vendor": "株式会社ジェーシービー（委託先：株式会社プレイド）",
+  "sources": [
+    {
+      "url": "https://www.tohobank.co.jp/cms_source/data/important/detail/2026/1480.html",
+      "type": "official",
+      "title": "株式会社ジェーシービーの委託先が提供するサービスへの不正アクセスについて",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

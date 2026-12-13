@@ -1,0 +1,59 @@
+{
+  "id": "cm-4012d1a7-20261126",
+  "organization": {
+    "name": "Zentis Osaka",
+    "sector": "企業・団体"
+  },
+  "title": "顧客管理システム「eInsight CRM」への不正アクセスで予約情報2,686件に漏えいの可能性",
+  "summary": "Cendynの顧客管理システム「eInsight CRM」が第三者の不正アクセスを受け、11月24日以降に到着する予約の情報が漏えいした可能性がある。当初は最大8,163件と公表していた。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-20",
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Cendynの「eInsight CRM」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2686,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "11月24日以降に到着する予約。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "宿泊予約情報",
+    "生年月日",
+    "性別",
+    "国籍"
+  ],
+  "related_vendor": "Cendyn",
+  "sources": [
+    {
+      "url": "https://zentishotels.com/ja/osaka/news-detail/2026112610086/",
+      "type": "official",
+      "title": "[重要なお知らせ] 外部システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "対象を11月24日以降に到着する予約2,686件に絞り込んだ。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

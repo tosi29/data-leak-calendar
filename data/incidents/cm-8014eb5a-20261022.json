@@ -1,0 +1,47 @@
+{
+  "id": "cm-8014eb5a-20261022",
+  "organization": {
+    "name": "変なホテル",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信の委託先への不正アクセスでホテル会員約14万人分の情報に流出の可能性",
+  "summary": "会員向けメールマガジンの配信に使う外部サービスが第三者の不正アクセスを受けた。自社の契約情報の漏えいに続き、会員の配信先リストも漏えいした可能性があると報告を受けた。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 140000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "ホテル会員。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.hennnahotel.com/news/6162/",
+      "type": "official",
+      "title": "個人情報流出の可能性に関するお知らせ",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "利用するサービスの名称は公表されていない。"
+}

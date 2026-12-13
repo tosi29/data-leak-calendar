@@ -1,0 +1,46 @@
+{
+  "id": "cm-0ca8fdfd-20261126",
+  "organization": {
+    "name": "サントリービバレッジ＆フード（SUNTORY+）",
+    "sector": "企業・団体"
+  },
+  "title": "健康アプリ「SUNTORY+」で使う「KARTE」への不正アクセスで利用者のユーザーID最大51,638件が漏えい",
+  "summary": "健康アプリ「SUNTORY+」で使う「KARTE」が第三者の不正アクセスを受け、利用者のユーザーID最大51,638件が漏えいした。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 51638,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "利用者のユーザーID。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID"
+  ],
+  "related_vendor": "株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.suntory.co.jp/softdrink/note/detail/pdf/20261126.pdf",
+      "type": "official",
+      "title": "サントリービバレッジ＆フード：健康アプリ「SUNTORY+」で使う「KARTE」への不正アクセスで利用者のユーザーID最大51,638件が漏えい",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

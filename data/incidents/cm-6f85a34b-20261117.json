@@ -1,0 +1,49 @@
+{
+  "id": "cm-6f85a34b-20261117",
+  "organization": {
+    "name": "才流",
+    "sector": "企業・団体"
+  },
+  "title": "「Notion AI」の委託先への不正アクセスでチャット記録と個人情報2件に流出の可能性",
+  "summary": "業務で使う「Notion AI」の処理を委託されたFireworks AIが第三者の不正アクセスを受け、9月10日から10月24日までに入力した文章とAIの回答の一部が流出した可能性がある。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理を委託されたFireworks AIの環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人を特定する情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "取引先企業名",
+    "チャット記録"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://sairu.co.jp/news/110439/",
+      "type": "official",
+      "title": "不正アクセスによる個人データの漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}
