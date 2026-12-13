@@ -1,0 +1,49 @@
+{
+  "id": "cm-288cd55c-20260604",
+  "organization": {
+    "name": "鹿児島県立高等学校（学校説明会）",
+    "sector": "教育・研究"
+  },
+  "title": "学校説明会の申込フォームの設定誤りで中学生7人の情報が閲覧可能に",
+  "summary": "学校説明会の申込フォームの設定を誤り、申し込んだ中学生7人の氏名や学校名などを、他の申込者が閲覧できる状態にした。",
+  "published_on": "2026-06-04",
+  "first_published_on": "2026-06-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-06-03",
+  "updated_on": "2026-06-04",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "申込フォームの設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 7,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "学校名",
+    "希望会場",
+    "要望事項"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://373news.com/news/local/detail/234678",
+      "type": "news",
+      "title": "中学生7人の個人情報漏えい 鹿児島県立高校の学校説明会、申し込みフォームの設定誤る",
+      "published_on": "2026-06-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "学校名は公表されていない。"
+}

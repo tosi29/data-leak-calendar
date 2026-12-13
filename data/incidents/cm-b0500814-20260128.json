@@ -1,0 +1,46 @@
+{
+  "id": "cm-b0500814-20260128",
+  "organization": {
+    "name": "高知労働局（高知市雇用創出促進協議会）",
+    "sector": "国・公的機関"
+  },
+  "title": "委託先が事業所41社へのメールを宛先が見える状態で送信",
+  "summary": "ワークショップの案内を事業所41社へメールで送った際、宛先が互いに見える状態で送信した。このうち23社のアドレスは、特定の個人を識別できるものだった。",
+  "published_on": "2026-01-28",
+  "first_published_on": "2026-01-28",
+  "publication_kind": "initial",
+  "occurred_on": "2025-12-22",
+  "detected_on": "2025-12-22",
+  "updated_on": "2026-01-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCとTOの入力誤り。"
+  },
+  "impact": [
+    {
+      "count": 23,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "特定の個人を識別できるメールアドレス。送信先は41社で、1社には届いていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "高知市雇用創出促進協議会",
+  "sources": [
+    {
+      "url": "https://jsite.mhlw.go.jp/kochi-roudoukyoku/content/contents/002543715.pdf",
+      "type": "official",
+      "title": "委託事業受託者による個人情報漏えい事案について",
+      "published_on": "2026-01-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

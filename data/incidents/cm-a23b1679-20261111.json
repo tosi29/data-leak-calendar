@@ -1,0 +1,47 @@
+{
+  "id": "cm-a23b1679-20261111",
+  "organization": {
+    "name": "愛媛県（スポーツイベントの申込サイト・Studio）",
+    "sector": "自治体"
+  },
+  "title": "委託事業で使う「Studio」への不正アクセスでイベント申込者2,039件の情報に漏えいの可能性",
+  "summary": "委託事業のホームページの管理に使う「Studio」への不正アクセスで、「気軽にスポーツ健康チャレンジ」と「子供向けDigSports体験会」の申込者2,039件の情報に漏えいの可能性がある。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2039,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/d550c2e2f9078e28f569e3961dccf2fb56234157",
+      "type": "news",
+      "title": "愛媛県委託事業に関し不正アクセス メールアドレス等2000件の個人情報漏えいか（南海放送）",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。県の発表資料は見つからなかった。2,039件は延べ数とする報道がある。"
+}

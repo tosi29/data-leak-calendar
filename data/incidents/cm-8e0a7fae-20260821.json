@@ -1,0 +1,55 @@
+{
+  "id": "cm-8e0a7fae-20260821",
+  "organization": {
+    "name": "愛媛県（食品営業許可のオープンデータ）",
+    "sector": "自治体"
+  },
+  "title": "食品営業許可の施設一覧に申請者の自宅住所3,809件などを誤掲載",
+  "summary": "県のオープンデータで公開した食品営業許可の施設一覧に、申請者個人の住所3,809件と固定電話番号1,315件を誤って掲載した。営業所の所在地と電話番号の欄に、申請者の情報が入っていた。",
+  "published_on": "2026-08-21",
+  "first_published_on": "2026-08-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-18",
+  "detected_on": "2026-08-20",
+  "updated_on": "2026-08-21",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "誤ったファイルの公開。"
+  },
+  "impact": [
+    {
+      "count": 3809,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人の申請者の住所。"
+    },
+    {
+      "count": 1315,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人の申請者の固定電話番号。"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "電話番号",
+    "氏名",
+    "営業許可情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ehime.jp/page/156516.html",
+      "type": "official",
+      "title": "食品営業許可施設にかかる県ホームページ内の「オープンデータ」の掲載誤りについて",
+      "published_on": "2026-08-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "公表日の8月21日は、検索結果に収録された報道の本文で確認した。県のページの更新日は2026-09-10。法人の所在地3,872件と電話番号2,990件も誤って掲載された。"
+}

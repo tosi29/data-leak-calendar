@@ -1,0 +1,49 @@
+{
+  "id": "cm-f2c41f02-20260422",
+  "organization": {
+    "name": "茨城県教育委員会（県西教育事務所）",
+    "sector": "教育・研究"
+  },
+  "title": "児童手当の支給情報が残ったファイルを市町教育委員会へ誤送信",
+  "summary": "管内の市町教育委員会へ支給明細書の様式をメールで送った際、教職員50人の児童手当の支給情報が残ったファイルを添付した。",
+  "published_on": "2026-04-22",
+  "first_published_on": "2026-04-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-14",
+  "detected_on": "2026-04-16",
+  "updated_on": "2026-04-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "様式の作成時と送信時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 50,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "学校名",
+    "職員番号",
+    "児童手当の支給額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/04/cbb858f60b6886175b63aee931917215.pdf",
+      "type": "official",
+      "title": "県西教育事務所におけるメール送信による個人情報漏えいについて",
+      "published_on": "2026-04-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

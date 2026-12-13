@@ -1,5 +1,7 @@
 # 調査記録
 
+- [掲載が少ない道県の調査：新規12件](../research-2026-12-13-quiet-prefectures.md)
+
 - [自治体の一括公表の調査：新規266件・確認待ち2件の解決](../research-2026-12-13-bulk-announcements.md)
 
 - [教育委員会・学校の漏れの調査：新規92件・重複1件の統合・確認待ち1件](../research-2026-12-13-education-boards.md)

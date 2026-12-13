@@ -1,0 +1,53 @@
+{
+  "id": "cm-0845c7ce-20261016",
+  "organization": {
+    "name": "和歌山県（WAKAYAMA外国人材雇用サポートデスク・Studio）",
+    "sector": "自治体"
+  },
+  "title": "外国人材の雇用支援サイトが使う「Studio」への不正アクセスで登録情報2,166件に漏えいの可能性",
+  "summary": "「WAKAYAMA外国人材雇用サポートデスク」のサイトが使う「Studio」への不正アクセスで、登録した企業と個人の計2,166件の情報に漏えいの可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2166,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録した企業と個人の合計。"
+    }
+  ],
+  "data_types": [
+    "登録者情報（項目未確認）"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://wakayamashimpo.co.jp/2026/10/20261020_139848.html",
+      "type": "news",
+      "title": "自治体単独の対応「困難」 不正アクセスで知事が警戒呼びかけ",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.2nn.jp/newsplus/1792199342/",
+      "type": "news",
+      "title": "和歌山県の外国人雇用ホームページ、不正アクセスで2000件以上の情報漏洩か（産経新聞の記事の転載）",
+      "published_on": "2026-10-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。公表日と件数は、産経新聞の記事を引用したページで確認した。県の発表資料は見つからなかった。"
+}
