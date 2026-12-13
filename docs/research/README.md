@@ -1,5 +1,7 @@
 # 調査記録
 
+- [都道府県労働局の調査：新規9件](../research-2026-12-13-labour-bureaus.md)
+
 - [掲載が少ない道県の調査：新規12件](../research-2026-12-13-quiet-prefectures.md)
 
 - [自治体の一括公表の調査：新規266件・確認待ち2件の解決](../research-2026-12-13-bulk-announcements.md)

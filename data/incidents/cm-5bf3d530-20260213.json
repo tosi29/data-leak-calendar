@@ -1,0 +1,46 @@
+{
+  "id": "cm-5bf3d530-20260213",
+  "organization": {
+    "name": "京都労働局（職業安定部訓練課）",
+    "sector": "国・公的機関"
+  },
+  "title": "業務メールの宛先を取り違え、別機関の職員2人のメールアドレスが互いに判明",
+  "summary": "同じ機関の2人へ業務文書をメールで送る際、1人の宛先に別の機関の職員のアドレスを入力した。2つの機関の職員のメールアドレスが互いに見える状態になった。",
+  "published_on": "2026-02-13",
+  "first_published_on": "2026-02-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-01-29",
+  "detected_on": "2026-01-30",
+  "updated_on": "2026-02-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCの設定と複数人での確認を行わなかった。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "それぞれの機関の職員のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jsite.mhlw.go.jp/kyoto-roudoukyoku/content/contents/002563461.pdf",
+      "type": "official",
+      "title": "京都労働局職業安定部訓練課における個人情報漏えい事案について",
+      "published_on": "2026-02-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

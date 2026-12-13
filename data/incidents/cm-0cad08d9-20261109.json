@@ -1,0 +1,49 @@
+{
+  "id": "cm-0cad08d9-20261109",
+  "organization": {
+    "name": "鹿児島労働局（霧島市地域雇用創造協議会・Studio）",
+    "sector": "国・公的機関"
+  },
+  "title": "委託先が使う「Studio」への不正アクセスで問い合わせ25件の情報に漏えいの可能性",
+  "summary": "地域雇用活性化推進事業の受託事業者が使う「Studio」への不正アクセスで、霧島市地域雇用創造協議会のホームページの問い合わせ25件の情報に漏えいの可能性がある。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-19",
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 25,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://jsite.mhlw.go.jp/kagoshima-roudoukyoku/content/contents/2026-1109-2_20261109.pdf",
+      "type": "official",
+      "title": "鹿児島労働局における個人情報漏えいの疑いについて",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

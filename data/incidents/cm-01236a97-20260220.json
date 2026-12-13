@@ -1,0 +1,51 @@
+{
+  "id": "cm-01236a97-20260220",
+  "organization": {
+    "name": "京都労働局（京都西陣公共職業安定所）",
+    "sector": "国・公的機関"
+  },
+  "title": "保存が必要な離職証明書など32,417人分を誤って廃棄",
+  "summary": "保存期間が満了した文書を廃棄する際、誤りのある手書きのリストを使い、離職証明書と資格喪失届を廃棄した。対象は2019年度分17,823人と2020年度分14,594人。文書は溶解処理された。",
+  "published_on": "2026-02-20",
+  "first_published_on": "2026-02-20",
+  "publication_kind": "initial",
+  "occurred_on": "2025-12-09",
+  "detected_on": "2026-01-27",
+  "updated_on": "2026-02-20",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "正式な一覧表ではなく、誤りのある独自のリストで廃棄した。"
+  },
+  "impact": [
+    {
+      "count": 32417,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "2019年度分17,823人と2020年度分14,594人の合計。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "個人番号",
+    "雇用保険被保険者番号",
+    "賃金の支払状況"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jsite.mhlw.go.jp/kyoto-roudoukyoku/content/contents/002571529.pdf",
+      "type": "official",
+      "title": "雇用保険関連文書の誤廃棄について",
+      "published_on": "2026-02-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "32,417人は年度別の人数の合計で、重複の有無は公表されていない。一部の情報はシステムに残っている。"
+}
