@@ -1,0 +1,56 @@
+{
+  "id": "cm-996db5bf-20260327",
+  "organization": {
+    "name": "仙台市（若林区の市立小学校）",
+    "sector": "教育・研究"
+  },
+  "title": "児童68人の健康情報などを保護者へ誤送信",
+  "summary": "教諭が連絡用アプリで新年度の学級名簿を送る際、児童68人の健康や学校生活に関する情報を含むExcelファイルを保護者に送信した。",
+  "published_on": "2026-03-27",
+  "first_published_on": "2026-03-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-27",
+  "detected_on": "2026-03-27",
+  "updated_on": "2026-03-27",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "必要な部分だけをPDFに変換する作業を忘れて送信。"
+  },
+  "impact": [
+    {
+      "count": 68,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ファイルに記載された児童。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "身長",
+    "健康上の配慮に関する情報",
+    "学校での様子"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.khb-tv.co.jp/news/16455079",
+      "type": "news",
+      "title": "小学校教諭が児童の個人情報を誤送信 仙台市が謝罪",
+      "published_on": "2026-03-27",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://kahoku.news/articles/20260327khn000065.html",
+      "type": "news",
+      "title": "仙台市若林区の小学校から児童の個人情報68人分流出",
+      "published_on": "2026-03-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

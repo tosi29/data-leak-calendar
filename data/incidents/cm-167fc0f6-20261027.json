@@ -1,0 +1,49 @@
+{
+  "id": "cm-167fc0f6-20261027",
+  "organization": {
+    "name": "佐賀県（家計調査）",
+    "sector": "自治体"
+  },
+  "title": "家計調査の記入済みシートを別の世帯に誤投函",
+  "summary": "家計調査の調査員が、聞き取った内容を記入した準備調査シート1件を、誤って別の世帯に投函した。シートは回収した。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-23",
+  "detected_on": "2026-10-23",
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "未記入のシートとの取り違え。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤投函したシート。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "世帯員の数",
+    "世帯の区分"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.saga.lg.jp/kiji003121626/index.html",
+      "type": "official",
+      "title": "家計調査の準備調査シートの誤投函がありました",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

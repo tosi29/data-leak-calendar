@@ -1,0 +1,51 @@
+{
+  "id": "cm-6e67adc3-20260427",
+  "organization": {
+    "name": "群馬県（保健福祉事務所）",
+    "sector": "自治体"
+  },
+  "title": "精神医療審査会の審査結果通知を別の医療機関へ誤送付",
+  "summary": "精神医療審査会の審査結果の通知を、誤って別の医療機関に送付した。入院者7人、同意者6人、病院職員など15人の情報が含まれていた。",
+  "published_on": "2026-04-27",
+  "first_published_on": "2026-04-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-31",
+  "detected_on": "2026-04-01",
+  "updated_on": "2026-04-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "郵送先の取り違え。"
+  },
+  "impact": [
+    {
+      "count": 28,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "入院者7人、同意者6人、病院職員など15人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "入院年月日",
+    "病名",
+    "本人との関係"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/755631.html",
+      "type": "official",
+      "title": "個人情報の誤送付事案の発生について（障害政策課）",
+      "published_on": "2026-04-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

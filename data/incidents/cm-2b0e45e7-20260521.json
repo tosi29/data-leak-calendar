@@ -1,0 +1,47 @@
+{
+  "id": "cm-2b0e45e7-20260521",
+  "organization": {
+    "name": "茨城県（検査指導課）",
+    "sector": "自治体"
+  },
+  "title": "住民票と印影を別の会社の行政書士へ誤送付",
+  "summary": "申請書類に含まれる住民票と印影1件を、別の会社の手続きを担当する行政書士に誤って送付した。住民票に個人番号の記載はない。",
+  "published_on": "2026-05-21",
+  "first_published_on": "2026-05-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-14",
+  "detected_on": "2026-05-19",
+  "updated_on": "2026-05-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "送付時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤送付した住民票と印影。"
+    }
+  ],
+  "data_types": [
+    "住民票の記載内容",
+    "印影"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/260521kensasidou.pdf",
+      "type": "official",
+      "title": "茨城県（検査指導課）：住民票と印影を別の会社の行政書士へ誤送付",
+      "published_on": "2026-05-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

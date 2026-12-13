@@ -1,0 +1,50 @@
+{
+  "id": "cm-448194b2-20260313",
+  "organization": {
+    "name": "大阪市立小学校（経年調査）",
+    "sector": "教育・研究"
+  },
+  "title": "児童19人の質問紙調査の結果票を別の児童へ誤配付",
+  "summary": "学級担任が氏名を確認せずに質問紙調査の結果票を配り、児童19人分が別の児童に渡った。",
+  "published_on": "2026-03-13",
+  "first_published_on": "2026-03-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-11",
+  "detected_on": "2026-03-12",
+  "updated_on": "2026-03-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "配付時の氏名の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 19,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "結果票の児童。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "学年",
+    "組",
+    "出席番号",
+    "アンケートの結果"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000675429.html",
+      "type": "official",
+      "title": "大阪市：報道発表資料 大阪市立小学校における個人情報を含む文書の誤配付について",
+      "published_on": "2026-03-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-eaf4b876-20260806",
+  "organization": {
+    "name": "仙台市（障害者総合支援センター）",
+    "sector": "自治体"
+  },
+  "title": "補助金の案内メールを宛先が見える状態で548カ所へ送信",
+  "summary": "補助金に関する関係機関548カ所へのメールを、4つのグループに分けて宛先が見える状態で送信した。個人名を含むアドレスは88件だった。",
+  "published_on": "2026-08-06",
+  "first_published_on": "2026-08-06",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-04",
+  "detected_on": null,
+  "updated_on": "2026-08-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "一斉送信時の宛先設定の誤り。"
+  },
+  "impact": [
+    {
+      "count": 548,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "送信先の関係機関。個人名を含むアドレスは88件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.sendai.jp/shogai-nanbyo/kurashi/kenkotofukushi/koho/r080806.html",
+      "type": "official",
+      "title": "補助金交付事業に関する関係機関への電子メールの誤送信について",
+      "published_on": "2026-08-06",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

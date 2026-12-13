@@ -1,0 +1,50 @@
+{
+  "id": "cm-64b906b2-20260324",
+  "organization": {
+    "name": "埼玉県立新座柳瀬高等学校",
+    "sector": "教育・研究"
+  },
+  "title": "生徒40人の成績一覧表をGoogle Classroomに誤掲載",
+  "summary": "職員が校内の情報共有サイトに、生徒40人の成績一覧表のファイルを誤って掲載した。別の職員が約1分後に削除した。",
+  "published_on": "2026-03-24",
+  "first_published_on": "2026-03-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-12",
+  "detected_on": "2026-03-13",
+  "updated_on": "2026-03-24",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "掲載するファイルの取り違え。"
+  },
+  "impact": [
+    {
+      "count": 40,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "成績一覧表に記載された生徒。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "出席番号",
+    "成績",
+    "出欠席の記録",
+    "クラス順位"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/f2207/news/page/news2026032401.html",
+      "type": "official",
+      "title": "県立学校における個人情報の流出について",
+      "published_on": "2026-03-24",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

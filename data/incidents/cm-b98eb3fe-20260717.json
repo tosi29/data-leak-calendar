@@ -1,0 +1,49 @@
+{
+  "id": "cm-b98eb3fe-20260717",
+  "organization": {
+    "name": "神戸市（市県民税）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーを含む市県民税の資料を代理人へ誤交付",
+  "summary": "減免申請の相談に来た代理人に、本人のマイナンバーなどを記載した、交付すべきでない資料を誤って渡した。",
+  "published_on": "2026-07-17",
+  "first_published_on": "2026-07-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-29",
+  "detected_on": "2026-06-30",
+  "updated_on": "2026-07-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "交付時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "資料の対象者。"
+    }
+  ],
+  "data_types": [
+    "マイナンバー",
+    "源泉徴収税額",
+    "給与支払事業者名",
+    "退職日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kobe.lg.jp/a83576/895460514410.html",
+      "type": "official",
+      "title": "神戸市：市県民税の窓口における個人情報の漏えい",
+      "published_on": "2026-07-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

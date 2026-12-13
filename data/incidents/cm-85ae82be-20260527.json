@@ -1,0 +1,51 @@
+{
+  "id": "cm-85ae82be-20260527",
+  "organization": {
+    "name": "神戸市（北須磨支所）",
+    "sector": "自治体"
+  },
+  "title": "来庁者に別の来庁者の書類を交付",
+  "summary": "国民年金の手続きに来た人へ2023年12月に渡したパンフレットに、別の来庁者1人の書類が挟まっていた。",
+  "published_on": "2026-05-27",
+  "first_published_on": "2026-05-27",
+  "publication_kind": "initial",
+  "occurred_on": "2023-12-28",
+  "detected_on": "2026-05-18",
+  "updated_on": "2026-05-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "交付時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "誤って交付された書類の来庁者。"
+    }
+  ],
+  "data_types": [
+    "マイナンバー",
+    "氏名",
+    "生年月日",
+    "性別",
+    "世帯主",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kobe.lg.jp/a42935/497562744835.html",
+      "type": "official",
+      "title": "神戸市：須磨区北須磨支所保険年金医療課における個人情報の漏洩",
+      "published_on": "2026-05-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-ae22818a-20260828",
+  "organization": {
+    "name": "大阪府立門真なみはや高等学校（就学支援金）",
+    "sector": "教育・研究"
+  },
+  "title": "就学支援金の申請システムで別の生徒の氏名と生年月日を表示",
+  "summary": "就学支援金のオンライン申請システムで、生徒1人の氏名（カタカナ）と生年月日が、別の生徒の閲覧画面に表示された。",
+  "published_on": "2026-08-28",
+  "first_published_on": "2026-08-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-08-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "申請システムに取り込む元データの作成誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "別の生徒の画面に表示された生徒。"
+    }
+  ],
+  "data_types": [
+    "氏名（カタカナ）",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o180140/prs_50184.html",
+      "type": "official",
+      "title": "個人情報の流出について",
+      "published_on": "2026-08-28",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-e877f1a1-20260402",
+  "organization": {
+    "name": "岐阜県（特定不妊治療助成）",
+    "sector": "自治体"
+  },
+  "title": "助成金の申請者と家族の書類を別の申請者へ誤送付",
+  "summary": "特定不妊治療の助成金の審査を委託する日本旅行が、申請者への書類に別の申請者とその家族1人の書類を混入して郵送した。",
+  "published_on": "2026-04-02",
+  "first_published_on": "2026-04-02",
+  "publication_kind": "initial",
+  "occurred_on": "2025-07-07",
+  "detected_on": "2026-03-31",
+  "updated_on": "2026-04-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "委託先での封入時の混入。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "申請者とその家族。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "受診医療機関名",
+    "受診月",
+    "医療費の額"
+  ],
+  "related_vendor": "株式会社日本旅行",
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/site/pressrelease/491395.html",
+      "type": "official",
+      "title": "特定不妊治療の助成事業における個人情報の漏えいについて",
+      "published_on": "2026-04-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

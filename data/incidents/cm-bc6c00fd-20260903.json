@@ -1,0 +1,47 @@
+{
+  "id": "cm-bc6c00fd-20260903",
+  "organization": {
+    "name": "群馬県（オフィスツアー）",
+    "sector": "自治体"
+  },
+  "title": "委託先が就職イベント参加者74人のメールアドレスをCCで送信",
+  "summary": "就職促進イベントを委託するJTB群馬支店が、参加者74人へのメールをCCで一斉送信した。3人の氏名も見える状態だった。",
+  "published_on": "2026-09-03",
+  "first_published_on": "2026-09-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-31",
+  "detected_on": "2026-08-31",
+  "updated_on": "2026-09-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "一斉送信時にBCCではなくCCに宛先を設定。"
+  },
+  "impact": [
+    {
+      "count": 74,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスが見えた参加者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社JTB",
+  "sources": [
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/773696.html",
+      "type": "official",
+      "title": "「令和8年度群馬県U・Iターン就職促進イベント事業」 委託事業におけるメールの誤送信について（労働政策課）",
+      "published_on": "2026-09-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm-70a9658d-20260525",
+  "organization": {
+    "name": "神戸市（須磨区保健福祉課）",
+    "sector": "自治体"
+  },
+  "title": "障害者手帳などを別人へ誤送付",
+  "summary": "障害者手帳と更生医療の受給者証1人分を、別の人あての宛名ラベルを貼って送付した。",
+  "published_on": "2026-05-25",
+  "first_published_on": "2026-05-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-19",
+  "detected_on": "2026-05-20",
+  "updated_on": "2026-05-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "送付時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "障害者手帳の名義人。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "手帳の種類",
+    "障害名",
+    "障害の程度",
+    "通院・入院先の病院名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kobe.lg.jp/i94497/628454228030.html",
+      "type": "official",
+      "title": "須磨区保健福祉課における個人情報の誤送付",
+      "published_on": "2026-05-25",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

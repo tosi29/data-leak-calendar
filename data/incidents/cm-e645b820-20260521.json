@@ -1,0 +1,47 @@
+{
+  "id": "cm-e645b820-20260521",
+  "organization": {
+    "name": "群馬県（TUMO Gunma）",
+    "sector": "自治体"
+  },
+  "title": "委託先が利用者4人のメールアドレスを互いに見える状態で送信",
+  "summary": "人材育成業務を委託するシステムクリエイターズが、TUMO Gunmaの利用者へのメールを宛先が見える状態で送信した。4人分のメールアドレスと1人分の氏名が含まれる。",
+  "published_on": "2026-05-21",
+  "first_published_on": "2026-05-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-20",
+  "detected_on": "2026-05-20",
+  "updated_on": "2026-05-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "一斉送信時にBCCではなくToに宛先を設定。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスが見えた利用者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社システムクリエイターズ",
+  "sources": [
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/758952.html",
+      "type": "official",
+      "title": "「TUMO Gunmaにおけるデジタルクリエイティブ人材育成業務」 委託事業におけるメールの誤送信について（eスポーツ・クリエイティブ推進課）",
+      "published_on": "2026-05-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

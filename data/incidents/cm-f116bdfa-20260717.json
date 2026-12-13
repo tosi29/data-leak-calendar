@@ -1,0 +1,47 @@
+{
+  "id": "cm-f116bdfa-20260717",
+  "organization": {
+    "name": "熊本県立学校（進路情報）",
+    "sector": "教育・研究"
+  },
+  "title": "生徒45人の氏名や進路を学校のウェブサイトで公開",
+  "summary": "県立学校のウェブサイトに掲載した生徒45人の氏名や進路などが、約1年9カ月にわたり閲覧できる状態だった。公開を停止した後も検索で見られる状態になっていた。",
+  "published_on": "2026-07-17",
+  "first_published_on": "2026-07-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-07-17",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開を停止した後も検索で閲覧できる状態が残っていた。"
+  },
+  "impact": [
+    {
+      "count": 45,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "サイトに掲載された生徒。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "進路"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kumanichi.com/articles/2014838",
+      "type": "news",
+      "title": "熊本県立校サイトで個人情報漏えい 生徒45人の氏名や進路 担当教員公開「勘違い」",
+      "published_on": "2026-07-17",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

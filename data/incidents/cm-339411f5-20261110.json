@@ -1,0 +1,53 @@
+{
+  "id": "cm-339411f5-20261110",
+  "organization": {
+    "name": "北九州市（若者ワークプラザ北九州）",
+    "sector": "自治体"
+  },
+  "title": "委託先が企業担当者32人のメールアドレスをCCで送信",
+  "summary": "施設の運営を委託するアンサーキャリアが、合同会社説明会の案内を企業23社の担当者32人にCCで一斉送信した。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-09",
+  "detected_on": "2026-11-10",
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "一斉送信時にBCCではなくCCに宛先を設定。"
+  },
+  "impact": [
+    {
+      "count": 32,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "送信先の企業担当者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アンサーキャリア",
+  "sources": [
+    {
+      "url": "https://www.city.kitakyushu.lg.jp/files/001238102.pdf",
+      "type": "official",
+      "title": "北九州市就業支援施設「若者ワークプラザ北九州」におけるメールの誤送信について",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.city.kitakyushu.lg.jp/files/001238103.pdf",
+      "type": "official",
+      "title": "合同会社説明会への参加意向確認のメール誤送信について",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

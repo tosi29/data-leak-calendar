@@ -1,0 +1,47 @@
+{
+  "id": "cm-b82943d4-20260218",
+  "organization": {
+    "name": "茨城県（精神保健福祉センター）",
+    "sector": "自治体"
+  },
+  "title": "退院請求に関する文書に別の入院患者の氏名と病院名を記載",
+  "summary": "退院請求に関する文書を、以前のデータを使い回して作成した際に、別の入院患者1人の氏名と病院名が残ったまま送付した。",
+  "published_on": "2026-02-18",
+  "first_published_on": "2026-02-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-09",
+  "detected_on": "2026-02-16",
+  "updated_on": "2026-02-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "過去の文書データの再利用による消し忘れ。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "文書に記載された別の入院患者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "入院先の病院名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/260218syougaihukushi.pdf",
+      "type": "official",
+      "title": "茨城県（精神保健福祉センター）：退院請求に関する文書に別の入院患者の氏名と病院名を記載",
+      "published_on": "2026-02-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
