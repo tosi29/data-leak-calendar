@@ -1,0 +1,50 @@
+{
+  "id": "cm-1b614821-20260403",
+  "organization": {
+    "name": "名古屋市（介護認定事務センター）",
+    "sector": "自治体"
+  },
+  "title": "要介護認定の通知書と被保険者証を別人宅へ誤送付",
+  "summary": "封筒ののりが乾かず2通が付着し、1人の要介護認定の非該当通知書と被保険者証が別人の家に届いた。",
+  "published_on": "2026-04-03",
+  "first_published_on": "2026-04-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-30",
+  "detected_on": "2026-04-01",
+  "updated_on": "2026-04-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "封筒同士の付着。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "被保険者番号",
+    "非該当の理由"
+  ],
+  "related_vendor": "介護認定事務センターの受託事業者（名称未公表）",
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003943/3004360.html",
+      "type": "official",
+      "title": "健康福祉局における個人情報を含んだ文書の誤送付について",
+      "published_on": "2026-04-03",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

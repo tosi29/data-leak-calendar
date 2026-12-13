@@ -1,0 +1,46 @@
+{
+  "id": "cm-c316c25f-20260609",
+  "organization": {
+    "name": "名古屋市（先端技術連携リサーチセンター）",
+    "sector": "自治体"
+  },
+  "title": "入居者のメールアドレス3件を一斉メールの本文に記載",
+  "summary": "施設の設備管理の受託事業者が、入居者のメールアドレス3件を本文に残したまま一斉メールを送信した。",
+  "published_on": "2026-06-09",
+  "first_published_on": "2026-06-09",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-05",
+  "detected_on": "2026-06-05",
+  "updated_on": "2026-06-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "過去のメールを引用した際の転記と確認不足。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "設備管理の受託事業者（名称未公表）",
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003945/3004836.html",
+      "type": "official",
+      "title": "先端技術連携リサーチセンターにおける個人情報が含まれる電子メールの誤送信について",
+      "published_on": "2026-06-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

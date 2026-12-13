@@ -1,0 +1,46 @@
+{
+  "id": "cm-cd2c14d9-20260915",
+  "organization": {
+    "name": "宮崎市（国保年金課）",
+    "sector": "自治体"
+  },
+  "title": "国民年金の免除申請書に別人の情報を印字して交付",
+  "summary": "国民年金保険料の免除・納付猶予の窓口受付で、別人1件の情報が印字された申請書を使用し、その写しを申請者に誤って交付した。",
+  "published_on": "2026-09-15",
+  "first_published_on": "2026-09-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "印刷物の取り違えと確認不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "免除・納付猶予申請書に記載された個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.miyazaki.miyazaki.jp/fs/8/9/5/8/8/5/_/__8_8______________.pdf",
+      "type": "official",
+      "title": "宮崎市：国民年金の免除申請書に別人の情報を印字して交付",
+      "published_on": "2026-09-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "市の月次の一括公表による。発生日は公表されていない。"
+}

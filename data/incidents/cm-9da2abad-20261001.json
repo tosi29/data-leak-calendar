@@ -1,0 +1,48 @@
+{
+  "id": "cm-9da2abad-20261001",
+  "organization": {
+    "name": "八重瀬町（健康保険課）",
+    "sector": "自治体"
+  },
+  "title": "手続き時の登録誤りで保険料の通知書を別人へ送付",
+  "summary": "手続きの際に情報の結び付けを誤り、1人の保険料の通知書と納付書を別人へ送付した。2026年9月に判明した。",
+  "published_on": "2026-10-01",
+  "first_published_on": "2026-10-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-09",
+  "updated_on": "2026-10-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "情報の結び付けの誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "氏名",
+    "保険料額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.town.yaese.lg.jp/docs/2024112800011/file_contents/0804.pdf",
+      "type": "official",
+      "title": "八重瀬町：手続き時の登録誤りで保険料の通知書を別人へ送付",
+      "published_on": "2026-10-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "2026年4月から9月までの事案をまとめた「令和8年10月公表分」による。公表日は資料に月までしか記載がなく、便宜上10月1日とした。"
+}

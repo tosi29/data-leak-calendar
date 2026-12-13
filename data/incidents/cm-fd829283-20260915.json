@@ -1,0 +1,46 @@
+{
+  "id": "cm-fd829283-20260915",
+  "organization": {
+    "name": "弘前市（市民協働課）",
+    "sector": "自治体"
+  },
+  "title": "180町会へのメールを宛先が見える状態で送信",
+  "summary": "Jアラートの試験放送を知らせるメールを180の町会に送った際、宛先が互いに見える状態で送信した。",
+  "published_on": "2026-09-15",
+  "first_published_on": "2026-09-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-21",
+  "detected_on": "2026-08-21",
+  "updated_on": "2026-09-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCとTOの入力誤り。"
+  },
+  "impact": [
+    {
+      "count": 180,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "送信先の町会の数。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/20260915jimusyorimisu.pdf",
+      "type": "official",
+      "title": "弘前市：事務処理ミスの状況（令和8年9月公表分）",
+      "published_on": "2026-09-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

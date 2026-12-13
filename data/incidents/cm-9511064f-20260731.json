@@ -1,0 +1,49 @@
+{
+  "id": "cm-9511064f-20260731",
+  "organization": {
+    "name": "霧島市（市民課）",
+    "sector": "自治体"
+  },
+  "title": "司法書士あての郵便に別の請求の除籍謄本が混入",
+  "summary": "司法書士へ郵送した書類に、別の司法書士が請求した除籍謄本が混入した。4人の情報が記載されていた。",
+  "published_on": "2026-07-31",
+  "first_published_on": "2026-07-31",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-07-31",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "仕分けと封入時の確認不足。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "戸籍情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city-kirishima.jp/soumu/kojinnjyouhou/rouei/documents/2026_7_31siminka.pdf",
+      "type": "official",
+      "title": "霧島市：司法書士あての郵便に別の請求の除籍謄本が混入",
+      "published_on": "2026-07-31",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

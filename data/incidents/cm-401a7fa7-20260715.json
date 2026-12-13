@@ -1,0 +1,48 @@
+{
+  "id": "cm-401a7fa7-20260715",
+  "organization": {
+    "name": "名古屋市（市民税の事務）",
+    "sector": "自治体"
+  },
+  "title": "特別徴収の決定通知書に別人1人の情報を記載",
+  "summary": "会社あての特別徴収税額の決定通知書に、従業員ではない1人の情報を誤って記載した。",
+  "published_on": "2026-07-15",
+  "first_published_on": "2026-07-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-07-14",
+  "updated_on": "2026-07-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "入力誤りと点検の不足。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "税額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003946/3005193.html",
+      "type": "official",
+      "title": "給与所得等に係る市民税・県民税・森林環境税特別徴収税額の決定通知書 （特別徴収義務者用）の誤送付について",
+      "published_on": "2026-07-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

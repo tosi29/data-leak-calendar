@@ -1,0 +1,46 @@
+{
+  "id": "cm-bc3d09af-20260515",
+  "organization": {
+    "name": "宮崎市（介護保険課）",
+    "sector": "自治体"
+  },
+  "title": "主治医あての依頼書を別の病院へ誤送付",
+  "summary": "介護認定申請書に記載された主治医の情報に誤りがあり、依頼書1件を別の病院へ誤って送付した。",
+  "published_on": "2026-05-15",
+  "first_published_on": "2026-05-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-05-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "主治医情報の誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "依頼書に記載された個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/1/1/6/0/_/__8_4_______________.pdf",
+      "type": "official",
+      "title": "宮崎市：主治医あての依頼書を別の病院へ誤送付",
+      "published_on": "2026-05-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "市の月次の一括公表による。発生日は公表されていない。"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-735e3d7b-20260115",
+  "organization": {
+    "name": "宮崎市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "返礼品の配送伝票が別の返礼品に付着",
+  "summary": "ふるさと納税の返礼品の配送中に、配送伝票が剥がれ落ちて別の返礼品に付着し、1件の個人情報が漏えいした。",
+  "published_on": "2026-01-15",
+  "first_published_on": "2026-01-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-01-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "配送伝票の剥がれと付着。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "配送伝票に記載された個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.miyazaki.miyazaki.jp/fs/8/6/9/7/9/4/_/01___7_12_______________.pdf",
+      "type": "official",
+      "title": "宮崎市：返礼品の配送伝票が別の返礼品に付着",
+      "published_on": "2026-01-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "市の月次の一括公表による。発生日は公表されていない。"
+}
