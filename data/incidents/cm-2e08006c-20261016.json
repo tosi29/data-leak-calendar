@@ -1,0 +1,46 @@
+{
+  "id": "cm-2e08006c-20261016",
+  "organization": {
+    "name": "白老町（NET119）",
+    "sector": "自治体"
+  },
+  "title": "緊急通報に使う「NET119」の提供元アルカディアへの不正アクセスで登録者の情報に漏えいの可能性",
+  "summary": "「NET119」を運用するアルカディアのシステムが第三者の不正アクセスを受け、登録者の個人情報が漏えいした可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "登録者の個人情報"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.shiraoi.hokkaido.jp/docs/8555.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏洩のおそれについて（NET119）",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

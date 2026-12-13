@@ -1,0 +1,47 @@
+{
+  "id": "cm-63f95b54-20260508",
+  "organization": {
+    "name": "光市（固定資産税）",
+    "sector": "自治体"
+  },
+  "title": "固定資産税の納付書6件を別の人に誤送付",
+  "summary": "固定資産税の納税通知書に別の人の納付書の一部を誤って同封し、6件の誤送付を確認した。封入は委託業者が行っていた。",
+  "published_on": "2026-05-08",
+  "first_published_on": "2026-05-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-05-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "封入を委託した業者による宛名確認の不足。"
+  },
+  "impact": [
+    {
+      "count": 6,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤送付を確認した納付書。"
+    }
+  ],
+  "data_types": [
+    "納税義務者名",
+    "期別税額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.hikari.lg.jp/material/files/group/1/20260508zeimuka.pdf",
+      "type": "official",
+      "title": "固定資産税納税通知書に同封する納付書の誤送付について",
+      "published_on": "2026-05-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

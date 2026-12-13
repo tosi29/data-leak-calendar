@@ -1,0 +1,48 @@
+{
+  "id": "cm-d6ae0667-20261027",
+  "organization": {
+    "name": "八尾市（ふるさと納税・佐川急便）",
+    "sector": "自治体"
+  },
+  "title": "返礼品を配送する佐川急便への不正アクセスで寄附者などの情報に流出の可能性",
+  "summary": "ふるさと納税の返礼品の一部を配送する佐川急便が不正アクセスを受けた。6月21日から9月30日までに扱った荷物の依頼主と届け先の情報が流出した可能性がある。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.yao.osaka.jp/shisei/seisaku_keikaku_zaisei/1009738/1009748/1025957.html",
+      "type": "official",
+      "title": "「佐川急便株式会社」不正アクセスによる個人情報流出の可能性に伴う注意喚起について",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。佐川急便全体では最大約5,323万件（重複を含む）で、市の寄附者分の内訳は示されていない。"
+}

@@ -1,0 +1,1719 @@
+{
+  "checked_on": "2026-12-13",
+  "checked_at": "2026-12-13T23:36:00+09:00",
+  "coverage_start": "2026-05-08",
+  "coverage_end": "2026-12-13",
+  "measurement_window": [
+    "2026-10-01",
+    "2026-12-13"
+  ],
+  "stats": {
+    "baseline_incidents": 5903,
+    "added_incidents": 28,
+    "total_incidents": 5931,
+    "updated_incidents": 3,
+    "baseline_candidates": 120,
+    "new_candidates": 2,
+    "resolved_candidates": 0,
+    "pending_candidates": 122
+  },
+  "capture_rate": {
+    "overall": {
+      "found": 89,
+      "already_published": 66,
+      "missed": 23,
+      "capture_percent": 74,
+      "ci95_percent": [
+        64,
+        82
+      ]
+    },
+    "by_stratum": [
+      {
+        "stratum": "上場企業",
+        "organizations": 97,
+        "found": 24,
+        "already_published": 21,
+        "missed": 3,
+        "capture_percent": 88,
+        "ci95_percent": [
+          69,
+          96
+        ]
+      },
+      {
+        "stratum": "自治体",
+        "organizations": 60,
+        "found": 60,
+        "already_published": 40,
+        "missed": 20,
+        "capture_percent": 67,
+        "ci95_percent": [
+          54,
+          77
+        ]
+      },
+      {
+        "stratum": "大学・短大・高専",
+        "organizations": 40,
+        "found": 3,
+        "already_published": 3,
+        "missed": 0,
+        "capture_percent": 100,
+        "ci95_percent": [
+          44,
+          100
+        ]
+      },
+      {
+        "stratum": "病院",
+        "organizations": 40,
+        "found": 2,
+        "already_published": 2,
+        "missed": 0,
+        "capture_percent": 100,
+        "ci95_percent": [
+          34,
+          100
+        ]
+      }
+    ],
+    "municipal_breakdown": [
+      {
+        "group": "自治体：ふるさとチョイスの利用団体としての告知",
+        "found": 21,
+        "already_published": 8,
+        "missed": 13,
+        "capture_percent": 38,
+        "ci95_percent": [
+          21,
+          59
+        ]
+      },
+      {
+        "group": "自治体：それ以外の告知",
+        "found": 39,
+        "already_published": 32,
+        "missed": 7,
+        "capture_percent": 82,
+        "ci95_percent": [
+          67,
+          91
+        ]
+      }
+    ],
+    "matched_incident_ids": {
+      "listed": [
+        "anrakutei-server-20261202",
+        "beaglee-karte-20261126",
+        "biccamera-group-arara-20261102",
+        "biccamera-system-20261127",
+        "cm-2a92e072-20261020",
+        "isetan-beauty-karte-20261119",
+        "kddi-au-bicycle-pcs-20261105",
+        "moneyforward-group-studio-20261026",
+        "moneyforward-karte-20261120",
+        "moneyforward-notion-fireworks-20261119",
+        "mynet-openlogi-20261111",
+        "nissuicon-notion-fireworks-20261119",
+        "omron-healthcare-notion-fireworks-20261120",
+        "panasonic-hr-ai-20261023",
+        "plant-pay-20261124",
+        "resona-group-cuenote-20261027",
+        "resona-group-smbccf-20261106",
+        "sweep-657432b54b-20261102",
+        "sweep-99fff56d94-20261118",
+        "tsumura-chatplus-20261201",
+        "tsumura-karte-20261201"
+      ],
+      "muni": [
+        "cm-09afbf39-20261126",
+        "cm-19a0a209-20261022",
+        "cm-4c423702-20261110",
+        "cm-51914d13-20261021",
+        "cm-61eb51e5-20261026",
+        "cm-8692d358-20261111",
+        "cm-97931b0c-20261023",
+        "cm-a265e7df-20261203",
+        "cm-c5b951f8-20261026",
+        "cm-c874c943-20261022",
+        "cm-cd5c7b4a-20261211",
+        "cm-dd169888-20261030",
+        "cm-fdff546f-20261112",
+        "cs-300dcab2-20261022",
+        "cs-3c55c45e-20261014",
+        "cs-572af6bb-20261024",
+        "cs-708ef2c2-20261104",
+        "cs-8fca2dce-20261014",
+        "cs-fe43f695-20261015",
+        "followup-20261023-b83697fa81ef",
+        "joetsu-raiden-20261016",
+        "minato-bears-20261207",
+        "minato-codmon-karte-20261130",
+        "omura-lookmee-karte-20261120",
+        "review-20261023-1c5d20344628",
+        "review-20261023-2eb45e0dcc48",
+        "review-20261023-3ceef470f472",
+        "review-20261023-3f4c1407cb92",
+        "review-20261023-7e2a207d78cf",
+        "review-20261023-8e0bebadf71c",
+        "review-20261023-a85e5238174d",
+        "review-20261023-c3d82afd70f1",
+        "shinagawa-benefit-mail-20261029",
+        "sweep-10cd16d38e-20261104",
+        "sweep-13c10b1d25-20261014",
+        "sweep-38410ae340-20261105",
+        "sweep-55bf13c261-20261104",
+        "sweep-b8740170f6-20261110",
+        "sweep-cf22509f20-20261118",
+        "yamamoto-mobiconnect-20261125"
+      ],
+      "univ": [
+        "iwate-pu-anpic-20261030",
+        "kokugakuin-ntt-west-certificate-20261211",
+        "kufs-old-server-20261110"
+      ],
+      "hospital": [
+        "cm-9914e3ed-20261201",
+        "jfcr-hospitalmanager-20261202"
+      ]
+    },
+    "missed_incident_ids": {
+      "listed": [
+        "cm-ed5209f3-20261106",
+        "cm-96c21a54-20261014",
+        "cm-b10f1f08-20261127"
+      ],
+      "muni": [
+        "cm-a7a3e409-20261026",
+        "cm-1cf1f410-20261026",
+        "cm-64c83148-20261021",
+        "cm-77486681-20261022",
+        "cm-edfcd4d7-20261022",
+        "cm-2e78a051-20261021",
+        "cm-e8ecfb53-20261021",
+        "cm-4c85b76f-20261021",
+        "cm-fb12af97-20261022",
+        "cm-85e9aac2-20261026",
+        "cm-96b0a460-20261022",
+        "cm-e3d4bf5a-20261022",
+        "cm-aaf39e82-20261022",
+        "cm-2e08006c-20261016",
+        "cm-f822c7f1-20261029",
+        "cm-53c72c49-20261029",
+        "cm-7cf8c6df-20261120",
+        "cm-80134557-20261210",
+        "cm-d6ae0667-20261027",
+        "cm-7c93f590-20261110"
+      ],
+      "univ": [],
+      "hospital": []
+    },
+    "furusato_choice_estimate": {
+      "sample_municipalities": 60,
+      "estimated_notices_in_sample": 28.3,
+      "estimated_notices_nationwide": 820.0,
+      "note": "標本が小さく、誤差は大きい。"
+    }
+  },
+  "sample": [
+    {
+      "stratum": "listed",
+      "name": "日立建機",
+      "wikidata": "Q5871641",
+      "domain": "hitachicm.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "東洋電機製造",
+      "wikidata": "Q11527706",
+      "domain": "toyodenki.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ソトー",
+      "wikidata": "Q11315142",
+      "domain": "sotoh.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "レダックス",
+      "wikidata": "Q11295606",
+      "domain": "ledax.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "パン・パシフィック・インターナショナルホールディングス",
+      "wikidata": "Q16485533",
+      "domain": "ppih.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ハピネット",
+      "wikidata": "Q11326640",
+      "domain": "happinet.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "日水コン",
+      "wikidata": "Q11509612",
+      "domain": "nissuicon.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "パナソニックホールディングス",
+      "wikidata": "Q53247",
+      "domain": "holdings.panasonic"
+    },
+    {
+      "stratum": "listed",
+      "name": "藤井産業",
+      "wikidata": "Q11622841",
+      "domain": "fujii.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "GMOインターネットグループ",
+      "wikidata": "Q11201240",
+      "domain": "group.gmo"
+    },
+    {
+      "stratum": "listed",
+      "name": "富士電機",
+      "wikidata": "Q498662",
+      "domain": "fujielectric.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "横浜銀行",
+      "wikidata": "Q2744340",
+      "domain": "boy.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "サーバーワークス",
+      "wikidata": "Q96313585",
+      "domain": "serverworks.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "アンリツ",
+      "wikidata": "Q2852426",
+      "domain": "anritsu.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "MIC",
+      "wikidata": "Q131774647",
+      "domain": "mic-p.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "岡山製紙",
+      "wikidata": "Q11472753",
+      "domain": "okayamaseishi.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "アプライド",
+      "wikidata": "Q11284742",
+      "domain": "applied-g.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "グリーンランド",
+      "wikidata": "Q10855658",
+      "domain": "greenland.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "鈴与シンワート",
+      "wikidata": "Q11648350",
+      "domain": "shinwart.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "コジマ",
+      "wikidata": "Q11302052",
+      "domain": "kojima.net"
+    },
+    {
+      "stratum": "listed",
+      "name": "アマテイ",
+      "wikidata": "Q17191794",
+      "domain": "amatei.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "TOブックス",
+      "wikidata": "Q111645172",
+      "domain": "tobooks.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "オムロン",
+      "wikidata": "Q501376",
+      "domain": "omron.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "静岡銀行",
+      "wikidata": "Q7499501",
+      "domain": "shizuokabank.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ゴールドクレスト",
+      "wikidata": "Q11303932",
+      "domain": "goldcrest.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "KLASS",
+      "wikidata": "Q123466965",
+      "domain": "klass-corp.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "丸大食品",
+      "wikidata": "Q11368085",
+      "domain": "marudai.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ライトオン",
+      "wikidata": "Q11346416",
+      "domain": "right-on.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "丸紅",
+      "wikidata": "Q553927",
+      "domain": "marubeni.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "サトー商会",
+      "wikidata": "Q11304903",
+      "domain": "satoh-web.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ニチコン",
+      "wikidata": "Q7024819",
+      "domain": "nichicon.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "りそなホールディングス",
+      "wikidata": "Q1232514",
+      "domain": "resona-gr.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ブリッジインターナショナルグループ",
+      "wikidata": "Q11334754",
+      "domain": "bridge-g.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "豊和工業",
+      "wikidata": "Q911891",
+      "domain": "howa.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "フジコピアン",
+      "wikidata": "Q11333133",
+      "domain": "fujicopian.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "三越伊勢丹ホールディングス",
+      "wikidata": "Q6079763",
+      "domain": "imhds.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "エイケン工業",
+      "wikidata": "Q125371783",
+      "domain": "eiken-kk.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "マイネット",
+      "wikidata": "Q11339750",
+      "domain": "mynet.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ダイハツインフィニアース",
+      "wikidata": "Q11316909",
+      "domain": "d-infi.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "小松製作所",
+      "wikidata": "Q162257",
+      "domain": "komatsu.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "近鉄グループホールディングス",
+      "wikidata": "Q19758662",
+      "domain": "kintetsu-g-hd.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "サトウ食品",
+      "wikidata": "Q11384566",
+      "domain": "satosyokuhin.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "J-MAX",
+      "wikidata": "Q11368458",
+      "domain": "jp-jmax.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ECカレント",
+      "wikidata": "Q11197501",
+      "domain": "stream-jp.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "シナネンホールディングス",
+      "wikidata": "Q11307354",
+      "domain": "sinanengroup.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "小倉クラッチ",
+      "wikidata": "Q11458891",
+      "domain": "oguraclutch.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "セイノーホールディングス",
+      "wikidata": "Q11314140",
+      "domain": "seino.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "音通",
+      "wikidata": "Q11664352",
+      "domain": "ontsu.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "Birdman",
+      "wikidata": "Q96313591",
+      "domain": "birdman.tokyo"
+    },
+    {
+      "stratum": "listed",
+      "name": "エフテック",
+      "wikidata": "Q11290667",
+      "domain": "ftech.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "日本プロセス",
+      "wikidata": "Q11506873",
+      "domain": "jpd.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "滝沢ハム",
+      "wikidata": "Q11565208",
+      "domain": "takizawaham.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "タウンニュース社",
+      "wikidata": "Q11315875",
+      "domain": "townnews.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ダイニック",
+      "wikidata": "Q11316894",
+      "domain": "dynic.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "タカラスタンダード",
+      "wikidata": "Q11315982",
+      "domain": "takara-standard.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "アンビション ＤＸ ホールディングス",
+      "wikidata": "Q96313492",
+      "domain": "am-bition.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "Beaglee",
+      "wikidata": "Q11233027",
+      "domain": "beaglee.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "ツムラ",
+      "wikidata": "Q11318805",
+      "domain": "tsumura.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "セキ",
+      "wikidata": "Q11314220",
+      "domain": "seki.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ジーエルサイエンス",
+      "wikidata": "Q11311015",
+      "domain": "gls.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "PLANT",
+      "wikidata": "Q11238770",
+      "domain": "plant-co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ダイトーケミックス",
+      "wikidata": "Q17224860",
+      "domain": "daitochemix.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ベネッセホールディングス",
+      "wikidata": "Q118592389",
+      "domain": "benesse-hd.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "クオルテック",
+      "wikidata": "Q119984510",
+      "domain": "qualtec.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ブルドックソース",
+      "wikidata": "Q11334844",
+      "domain": "bulldog.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "天満屋ストア",
+      "wikidata": "Q11442828",
+      "domain": "tenmaya-store.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "やまや",
+      "wikidata": "Q17224765",
+      "domain": "yamaya.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "Abalance",
+      "wikidata": "Q11347809",
+      "domain": "realcom.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "TKP",
+      "wikidata": "Q59186328",
+      "domain": "tkp.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ツバキ・ナカシマ",
+      "wikidata": "Q41697923",
+      "domain": "tsubaki-nakashima.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "GENDA",
+      "wikidata": "Q101176650",
+      "domain": "genda.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "アシードホールディングス",
+      "wikidata": "Q11283274",
+      "domain": "aseed-hd.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ウェルディッシュ",
+      "wikidata": "Q11585421",
+      "domain": "wel-dish.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "東映",
+      "wikidata": "Q1066018",
+      "domain": "toei.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ナラサキ産業",
+      "wikidata": "Q17227101",
+      "domain": "narasaki.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ドリームベッド",
+      "wikidata": "Q133119978",
+      "domain": "dreambed.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "マネーフォワード",
+      "wikidata": "Q24875552",
+      "domain": "corp.moneyforward.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "大和ハウス工業",
+      "wikidata": "Q913825",
+      "domain": "daiwahouse.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "HSホールディングス",
+      "wikidata": "Q11565940",
+      "domain": "sawada-holdings.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "アドバネクス",
+      "wikidata": "Q11086638",
+      "domain": "advanex.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "太陽工機",
+      "wikidata": "Q11444694",
+      "domain": "taiyokoki.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "サンコー",
+      "wikidata": "Q11305559",
+      "domain": "sko.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "神戸天然物化学",
+      "wikidata": "Q96313545",
+      "domain": "kncweb.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "シンプロメンテ",
+      "wikidata": "Q17217982",
+      "domain": "shin-pro.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "安楽亭",
+      "wikidata": "Q11450866",
+      "domain": "anrakutei.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "大正製薬ホールディングス",
+      "wikidata": "Q11436726",
+      "domain": "taisho-holdings.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "コーセーアールイー",
+      "wikidata": "Q11303346",
+      "domain": "kose-re.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ダイセキ環境ソリューション",
+      "wikidata": "Q11316787",
+      "domain": "daiseki-eco.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ツルハホールディングス",
+      "wikidata": "Q11318827",
+      "domain": "tsuruha-hd.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "パルマ",
+      "wikidata": "Q96313509",
+      "domain": "palma.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ヤマトインターナショナル",
+      "wikidata": "Q11345172",
+      "domain": "yamatointr.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ユタカフーズ",
+      "wikidata": "Q11345600",
+      "domain": "yutakafoods.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ANAP",
+      "wikidata": "Q17191568",
+      "domain": "anap.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "THECOO",
+      "wikidata": "Q111599308",
+      "domain": "thecoo.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "ミタチ産業",
+      "wikidata": "Q11342162",
+      "domain": "mitachi.co.jp"
+    },
+    {
+      "stratum": "listed",
+      "name": "沖縄セルラー電話",
+      "wikidata": "Q1960157",
+      "domain": "au.com"
+    },
+    {
+      "stratum": "listed",
+      "name": "伊澤タオル",
+      "wikidata": "Q86739821",
+      "domain": "izawa-towel.com"
+    },
+    {
+      "stratum": "muni",
+      "name": "おおい町",
+      "wikidata": "Q384981",
+      "domain": "town.ohi.fukui.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "柳津町",
+      "wikidata": "Q1205525",
+      "domain": "town.yanaizu.fukushima.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "上越市",
+      "wikidata": "Q582289",
+      "domain": "city.joetsu.niigata.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "東通村",
+      "wikidata": "Q1349156",
+      "domain": "vill.higashidoori.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "七飯町",
+      "wikidata": "Q1354276",
+      "domain": "town.nanae.hokkaido.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "千曲市",
+      "wikidata": "Q179757",
+      "domain": "city.chikuma.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "度会町",
+      "wikidata": "Q1203708",
+      "domain": "town.watarai.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "糸島市",
+      "wikidata": "Q1011145",
+      "domain": "city.itoshima.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "御坊市",
+      "wikidata": "Q847572",
+      "domain": "city.gobo.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "港区",
+      "wikidata": "Q190088",
+      "domain": "city.minato.tokyo.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "八千代町",
+      "wikidata": "Q1203394",
+      "domain": "town.ibaraki-yachiyo.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "萩市",
+      "wikidata": "Q378225",
+      "domain": "city.hagi.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "白老町",
+      "wikidata": "Q1348760",
+      "domain": "town.shiraoi.hokkaido.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "矢掛町",
+      "wikidata": "Q1155340",
+      "domain": "town.yakage.okayama.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "豊島区",
+      "wikidata": "Q236680",
+      "domain": "city.toshima.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "阿波市",
+      "wikidata": "Q791587",
+      "domain": "city.awa.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "小菅村",
+      "wikidata": "Q29463",
+      "domain": "vill.kosuge.yamanashi.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "大紀町",
+      "wikidata": "Q1203189",
+      "domain": "town.taiki.mie.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "いちき串木野市",
+      "wikidata": "Q15725",
+      "domain": "city.ichikikushikino.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "国東市",
+      "wikidata": "Q873572",
+      "domain": "city.kunisaki.oita.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "上富良野町",
+      "wikidata": "Q1357226",
+      "domain": "town.kamifurano.hokkaido.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "綾町",
+      "wikidata": "Q1350822",
+      "domain": "town.aya.miyazaki.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "諏訪市",
+      "wikidata": "Q846338",
+      "domain": "city.suwa.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "甘楽町",
+      "wikidata": "Q1203523",
+      "domain": "town.kanra.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "光市",
+      "wikidata": "Q823502",
+      "domain": "city.hikari.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "都農町",
+      "wikidata": "Q1205974",
+      "domain": "town.tsuno.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "館山市",
+      "wikidata": "Q646755",
+      "domain": "city.tateyama.chiba.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "大空町",
+      "wikidata": "Q1208839",
+      "domain": "town.ozora.hokkaido.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "狛江市",
+      "wikidata": "Q86536",
+      "domain": "city.komae.tokyo.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "美郷町",
+      "wikidata": "Q1349377",
+      "domain": "town.misato.akita.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "南知多町",
+      "wikidata": "Q1203589",
+      "domain": "town.minamichita.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "品川区",
+      "wikidata": "Q233495",
+      "domain": "city.shinagawa.tokyo.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "延岡市",
+      "wikidata": "Q653389",
+      "domain": "city.nobeoka.miyazaki.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "野迫川村",
+      "wikidata": "Q1203246",
+      "domain": "vill.nosegawa.nara.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "飯島町",
+      "wikidata": "Q522462",
+      "domain": "town.iijima.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "阿南町",
+      "wikidata": "Q1203314",
+      "domain": "town.anan.nagano.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "八郎潟町",
+      "wikidata": "Q1205526",
+      "domain": "town.hachirogata.akita.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "上田市",
+      "wikidata": "Q844852",
+      "domain": "city.ueda.nagano.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "門川町",
+      "wikidata": "Q1205839",
+      "domain": "town.kadogawa.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "安平町",
+      "wikidata": "Q1354084",
+      "domain": "town.abira.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "南魚沼市",
+      "wikidata": "Q850524",
+      "domain": "city.minamiuonuma.niigata.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "東洋町",
+      "wikidata": "Q1205386",
+      "domain": "town.toyo.kochi.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "平塚市",
+      "wikidata": "Q502199",
+      "domain": "city.hiratsuka.kanagawa.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "岡谷市",
+      "wikidata": "Q838672",
+      "domain": "city.okaya.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "龍ケ崎市",
+      "wikidata": "Q844138",
+      "domain": "city.ryugasaki.ibaraki.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "八尾市",
+      "wikidata": "Q490872",
+      "domain": "city.yao.osaka.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "伊達市",
+      "wikidata": "Q858423",
+      "domain": "city.fukushima-date.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "大村市",
+      "wikidata": "Q385591",
+      "domain": "city.omura.nagasaki.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "那賀町",
+      "wikidata": "Q1205685",
+      "domain": "town.tokushima-naka.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "佐川町",
+      "wikidata": "Q1205751",
+      "domain": "town.sakawa.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "岩沼市",
+      "wikidata": "Q518203",
+      "domain": "city.iwanuma.miyagi.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "蘭越町",
+      "wikidata": "Q1355416",
+      "domain": "town.rankoshi.hokkaido.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "野田村",
+      "wikidata": "Q733371",
+      "domain": "vill.noda.iwate.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "宇和島市",
+      "wikidata": "Q845857",
+      "domain": "city.uwajima.ehime.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "河北町",
+      "wikidata": "Q1347734",
+      "domain": "town.kahoku.yamagata.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "山元町",
+      "wikidata": "Q1205163",
+      "domain": "town.yamamoto.miyagi.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "中標津町",
+      "wikidata": "Q514324",
+      "domain": "nakashibetsu.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "下妻市",
+      "wikidata": "Q533241",
+      "domain": "city.shimotsuma.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "羽島市",
+      "wikidata": "Q819595",
+      "domain": "city.hashima.lg.jp"
+    },
+    {
+      "stratum": "muni",
+      "name": "伊万里市",
+      "wikidata": "Q857266",
+      "domain": "city.imari.saga.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "広島大学",
+      "wikidata": "Q115220",
+      "domain": "hiroshima-u.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "帝京科学大学",
+      "wikidata": "Q7695037",
+      "domain": "ntu.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "愛知医療学院短期大学",
+      "wikidata": "Q4696579",
+      "domain": "yuai.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "群馬県立県民健康科学大学",
+      "wikidata": "Q4802088",
+      "domain": "gchs.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "九州情報大学",
+      "wikidata": "Q6452801",
+      "domain": "kiis.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "社会構想大学院大学",
+      "wikidata": "Q55530391",
+      "domain": "socialdesign.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "京都経済短期大学",
+      "wikidata": "Q11375665",
+      "domain": "kyoto-econ.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "東京薬科大学",
+      "wikidata": "Q7814017",
+      "domain": "toyaku.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "宮崎公立大学",
+      "wikidata": "Q3551804",
+      "domain": "miyazaki-mu.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "広島国際大学",
+      "wikidata": "Q11061973",
+      "domain": "hirokoku-u.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "名古屋学芸大学",
+      "wikidata": "Q11414926",
+      "domain": "nuas.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "清和大学短期大学部",
+      "wikidata": "Q15472619",
+      "domain": "seiwa-jc.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "神奈川歯科大学",
+      "wikidata": "Q11588917",
+      "domain": "kdu.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "大妻女子大学短期大学部",
+      "wikidata": "Q7109084",
+      "domain": "jun.otsuma.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "千葉工業大学",
+      "wikidata": "Q1071738",
+      "domain": "chibatech.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "修文大学短期大学部",
+      "wikidata": "Q5986258",
+      "domain": "shubun.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "東邦音楽短期大学",
+      "wikidata": "Q11528459",
+      "domain": "toho-music.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "北陸先端科学技術大学院大学",
+      "wikidata": "Q845138",
+      "domain": "jaist.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "京都外国語短期大学",
+      "wikidata": "Q10883248",
+      "domain": "kufs.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "福井大学",
+      "wikidata": "Q1370063",
+      "domain": "u-fukui.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "熊本大学",
+      "wikidata": "Q1148782",
+      "domain": "kumamoto-u.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "大阪国際大学短期大学部",
+      "wikidata": "Q11440122",
+      "domain": "oiu.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "池坊短期大学",
+      "wikidata": "Q5995838",
+      "domain": "ikenobo-c.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "國學院大學",
+      "wikidata": "Q495330",
+      "domain": "kokugakuin.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "関西学院短期大学",
+      "wikidata": "Q11656327",
+      "domain": "jc.kwansei.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "びわこ成蹊スポーツ大学",
+      "wikidata": "Q4919274",
+      "domain": "bss.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "埼玉医科大学短期大学",
+      "wikidata": "Q7402538",
+      "domain": "saitama-med.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "大阪健康福祉短期大学",
+      "wikidata": "Q7105574",
+      "domain": "kenko-fukushi.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "九州女子大学",
+      "wikidata": "Q6452861",
+      "domain": "kwuc.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "フェリス女学院大学",
+      "wikidata": "Q5445386",
+      "domain": "ferris.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "鹿児島純心大学",
+      "wikidata": "Q6346653",
+      "domain": "k-junshin.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "岩手県立大学盛岡短期大学部",
+      "wikidata": "Q6912296",
+      "domain": "iwate-pu.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "宇部フロンティア大学",
+      "wikidata": "Q7876458",
+      "domain": "frontier-u.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "アール医療専門職大学",
+      "wikidata": "Q113872434",
+      "domain": "a-ru.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "弘前医療福祉大学",
+      "wikidata": "Q11487212",
+      "domain": "hirosakiuhw.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "桜花学園大学",
+      "wikidata": "Q7081072",
+      "domain": "ohkagakuen-u.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "小山工業高等専門学校",
+      "wikidata": "Q11459850",
+      "domain": "oyama-ct.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "山野美容芸術短期大学",
+      "wikidata": "Q8047900",
+      "domain": "yamano.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "国際大学",
+      "wikidata": "Q609375",
+      "domain": "iuj.ac.jp"
+    },
+    {
+      "stratum": "univ",
+      "name": "静岡県立農林環境専門職大学",
+      "wikidata": "Q85884483",
+      "domain": "shizuoka-norin-u.ac.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "国立療養所星塚敬愛園",
+      "wikidata": "Q4661041",
+      "domain": "hosp.go.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "彩の国東大宮メディカルセンター",
+      "wikidata": "Q131876727",
+      "domain": "shmc.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "長崎大学病院",
+      "wikidata": "Q11652441",
+      "domain": "mh.nagasaki-u.ac.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "羽生総合病院",
+      "wikidata": "Q97311012",
+      "domain": "fureaihosp.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "総合病院落合病院",
+      "wikidata": "Q11607601",
+      "domain": "ochiaihp.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "医療法人同仁会京都九条病院",
+      "wikidata": "Q131875785",
+      "domain": "dojinkai.com"
+    },
+    {
+      "stratum": "hospital",
+      "name": "地域医療機能推進機構大阪病院",
+      "wikidata": "Q11440094",
+      "domain": "osaka.jcho.go.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "国立療養所多磨全生園",
+      "wikidata": "Q4660977",
+      "domain": "mhlw.go.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "北光記念病院",
+      "wikidata": "Q30279969",
+      "domain": "hokko.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "北海道大学病院",
+      "wikidata": "Q11402667",
+      "domain": "huhp.hokudai.ac.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "小張総合病院",
+      "wikidata": "Q30280464",
+      "domain": "kobari.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "国立病院機構西別府病院",
+      "wikidata": "Q11571661",
+      "domain": "nishibeppu.hosp.go.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "がん研究会有明病院",
+      "wikidata": "Q11264699",
+      "domain": "jfcr.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "盛岡赤十字病院",
+      "wikidata": "Q11581408",
+      "domain": "morioka.jrc.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "富山県リハビリテーション病院・こども支援センター",
+      "wikidata": "Q112711490",
+      "domain": "toyama-reha.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "大阪回生病院",
+      "wikidata": "Q97161362",
+      "domain": "kaisei-hp.co.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "山本病院",
+      "wikidata": "Q30267725",
+      "domain": "yamamoto-hp.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "相生山病院",
+      "wikidata": "Q26972735",
+      "domain": "aioiyama.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "島根県立中央病院",
+      "wikidata": "Q11476475",
+      "domain": "spch.izumo.shimane.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "いづろ今村病院",
+      "wikidata": "Q30293336",
+      "domain": "jiaikai.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "地域医療機能推進機構福井勝山総合病院",
+      "wikidata": "Q24868418",
+      "domain": "fukui.jcho.go.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "宇治病院",
+      "wikidata": "Q30267758",
+      "domain": "uji-hosp.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "岡山ひだまりの里病院",
+      "wikidata": "Q97175728",
+      "domain": "hidamari.hayashi-dorin.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "手稲渓仁会病院",
+      "wikidata": "Q11497097",
+      "domain": "keijinkai.com"
+    },
+    {
+      "stratum": "hospital",
+      "name": "中頭病院",
+      "wikidata": "Q131105859",
+      "domain": "nakagami.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "伊賀市立上野総合市民病院",
+      "wikidata": "Q30929370",
+      "domain": "cgh-iga.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "出雲市民病院",
+      "wikidata": "Q97181534",
+      "domain": "izumo-hp.com"
+    },
+    {
+      "stratum": "hospital",
+      "name": "聖マリア病院",
+      "wikidata": "Q28685313",
+      "domain": "st-mary-med.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "ニューハート・ワタナベ国際病院",
+      "wikidata": "Q18338749",
+      "domain": "newheart.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "聖母病院",
+      "wikidata": "Q11611083",
+      "domain": "seibokai.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "呉羽総合病院",
+      "wikidata": "Q11416807",
+      "domain": "kureha-hosp.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "山口赤十字病院",
+      "wikidata": "Q11467488",
+      "domain": "yamaguchi-redcross.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "至誠堂総合病院",
+      "wikidata": "Q30931991",
+      "domain": "shiseido-hp.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "国立病院機構宮崎東病院",
+      "wikidata": "Q11571605",
+      "domain": "mhigashi1.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "済生会横浜市東部病院",
+      "wikidata": "Q11561516",
+      "domain": "tobu.saiseikai.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "名古屋セントラル病院",
+      "wikidata": "Q11414826",
+      "domain": "nagoya-central-hospital.com"
+    },
+    {
+      "stratum": "hospital",
+      "name": "地域医療機能推進機構北海道病院",
+      "wikidata": "Q11402944",
+      "domain": "hokkaido.jcho.go.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "友愛医療センター",
+      "wikidata": "Q131105959",
+      "domain": "ymc.yuuai.or.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "県立延岡病院",
+      "wikidata": "Q11582698",
+      "domain": "nobeoka-kenbyo.jp"
+    },
+    {
+      "stratum": "hospital",
+      "name": "医療法人社団保健会東京湾岸リハビリテーション病院",
+      "wikidata": "Q131875542",
+      "domain": "wanreha.net"
+    }
+  ],
+  "added_incident_ids": [
+    "cm-1cf1f410-20261026",
+    "cm-2e08006c-20261016",
+    "cm-2e78a051-20261021",
+    "cm-30e90e89-20260928",
+    "cm-446a87fe-20260703",
+    "cm-4c85b76f-20261021",
+    "cm-53c72c49-20261029",
+    "cm-63f95b54-20260508",
+    "cm-64c83148-20261021",
+    "cm-66bc3709-20260716",
+    "cm-6f0b9434-20260729",
+    "cm-77486681-20261022",
+    "cm-7c93f590-20261110",
+    "cm-7cf8c6df-20261120",
+    "cm-80134557-20261210",
+    "cm-85e9aac2-20261026",
+    "cm-96b0a460-20261022",
+    "cm-96c21a54-20261014",
+    "cm-a7a3e409-20261026",
+    "cm-aaf39e82-20261022",
+    "cm-b10f1f08-20261127",
+    "cm-d6ae0667-20261027",
+    "cm-e3d4bf5a-20261022",
+    "cm-e8ecfb53-20261021",
+    "cm-ed5209f3-20261106",
+    "cm-edfcd4d7-20261022",
+    "cm-f822c7f1-20261029",
+    "cm-fb12af97-20261022"
+  ],
+  "updated_incident_ids": [
+    "sweep-55bf13c261-20261104",
+    "cs-3c55c45e-20261014",
+    "joetsu-raiden-20261016"
+  ],
+  "new_candidate_ids": [
+    "capture-seino-chat-review",
+    "capture-date-choice-review"
+  ],
+  "resolved_candidate_ids": [],
+  "excluded": [
+    {
+      "organization": "御坊市（さとふる）、品川区（さとふる）、光市（さとふる）",
+      "reason": "提供元の調査で、自組織は対象外と公表されたため。"
+    },
+    {
+      "organization": "国東市（アルカディア）、光地区消防組合、アプライド（EC-Next）、港区（RUNNET）、熊本大学",
+      "reason": "調査の結果、漏えいは確認されなかったと公表されたため。"
+    },
+    {
+      "organization": "港区、河北町（ふるさとチョイス）",
+      "reason": "現在のページはサービス再開の案内だけで、漏えいに触れた当初の本文を確認できないため。"
+    },
+    {
+      "organization": "延岡西日本マラソン（RUNNET）、九州女子大学（証明書発行サービス）",
+      "reason": "サービス停止の告知だけで、漏えいの可能性に触れていないため。"
+    },
+    {
+      "organization": "糸島市、宇和島市、大村市など",
+      "reason": "他組織の事案を受けた一般的な注意喚起のため。"
+    }
+  ],
+  "method": [
+    "Wikidataで公式サイトが登録されている国内の上場企業・自治体・大学等・病院を名簿とし、固定した乱数の種（20261213）で無作為に抽出した。海外企業3社を除いた237組織が対象。",
+    "各組織の公式サイトのお知らせ一覧を巡回し、同じドメインに限定した検索でも確認した。2026年10月1日から12月13日に公表された告知を、調査前の掲載5,903件と照合した。",
+    "捕捉率は、調査で見つけた掲載対象の告知のうち、調査前から掲載していた割合。期間外の告知と、本文を確認できない告知は計算に含めない。グループ会社が自社サイトだけで公表した事案も除いた。",
+    "「ふるさとチョイス」の告知は、調査で見つけた告知と掲載済みの記録の重なりから、双方が見逃した分を含む数も推定した（Chapmanの式）。"
+  ],
+  "limitations": [
+    "名簿は公式サイトがWikidataに登録された組織に限られ、知名度の低い組織や非上場企業、学校を含まない。非上場企業と学校の名簿は取得できず、測定していない。",
+    "大学等と病院は見つかった告知が計5件と少なく、率を評価できない。",
+    "消えた告知や巡回・検索の双方で見つからない告知があるため、実際の捕捉率は表の値より低い可能性がある。",
+    "巡回を拒否するサイトや応答しないサイトは、検索結果だけで確認した。"
+  ],
+  "report": "docs/research-2026-12-13-capture-rate.md",
+  "audit": "data/research-2026-12-13-capture-rate.json"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-96c21a54-20261014",
+  "organization": {
+    "name": "タカラスタンダード（佐川急便）",
+    "sector": "企業・団体"
+  },
+  "title": "配送委託先の佐川急便への不正アクセスで商品購入者の情報に流出の可能性",
+  "summary": "配送を委託する佐川急便が不正アクセスを受け、9月30日までの約100日間にオンラインショップとコールセンターで注文した顧客の情報が流出した可能性がある。自社の顧客が対象に含まれるかを確認している。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便株式会社",
+  "sources": [
+    {
+      "url": "https://www.takara-standard.co.jp/files/parts/20261015.pdf",
+      "type": "official",
+      "title": "配送委託先（佐川急便株式会社）における不正アクセスによる個人情報流出の可能性について",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

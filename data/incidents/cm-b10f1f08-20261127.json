@@ -1,0 +1,46 @@
+{
+  "id": "cm-b10f1f08-20261127",
+  "organization": {
+    "name": "近鉄グループホールディングス（KIPS-JCBカード）",
+    "sector": "企業・団体"
+  },
+  "title": "JCBが使う「KARTE」への不正アクセスでカード会員の管理コードに漏えいの可能性",
+  "summary": "ジェーシービーが利用する「KARTE」が不正アクセスを受け、「KIPS-JCBカード」の一部会員について、案内を識別するためのJCB社内の管理コードが漏えいした可能性がある。氏名・連絡先・カード番号は含まれない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": "2026-11-26",
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドの「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "管理コード"
+  ],
+  "related_vendor": "株式会社ジェーシービー（再委託先：株式会社プレイド）",
+  "sources": [
+    {
+      "url": "https://www.kintetsu.co.jp/group/Kips/pdf/info20261127.pdf",
+      "type": "official",
+      "title": "株式会社ジェーシービーが利用する外部システム「KARTE」への不正アクセスによる「KIPS-JCBカード」を保有されている一部お客さま情報漏えいの可能性について",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

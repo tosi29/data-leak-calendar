@@ -1,0 +1,51 @@
+{
+  "id": "cm-e3d4bf5a-20261022",
+  "organization": {
+    "name": "七飯町（ふるさとチョイス）",
+    "sector": "自治体"
+  },
+  "title": "「ふるさとチョイス」への不正アクセスで町への寄附者などの情報に漏えいの可能性",
+  "summary": "ふるさと納税サイト「ふるさとチョイス」（トラストバンク）が不正アクセスを受け、サイト会員の情報が流出した。町への寄附者の情報も含まれる可能性がある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税サイト「ふるさとチョイス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "町の寄附者分の件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "ハッシュ化されたパスワード",
+    "寄附控除試算額"
+  ],
+  "related_vendor": "株式会社トラストバンク",
+  "sources": [
+    {
+      "url": "https://furusato.town.nanae.hokkaido.jp/info/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%80%8C%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E3%83%81%E3%83%A7%E3%82%A4%E3%82%B9%E3%80%8D%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%A4%9C%E7%9F%A5/",
+      "type": "official",
+      "title": "【重要】「ふるさとチョイス」不正アクセス検知に伴うサービスの一時停止について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}
