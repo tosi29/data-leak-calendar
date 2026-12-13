@@ -1,0 +1,50 @@
+{
+  "id": "cm-081ac631-20261208",
+  "organization": {
+    "name": "ETIC.",
+    "sector": "企業・団体"
+  },
+  "title": "事業サイトのフォーム管理に使う「Studio」への不正アクセスで問い合わせ・申込フォームの利用者の情報に漏えいの可能性",
+  "summary": "事業サイトのフォーム管理に使う「Studio」が第三者の不正アクセスを受け、問い合わせ・申込フォームの利用者の情報が漏えいした可能性がある。事業ごとに件数を公表している。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "地域ベンチャー留学の問い合わせ404件など、フォーム別に公表。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "役職",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://etic.or.jp/news/2026/12/8106",
+      "type": "official",
+      "title": "「Studio」への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

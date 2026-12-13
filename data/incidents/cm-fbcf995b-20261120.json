@@ -1,0 +1,48 @@
+{
+  "id": "cm-fbcf995b-20261120",
+  "organization": {
+    "name": "愛媛県立中央病院（院内保育）",
+    "sector": "医療・福祉"
+  },
+  "title": "院内保育で使う「ルクミー」が利用する「KARTE」への不正アクセスで保護者などの情報に漏えいの可能性",
+  "summary": "院内保育で使う「ルクミー」が利用する「KARTE」が第三者の不正アクセスを受け、保護者などの情報が漏えいした可能性がある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ルクミー」を提供するユニファが利用する「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "保護者のメールアドレス",
+    "保護者の氏名",
+    "子どもの生年月日"
+  ],
+  "related_vendor": "ユニファ株式会社（再委託先：株式会社プレイド）",
+  "sources": [
+    {
+      "url": "https://www.eph.pref.ehime.jp/epch/news/post-27.html",
+      "type": "official",
+      "title": "「ルクミー」に関する個人情報漏えいについて（お知らせ）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

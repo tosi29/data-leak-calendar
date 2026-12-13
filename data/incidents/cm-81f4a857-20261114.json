@@ -1,0 +1,72 @@
+{
+  "id": "cm-81f4a857-20261114",
+  "organization": {
+    "name": "京阪ホテルズ＆リゾーツ",
+    "sector": "企業・団体"
+  },
+  "title": "LINE公式アカウントで使う「COMSBI」への不正アクセスで友だち登録者延べ8,740名の情報が流出",
+  "summary": "「THE THOUSAND KYOTO」と「京都センチュリーホテル」のLINE公式アカウントで使う「COMSBI」（ソニックムーブ）が不正アクセスを受け、登録者の情報が流出した。一部の人は氏名・電話番号・住所なども含まれる。",
+  "published_on": "2026-11-14",
+  "first_published_on": "2026-11-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ソニックムーブの「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2077,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "THE THOUSAND KYOTOの対象者。"
+    },
+    {
+      "count": 6663,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "京都センチュリーホテルの対象者。"
+    }
+  ],
+  "data_types": [
+    "LINEの表示名",
+    "プロフィール画像",
+    "LINEユーザーID",
+    "氏名（一部）",
+    "電話番号（一部）",
+    "住所（一部）",
+    "生年月日（一部）",
+    "性別（一部）"
+  ],
+  "related_vendor": "株式会社ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.keihanhotels-resorts.co.jp/wp-content/uploads/2026/11/COMSBI20261114-1.pdf",
+      "type": "official",
+      "title": "京阪ホテルズ＆リゾーツ：LINE公式アカウントで使う「COMSBI」への不正アクセスで友だち登録者延べ8,740名の情報が流出",
+      "published_on": "2026-11-14",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.keihanhotels-resorts.co.jp/wp-content/uploads/2026/11/COMSBI20261120.pdf",
+      "type": "official",
+      "title": "お客さま情報の流出に関するお詫びとお知らせ（確定報）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "確定報で、THE THOUSAND KYOTOは2,077名、京都センチュリーホテルは6,663名と公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "提供元の事案と対象が重複する。"
+}

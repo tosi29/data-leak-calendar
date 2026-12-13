@@ -1,0 +1,51 @@
+{
+  "id": "cm-5034e3f0-20261109",
+  "organization": {
+    "name": "住友セメントシステム開発",
+    "sector": "企業・団体"
+  },
+  "title": "メールマガジンの配信に使う「ブラストメール」への不正アクセスで配信先1,459件の情報が漏えい",
+  "summary": "メールマガジンの配信に使う「ブラストメール」（ラクスライトクラウド）が不正アクセスを受け、過去に登録した配信先1,459件の情報の一部が漏えいした。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1459,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "過去に登録したメール配信先。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会社名",
+    "氏名",
+    "フリガナ（一部）",
+    "部署・役職名（一部）",
+    "住所（一部）"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.sumitem.co.jp/info/5009/",
+      "type": "official",
+      "title": "住友セメントシステム開発：メールマガジンの配信に使う「ブラストメール」への不正アクセスで配信先1,459件の情報が漏えい",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

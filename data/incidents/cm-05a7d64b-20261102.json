@@ -1,0 +1,46 @@
+{
+  "id": "cm-05a7d64b-20261102",
+  "organization": {
+    "name": "茅野市（さとふる）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税サイト「さとふる」が使う「Cuenote FC」への不正アクセスで寄附者などのメールアドレス980件が漏えい",
+  "summary": "ふるさと納税サイト「さとふる」が使う「Cuenote FC」が第三者の不正アクセスを受け、寄附者などのメールアドレス980件が漏えいした。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ユミルリンクの「Cuenote FC」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 980,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "寄附者などのメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社さとふる（委託先：ユミルリンク株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.chino.lg.jp/soshiki/chiikisenryaku/furusatonouzeiosirase.html",
+      "type": "official",
+      "title": "ふるさと納税寄附受付サイト及び関連システムにおける不正アクセスについて",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

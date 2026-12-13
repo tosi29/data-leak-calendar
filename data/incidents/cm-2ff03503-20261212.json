@@ -1,0 +1,49 @@
+{
+  "id": "cm-2ff03503-20261212",
+  "organization": {
+    "name": "ベネッセアートサイト直島（eventos）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインチケットの予約に使う「eventos」への不正アクセスで登録者362,004件の情報が漏えい",
+  "summary": "オンラインチケットの予約に使う「eventos」（bravesoft）が不正アクセスを受け、登録者の会員ID・メールアドレス・氏名などが漏えいした。",
+  "published_on": "2026-12-12",
+  "first_published_on": "2026-12-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "bravesoftの「eventos」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 362004,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "システムの登録者。"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "メールアドレス",
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://benesse-artsite.jp/news/20261212-3698.html",
+      "type": "official",
+      "title": "【重要】外部サービス「eventos」への不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

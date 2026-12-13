@@ -1,0 +1,46 @@
+{
+  "id": "cm-f5eee360-20261030",
+  "organization": {
+    "name": "TECH BEAT Shizuoka",
+    "sector": "企業・団体"
+  },
+  "title": "イベントの連絡に使う「ブラストメール」への不正アクセスで出展者・来場者などの情報約10,000人に漏えいの可能性",
+  "summary": "イベントの連絡に使う「ブラストメール」が第三者の不正アクセスを受け、出展者・来場者などの情報約10,000人が漏えいした可能性がある。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "出展者・協賛企業、学生ボランティア、来場者。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://techbeat.jp/news/post-629/",
+      "type": "official",
+      "title": "メール配信サービス「ブラストメール」への不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

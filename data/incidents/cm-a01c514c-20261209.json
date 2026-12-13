@@ -1,0 +1,51 @@
+{
+  "id": "cm-a01c514c-20261209",
+  "organization": {
+    "name": "千葉県（看護職員等向け研修・manaable）",
+    "sector": "自治体"
+  },
+  "title": "県看護協会への委託研修で使う「manaable」への不正アクセスで研修申込者などの情報5,497人に漏えいの可能性",
+  "summary": "県看護協会への委託研修で使う「manaable」が第三者の不正アクセスを受け、研修申込者などの情報5,497人が漏えいした可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "研修プラットフォーム「manaable」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5497,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "8事業の研修申込者などの延べ人数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.chiba.lg.jp/iryou/press/2026/mananaable.html",
+      "type": "official",
+      "title": "県の委託事業で利用している研修プラットフォームに対する不正アクセスによる個人情報等の漏えいの可能性について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

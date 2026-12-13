@@ -1,0 +1,50 @@
+{
+  "id": "cm-bd24bad1-20261208",
+  "organization": {
+    "name": "ヒルトン成田",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスでフォーム利用者の情報に漏えいの可能性",
+  "summary": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」が第三者の不正アクセスを受け、フォーム利用者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "フォームへの回答内容"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.hiltonnarita.jp/news/detail/184",
+      "type": "official",
+      "title": "【お詫びとお知らせ】当ホテルが利用する外部システムへの不正アクセスに伴う個人情報漏えいの可能性について (12/10更新)",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

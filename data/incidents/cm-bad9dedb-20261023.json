@@ -1,0 +1,53 @@
+{
+  "id": "cm-bad9dedb-20261023",
+  "organization": {
+    "name": "六本木レディースクリニック",
+    "sector": "医療・福祉"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "利用するメドレーの予約システム「アットリンク」が不正アクセスを受け、登録された利用者の情報が漏えいした。対象は最大787の医療機関に及ぶとされ、院の対象者数は公表されていない。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メドレーの「アットリンク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "誕生月日",
+    "メールアドレス",
+    "ログインID・パスワード",
+    "利用医療機関",
+    "利用登録日",
+    "最終来院日"
+  ],
+  "related_vendor": "株式会社メドレー",
+  "sources": [
+    {
+      "url": "https://www.sbc-ladies.com/",
+      "type": "official",
+      "title": "六本木レディースクリニック：予約システム「アットリンク」への不正アクセスで利用者の情報に漏えいの可能性",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（medley-atlink-20261015）と対象が重複する。"
+}

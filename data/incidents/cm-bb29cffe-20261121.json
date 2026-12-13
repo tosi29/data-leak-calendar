@@ -1,0 +1,50 @@
+{
+  "id": "cm-bb29cffe-20261121",
+  "organization": {
+    "name": "はんこ祭り",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理に使う「GoQSystem」への不正アクセスで注文者・届け先の情報151件が漏えい",
+  "summary": "受注管理に使う「GoQSystem」が第三者の不正アクセスを受け、注文者・届け先の情報151件が漏えいした。",
+  "published_on": "2026-11-21",
+  "first_published_on": "2026-11-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 151,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "注文の件数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.hankomaturi.com/view/news/20261121143353",
+      "type": "official",
+      "title": "【重要】GoQSystemへの不正アクセスによる個人情報漏えいのお詫びとお知らせ",
+      "published_on": "2026-11-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

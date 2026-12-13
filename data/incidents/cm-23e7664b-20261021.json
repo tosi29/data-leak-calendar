@@ -1,0 +1,50 @@
+{
+  "id": "cm-23e7664b-20261021",
+  "organization": {
+    "name": "福井市（電子回覧板「タウンデジボ」）",
+    "sector": "自治体"
+  },
+  "title": "電子回覧板のサイトが使う「Studio」への不正アクセスで問い合わせ者の情報に漏えいの可能性",
+  "summary": "電子回覧板「タウンデジボ」の公式サイトが使う「Studio」が不正アクセスを受け、問い合わせフォームから送られた情報が流出した可能性がある。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "所属名",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "株式会社永和システムマネジメント（利用サービス：Studio株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.fukui.lg.jp/kurasi/mati/jiti/p073486.html",
+      "type": "official",
+      "title": "Studio株式会社で発生した不正アクセスに伴う本市への影響について（電子回覧板）",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

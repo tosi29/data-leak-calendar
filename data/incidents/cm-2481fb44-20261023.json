@@ -1,0 +1,52 @@
+{
+  "id": "cm-2481fb44-20261023",
+  "organization": {
+    "name": "島根県（美保関セミナー）",
+    "sector": "自治体"
+  },
+  "title": "セミナー委託先サンケイリビング新聞社への不正アクセスで申込者136名の情報に漏えいの可能性",
+  "summary": "関係人口セミナーの運営を委託するサンケイリビング新聞社が不正アクセスを受け、申込者136名（同伴者50名を含む）の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サンケイリビング新聞社のサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 136,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "セミナーの申込者と同伴者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "メールアドレス",
+    "年齢",
+    "都道府県",
+    "性別",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社サンケイリビング新聞社",
+  "sources": [
+    {
+      "url": "https://www.pref.shimane.lg.jp/press_release/2026/x7ci69jeby8o.html",
+      "type": "official",
+      "title": "島根県：関係人口セミナー 「北前船で栄えた島根・松江の港町“美保関”の歴史と今」 委託事業者への不正アクセスによる個人情報漏洩の可能性について",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

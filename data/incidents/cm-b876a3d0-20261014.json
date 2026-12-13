@@ -1,0 +1,46 @@
+{
+  "id": "cm-b876a3d0-20261014",
+  "organization": {
+    "name": "国中消防指令センター（NET119）",
+    "sector": "自治体"
+  },
+  "title": "緊急通報システム「NET119」が使う「SpeeCAN RAIDEN」への不正アクセスで登録者の情報に漏えいの可能性",
+  "summary": "緊急通報システム「NET119」が使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、登録者の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "登録情報"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://kuninaka119.jp/%E3%83%86%E3%82%B9%E3%83%88/",
+      "type": "official",
+      "title": "【注意喚起】NET119システムへの不正アクセスについて",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

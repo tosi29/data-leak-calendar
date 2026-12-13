@@ -1,0 +1,51 @@
+{
+  "id": "cm-6e7ad6c0-20261204",
+  "organization": {
+    "name": "枚方市（伊加賀スポーツセンター・渚市民体育館）",
+    "sector": "自治体"
+  },
+  "title": "施設の運営管理に使う「BIZ MANAGER」への不正アクセスで会員などの情報46件に漏えいの可能性",
+  "summary": "施設の運営管理に使う「BIZ MANAGER」が第三者の不正アクセスを受け、会員などの情報46件が漏えいした可能性がある。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 46,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "伊加賀スポーツセンター45件、渚市民体育館1件。調査中の件数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "住所",
+    "保護者氏名"
+  ],
+  "related_vendor": "ミズノ株式会社／ミズノスポーツサービス株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000053/53559/261204.pdf",
+      "type": "official",
+      "title": "枚方市：施設の運営管理に使う「BIZ MANAGER」への不正アクセスで会員などの情報46件に漏えいの可能性",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

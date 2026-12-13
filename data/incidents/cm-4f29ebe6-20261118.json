@@ -1,0 +1,46 @@
+{
+  "id": "cm-4f29ebe6-20261118",
+  "organization": {
+    "name": "南足柄市（スマート申請システム）",
+    "sector": "自治体"
+  },
+  "title": "オンライン申請システムが使う「アララメッセージ」への不正アクセスで利用者のメールアドレス32件が漏えい",
+  "summary": "オンライン申請システムが使う「アララメッセージ」が第三者の不正アクセスを受け、利用者のメールアドレス32件が漏えいした。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 32,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者のメールアドレス。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社TKC（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "http://www.city.minamiashigara.kanagawa.jp/newsTopics/p09349.html",
+      "type": "official",
+      "title": "電子申請システムのメール配信サービスに関する不正アクセスについて",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-5c6b341e-20261020",
+  "organization": {
+    "name": "enechain",
+    "sector": "企業・団体"
+  },
+  "title": "サイトのフォーム管理に使う「Studio」への不正アクセスで問い合わせをした人の情報3,479件に漏えいの可能性",
+  "summary": "サイトのフォーム管理に使う「Studio」が第三者の不正アクセスを受け、問い合わせをした人の情報3,479件が漏えいした可能性がある。",
+  "published_on": "2026-10-20",
+  "first_published_on": "2026-10-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3479,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "フォームの送信件数。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "企業名",
+    "部署・役職",
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://enechain.co.jp/news/studio-incident-202610",
+      "type": "official",
+      "title": "Webサイト制作サービス「Studio」における不正アクセスについて",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

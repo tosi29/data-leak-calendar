@@ -1,0 +1,53 @@
+{
+  "id": "cm-9914e3ed-20261201",
+  "organization": {
+    "name": "手稲渓仁会病院",
+    "sector": "医療・福祉"
+  },
+  "title": "紹介患者用のWEB予約システムへの不正アクセスで予約者の情報に漏えいの可能性",
+  "summary": "メディカルノートの紹介患者用WEB予約サービスが不正アクセスを受け、利用時に入力された情報が漏えいした可能性がある。漏えいの有無は確認できていない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メディカルノートの予約サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "予約希望日時"
+  ],
+  "related_vendor": "株式会社メディカルノート",
+  "sources": [
+    {
+      "url": "https://www.keijinkai.com/teine/topics/10423/",
+      "type": "official",
+      "title": "手稲渓仁会病院：紹介患者用のWEB予約システムへの不正アクセスで予約者の情報に漏えいの可能性",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

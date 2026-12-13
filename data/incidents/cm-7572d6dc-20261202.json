@@ -1,0 +1,46 @@
+{
+  "id": "cm-7572d6dc-20261202",
+  "organization": {
+    "name": "国立音楽院",
+    "sector": "教育・研究"
+  },
+  "title": "公演のチケット販売に使う「teket」への不正アクセスで公演の申込者の情報52件が漏えい",
+  "summary": "公演のチケット販売に使う「teket」が第三者の不正アクセスを受け、公演の申込者の情報52件が漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電子チケットサービス「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 52,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "公演の申込者の情報。"
+    }
+  ],
+  "data_types": [
+    "申込者の情報"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.kma.co.jp/topic/post-51251",
+      "type": "official",
+      "title": "【続報】お客様の個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載は続報で、当初の公表日は確認できていない。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-dee0cb2b-20261007",
+  "organization": {
+    "name": "島田市（令和4年度職員採用試験）",
+    "sector": "自治体"
+  },
+  "title": "職員採用の動画選考に使った「ApplyNow」への不正アクセスで申込者などの情報113件が漏えい",
+  "summary": "職員採用の動画選考に使った「ApplyNow」が第三者の不正アクセスを受け、申込者などの情報113件が漏えいした。",
+  "published_on": "2026-10-07",
+  "first_published_on": "2026-10-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "採用サービス「ApplyNow」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 113,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "申込者などの情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "受付番号"
+  ],
+  "related_vendor": "株式会社ApplyNow",
+  "sources": [
+    {
+      "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/915543770.html",
+      "type": "official",
+      "title": "令和４年度島田市職員採用試験（Web動画による選考）申込者の個人情報漏えいについて（続報）",
+      "published_on": "2026-10-07",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

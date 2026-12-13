@@ -1,0 +1,51 @@
+{
+  "id": "cm-fa59333d-20261021",
+  "organization": {
+    "name": "太宰府市（ふるさとチョイス）",
+    "sector": "自治体"
+  },
+  "title": "「ふるさとチョイス」への不正アクセスで市への寄附者などの情報に漏えいの可能性",
+  "summary": "ふるさと納税サイト「ふるさとチョイス」（トラストバンク）が不正アクセスを受け、サイト利用者の情報が流出した。市への寄附者の情報も含まれる可能性がある。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税サイト「ふるさとチョイス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "ハッシュ化されたパスワード",
+    "寄附控除試算額"
+  ],
+  "related_vendor": "株式会社トラストバンク",
+  "sources": [
+    {
+      "url": "https://www.city.dazaifu.lg.jp/soshiki/2/51491.html",
+      "type": "official",
+      "title": "ふるさとチョイス 会員情報の流出に関する注意喚起",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

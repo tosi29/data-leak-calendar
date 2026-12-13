@@ -1,0 +1,50 @@
+{
+  "id": "cm-a21106b1-20261114",
+  "organization": {
+    "name": "八八（国産純粋はちみつ）",
+    "sector": "企業・団体"
+  },
+  "title": "発送を委託するオープンロジへの不正アクセスで届け先の情報に漏えいの可能性",
+  "summary": "商品の発送を委託するオープンロジが不正アクセスを受け、4月8日から11月8日までに依頼した出荷データの届け先情報が漏えいした可能性がある。",
+  "published_on": "2026-11-14",
+  "first_published_on": "2026-11-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "物流委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "商品情報"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://88honey.jp/blogs/news/openlogi-security-notice",
+      "type": "official",
+      "title": "【重要】配送委託先オープンロジへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-14",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cm-d3153b7a-20261015",
+  "organization": {
+    "name": "赤磐市（NET119・119RAIDEN）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアへの不正アクセスでNET119などの登録情報221件に漏えいの可能性",
+  "summary": "アルカディアの災害時情報サービスが不正アクセスを受け、NET119の登録者28件と119RAIDENの193件の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-11",
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 28,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "NET119の登録者。"
+    },
+    {
+      "count": 193,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "119RAIDENの登録先。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "年齢",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.akaiwa.lg.jp/material/files/group/4/202610152.pdf",
+      "type": "official",
+      "title": "赤磐市：アルカディアへの不正アクセスでNET119などの登録情報221件に漏えいの可能性",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

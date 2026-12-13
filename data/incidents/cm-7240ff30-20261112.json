@@ -1,0 +1,48 @@
+{
+  "id": "cm-7240ff30-20261112",
+  "organization": {
+    "name": "浅口市（Vitality浅口ウォーク）",
+    "sector": "自治体"
+  },
+  "title": "住友生命の委託先への不正アクセスでウォーキング事業の参加者1件の情報が漏えい",
+  "summary": "住友生命が業務を委託するNTTデータのシステムが不正アクセスを受け、昨年度の「Vitality浅口ウォーク」参加者1件の情報が漏えいした。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NTTデータのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "昨年度の参加者。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "会員番号"
+  ],
+  "related_vendor": "住友生命保険相互会社（委託先：株式会社NTTデータ）",
+  "sources": [
+    {
+      "url": "https://www.city.asakuchi.lg.jp/page/23348.html",
+      "type": "official",
+      "title": "Vitality浅口ウォークにおける情報漏えいについて",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

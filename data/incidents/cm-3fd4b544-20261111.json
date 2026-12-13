@@ -1,0 +1,46 @@
+{
+  "id": "cm-3fd4b544-20261111",
+  "organization": {
+    "name": "都城市",
+    "sector": "自治体"
+  },
+  "title": "移住フェアの案内メールを宛先欄で送り、最大640名のメールアドレスが流出",
+  "summary": "オンライン移住フェアの案内を11月9日に送った際、BCCとすべきところを宛先欄のまま送信し、移住相談登録者のメールアドレスが受信者間で見える状態になった。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-09",
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先欄とBCC欄の誤り。"
+  },
+  "impact": [
+    {
+      "count": 640,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "移住相談登録者。未到達分を含む。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/106/90877.html",
+      "type": "official",
+      "title": "電子メール誤送信におけるメールアドレス流出について",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

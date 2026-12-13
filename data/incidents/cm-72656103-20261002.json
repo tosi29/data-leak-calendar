@@ -1,0 +1,46 @@
+{
+  "id": "cm-72656103-20261002",
+  "organization": {
+    "name": "皆生シーサイドホテル 海の四季",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊予約者の情報に漏えいのおそれ",
+  "summary": "宿泊予約管理システム「TEMAIRAZU」が第三者による不正アクセスを受けた。宿泊予約者の情報が漏えいした可能性がある。9月21日までに予約し、同日以降に泊まる予約が対象とされる。",
+  "published_on": "2026-10-02",
+  "first_published_on": "2026-10-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表資料に記載がない。"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://kaike-seaside-hotel.co.jp/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e3%83%9b%e3%83%86%e3%83%ab%e3%81%aa%e3%82%89%e3%81%b3%e3%81%ab%e5%ae%bf%e6%b3%8a%e4%ba%88%e7%b4%84%e3%82%b5%e3%82%a4%e3%83%88%e3%82%92%e8%a3%85%e3%81%a3%e3%81%9f/",
+      "type": "official",
+      "title": "【重要】ホテルならびに宿泊予約サイトを装った不審なメッセージにご注意ください（システム提供元における情報流出について）",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（temairazu-20260928）と対象が重複する。"
+}

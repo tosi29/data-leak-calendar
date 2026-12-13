@@ -1,0 +1,56 @@
+{
+  "id": "cm-7a6effe2-20261119",
+  "organization": {
+    "name": "エムボックス",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理に使う「GoQSystem」への不正アクセスで注文者・届け先の情報7,509人が漏えい",
+  "summary": "受注管理に使う「GoQSystem」が第三者の不正アクセスを受け、注文者・届け先の情報7,509人が漏えいした。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7509,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象の顧客。"
+    },
+    {
+      "count": 7398,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "注文データ。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容"
+  ],
+  "related_vendor": "株式会社GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.mbox-inc.jp/news/tvrcda2tz/",
+      "type": "official",
+      "title": "外部受注管理システム「GoQSystem」への不正アクセスによるお客様個人情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

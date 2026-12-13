@@ -1,0 +1,46 @@
+{
+  "id": "cm-cc3ee54d-20261013",
+  "organization": {
+    "name": "三笠市（消防職員・団員の招集システム）",
+    "sector": "自治体"
+  },
+  "title": "消防職員・団員の招集に使う「SpeeCAN RAIDEN」への不正アクセスで消防職員・団員などの情報107人に漏えいの可能性",
+  "summary": "消防職員・団員の招集に使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、消防職員・団員などの情報107人が漏えいした可能性がある。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 107,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "消防職員34名、消防団員70名、元消防団員3名。"
+    }
+  ],
+  "data_types": [
+    "登録情報"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.mikasa.hokkaido.jp/hotnews/detail/00017996.html",
+      "type": "official",
+      "title": "消防職員・消防団員を招集するシステム等における個人情報漏洩の可能性について",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

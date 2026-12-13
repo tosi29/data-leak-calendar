@@ -1,0 +1,46 @@
+{
+  "id": "cm-61eb51e5-20261026",
+  "organization": {
+    "name": "諏訪市（旅先納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税サイト「旅先納税」が使う「ブラストメール」への不正アクセスで配信先の情報288件が漏えい",
+  "summary": "ふるさと納税サイト「旅先納税」が使う「ブラストメール」が第三者の不正アクセスを受け、配信先の情報288件が漏えいした。",
+  "published_on": "2026-10-26",
+  "first_published_on": "2026-10-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 288,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "提供元が確認した配信先の件数。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ギフティ（委託先：株式会社ラクスライトクラウド）",
+  "sources": [
+    {
+      "url": "https://www.city.suwa.lg.jp/site/furusatotax/86502.html",
+      "type": "official",
+      "title": "【重要】【続報】「旅先納税」に関連する不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-26",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

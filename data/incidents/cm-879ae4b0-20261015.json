@@ -1,0 +1,46 @@
+{
+  "id": "cm-879ae4b0-20261015",
+  "organization": {
+    "name": "御浜町（防災行政無線メール）",
+    "sector": "自治体"
+  },
+  "title": "防災行政無線のメール配信に使う「SpeeCAN RAIDEN」への不正アクセスで登録されたメールアドレスに漏えいの可能性",
+  "summary": "防災行政無線のメール配信に使う「SpeeCAN RAIDEN」が第三者の不正アクセスを受け、登録されたメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-10-15",
+  "first_published_on": "2026-10-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "http://www.town.mihama.mie.jp/soshikikarasagasu/somuka/kurashinojoho/3/1829.html",
+      "type": "official",
+      "title": "防災行政無線メール配信事業者への不正アクセスによる個人情報漏洩の可能性について",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-86ab1a9d-20261105",
+  "organization": {
+    "name": "奄美市（アソビュー！ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "「アソビュー！ふるさと納税」が使う「アララメッセージ」への不正アクセスで寄附者などの情報28件に漏えいの可能性",
+  "summary": "「アソビュー！ふるさと納税」が使う「アララメッセージ」が第三者の不正アクセスを受け、寄附者などの情報28件が漏えいした可能性がある。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 28,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "市への寄附に関連する延べ件数。精査中。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID",
+    "氏名",
+    "性別",
+    "生年月日"
+  ],
+  "related_vendor": "アソビュー株式会社（委託先：アララ株式会社）",
+  "sources": [
+    {
+      "url": "https://www.city.amami.lg.jp/pjsenryaku/kifu/202611asoview.html",
+      "type": "official",
+      "title": "「アソビュー！ふるさと納税」が使用するメール送信サービスにおける個人情報漏えいの可能性について",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}

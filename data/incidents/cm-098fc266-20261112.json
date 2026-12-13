@@ -1,0 +1,50 @@
+{
+  "id": "cm-098fc266-20261112",
+  "organization": {
+    "name": "青二プロダクション（AONI STORE）",
+    "sector": "企業・団体"
+  },
+  "title": "発送を委託するオープンロジへの不正アクセスで届け先の情報に漏えいの可能性",
+  "summary": "商品の発送を委託するオープンロジが不正アクセスを受け、4月8日から11月8日までに依頼した出荷データの届け先情報が漏えいした可能性がある。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "物流委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "商品情報"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://store.aoni.co.jp/blogs/news/personal-information-notice-20261112",
+      "type": "official",
+      "title": "物流委託者への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

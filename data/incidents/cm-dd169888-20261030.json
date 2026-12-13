@@ -1,0 +1,51 @@
+{
+  "id": "cm-dd169888-20261030",
+  "organization": {
+    "name": "品川区（ふるさとチョイス）",
+    "sector": "自治体"
+  },
+  "title": "「ふるさとチョイス」への不正アクセスで区への寄附者などの情報に漏えいの可能性",
+  "summary": "ふるさと納税サイト「ふるさとチョイス」（トラストバンク）が不正アクセスを受け、サイト利用者の情報が流出した。区への寄附者の情報も含まれる可能性がある。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税サイト「ふるさとチョイス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "ハッシュ化されたパスワード",
+    "寄附控除試算額"
+  ],
+  "related_vendor": "株式会社トラストバンク",
+  "sources": [
+    {
+      "url": "https://www.city.shinagawa.tokyo.jp/kurashi/zeikin/1009363/1011744.html",
+      "type": "official",
+      "title": "「ふるさとチョイス」の個人情報流出に伴う注意喚起",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}
