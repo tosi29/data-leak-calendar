@@ -4,14 +4,14 @@
     "name": "Mizkan（ミツカン365）",
     "sector": "企業・団体"
   },
-  "title": "コミュニティサイトへの不正アクセスで487名の会員情報が改ざん、うち29名の顧客ID・メールアドレスが漏えい",
-  "summary": "コミュニティサイトへの不正アクセスで487名の会員情報が改ざん、うち29名の顧客ID・メールアドレスが漏えい。",
+  "title": "コミュニティサイトへの不正アクセスで3,437名のレシピ登録情報と29名の顧客ID・メールアドレスが漏えい",
+  "summary": "コミュニティサイト「ミツカン365」への不正アクセスで、非公開の「Myクックリスト」3,437名分の登録情報と、29名の顧客ID・メールアドレスなどが漏えいした。501名はニックネームやアイコンを改ざんされた。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": "2026-10-30",
   "detected_on": "2026-11-02",
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-11-17",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,23 +22,30 @@
   },
   "impact": [
     {
+      "count": 3437,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "非公開の「Myクックリスト」の登録情報が漏えいした会員。"
+    },
+    {
       "count": 29,
       "unit": "people",
       "qualifier": "exact",
       "description": "顧客ID・メールアドレスが漏えいした会員。"
     },
     {
-      "count": 487,
+      "count": 501,
       "unit": "people",
       "qualifier": "exact",
-      "description": "ニックネーム・アイコンを改ざんされた会員（上記29名を含む）。"
+      "description": "ニックネーム・アイコンを改ざんされた会員（上記29名と、3,437名のうち74名を含む）。"
     }
   ],
   "data_types": [
     "顧客ID",
     "メールアドレス",
     "特典交換回数",
-    "キャンペーン応募回数"
+    "キャンペーン応募回数",
+    "Myクックリストの登録情報"
   ],
   "related_vendor": null,
   "sources": [
@@ -48,8 +55,21 @@
       "title": "「ミツカン365」への不正アクセスに伴うお客様情報の改ざん・漏えいに関するお詫びとお知らせ",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase19.pdf",
+      "type": "official",
+      "title": "（第2報）「ミツカン365」への不正アクセスに伴うお客様情報の改ざん・漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-17",
+      "summary": "第2報で、非公開の「Myクックリスト」3,437名分の漏えいを追加し、改ざんの対象を501名に訂正。",
+      "source_index": 1
+    }
+  ],
   "notes": "パスワード・氏名・住所・電話番号・カード情報の漏えいは未確認。本サイトを停止し、公式通販等も予防的に停止。10月23日の問い合わせフォームの事案とは別。"
 }

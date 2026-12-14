@@ -1,0 +1,61 @@
+{
+  "id": "cm-34498c2e-20261211",
+  "organization": {
+    "name": "Preferred Networks",
+    "sector": "企業・団体"
+  },
+  "title": "開発者向けシステムへの不正アクセスで顧客情報を含むソースコードなどが漏えいした可能性",
+  "summary": "開発者向けシステムのアカウントが不正に取得され、12月10日から情報を取得された。顧客情報を含むソースコードとファイルの一部が漏えいしたか、漏えいした可能性がある。法人向けの「PFCP」と「プリロカ」は提供を停止した。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "不正に取得された開発者向けシステムのアカウントによる第三者の不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "顧客情報",
+    "ソースコード",
+    "ファイル"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.preferred.jp/ja/news/pr20261211",
+      "type": "official",
+      "title": "当社システムへの不正アクセスに関するお知らせ（第１報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/news/pr20261214",
+      "type": "official",
+      "title": "当社システムへの不正アクセスに関するお知らせ（第２報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第2報で、侵入の経緯と、商用環境への侵入を確認したのは「PFCP」と「プリロカ」の2つであることを公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-30d17bb7-20261214",
+  "organization": {
+    "name": "リベロ（社宅ラクっとNAVI）",
+    "sector": "企業・団体"
+  },
+  "title": "「社宅ラクっとNAVI」の従業員向けマイページへの不正アクセスで4,558名の電話番号などが漏えい",
+  "summary": "従業員向けマイページのプログラムの不備が8月13日に悪用され、4,558名の電話番号と、うち4,365名のメールアドレスが取得された。脆弱性診断での指摘を受けて過去の記録を調べ、12月9日に判明した。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-13",
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "マイページのプログラムの不備を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4558,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "電話番号。うち4,365名はメールアドレスも含む。"
+    }
+  ],
+  "data_types": [
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261214596253.pdf",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

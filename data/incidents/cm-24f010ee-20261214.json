@@ -1,0 +1,55 @@
+{
+  "id": "cm-24f010ee-20261214",
+  "organization": {
+    "name": "ラコステ ジャパン",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインストアへの不正アクセスで購入者26,701名の情報が漏えい",
+  "summary": "オンラインストアで2011年5月から2026年11月1日までに商品を購入した26,701名の氏名・住所・電話番号などが漏えいした。約99％は2011年から2013年の注文。19,612名はカード番号下4桁などを含み、8件はセキュリティコードも漏えいした。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "オンラインストアへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 26701,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "うち19,612名はクレジットカード情報の一部を含む。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会員ID",
+    "購入商品",
+    "カード番号下4桁・名義人名",
+    "セキュリティコード（8件）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.lacoste.jp/important-annoucement",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

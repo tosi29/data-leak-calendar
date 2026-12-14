@@ -4,14 +4,14 @@
     "name": "テレビ東京（テレ東BIZ）",
     "sector": "企業・団体"
   },
-  "title": "メール配信業務等を委託する「KARTE」への不正アクセスで「テレ東BIZ」会員等の個人情報の一部が漏えいした可能性",
-  "summary": "メール配信業務等を委託する「KARTE」への不正アクセスで「テレ東BIZ」会員等の個人情報の一部が漏えいした可能性。",
+  "title": "メール配信業務等を委託する「KARTE」への不正アクセスで「テレビ東京ID」登録者最大628,212件の情報が漏えいした可能性",
+  "summary": "「テレ東BIZ」のメール配信業務等を委託する「KARTE」が不正アクセスを受け、「テレビ東京ID」登録者のメールアドレス最大628,212件が漏えいした可能性がある。うち最大599,807件は氏名も含む。",
   "published_on": "2026-11-16",
   "first_published_on": "2026-11-16",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-16",
+  "updated_on": "2026-12-02",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,17 +22,17 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 628212,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "テレビ東京IDの登録者の情報。件数はプレイドが精査中。"
+      "qualifier": "maximum",
+      "description": "「テレビ東京ID」登録者のメールアドレス。うち最大599,807件は氏名も含む。ほかに個人と紐づかない生年月日・性別510,318件。"
     }
   ],
   "data_types": [
-    "氏名",
     "メールアドレス",
-    "ユーザーID",
-    "視聴履歴"
+    "氏名",
+    "生年月日",
+    "性別"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -42,8 +42,21 @@
       "title": "【重要なお知らせ】経済動画配信サービス「テレ東BIZ」のメール配信業務等を委託してい",
       "published_on": "2026-11-16",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/kaisha/pdf/20261202_.pdf",
+      "type": "official",
+      "title": "【重要なお知らせ】経済動画配信サービス「テレ東BIZ」のメール配信業務等を委託している外部サービス・KARTEへの不正アクセスについて（第2報）",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "第2報で、漏えいした可能性のある件数を最大628,212件と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

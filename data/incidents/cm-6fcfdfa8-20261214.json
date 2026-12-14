@@ -1,0 +1,56 @@
+{
+  "id": "cm-6fcfdfa8-20261214",
+  "organization": {
+    "name": "リクルート（じゃらんnet・じゃらんレンタカー）",
+    "sector": "企業・団体"
+  },
+  "title": "「じゃらんnet」の関連システムへの不正アクセスで会員最大4,559人の情報に漏えいの可能性",
+  "summary": "「じゃらんレンタカー」への不審なアクセスを12月10日に検知し、関連システムへの不正アクセスを確認した。予約した会員最大4,559人のメールアドレスや予約情報、うち最大3,524人の氏名・住所など、最大2,490人のカード番号の一部・有効期限などが漏えいした可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-14",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "関連システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4559,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "うち最大3,524人は氏名・住所など、最大2,490人はクレジットカード情報の一部も対象。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ニックネーム",
+    "会員ランク",
+    "予約情報",
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "カード番号の一部",
+    "カードの有効期限",
+    "カード名義"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.traicy.com/posts/20261214396374/",
+      "type": "news",
+      "title": "リクルート、じゃらんnetに不正アクセス 最大4,559人分の個人情報漏えいの可能性",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

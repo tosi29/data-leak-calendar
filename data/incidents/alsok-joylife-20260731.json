@@ -4,8 +4,8 @@
     "name": "ALSOKジョイライフ",
     "sector": "企業・団体"
   },
-  "title": "施設入居者情報134件を閲覧された可能性",
-  "summary": "ベルパージュ奈良あやめ池の端末が不正な遠隔操作を受け、入居者の個人情報を閲覧された可能性があると公表した。",
+  "title": "施設の端末への不正アクセスで入居者情報134件の流出を調査、流出を示す事実は確認されず",
+  "summary": "「ベルパージュ奈良あやめ池」の端末が7月4日に不正アクセスを受け、入居者情報134件が閲覧された可能性を公表した。外部専門事業者による調査の結果、個人情報の流出を示す事実は確認されなかった。",
   "published_on": "2026-07-31",
   "first_published_on": "2026-07-31",
   "publication_kind": "initial",
@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-10-18",
   "incident_type": "attack",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "impact": [
     {
       "count": 134,
@@ -44,10 +44,23 @@
       "type": "official",
       "published_on": "2026-07-31",
       "checked_on": "2026-10-18"
+    },
+    {
+      "url": "https://joylife.alsok.co.jp/files/optionallink/00006134_file.pdf",
+      "type": "official",
+      "title": "外部からの不正アクセスに伴う個人情報漏えいの可能性に関する調査結果のご報告",
+      "published_on": "2026-10-01",
+      "checked_on": "2026-12-14"
     }
   ],
   "notes": "",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-01",
+      "summary": "調査結果を公表。外部専門事業者の調査で、個人情報の流出を示す事実は確認されなかった。",
+      "source_index": 1
+    }
+  ],
   "verification": "official",
   "related_vendor": null
 }

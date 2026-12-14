@@ -4,8 +4,8 @@
     "name": "イズミ",
     "sector": "企業・団体"
   },
-  "title": "メール配信基盤への不正アクセスに伴う情報漏えいの可能性",
-  "summary": "委託先が利用するIDCフロンティアの環境への不正アクセスにより、メール配信に用いる情報が漏えいした可能性。実際の漏えいは未確認。",
+  "title": "メール配信基盤への不正アクセスで顧客の氏名・メールアドレスの漏えいを調査、流出はなかったと判断",
+  "summary": "「ゆめオンライン」「ゆめデリバリー」のメールマガジン配信基盤を提供するIDCフロンティアへの不正アクセスで、顧客の氏名とメールアドレスが漏えいした可能性を公表した。その後、同社が外部への流出はなかったと判断した。",
   "published_on": "2026-10-14",
   "first_published_on": "2026-10-14",
   "publication_kind": "initial",
@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-10-20",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -40,8 +40,21 @@
       "title": "メール配信基盤への不正アクセスに伴う情報漏えいの可能性",
       "published_on": "2026-10-14",
       "checked_on": "2026-10-20"
+    },
+    {
+      "url": "https://www.izumi.co.jp/news_release/assets/1009fd34c5a2ee0f13fd599c84c3a7f2_1.pdf",
+      "type": "official",
+      "title": "IDC フロンティア社で発生した不正アクセスに伴うメールアドレス等の漏えいの可能性につきまして（第二報）",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-16",
+      "summary": "第二報で、提供元のIDCフロンティアが外部への流出はなかったと判断したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "配信基盤提供元や他の利用組織の件数との重複を含み得るため合算しない。"
 }

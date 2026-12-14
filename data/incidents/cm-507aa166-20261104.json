@@ -1,0 +1,65 @@
+{
+  "id": "cm-507aa166-20261104",
+  "organization": {
+    "name": "共栄火災海上保険（ロードサービス）",
+    "sector": "企業・団体"
+  },
+  "title": "ロードサービスの委託先プレステージ・コアソリューションへの不正アクセスで最大延べ約96万件の情報に漏えいの可能性",
+  "summary": "ロードサービスの受付・手配を委託するプレステージ・コアソリューションの業務システムが不正アクセスを受け、最大延べ約96万件の氏名・電話番号・住所・車両情報・証券番号・受付情報などが漏えいした可能性がある。口座情報52件を含む。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先の業務システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 960000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "延べ件数。重複を含み、精査により減る見込み。うち口座情報52件。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "住所",
+    "車両情報",
+    "証券番号",
+    "ロードサービスの受付情報",
+    "口座情報"
+  ],
+  "related_vendor": "株式会社プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.kyoeikasai.co.jp/info/info20261104.pdf",
+      "type": "official",
+      "title": "当社業務委託先の業務システムへの不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://www.kyoeikasai.co.jp/info/info20261127.pdf",
+      "type": "official",
+      "title": "当社業務委託先の業務システムへの不正アクセスによるお客さま情報漏えいについて（第二報）",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "第二報で、漏えいした可能性のある情報を最大延べ約96万件と公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "提供元の事案と対象が重複する。5月12日公表の新日本検定協会の事案とは別。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "cm-f2700ba1-20261214",
+  "organization": {
+    "name": "長岡市（えちご川口温泉）",
+    "sector": "自治体"
+  },
+  "title": "温泉施設の予約フォームに使うアクティバリューズのサービスへの不正アクセスで475件に漏えいの可能性",
+  "summary": "指定管理施設「えちご川口温泉」の予約フォームに使うアクティバリューズのサービスが12月5日に不正アクセスを受け、貸切風呂385件と岩盤浴・サウナ90件の予約者の氏名・電話番号・メールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-14",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムのアクセス制御の不備を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 475,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "7月1日から12月5日までの予約。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://mediadogs.jp/2026/12/14/echigo-kawaguchi-onsen-reservation-leak/",
+      "type": "news",
+      "title": "長岡市の「えちご川口温泉」予約フォームに不正アクセス、475件の個人情報が漏えいの可能性 貸切風呂・岩盤浴の予約者が対象、確かめ方と問い合わせ先",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://www.niigata-nippo.co.jp/articles/-/961200",
+      "type": "news",
+      "title": "長岡「えちご川口温泉」で個人情報漏えいか…予約フォームに不正アクセス",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

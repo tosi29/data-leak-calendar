@@ -1,0 +1,56 @@
+{
+  "id": "cm-69ffe372-20261214",
+  "organization": {
+    "name": "デンサン",
+    "sector": "企業・団体"
+  },
+  "title": "不正アクセスで口座振替などのデータ伝送業務の情報348,329件が漏えい",
+  "summary": "サーバーが不正アクセスを受け、データ伝送業務の金融機関名・口座番号・名義カナ・振替金額など348,329件（最大約91,000人分）と、医療機関向けシステムの患者情報2件が漏えいした。暗証番号や診療内容は含まれていない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 348329,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "データ伝送業務の情報（最大約91,000人分）。ほかに医療機関向けシステムの2件。"
+    }
+  ],
+  "data_types": [
+    "金融機関名",
+    "支店名",
+    "預金種別",
+    "口座番号",
+    "口座名義（カナ）",
+    "振替金額",
+    "摘要",
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報等の漏えいに関するお詫びとご報告",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

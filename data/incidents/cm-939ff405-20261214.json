@@ -1,0 +1,58 @@
+{
+  "id": "cm-939ff405-20261214",
+  "organization": {
+    "name": "ひとまいる（カクヤスネットショッピング）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイト「カクヤスネットショッピング」への不正アクセスで1,291,116アカウントの情報が漏えい",
+  "summary": "顧客情報を管理するシステムのプログラムの不備が12月11日に悪用され、1,291,116アカウントの氏名・生年月日・性別・住所・電話番号・メールアドレスが漏えいした。パスワードやクレジットカード情報は漏えいしていない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-11",
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "顧客情報を管理するシステムのプログラムの不備を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1291116,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.hitomile.co.jp/topics/20261214_notice.html",
+      "type": "official",
+      "title": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261214596368.pdf",
+      "type": "official",
+      "title": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

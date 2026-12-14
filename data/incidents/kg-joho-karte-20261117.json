@@ -4,14 +4,14 @@
     "name": "KG情報",
     "sector": "企業・団体"
   },
-  "title": "「賃貸スタイル」などで使う「KARTE」への不正アクセスで検証用環境のテストデータに含まれる従業員の情報が漏えい",
-  "summary": "「賃貸スタイル」などで使う「KARTE」への不正アクセスで検証用環境のテストデータに含まれる従業員の情報が漏えい。",
+  "title": "「賃貸スタイル」などで使う「KARTE」への不正アクセスで従業員など関係者の情報が漏えい",
+  "summary": "「賃貸スタイル」などで使う「KARTE」が不正アクセスを受け、管理画面のアカウント情報21件など、従業員と業務委託先の関係者の氏名・メールアドレスなどが漏えいした。顧客の個人情報は漏えいしていない。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-25",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,14 +22,30 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "検証用環境のテストデータに含まれていた従業員の情報。顧客の個人情報の漏えいは確認されていない。"
+      "count": 21,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "本番環境の管理画面アカウント情報。"
+    },
+    {
+      "count": 34,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "本番環境の通知先・設定等に含まれるメールアドレス（検証環境との重複を含む）。"
+    },
+    {
+      "count": 15,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "検証環境のメールアドレス（テストデータ6件、管理画面アカウント等9件）。"
     }
   ],
   "data_types": [
-    "従業員の情報"
+    "氏名",
+    "会社名",
+    "電話番号",
+    "ログインID",
+    "メールアドレス"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -39,8 +55,21 @@
       "title": "当社への影響と調査状況について（第一報）",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://www.kg-net.co.jp/upload/Ir/2026_11/6SXgvprlq6JaewN1j75z30SVddv6jRAVXWzWVZeD.pdf",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに関する調査完了および最終ご報告（第三報）",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "最終報で、顧客の個人情報の漏えいはなく、漏えいは従業員・業務委託先など関係者の情報に限られると公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

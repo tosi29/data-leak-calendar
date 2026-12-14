@@ -4,16 +4,16 @@
     "name": "Aoba-BBT（AirCampus）",
     "sector": "企業・団体"
   },
-  "title": "学習システム「AirCampus」のクラウドサーバーへの不正アクセスで利用者の氏名・メールアドレスが閲覧された可能性",
-  "summary": "遠隔教育システム「AirCampus」のクラウドサーバーが12月10日に不正アクセスを受け、管理用の認証情報が窃取された。一部利用者の氏名・メールアドレスが閲覧された可能性があり、件数は調査中。",
+  "title": "学習システム「AirCampus」のクラウドサーバーへの不正アクセスで利用者の個人情報が流出",
+  "summary": "遠隔教育システム「AirCampus」などのクラウドサーバーが12月9日深夜から10日朝にかけて不正アクセスを受け、利用者のログインID・氏名・メールアドレスなどが流出した。一部は会社名や過去のパスワードを含む。人数は調査中。",
   "published_on": "2026-12-10",
   "first_published_on": "2026-12-10",
   "publication_kind": "initial",
   "occurred_on": "2026-12-10",
   "detected_on": null,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-14",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "credentials",
@@ -29,8 +29,11 @@
     }
   ],
   "data_types": [
+    "ログインID",
     "氏名",
-    "メールアドレス"
+    "メールアドレス",
+    "会社名（一部）",
+    "過去のパスワード（一部）"
   ],
   "related_vendor": null,
   "sources": [
@@ -54,6 +57,13 @@
       "title": "当社システムへの不正アクセスに関するお知らせ（第一報）（適時開示）",
       "published_on": "2026-12-11",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://aoba-bbt.com/news/topics/6378/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスに関するお知らせとお詫び（第三報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -61,6 +71,11 @@
       "date": "2026-12-11",
       "summary": "第2報で、管理用の認証情報の窃取と、一部利用者の氏名・メールアドレスが閲覧された可能性を公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "第三報で、個人情報の一部の流出を確認したと公表。グループのオンライン英会話でも不正アクセスを確認。",
+      "source_index": 3
     }
   ],
   "notes": ""

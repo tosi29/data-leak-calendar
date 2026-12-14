@@ -4,16 +4,16 @@
     "name": "ホウライ",
     "sector": "企業・団体"
   },
-  "title": "メール会員情報最大75,140件が流出した可能性",
-  "summary": "ブラストメールへの不正アクセスに伴い、複数の会員リストに登録された氏名・メールアドレス等の流出可能性を公表。",
+  "title": "メール配信に使う「ブラストメール」への不正アクセスで会員情報最大75,140件を調査、漏えいはなかったと確認",
+  "summary": "メール配信に使う「ブラストメール」が不正アクセスを受け、会員情報最大75,140件が流出した可能性を公表した。委託先の外部専門機関を交えた調査の結果、漏えいはなかったことを確認した。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-23",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-11-12",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -42,9 +42,22 @@
       "title": "メール会員情報最大75,140件が流出した可能性",
       "published_on": "2026-10-23",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.horai-kk.co.jp/topics/info_20261112_news.pdf",
+      "type": "official",
+      "title": "外部メール配信サービスへの不正アクセスに関する調査結果について（お客様情報の漏えいがないことの確認）",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-12",
+      "summary": "委託先の外部専門機関を交えた調査により、会員情報の漏えいはなかったことを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "10,000件・65,000件・140件の3つの配信先リストの合計。流出有無や実際の件数は確認中。",
   "vendors": [
     {

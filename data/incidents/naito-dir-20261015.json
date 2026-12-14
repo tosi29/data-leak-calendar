@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": "2026-10-14",
   "detected_on": null,
-  "updated_on": "2026-10-21",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -45,8 +45,21 @@
       "title": "大和総研：当社運用システムへの不正アクセスによる個人情報漏えいの可能性について",
       "published_on": "2026-10-15",
       "checked_on": "2026-10-21"
+    },
+    {
+      "url": "https://www.dir.co.jp/release/2026121401.pdf",
+      "type": "official",
+      "title": "当社運用システムへの不正アクセスに関する調査結果について（最終報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "運用を受託する大和総研が最終報を公表。外部への流出を示す事実は確認されず、最大631名は漏えいの可能性があるとの扱いを維持。",
+      "source_index": 1
+    }
+  ],
   "notes": "内藤証券のPDFは403だったが運用受託先の公式PDFを取得。対象は10月14日4時46分～6時56分のログイン者。資産状況や取引内容を保管する業務用DBには侵害・取得の痕跡なし。"
 }

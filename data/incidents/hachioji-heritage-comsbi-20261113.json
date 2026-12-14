@@ -4,16 +4,16 @@
     "name": "八王子市（八王子日本遺産PRキャンペーン）",
     "sector": "自治体"
   },
-  "title": "令和4年度「八王子日本遺産PRキャンペーン」で使った「COMSBI」への不正アクセスで参加者最大1,947件の情報が漏えいした可能性",
-  "summary": "令和4年度「八王子日本遺産PRキャンペーン」で使った「COMSBI」への不正アクセスで参加者最大1,947件の情報が漏えいした可能性。",
+  "title": "令和4年度「八王子日本遺産PRキャンペーン」で使った「COMSBI」への不正アクセスで参加者1,947名の情報が漏えい",
+  "summary": "令和4年度の「八王子日本遺産PRキャンペーン」で使った「COMSBI」が不正アクセスを受け、参加者1,947名のLINEの表示名やユーザー識別子などが漏えいした。うち278件は電話番号と住所、70件はメールアドレスを含む。事業終了後に依頼した削除が行われていなかった。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-20",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -23,16 +23,21 @@
   "impact": [
     {
       "count": 1947,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "参加者の氏名・住所・電話番号・LINEアカウント情報等。"
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "LINEの表示名・プロフィール画像・ユーザー識別子。一部は氏名69件、電話番号278件、住所278件、メールアドレス70件などを含む。"
     }
   ],
   "data_types": [
+    "LINEの表示名",
+    "プロフィール画像",
+    "ユーザー識別子",
     "氏名",
-    "住所",
     "電話番号",
-    "LINEアカウント情報"
+    "住所",
+    "メールアドレス",
+    "生年月日",
+    "性別"
   ],
   "related_vendor": "株式会社ソニックムーブ",
   "sources": [
@@ -42,8 +47,21 @@
       "title": "令和4年度事業「八王子日本遺産PRキャンペーン」における利用者の個人情報漏えいの可能性について（第1報）",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/shisei/001/001/009/001/p033364_d/fil/081120c.pdf",
+      "type": "official",
+      "title": "令和４年度事業「八王子日本遺産ＰＲキャンペーン」における参加者の個人情報漏えいについて（第２報）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "第2報で、参加者1,947名の情報の漏えいを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

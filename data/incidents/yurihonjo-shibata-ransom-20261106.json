@@ -4,14 +4,14 @@
     "name": "由利本荘市",
     "sector": "自治体"
   },
-  "title": "測量設計の委託先柴田工事調査へのランサムウェア攻撃で委託業務2件の個人情報に漏えいのおそれ",
+  "title": "測量設計の委託先柴田工事調査へのランサムウェア攻撃で延べ24人の個人情報に漏えいのおそれ",
   "summary": "測量設計の委託先柴田工事調査へのランサムウェア攻撃で委託業務2件の個人情報に漏えいのおそれ。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-03",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,13 +22,17 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "令和3～8年度発注の家屋等事前調査・補償調査2件。詳細は調査中。"
+      "count": 24,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "家屋等の事前調査・補償調査2件の対象者（延べ）。"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
   "related_vendor": "柴田工事調査",
   "sources": [
     {
@@ -36,9 +40,15 @@
       "type": "official",
       "title": "個人情報の漏えいの恐れと注意喚起について",
       "published_on": "2026-11-06",
-      "checked_on": "2026-11-09"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "対象を延べ24人の氏名・住所・電話番号と公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "流出・不正利用の事実は確認されていない。"
 }

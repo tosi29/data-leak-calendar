@@ -4,16 +4,16 @@
     "name": "福島県（ふくしま健民アプリ）",
     "sector": "自治体"
   },
-  "title": "健康アプリ「kencom」への不正アクセスで利用者への影響を調査",
-  "summary": "利用する健康アプリ「kencom」が12月4日から5日にかけて不正アクセスを受け、ギフトコードの一部が会員IDと紐づいた状態で取得された。地域の利用者が対象に含まれるかは運営事業者が確認している。",
+  "title": "健康アプリ「kencom」への不正アクセスで県関係の会員ID162件が漏えい",
+  "summary": "「ふくしま健民アプリ」の基になる「kencom」が12月4日から5日にかけて不正アクセスを受け、県関係の会員ID162件が漏えいした。会員IDは利用者を識別する内部管理番号。",
   "published_on": "2026-12-08",
   "first_published_on": "2026-12-08",
   "publication_kind": "initial",
   "occurred_on": "2026-12-04",
   "detected_on": null,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-14",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "地域の利用者が含まれるかは調査中。"
+      "count": 162,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "県関係の会員ID。"
     }
   ],
   "data_types": [
@@ -40,8 +40,21 @@
       "title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスとサービスの一時停止について",
       "published_on": "2026-12-08",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/10a704b1ff86e9bfdff5484603b25fb9ef811eea",
+      "type": "news",
+      "title": "【速報】「ふくしま健民アプリ」不正アクセス、会員ID162件漏えい（福島民友新聞）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "県関係の会員ID162件の漏えいを公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（desc-kencom-giftcode-20261208）と対象が重複し得る。"
 }

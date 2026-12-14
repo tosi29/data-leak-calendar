@@ -1,0 +1,53 @@
+{
+  "id": "cm-688517be-20261022",
+  "organization": {
+    "name": "JR西日本ホテルズ（ブラストメール）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「ブラストメール」への不正アクセスで会員のメールアドレスなどに漏えいの可能性",
+  "summary": "ホテルグランヴィア大阪・岡山・広島のメールマガジン配信に使う「ブラストメール」が不正アクセスを受け、登録者の一部のメールアドレスと氏名が漏えいした可能性がある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://jrwest-hotels.jp/news/2188/",
+      "type": "official",
+      "title": "【続報】メール配信サービス「ブラストメール」への不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-10-23",
+      "summary": "提供元の社内調査では漏えいが確認されず、外部機関の調査を予定していると公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案と対象が重複する。"
+}

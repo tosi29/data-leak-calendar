@@ -1,0 +1,79 @@
+{
+  "id": "cm-0ebcd5c2-20261213",
+  "organization": {
+    "name": "ウォンテッドリー（Wantedly）",
+    "sector": "企業・団体"
+  },
+  "title": "「Wantedly」「Wantedly People」などへの不正アクセスで利用者と企業担当者の情報が取得",
+  "summary": "12月13日に第三者の不正アクセスを確認し、全サービスを停止した。「Wantedly People」の勤務先・役職6,128件、氏名とメールアドレス各5,469件のほか、「Wantedly」「Wantedly Hire」の利用者や企業担当者の情報が取得された。クレジットカード番号は含まれていない。",
+  "published_on": "2026-12-13",
+  "first_published_on": "2026-12-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-13",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6128,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「Wantedly People」の勤務先・役職。うち氏名・メールアドレスは各5,469件。"
+    },
+    {
+      "count": 3540,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「Wantedly Hire」の企業担当者のユーザー名（うちメールアドレス2,395件、電話番号129件）。"
+    },
+    {
+      "count": 157,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「Wantedly」の企業担当者の氏名・誕生日・職種など。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "勤務先",
+    "役職",
+    "生年月日",
+    "職種",
+    "学歴",
+    "職歴",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://wantedlyinc.com/notice/1.html",
+      "type": "official",
+      "title": "弊社サービスへの不正アクセスに関するお知らせとお詫び（第1報）",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://wantedlyinc.com/notice/3.html",
+      "type": "official",
+      "title": "弊社サービスへの不正アクセスに関するお知らせとお詫び（第3報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第3報で、取得された情報の項目と件数を公表。対象者への連絡を開始。",
+      "source_index": 1
+    }
+  ],
+  "notes": "件数は項目別のため合算しない。"
+}

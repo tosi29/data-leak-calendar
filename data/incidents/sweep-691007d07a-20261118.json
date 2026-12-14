@@ -4,14 +4,14 @@
     "name": "ミツモア",
     "sector": "企業・団体"
   },
-  "title": "「ミツモア」のメールマガジン・LINE 配信などに利用するプレイドの「KARTE」が、サーバーの脆弱性を悪用した不正アクセスを受け、KARTE に連携していた顧客情報の一部が外部に漏えいした",
+  "title": "「KARTE」への不正アクセスで会員6万人の氏名・メールアドレスなどが漏えい",
   "summary": "「ミツモア」のメールマガジン・LINE 配信などに利用するプレイドの「KARTE」が、サーバーの脆弱性を悪用した不正アクセスを受け、KARTE に連携していた顧客情報の一部が外部に漏えいした。自社システムへの不正アクセスは確認されておらず、連携用の認証情報を無効化し、KARTE への連携を停止した。11月18日に総務省へ報告し、対象者へのメール連絡を始めた。11月16日公表の自社システムへの不正アクセスとは別の事案。 対象情報：氏名・メールアドレス・電話番号・生年月日のいずれか、会員ごとの識別番号・都道府県など。",
   "published_on": "2026-11-18",
   "first_published_on": "2026-11-18",
   "publication_kind": "initial",
   "occurred_on": "2026-11-13",
   "detected_on": "2026-11-13",
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-11-25",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,14 +22,32 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "氏名・メールアドレス・電話番号・生年月日のいずれかを含む60,000人、識別番号・都道府県のみ3,398,469人。"
+      "count": 60000,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "氏名・メールアドレス・電話番号・生年月日のいずれかを含む。"
+    },
+    {
+      "count": 3398469,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "識別番号・都道府県のみ。"
+    },
+    {
+      "count": 232,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "識別番号・LINEユーザーID（11月25日に追加。可能性）。"
     }
   ],
   "data_types": [
-    "会員ごとの識別番号・都道府県"
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "識別番号",
+    "都道府県",
+    "LINEユーザーID"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -38,9 +56,15 @@
       "type": "official",
       "title": "業務委託先のクラウドサービス「KARTE」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（11月25日追記）",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "提供元の最終報告を受け、新たに232人の識別番号・LINEユーザーIDが漏えいした可能性を公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

@@ -1,0 +1,53 @@
+{
+  "id": "cm-a248fd99-20261211",
+  "organization": {
+    "name": "アンダーカバー（UNDERCOVER ONLINE STORE）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトの運営委託先ビービーエフへの不正アクセスで顧客の個人情報が漏えい",
+  "summary": "「UNDERCOVER ONLINE STORE」の運営を委託するビービーエフのシステムが脆弱性を突かれ、管理画面の認証情報が不正に取得された。顧客の氏名・住所・電話番号・生年月日などが漏えいした。件数は公表されていない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "委託先のシステムの脆弱性を突いた第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "職業",
+    "国"
+  ],
+  "related_vendor": "株式会社ビービーエフ",
+  "sources": [
+    {
+      "url": "https://undercoverism.com/info/20261211",
+      "type": "official",
+      "title": "不正アクセスによるお客様の個人情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

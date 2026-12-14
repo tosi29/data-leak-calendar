@@ -1,0 +1,57 @@
+{
+  "id": "cm-aa96ea47-20261214",
+  "organization": {
+    "name": "日本損害保険協会（募集人・資格情報システム）",
+    "sector": "企業・団体"
+  },
+  "title": "「募集人・資格情報システム」への不正アクセスで保険会社の利用者情報最大20,868件が漏えい",
+  "summary": "募集人のアカウントを使った不正ログインを12月9日に検知した。システムの脆弱性を突かれ、保険会社18社の利用者のID・氏名・メールアドレスなど最大20,868件が取得された。募集人11件の情報も閲覧されたおそれがある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "不正に入手されたアカウントでのログインと、システムの脆弱性の悪用。"
+  },
+  "impact": [
+    {
+      "count": 20868,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "保険会社18社の利用者情報。ほかに募集人11件が閲覧されたおそれ。"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sonpo.or.jp/news/release/2026/cbqhip0000000lfp-att/261214_01.pdf",
+      "type": "official",
+      "title": "募集人・資格情報システムへの不正アクセスに伴う情報漏えい等の発生およびシステムの一時停止について",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://mediadogs.jp/2026/12/14/sonpo-kyokai-unauthorized-access-leak/",
+      "type": "news",
+      "title": "日本損害保険協会に不正アクセス、損保社員ら最大2万879件の個人情報が漏えい",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

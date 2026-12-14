@@ -1,0 +1,46 @@
+{
+  "id": "cm-d24825dc-20261214",
+  "organization": {
+    "name": "津山市（kencom）",
+    "sector": "自治体"
+  },
+  "title": "健康管理アプリ「kencom」への不正アクセスで市民9人の会員IDが漏えい",
+  "summary": "利用を停止している健康管理アプリ「kencom」への不正アクセスで、登録している市民9人の会員IDの漏えいが確認された。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "DeSCヘルスケアの「kencom」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "会員ID"
+  ],
+  "related_vendor": "DeSCヘルスケア株式会社",
+  "sources": [
+    {
+      "url": "https://www.sanyonews.jp/article/2038000",
+      "type": "news",
+      "title": "９人の会員ＩＤ漏えい 津山市、アプリ不正アクセス：山陽新聞デジタル",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

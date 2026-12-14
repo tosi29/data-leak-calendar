@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-11-05",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 49213,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は調査中。"
+      "qualifier": "exact",
+      "description": "メールアドレスなどの配信用情報。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "メールアドレス等の漏えいに関するお詫びとお知らせ",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.kintetsu-re.co.jp/r/pdf/261105.pdf",
+      "type": "official",
+      "title": "業務委託先におけるメール配信サービスへの不正アクセスによるメールアドレス等の漏えいに関するお詫びとお知らせ（続報）",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-05",
+      "summary": "続報で、漏えいした情報を49,213件と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

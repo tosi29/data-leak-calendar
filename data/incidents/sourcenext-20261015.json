@@ -10,14 +10,14 @@
   "publication_kind": "initial",
   "occurred_on": "2026-10-09",
   "detected_on": "2026-10-13",
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-12-11",
   "verification": "official",
   "incident_type": "attack",
   "leak_status": "confirmed",
   "summary": "会員情報が第三者に取得されたことを確認。流出した可能性のある情報の対象規模を公表。",
   "impact": [
     {
-      "count": 22519960,
+      "count": 22519986,
       "unit": "records",
       "qualifier": "exact",
       "description": "流出した可能性のある会員情報の対象件数"
@@ -51,10 +51,23 @@
       "title": "会員情報取得APIへの不正アクセスによる情報流出",
       "published_on": "2026-10-15",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.sourcenext.com/support/i/2026/1211_info/",
+      "type": "official",
+      "title": "当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14"
     }
   ],
   "notes": "対象件数は全件・全項目の流出確定数ではない。クレジットカード情報は対象システムに保存されていない。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "最終報で、対象件数を22,519,986件に確定。",
+      "source_index": 1
+    }
+  ],
   "vendor_research": {
     "checked_on": "2026-10-15",
     "result": "not_identified",
@@ -62,6 +75,10 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
         "status": "reviewed"
       }
     ]

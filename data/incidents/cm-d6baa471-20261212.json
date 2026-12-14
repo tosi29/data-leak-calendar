@@ -1,0 +1,73 @@
+{
+  "id": "cm-d6baa471-20261212",
+  "organization": {
+    "name": "カルティブ（river・企ふるオンライン）",
+    "sector": "企業・団体"
+  },
+  "title": "企業版ふるさと納税の「river」「企ふるオンライン」への不正アクセスで2,919人の情報が漏えい",
+  "summary": "企業版ふるさと納税のサービス「river」「企ふるオンライン」の関連システムが12月12日に不正アクセスを受け、2,919人の氏名・メールアドレス・電話番号などが漏えいした。ほか2人にも漏えいのおそれがあり、データベース全体が取得された可能性は調査中。",
+  "published_on": "2026-12-12",
+  "first_published_on": "2026-12-12",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-12",
+  "detected_on": "2026-12-12",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "関連システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2919,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認した人数（運営関係者と退会者を含む）。ほか2人に漏えいのおそれ。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "メールアドレス",
+    "電話番号",
+    "部署",
+    "役職",
+    "勤務先・送付先の住所",
+    "ハッシュ化されたパスワード（一部）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cultive.co.jp/archives/12917",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏えいの可能性に関するお知らせとお詫び（第一報）",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://cultive.co.jp/archives/12926",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第二報）",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://cultive.co.jp/archives/12937",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第三報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第三報で、漏えいを2,919人、おそれを2人と公表。自治体の振込先口座情報の取得は確認されていないと説明。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

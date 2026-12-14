@@ -1,0 +1,46 @@
+{
+  "id": "cm-6ea0b7bf-20261204",
+  "organization": {
+    "name": "ジョーシス（Josys）",
+    "sector": "企業・団体"
+  },
+  "title": "「Josys」への不正アクセスで外部アプリ連携用のアクセスキーが窃取された可能性",
+  "summary": "「Josys」が11月30日から12月3日にかけて不正アクセスを受け、利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性がある。管理対象の従業員IDやパスワードの窃取はない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-30",
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サービスの一部への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "organizations",
+      "qualifier": "unknown",
+      "description": "対象の利用企業数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "アクセスキー"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスに関するご報告",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

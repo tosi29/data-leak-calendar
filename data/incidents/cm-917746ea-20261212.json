@@ -1,0 +1,46 @@
+{
+  "id": "cm-917746ea-20261212",
+  "organization": {
+    "name": "ダイヤモンド社",
+    "sector": "企業・団体"
+  },
+  "title": "外部委託先の「eventos」への不正アクセスでメールアドレス10,702件が漏えい",
+  "summary": "イベントの申込みやコンテンツの販売に使う「eventos」が不正アクセスを受け、申込者・購入者のメールアドレス10,702件が漏えいした。パスワードとクレジットカード情報は対象に含まれない。",
+  "published_on": "2026-12-12",
+  "first_published_on": "2026-12-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "イベント管理サービス「eventos」の管理者アカウントへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 10702,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://www.diamond.co.jp/information/company/mvof9m0000001tq7.html",
+      "type": "official",
+      "title": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

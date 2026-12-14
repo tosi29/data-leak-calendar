@@ -1,0 +1,52 @@
+{
+  "id": "cm-a1ee98dc-20261214",
+  "organization": {
+    "name": "ジャストシステム（Just MyShop）",
+    "sector": "企業・団体"
+  },
+  "title": "「Just MyShop」への不正アクセスで会員情報最大1,485,216件が閲覧可能な状態",
+  "summary": "「Just MyShop」に外部から不正アクセスがあり、会員の氏名・生年月日・住所・電話番号・メールアドレスなど最大1,485,216件が閲覧可能な状態にあった。閲覧された事実は確認されていない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイトへの外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1485216,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会員種別",
+    "法人名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.justmyshop.com/top/info/info_2026121401.html",
+      "type": "official",
+      "title": "不正アクセスによるお客様情報の閲覧可能性について(2026.12.14)",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "不特定多数が閲覧できる状態ではなかったと説明している。"
+}

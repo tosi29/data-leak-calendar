@@ -1,0 +1,50 @@
+{
+  "id": "cm-1bd351b9-20261214",
+  "organization": {
+    "name": "北海道マラソン組織委員会",
+    "sector": "企業・団体"
+  },
+  "title": "「北海道マラソンアプリ」を提供するbravesoftへの不正アクセスで登録者の情報が漏えい",
+  "summary": "「北海道マラソンアプリ」の管理システムが不正アクセスを受け、登録者の氏名・居住地域・年代・性別・メールアドレスなどが漏えいした。登録者は約4万人で、流出件数は確認中。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "イベント管理サービス「eventos」の管理者アカウントへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 40000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "アプリの登録者数。流出が確認された件数は確認中。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "居住地域",
+    "年代",
+    "性別",
+    "メールアドレス"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://hokkaido-marathon.com/info/13943/",
+      "type": "official",
+      "title": "「北海道マラソンアプリ」提供事業者への不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

@@ -4,8 +4,8 @@
     "name": "JAあきた北ライフサービス",
     "sector": "企業・団体"
   },
-  "title": "自社システムへの侵入で利用者情報に流出のおそれ",
-  "summary": "自社システムへの侵入で利用者情報に流出のおそれ。",
+  "title": "ランサムウェア攻撃で利用者の氏名・口座番号など4,155件がダークサイトに流出",
+  "summary": "2月20日に社内サーバーがランサムウェア攻撃を受け、利用者の氏名・住所・電話番号・金融機関口座番号4,155件がダークサイト上に流出した。SSL-VPNの管理者パスワードが破られて侵入された。",
   "published_on": "2026-02-20",
   "first_published_on": "2026-02-20",
   "publication_kind": "initial",
@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-11-01",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,14 +22,17 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 4155,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象件数は未公表。"
+      "qualifier": "exact",
+      "description": "漏えいが判明した個人情報。"
     }
   ],
   "data_types": [
-    "サービス利用者の個人情報（詳細項目未公表）"
+    "氏名",
+    "住所",
+    "電話番号",
+    "金融機関口座番号"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +42,33 @@
       "title": "自社システムへの侵入で利用者情報に流出のおそれ",
       "published_on": "2026-02-20",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://ja-akitakita-ls.jp/files/libs/787/202604131541187745.pdf",
+      "type": "official",
+      "title": "【続報】システムへの不正アクセスにおける調査結果のご報告",
+      "published_on": "2026-04-13",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://ja-akitakita-ls.jp/files/libs/789/202606011151083066.pdf",
+      "type": "official",
+      "title": "システムへの不正アクセスに関するご報告（最終報）",
+      "published_on": "2026-06-01",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-04-13",
+      "summary": "調査結果を公表。ダークサイトへの流出を確認し、漏えいが判明した個人情報は4,155件。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-06-01",
+      "summary": "最終報で、5月31日までのダークサイト調査で新たな漏えいは確認されなかったと公表。",
+      "source_index": 2
+    }
+  ],
   "notes": "あきた北農協の金融・共済・購買等の専用システムとは別。"
 }

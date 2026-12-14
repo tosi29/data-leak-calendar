@@ -1,0 +1,54 @@
+{
+  "id": "cm-6c19fd89-20261214",
+  "organization": {
+    "name": "日本テレビ放送網",
+    "sector": "企業・団体"
+  },
+  "title": "業務システムへの不正アクセスで利用者52人のユーザー名などが漏えい",
+  "summary": "社内の一部業務システムへの不正アクセスを12月9日に確認し、調査の結果、システムの利用者52人のユーザー名やIDなどの漏えいが判明した。視聴者のデータは含まれていない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-14",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "業務システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 52,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "ユーザー名",
+    "ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.livedoor.com/article/detail/33057867/",
+      "type": "news",
+      "title": "日本テレビ 一部の業務システムに不正アクセス 視聴者情報の漏えいはなし",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://mediadogs.jp/2026/12/14/nippon-tv-unauthorized-access-52-users/",
+      "type": "news",
+      "title": "日本テレビ、業務システムに不正アクセス ユーザー52人のユーザー名やIDが漏えい",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

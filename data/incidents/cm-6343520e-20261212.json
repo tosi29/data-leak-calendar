@@ -1,0 +1,52 @@
+{
+  "id": "cm-6343520e-20261212",
+  "organization": {
+    "name": "三谷産業",
+    "sector": "企業・団体"
+  },
+  "title": "イベント運営に使う「eventos」への不正アクセスで登録者の情報3,695件に漏えいのおそれ",
+  "summary": "イベントの登録受付に使う「eventos」が不正アクセスを受け、登録者の氏名・メールアドレス・勤務先・住所・電話番号など3,695件（重複登録を含む）が漏えいしたおそれがある。",
+  "published_on": "2026-12-12",
+  "first_published_on": "2026-12-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "イベント管理サービス「eventos」の管理者アカウントへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 3695,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "イベントの登録情報。重複登録を含む。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名",
+    "部署名",
+    "役職名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "bravesoft株式会社",
+  "sources": [
+    {
+      "url": "https://www.mitani.co.jp/news/261212",
+      "type": "official",
+      "title": "NEWS : 当社イベントにご登録いただいたお客さまの個人情報漏えいのおそれについて（12月14日更新）",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

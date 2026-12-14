@@ -4,30 +4,35 @@
     "name": "第一生命",
     "sector": "企業・団体"
   },
-  "title": "第一ライフグループと第一生命の人事システムに不正アクセス",
+  "title": "第一ライフグループと第一生命の人事システムへの不正アクセスで従業員・退職者約12.4万名の情報が流出した可能性",
   "published_on": "2026-10-02",
   "occurred_on": null,
   "detected_on": "2026-09-24",
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-10-27",
   "first_published_on": "2026-10-02",
   "publication_kind": "initial",
   "verification": "official",
   "leak_status": "suspected",
-  "summary": "第一ライフグループと第一生命の人事システムに不正アクセス。従業員・退職者約12万人の情報が流出した可能性。",
+  "summary": "両社が利用する従業員向け人事システムが9月24日に不正アクセスを受け、従業員約5.4万名と退職者約7.0万名のカナ氏名・住所・電話番号・所属などが閲覧され、流出した可能性がある。",
   "impact": [
     {
-      "count": 120000,
+      "count": 124000,
       "unit": "people",
       "qualifier": "approximate",
-      "description": "対象人数"
+      "description": "従業員約5.4万名と退職者約7.0万名。うち約9.6万名は住所・電話番号のみ。ほかに人事業務の委託先2社の従業員259名のカナ氏名。"
     }
   ],
   "data_types": [
-    "従業員番号",
-    "氏名",
+    "カナ氏名",
     "住所",
     "電話番号",
-    "所属・職位"
+    "性別",
+    "従業員番号",
+    "入退社年月日",
+    "所属・職位",
+    "職務",
+    "在籍歴",
+    "資格情報"
   ],
   "cause": {
     "category": "unauthorized_access",
@@ -42,10 +47,30 @@
       "title": "第一生命：個人情報に関する公表資料",
       "published_on": "2026-10-02",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.daiichilife-group.com/news/assets/pdf/portalaccess2.pdf",
+      "type": "official",
+      "title": "従業員向け人事システムへの不正アクセスに関する調査結果について",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://www.daiichilife-group.com/news/assets/pdf/portalaccess.pdf",
+      "type": "official",
+      "title": "従業員向け人事システムから約12万名の情報が流出した可能性",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-10-27"
     }
   ],
   "notes": "顧客情報の漏えい規模ではない。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-27",
+      "summary": "調査結果を公表し、対象を約12.4万名に更新。顧客情報への不正アクセスは確認されなかった。",
+      "source_index": 1
+    }
+  ],
   "incident_type": "attack",
   "vendor_research": {
     "checked_on": "2026-10-15",
@@ -54,6 +79,14 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 2,
         "status": "reviewed"
       }
     ]

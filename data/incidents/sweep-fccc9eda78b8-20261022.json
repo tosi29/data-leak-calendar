@@ -4,16 +4,16 @@
     "name": "損保ジャパンDC証券",
     "sector": "企業・団体"
   },
-  "title": "通知メール情報最大約25万件が漏えいした可能性",
-  "summary": "ブラストメールへの不正アクセスに伴い、メールアドレスや一部の氏名が漏えいした可能性を公表。",
+  "title": "メール配信に使う「ブラストメール」への不正アクセスで通知メール情報最大約25万件を調査、漏えいはなかったと確認",
+  "summary": "通知メールの配信に使う「ブラストメール」が不正アクセスを受け、最大約25万件の情報が漏えいした可能性を公表した。提供元の外部専門機関を交えた調査の結果、漏えいはなかったことを確認した。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-11-11",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -40,9 +40,22 @@
       "title": "通知メール情報最大約25万件が漏えいした可能性",
       "published_on": "2026-10-22",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.sjdc.co.jp/-/media/sjnkdc/files/information/20261111_01.pdf?la=ja-JP",
+      "type": "official",
+      "title": "【最終報】当社利用の外部メール配信サービスへの不正アクセスに関する調査結果について（お客さま情報の漏えいがないことの確認）",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-11",
+      "summary": "最終報で、提供元の外部専門機関を交えた調査により、顧客情報の漏えいはなかったことを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "2022年9月以降に通知メールを配信した加入者。氏名は約1万件の送信履歴に含まれる内数。",
   "vendors": [
     {
