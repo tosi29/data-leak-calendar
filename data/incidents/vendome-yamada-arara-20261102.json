@@ -4,16 +4,16 @@
     "name": "ヴァンドームヤマダ",
     "sector": "企業・団体"
   },
-  "title": "メルマガ配信に使うアララのメール送信サーバーから会員のメールアドレスが漏えいの可能性",
-  "summary": "メルマガ配信に使うアララのメール送信サーバーから会員のメールアドレスが漏えいの可能性。",
+  "title": "メルマガ配信に使うアララへの不正アクセスで会員のメールアドレス19,907件が漏えい",
+  "summary": "メルマガ配信に使うアララへの不正アクセスで会員のメールアドレス19,907件が漏えい。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-02",
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-14",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 19907,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表。"
+      "qualifier": "exact",
+      "description": "メールマガジン会員のメールアドレス。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "不正アクセスによるメールマガジン会員さまのメールアドレス漏えいの可能性に関するお知らせとお詫び",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://vendome.jp/news/28494",
+      "type": "official",
+      "title": "ヴァンドームヤマダの続報",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第三報。漏えいしたメールアドレスを19,907件と公表し、対象者への個別通知を開始。",
+      "source_index": 1
+    }
+  ],
   "notes": "10月8～29日のメールマガジン配信対象のメールアドレスのみ。"
 }

@@ -4,16 +4,16 @@
     "name": "アイ・コミュニケーション（アイ・メール）",
     "sector": "企業・団体"
   },
-  "title": "メール配信基盤への不正アクセスに伴う情報漏えいの可能性",
-  "summary": "配信基盤への不正アクセスの影響範囲にアイ・メールも含まれると公表。配信先リストの漏えいは未確認で、認証情報への影響も確認中。",
+  "title": "メール配信基盤への不正アクセスを受けた調査で、アイ・メールの顧客情報の漏えいはなかったと確認",
+  "summary": "メール配信基盤への不正アクセスを受けた調査で、アイ・メールの顧客情報の漏えいはなかったと確認。",
   "published_on": "2026-10-21",
   "first_published_on": "2026-10-21",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-26",
+  "updated_on": "2026-11-18",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象人数・件数は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -41,7 +41,7 @@
       "type": "official",
       "title": "アイ・メールのサービス停止および配信基盤への不正アクセスについて",
       "published_on": "2026-10-21",
-      "checked_on": "2026-10-26"
+      "checked_on": "2026-12-14"
     },
     {
       "url": "https://www.sc-p.jp/news/20261021/",
@@ -56,9 +56,14 @@
       "date": "2026-10-26",
       "summary": "配信先リストの漏えいは内部調査で未確認。ログインID・パスワード・APIキーは漏えいの可能性があるとして確認を継続。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-18",
+      "summary": "提供元の外部専門機関による調査で、契約情報・配信先リスト・ログインID・パスワード・APIキーのいずれも漏えいはなかったと公表。",
+      "source_index": 0
     }
   ],
-  "notes": "一般のブラストメールと環境は分離されていないと説明。配信先リストは内部調査で漏えい未確認だが、外部調査は継続中。",
+  "notes": "一般のブラストメールと環境は分離されていないと説明。",
   "vendors": [
     {
       "name": "ラクスライトクラウド",

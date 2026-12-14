@@ -4,16 +4,16 @@
     "name": "東京都中央区",
     "sector": "自治体"
   },
-  "title": "おしごとWEBの問い合わせ情報に流出のおそれ",
-  "summary": "おしごとWEBの問い合わせ情報に流出のおそれ。",
+  "title": "おしごとWEBの問い合わせ情報14件が漏えい",
+  "summary": "おしごとWEBの問い合わせ情報14件が漏えい。",
   "published_on": "2026-10-30",
   "first_published_on": "2026-10-30",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-31",
+  "updated_on": "2026-11-30",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": 14,
       "unit": "records",
       "qualifier": "exact",
-      "description": "公表された対象規模。"
+      "description": "問い合わせフォームの情報。"
     }
   ],
   "data_types": [
@@ -41,9 +41,15 @@
       "type": "official",
       "title": "おしごとWEBの問い合わせ情報に流出のおそれ",
       "published_on": "2026-10-30",
-      "checked_on": "2026-10-31"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "提供元の調査で、問い合わせフォームの14件の漏えいが判明したと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "28日に委託先経由で報告。公表の対象者数の単位は14件であり人数に変換しない。"
 }

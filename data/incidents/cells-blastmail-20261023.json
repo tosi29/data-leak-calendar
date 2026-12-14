@@ -4,16 +4,16 @@
     "name": "株式会社セルズ",
     "sector": "企業・団体"
   },
-  "title": "メール配信先情報への影響を調査、26日時点で確認対象外",
-  "summary": "ブラストメールへの侵害を受け、顧客の氏名・メールアドレス等への影響を調査。26日の追記では、判明している流出対象に自社配信先リストは含まれていないと説明。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、配信先情報の漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、配信先情報の漏えいはなかったと確認。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-23",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-11-12",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象人数・件数は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -39,7 +39,7 @@
       "type": "official",
       "title": "メール配信サービスへの不正アクセスに伴うお客様情報の漏えいのおそれ（26日追記）",
       "published_on": "2026-10-23",
-      "checked_on": "2026-10-27"
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -47,9 +47,14 @@
       "date": "2026-10-26",
       "summary": "11時追記で、現時点の確認対象に自社リストは含まれていないと説明。提供元による対象調査は継続。",
       "source_index": 0
+    },
+    {
+      "date": "2026-11-12",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 0
     }
   ],
-  "notes": "対象外との報告は現時点の確認状況。調査が続いており、漏えい否定が確定したものとしない。",
+  "notes": "",
   "vendors": [
     {
       "name": "株式会社ラクスライトクラウド",

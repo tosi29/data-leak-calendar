@@ -4,7 +4,7 @@
     "name": "日本酒類販売（東京酒粋）",
     "sector": "企業・団体"
   },
-  "title": "メールマガジン配信サービスで情報漏えいのおそれ",
+  "title": "メールマガジン配信サービスの障害を調査し、外部への情報流出はなかったと公表",
   "published_on": "2026-10-09",
   "first_published_on": "2026-10-09",
   "publication_kind": "initial",
@@ -13,14 +13,14 @@
   "updated_on": "2026-10-15",
   "verification": "official",
   "incident_type": "attack",
-  "leak_status": "suspected",
-  "summary": "future Scenario Castの基盤であるIDCFクラウドへの攻撃により、配信用情報が漏えいした可能性。",
+  "leak_status": "ruled_out",
+  "summary": "メールマガジン配信サービスの障害を調査し、外部への情報流出はなかったと公表。",
   "impact": [
     {
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "配信対象期間・件数は調査中"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -48,10 +48,23 @@
       "title": "future Scenario Castの提供開始・開発時の技術協力に関する公式発表",
       "published_on": "2026-01-21",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.tokyoshusui.com/2026/10/15/news20261015/",
+      "type": "official",
+      "title": "日本酒類販売（東京酒粋）の続報",
+      "published_on": "2026-10-15",
+      "checked_on": "2026-12-14"
     }
   ],
   "notes": "直接利用する配信サービスはフューチャーショップのfuture Scenario Cast。住所・電話番号・カード情報・ログインパスワードは対象外。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-15",
+      "summary": "第二報。提供元の調査で、サーバー内のデータが外部へ持ち出された痕跡や事実は確認されず、外部流出はなかったと判断されたと公表。",
+      "source_index": 2
+    }
+  ],
   "vendors": [
     {
       "name": "フューチャーショップ",
@@ -83,6 +96,10 @@
       },
       {
         "source_index": 1,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 2,
         "status": "reviewed"
       }
     ]

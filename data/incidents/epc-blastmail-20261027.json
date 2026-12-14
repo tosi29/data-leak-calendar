@@ -4,16 +4,16 @@
     "name": "環境パートナーシップ会議",
     "sector": "企業・団体"
   },
-  "title": "3メールマガジンの配信先情報への影響を調査",
-  "summary": "GEOC・関東地方ESD活動支援センター・サステナビリティCSOフォーラムで利用するブラストメールへの不正アクセスを公表。28日12時時点で配信先情報の漏えいは未確認で調査中。",
+  "title": "ブラストメールへの不正アクセスを受けた調査が完了し、3メールマガジンの配信先情報の漏えいは確認されず",
+  "summary": "ブラストメールへの不正アクセスを受けた調査が完了し、3メールマガジンの配信先情報の漏えいは確認されず。",
   "published_on": "2026-10-27",
   "first_published_on": null,
   "publication_kind": "followup",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-11",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象情報。人数・件数の公表がない場合は不明。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -38,7 +38,7 @@
       "type": "official",
       "title": "3メールマガジンの配信先情報への影響を調査",
       "published_on": "2026-10-27",
-      "checked_on": "2026-11-01"
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -51,9 +51,14 @@
       "date": "2026-10-31",
       "summary": "31日12時更新：対象の3種類のメール配信について漏えいは確認されておらず、引き続き調査。",
       "source_index": 0
+    },
+    {
+      "date": "2026-11-11",
+      "summary": "11月10日に外部専門機関による調査が完了し、配信先情報の漏えいは確認されなかったと追記。",
+      "source_index": 0
     }
   ],
-  "notes": "各メールマガジンのサイトで先行告知した旨があるが初報日は未確認。GEOC・関東ESDは環境省の公表と重複。3件はメールマガジン数であり被害件数ではない。",
+  "notes": "GEOC・関東ESDは環境省の公表と重複。3件はメールマガジン数であり被害件数ではない。",
   "vendors": [
     {
       "name": "ラクスライトクラウド",

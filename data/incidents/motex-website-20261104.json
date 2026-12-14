@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-02",
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-11-16",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 16301,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は調査中。"
+      "qualifier": "exact",
+      "description": "イベントの申込み情報。"
+    },
+    {
+      "count": 250,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせ情報。"
     }
   ],
   "data_types": [
@@ -49,6 +55,13 @@
       "title": "【重要なお知らせ】当社子会社Webサイトへの不正アクセスについて（第2報）",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.motex.co.jp/news/notice/2026/release261116/",
+      "type": "official",
+      "title": "京セラコミュニケーションシステム（エムオーテックス）の続報",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -56,6 +69,11 @@
       "date": "2026-11-06",
       "summary": "第2報。調査の結果、顧客情報（会社名・氏名・メールアドレス・電話番号等）が外部に漏えいした可能性が判明。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-16",
+      "summary": "第3報。漏えいの可能性がある件数を問い合わせ250件、イベント申込み16,301件と公表。",
+      "source_index": 2
     }
   ],
   "notes": "LANSCOPE製品は別環境で影響なし。コーポレートサイト・サポートサイト等5サイトを停止。"

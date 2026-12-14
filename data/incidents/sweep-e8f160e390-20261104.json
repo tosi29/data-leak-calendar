@@ -4,16 +4,16 @@
     "name": "潮来市",
     "sector": "自治体"
   },
-  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性",
-  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性。",
+  "title": "マイナンバー交付予約システムのメール送信サービスへの不正アクセスを調査し、利用者のメールアドレスの流出は0件と確認",
+  "summary": "マイナンバー交付予約システムのメール送信サービスへの不正アクセスを調査し、利用者のメールアドレスの流出は0件と確認。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-09",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "マイナンバー交付予約システムにおいて利用するメール配信サービスでの情報漏えいの可能性について",
       "published_on": "2026-11-04",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.city.itako.lg.jp/ku-te/mynumber-card/page009277.html",
+      "type": "official",
+      "title": "潮来市の続報",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "調査の結果、登録されたメールアドレスの外部流出は0件だったと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

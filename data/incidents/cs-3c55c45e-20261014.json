@@ -5,7 +5,7 @@
     "sector": "自治体"
   },
   "title": "アルカディアの配信・通報システムへの不正アクセスで登録者の情報に漏えいのおそれ、最終調査で漏えいは確認されず",
-  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受けた。12月3日の最終報で、市に関係する個人情報の漏えいは確認されなかったと公表した。",
+  "summary": "アルカディアの配信・通報システムが第三者による不正アクセスを受け、登録情報に漏えいの可能性。12月3日の最終報では、市に関係する個人情報の漏えいは確認されなかったと公表した。",
   "published_on": "2026-10-14",
   "first_published_on": "2026-10-14",
   "publication_kind": "initial",
@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "ruled_out",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
@@ -55,5 +55,5 @@
       "source_index": 1
     }
   ],
-  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。"
+  "notes": "提供元の事案（arcadia-raiden-20261013）と対象が重複する。 提供元は最終報告で漏えいの可能性を残しているため、漏えい否定とはしない。"
 }

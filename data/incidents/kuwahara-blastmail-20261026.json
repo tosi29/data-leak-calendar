@@ -4,16 +4,16 @@
     "name": "桑原",
     "sector": "企業・団体"
   },
-  "title": "メール配信用に登録した個人情報に漏えいのおそれ",
-  "summary": "メール配信用に登録した個人情報に漏えいのおそれ。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、顧客の配信先情報の漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、顧客の配信先情報の漏えいはなかったと確認。",
   "published_on": "2026-10-26",
   "first_published_on": "2026-10-26",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-23",
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-11",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象規模は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "メール配信用に登録した個人情報に漏えいのおそれ",
       "published_on": "2026-10-26",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://www.kuwatechno.jp/archives/3514",
+      "type": "official",
+      "title": "桑原の続報",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
-  "notes": "自社の登録情報も対象と報告。名刺交換・イベント・サービス登録等で取得した情報。登録項目として明記されたメールアドレスを記録。カード・パスワードは保有しない。"
+  "updates": [
+    {
+      "date": "2026-11-11",
+      "summary": "提供元の調査で顧客の配信先情報は漏えいしていないと確認。一方、自社の社名・担当者名などの契約者情報は漏えいしていた。",
+      "source_index": 1
+    }
+  ],
+  "notes": "名刺交換・イベント・サービス登録等で取得したメールアドレスが対象だった。漏えいした契約者情報は自社の社名・担当者名で、顧客の情報ではない。"
 }

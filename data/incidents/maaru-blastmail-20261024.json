@@ -4,16 +4,16 @@
     "name": "静岡市こどもクリエイティブタウン ま・あ・る",
     "sector": "自治体・公共施設"
   },
-  "title": "案内メール配信サービス経由の個人情報漏えいの可能性",
-  "summary": "10月24日14時時点で利用者情報の漏えい報告はないが、調査継続中で可能性を否定できないと公表。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、利用者情報の漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、利用者情報の漏えいはなかったと確認。",
   "published_on": "2026-10-24",
   "first_published_on": "2026-10-24",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-25",
+  "updated_on": "2026-11-12",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象人数・件数は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [],
@@ -36,11 +36,17 @@
       "type": "official",
       "title": "案内メール配信サービス経由の個人情報漏えいの可能性",
       "published_on": "2026-10-24",
-      "checked_on": "2026-10-25"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
-  "notes": "対象情報の具体的項目と件数は未公表。漏えい確認済みとは扱わない。",
+  "updates": [
+    {
+      "date": "2026-11-12",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "",
   "vendors": [
     {
       "name": "ラクスライトクラウド",

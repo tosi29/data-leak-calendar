@@ -4,16 +4,16 @@
     "name": "オカムラ",
     "sector": "企業・団体"
   },
-  "title": "2事業のメール配信先情報が漏えいした可能性",
-  "summary": "ブラストメールのスマートロジテック事業の配信先に影響の可能性。27日の第2報でコマースソリューション事業の配信先も対象と公表。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、2事業の配信先情報の漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、2事業の配信先情報の漏えいはなかったと確認。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-23",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-28",
+  "updated_on": "2026-11-25",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象情報。人数・件数の公表がない場合は不明。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -52,6 +52,13 @@
       "title": "コマースソリューション事業の影響（第2報）",
       "published_on": "2026-10-27",
       "checked_on": "2026-10-28"
+    },
+    {
+      "url": "https://www.okamura.co.jp/corporate/info/2026/20261125.html",
+      "type": "official",
+      "title": "オカムラの続報",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -59,6 +66,11 @@
       "date": "2026-10-27",
       "summary": "コマースソリューション事業の名刺交換者等にも漏えいの可能性。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-25",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 2
     }
   ],
   "notes": "同じ提供元・同社の2事業の公表を1記録に統合。同じ提供元の事案や他の利用組織と対象が重複し得るため、被害人数・件数として単純合算しない。",

@@ -4,16 +4,16 @@
     "name": "IVRy",
     "sector": "企業・団体"
   },
-  "title": "マーケティング・顧客管理に使う「KARTE」への不正アクセスで連携していた契約企業担当者の情報などが漏えいした可能性",
-  "summary": "マーケティング・顧客管理に使う「KARTE」への不正アクセスで連携していた契約企業担当者の情報などが漏えいした可能性。",
+  "title": "マーケティング・顧客管理に使う「KARTE」への不正アクセスで契約企業担当者の情報などが漏えい",
+  "summary": "マーケティング・顧客管理に使う「KARTE」への不正アクセスで契約企業担当者の情報などが漏えい。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,17 +22,30 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 5136,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "KARTEに連携していた顧客情報。件数は調査中。"
+      "qualifier": "exact",
+      "description": "氏名・メールアドレス・電話番号等。"
+    },
+    {
+      "count": 1078,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アカウント情報。"
+    },
+    {
+      "count": 223,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "識別子。うち220件は漏えいの可能性。"
     }
   ],
   "data_types": [
     "氏名",
     "メールアドレス",
     "電話番号",
-    "利用状況"
+    "アカウント情報",
+    "識別子"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -41,9 +54,15 @@
       "type": "official",
       "title": "当社が利用するマーケティング/顧客管理ツールへの不正アクセスに伴う、情報漏えいの可能性に関するお知らせ",
       "published_on": "2026-11-17",
-      "checked_on": "2026-11-18"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "漏えいした件数を公表。利用状況に関する情報は漏えいしていなかったと訂正。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

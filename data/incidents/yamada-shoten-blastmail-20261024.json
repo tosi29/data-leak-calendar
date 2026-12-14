@@ -4,16 +4,16 @@
     "name": "山田書店（山田書店美術部）",
     "sector": "企業・団体"
   },
-  "title": "メールマガジン配信先リストへの影響を調査",
-  "summary": "委託先の不正アクセスを受け、自社の配信先リストが漏えい対象か確認中と公表。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、メールマガジン配信先リストの漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、メールマガジン配信先リストの漏えいはなかったと確認。",
   "published_on": "2026-10-24",
   "first_published_on": "2026-10-24",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-25",
+  "updated_on": "2026-11-10",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象人数・件数は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [],
@@ -36,10 +36,16 @@
       "type": "official",
       "title": "メールマガジン配信先リストへの影響を調査",
       "published_on": "2026-10-24",
-      "checked_on": "2026-10-25"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-10",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "344件は提供元全体の契約数。山田書店の読者数や漏えい確認数ではない。契約者の販売管理情報と読者リストを区別。",
   "vendors": [
     {

@@ -4,14 +4,14 @@
     "name": "鹿児島市（産業創出課・こども政策課）",
     "sector": "自治体"
   },
-  "title": "産業支援・子育て事業のメール配信先情報が漏えいした可能性",
-  "summary": "産業支援事業の約500人・延べ約4,300人に加え、子育て情報「すくすくメール」約1,500件の漏えいのおそれを公表。各委託先が利用する配信サービスへの侵入による。",
+  "title": "子育て事業のメール配信先情報が漏えいした可能性、産業支援事業分は漏えいなしと確認",
+  "summary": "子育て情報「すくすくメール」約1,500件の漏えいのおそれを公表。産業支援事業の約500人・延べ約4,300人は、調査で漏えいしていなかったと確認された。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-31",
+  "updated_on": "2026-11-11",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,13 +25,13 @@
       "count": 500,
       "unit": "people",
       "qualifier": "approximate",
-      "description": "ソーホーかごしまのメールマガジン登録者。"
+      "description": "ソーホーかごしまのメールマガジン登録者。漏えいはなかったと確認された。"
     },
     {
       "count": 4300,
       "unit": "people",
       "qualifier": "approximate",
-      "description": "第2報の追加対象事業の延べ人数。実人数ではない。"
+      "description": "第2報の追加対象事業の延べ人数。漏えいはなかったと確認された。"
     },
     {
       "count": 1500,
@@ -69,7 +69,7 @@
       "type": "official",
       "title": "産業創出課所管分の情報漏えいの可能性（10月26日更新）",
       "published_on": "2026-10-26",
-      "checked_on": "2026-10-31"
+      "checked_on": "2026-12-14"
     },
     {
       "url": "https://www.city.kagoshima.lg.jp/soumu/soumu/soumu/documents/roueikouhyou31_1.pdf",
@@ -93,6 +93,11 @@
     {
       "date": "2026-10-29",
       "summary": "29日時点でも委託先に配信先リストの漏えいに関する個別連絡は届いていない。流出確認には変更しない。",
+      "source_index": 2
+    },
+    {
+      "date": "2026-11-11",
+      "summary": "産業支援事業で使う配信先リストは、外部専門機関の調査の結果、漏えいしていなかったと公表。すくすくメール分の結果はこの公表に含まれない。",
       "source_index": 2
     }
   ],

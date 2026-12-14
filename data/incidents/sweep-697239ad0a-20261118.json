@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": "2026-11-13",
   "detected_on": "2026-11-13",
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-11-27",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,11 +25,13 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "確認中。"
+      "description": "件数は未公表。"
     }
   ],
   "data_types": [
-    "KARTE に登録していた顧客情報の一部"
+    "メールアドレス",
+    "会員番号",
+    "LINEの内部識別子"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -38,9 +40,15 @@
       "type": "official",
       "title": "マーケティングツール「KARTE」への不正アクセスによるお客さま情報の流出に関するご報告 | 株式会社Rise UP (ライズアップ)",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "漏えいした項目をメールアドレス・会員番号・LINEの内部識別子と公表。サイト内の行動データなども流出した可能性。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

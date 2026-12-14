@@ -4,16 +4,16 @@
     "name": "鹿児島市スポーツ振興協会",
     "sector": "企業・団体"
   },
-  "title": "ラクスライトクラウドへの不正アクセスに伴う個人情報への影響",
-  "summary": "鹿児島市スポーツ振興協会が利用するラクスライトクラウドへの不正アクセスにより、登録情報が漏えいした可能性を公表。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、配信先情報の漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、配信先情報の漏えいはなかったと確認。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-23",
+  "updated_on": "2026-11-11",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "当該組織の対象規模は未確定"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -39,10 +39,23 @@
       "title": "ラクスライトクラウドへの不正アクセスに伴う個人情報への影響",
       "published_on": "2026-10-22",
       "checked_on": "2026-10-23"
+    },
+    {
+      "url": "https://www.kago-spo.or.jp/info/29906/",
+      "type": "official",
+      "title": "鹿児島市スポーツ振興協会の続報",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
-  "notes": "共通サービスへの攻撃に関する利用組織の公表。提供元や他組織の対象規模と重複する可能性があり、独立した攻撃回数や被害人数として合算しない。",
+  "updates": [
+    {
+      "date": "2026-11-11",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "共通サービスへの攻撃に関する利用組織の公表。提供元や他組織の対象規模と重複し得るため、独立した攻撃回数や被害人数として合算しない。",
   "vendors": [
     {
       "name": "ラクスライトクラウド",

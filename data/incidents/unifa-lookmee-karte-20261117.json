@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,15 +25,16 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "施設・保護者の情報。件数は調査中。"
+      "description": "施設・保護者の情報。件数は未公表。"
     }
   ],
   "data_types": [
     "施設のメールアドレス",
     "園ID",
-    "保護者の氏名",
+    "保護者の姓",
     "保護者のメールアドレス",
-    "子の生年月日"
+    "子の生年月日",
+    "子の年齢"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -43,8 +44,21 @@
       "title": "当社が利用する外部メール配信サービス 株式会社プレイドの「KARTE」における、不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第一報）",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://unifa-e.com/news/info/20261214-info_news1214",
+      "type": "official",
+      "title": "ユニファ（ルクミー）の続報",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第三報。保護者の氏名としていた項目は姓のみだったと訂正。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

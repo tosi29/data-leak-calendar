@@ -4,8 +4,8 @@
     "name": "箱根町（スマート申請システム）",
     "sector": "自治体"
   },
-  "title": "スマート申請システムのメール配信に使う「アララメッセージ」への不正アクセスで確定申告相談の予約者の個人情報に漏えいの可能性",
-  "summary": "スマート申請システムのメール配信に使う「アララメッセージ」への不正アクセスで確定申告相談の予約者の個人情報に漏えいの可能性。",
+  "title": "スマート申請システムのメール配信サービスへの不正アクセスを調査し、町の利用者情報の漏えいはなかったと確認",
+  "summary": "スマート申請システムのメール配信サービスへの不正アクセスを調査し、町の利用者情報の漏えいはなかったと確認。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-11-13",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "件数は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "スマート申請システム（確定申告相談の予約）への不正アクセスに伴う対応について（令和8年11月13日更新）",
       "published_on": "2026-11-13",
-      "checked_on": "2026-11-13"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-13",
+      "summary": "調査の結果、町の利用者情報の漏えいはなかったことが判明。",
+      "source_index": 0
+    }
+  ],
   "notes": "公表索引では11月4日公表とされるが、確認できたページは更新後の版のため、本文の更新日を掲載日とした。"
 }

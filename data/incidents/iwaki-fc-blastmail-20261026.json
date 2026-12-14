@@ -4,16 +4,16 @@
     "name": "いわきフィルム・コミッション協議会",
     "sector": "企業・団体"
   },
-  "title": "メール配信先の氏名・アドレスへの影響を調査",
-  "summary": "メール配信先の氏名・アドレスへの影響を調査。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、エキストラ登録者の個人情報の漏えいはなかったと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、エキストラ登録者の個人情報の漏えいはなかったと確認。",
   "published_on": "2026-10-26",
   "first_published_on": "2026-10-26",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-13",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象規模は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -40,6 +40,13 @@
       "title": "メール配信先の氏名・アドレスへの影響を調査",
       "published_on": "2026-10-26",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://iwaki-fc.jp/2026/news/8076/",
+      "type": "official",
+      "title": "いわきフィルム・コミッション協議会の続報",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -47,7 +54,12 @@
       "date": "2026-10-30",
       "summary": "30日更新：当協議会の情報の漏えいは確認されておらず、調査を継続。",
       "source_index": 0
+    },
+    {
+      "date": "2026-11-13",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 1
     }
   ],
-  "notes": "30日時点で当協議会の情報の漏えいは確認されていない。提供元の漏えいと当協議会の対象確認を区別。"
+  "notes": ""
 }

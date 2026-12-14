@@ -11,7 +11,7 @@
   "publication_kind": "followup",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-11-25",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,17 +22,18 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 16704,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象人数・情報件数は調査中または未公表。"
+      "qualifier": "exact",
+      "description": "お知らせメールの受信を希望する会員。"
     }
   ],
   "data_types": [
-    "会社名",
+    "メールアドレス",
     "氏名",
     "都道府県",
-    "メールアドレス"
+    "お知らせメールの受信希望",
+    "最終ログイン日"
   ],
   "related_vendor": "株式会社ラクスライトクラウド",
   "sources": [
@@ -41,13 +42,18 @@
       "type": "official",
       "title": "MMD研究所メルマガ登録者の情報漏えいを確認",
       "published_on": "2026-10-26",
-      "checked_on": "2026-10-27"
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
     {
       "date": "2026-10-27",
       "summary": "配信を許諾した登録者の会社名・氏名・都道府県・メールアドレスの漏えいを確認したと追記。",
+      "source_index": 0
+    },
+    {
+      "date": "2026-11-25",
+      "summary": "漏えいした情報が確定。お知らせメールの受信希望者16,704件と、自社の契約者情報1件。",
       "source_index": 0
     }
   ],

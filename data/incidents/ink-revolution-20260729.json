@@ -4,23 +4,29 @@
     "name": "シー・コネクト（インク革命）",
     "sector": "小売・通販"
   },
-  "title": "不正アクセスで顧客24,166人の個人情報・カード情報が流出した可能性",
+  "title": "不正アクセスで顧客24,166人のカード情報と、別に487,201人の会員情報が流出した可能性",
   "published_on": "2026-07-29",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-12-02",
   "first_published_on": "2026-07-29",
   "publication_kind": "initial",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
-  "summary": "サイトの脆弱性を悪用され決済アプリ等が改ざんされた。2025年4月8日から12月10日までに入力された顧客情報とカード情報が対象。",
+  "summary": "サイトの脆弱性を悪用され決済アプリ等が改ざんされた。カード情報は2025年4月8日から12月10日までの入力分が対象。12月2日に会員情報487,201人分を追加した。",
   "impact": [
     {
       "count": 24166,
       "unit": "people",
       "qualifier": "exact",
-      "description": "公表された対象規模"
+      "description": "カード情報を含む対象者。"
+    },
+    {
+      "count": 487201,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "12月2日に追加された会員情報の対象者。"
     }
   ],
   "data_types": [
@@ -47,8 +53,21 @@
       "title": "不正アクセスで顧客24,166人の個人情報・カード情報が流出した可能性",
       "published_on": "2026-07-29",
       "checked_on": "2026-10-18"
+    },
+    {
+      "url": "https://ink-revolution.com/pages/info-2026-12-02",
+      "type": "official",
+      "title": "シー・コネクト（インク革命）の続報",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-14"
     }
   ],
-  "notes": "URLの日付ではなく本文の2026年7月29日を採用。顧客情報とカード情報の各24,166人は重複するため合算しない。",
-  "updates": []
+  "notes": "URLの日付ではなく本文の2026年7月29日を採用。",
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "summary": "新たに487,201名の会員情報にも漏えいの可能性が判明。カード情報の対象24,166名は変わらない。",
+      "source_index": 1
+    }
+  ]
 }

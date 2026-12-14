@@ -4,16 +4,16 @@
     "name": "SmartHR",
     "sector": "企業・団体"
   },
-  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで役職員とNotion AIのやり取りの一部が流出したおそれ、含まれる情報を調査中",
-  "summary": "Notion AIの処理委託先Fireworks AIへの不正アクセスで役職員とNotion AIのやり取りの一部が流出したおそれ、含まれる情報を調査中。",
+  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで社外の人の連絡先を含む会話記録が流出した可能性",
+  "summary": "Notion AIの処理委託先Fireworks AIへの不正アクセスで役職員とNotion AIのやり取りの一部が流出した可能性。社外の人の氏名・メールアドレスなどを含む。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-12-14",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,14 +22,30 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 1796,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "2026年10月6日～24日の役職員の入力テキストとAIの返答の一部。含まれる情報は調査中。"
+      "qualifier": "exact",
+      "description": "社外の人のメールアドレス。"
+    },
+    {
+      "count": 1594,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "社外の人の氏名。"
+    },
+    {
+      "count": 248,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "社外の人の電話番号。"
     }
   ],
   "data_types": [
-    "Notion AIの会話記録"
+    "Notion AIの会話記録",
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所"
   ],
   "related_vendor": "Fireworks AI",
   "sources": [
@@ -39,8 +55,21 @@
       "title": "クラウドサービス「Notion」のAI機能委託先への不正アクセスに関するお知らせ（第一報）",
       "published_on": "2026-11-17",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://smarthr.co.jp/news/info/20261214/",
+      "type": "official",
+      "title": "SmartHRの続報",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第二報。漏えいした可能性がある会話記録に、社外の人の氏名1,594件、メールアドレス1,796件、電話番号248件、住所1件が含まれていたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

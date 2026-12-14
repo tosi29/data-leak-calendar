@@ -8,23 +8,28 @@
   "published_on": "2026-10-03",
   "occurred_on": null,
   "detected_on": "2026-09-28",
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-11-30",
   "first_published_on": "2026-10-03",
   "publication_kind": "initial",
   "verification": "official",
   "leak_status": "suspected",
-  "summary": "会員・受注データへの不正アクセスの痕跡を確認。注文内容に一致する不審な返金案内メールも発生。",
+  "summary": "会員・受注データへの不正アクセスの痕跡を確認。実際の注文内容に一致する詐欺メールも発生。調査完了後も対象人数は特定できていない。",
   "impact": [
     {
       "count": null,
       "unit": "people",
       "qualifier": "unknown",
-      "description": "対象規模は確認した出典に記載なし・調査中"
+      "description": "調査後も人数は特定できず。保有会員は約168万人。"
     }
   ],
   "data_types": [
-    "会員情報",
-    "連絡先",
+    "会員ID",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
     "注文情報"
   ],
   "cause": {
@@ -40,10 +45,23 @@
       "title": "不正アクセスによる個人情報漏えいに関するお詫びとご報告 - ABAHOUSE INTERNATIONAL",
       "published_on": "2026-10-03",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://abahouse.co.jp/news/2034/",
+      "type": "official",
+      "title": "アバハウスインターナショナルの続報",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-14"
     }
   ],
   "notes": "",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "第3報。調査が完了したが対象人数は特定できず、実際の注文内容と一致する詐欺メールを確認。",
+      "source_index": 1
+    }
+  ],
   "incident_type": "attack",
   "vendor_research": {
     "checked_on": "2026-10-15",
@@ -52,6 +70,10 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
         "status": "reviewed"
       }
     ]

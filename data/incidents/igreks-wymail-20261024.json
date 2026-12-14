@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-11-03",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,14 +22,15 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 22527,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象人数・件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "漏えい、またはそのおそれのある件数。"
     }
   ],
   "data_types": [
-    "メール配信先のメールアドレス"
+    "氏名",
+    "メールアドレス"
   ],
   "related_vendor": null,
   "sources": [
@@ -38,7 +39,7 @@
       "type": "official",
       "title": "ワイメールの契約者配信環境で宛先情報が閲覧された可能性",
       "published_on": "2026-10-24",
-      "checked_on": "2026-11-01"
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -51,7 +52,12 @@
       "date": "2026-11-01",
       "summary": "第18報：電話システム保守の影響で問い合わせ電話の転送に支障。メールでの受付を案内。",
       "source_index": 0
+    },
+    {
+      "date": "2026-11-03",
+      "summary": "第19報。漏えいまたはそのおそれのある件数を22,527件、項目を氏名・メールアドレスと公表。",
+      "source_index": 0
     }
   ],
-  "notes": "ポータルから取得されたセットアップ情報を悪用して契約者の配信環境へ侵入。第6報で1メルマガ当たり最大30件のアドレス閲覧の可能性を説明したが、全体件数は不明。ポータル側に個人情報を含まないとの第7報の説明を、配信環境全体の漏えい否定にしない。"
+  "notes": "ポータルから取得されたセットアップ情報を悪用して契約者の配信環境へ侵入。22,527件は漏えいまたはそのおそれのある総件数で、確定した漏えい件数ではない。"
 }

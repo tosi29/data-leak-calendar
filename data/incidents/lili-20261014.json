@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "不正アクセスによる会員情報等流出の可能性",
-  "summary": "サーバーに不正プログラムが設置され、会員情報・メッセージ・本人確認画像等が流出した可能性。19日に登録途中の利用者も対象と追記。",
+  "summary": "サーバーに不正プログラムが設置され、会員情報・メッセージ・本人確認画像等が流出した可能性。登録途中の利用者と、問い合わせ窓口へメールを送った人も対象。",
   "published_on": "2026-10-14",
   "first_published_on": "2026-10-14",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-20",
+  "updated_on": "2026-12-07",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -43,6 +43,13 @@
       "title": "不正アクセスによる会員情報等流出の可能性",
       "published_on": "2026-10-14",
       "checked_on": "2026-10-20"
+    },
+    {
+      "url": "https://lili-jo.com/notice/20261207.html",
+      "type": "official",
+      "title": "Lili運営事務局の続報",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -50,6 +57,11 @@
       "date": "2026-10-19",
       "summary": "会員登録を途中でやめた方、最大約10,223名を対象範囲に追加。",
       "source_index": 0
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "第3報。問い合わせ窓口のメールボックスも閲覧できる状態だったことが判明し、メールで問い合わせた人を対象に追加。",
+      "source_index": 1
     }
   ],
   "notes": "会員最大約98,256名。本人確認画像最大7,261名は内数。登録途中最大約10,223名、非会員問い合わせ1,364件も対象。重複や単位差があり合算しない。"

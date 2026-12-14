@@ -4,16 +4,16 @@
     "name": "ログラス",
     "sector": "企業・団体"
   },
-  "title": "障害告知メールの配信先情報が漏えいしたおそれ",
-  "summary": "ブラストメールに登録したLoglass利用者の氏名・メールアドレス等が漏えいしたおそれを公表。26日の続報では持ち出しは未確認。",
+  "title": "ブラストメールへの不正アクセスを受けた調査で、障害告知メールの配信先情報は漏えい対象ではないと確認",
+  "summary": "ブラストメールへの不正アクセスを受けた調査で、障害告知メールの配信先情報は漏えい対象ではないと確認。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-23",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-26",
+  "updated_on": "2026-11-19",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象人数・件数は未公表。"
+      "description": "提供元の調査で、漏えいはなかったと確認された対象。"
     }
   ],
   "data_types": [
@@ -50,6 +50,20 @@
       "title": "外部メール配信サービスへの不正アクセスに関するお知らせ（第2報）",
       "published_on": "2026-10-26",
       "checked_on": "2026-10-26"
+    },
+    {
+      "url": "https://loglass.co.jp/news/press-2026111102",
+      "type": "official",
+      "title": "ログラスの続報",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://loglass.co.jp/news/press-2026111901",
+      "type": "official",
+      "title": "ログラスの続報",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-14"
     }
   ],
   "updates": [
@@ -57,9 +71,19 @@
       "date": "2026-10-26",
       "summary": "10時時点で漏えい対象の個別連絡は受領しておらず、同社情報の持ち出しは未確認。外部調査は継続。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-11",
+      "summary": "提供元の外部専門機関による調査が完了し、自組織の登録情報は漏えいしていないことを確認したと公表。",
+      "source_index": 2
+    },
+    {
+      "date": "2026-11-19",
+      "summary": "第4報。提供元の調査報告書の公表を受け、顧客情報が漏えいの対象でないことを改めて確認。",
+      "source_index": 3
     }
   ],
-  "notes": "Loglassのログインパスワード等の認証情報・業務データは対象に含まれない。個別連絡未受領を漏えい否定とは扱わない。",
+  "notes": "Loglassのログインパスワード等の認証情報・業務データは対象に含まれない。",
   "vendors": [
     {
       "name": "ラクスライトクラウド",

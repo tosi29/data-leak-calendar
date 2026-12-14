@@ -4,14 +4,14 @@
     "name": "京都生活協同組合",
     "sector": "団体・組合"
   },
-  "title": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで集荷を利用した組合員318名の情報が対象の可能性",
-  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで集荷を利用した組合員318名の情報が対象の可能性。",
+  "title": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで組合員4,171名の情報が対象の可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2つのカタログ企画を利用した組合員318名と3,853名の情報が対象の可能性。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-26",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -26,6 +26,12 @@
       "unit": "people",
       "qualifier": "exact",
       "description": "カタログ企画「スクロール」の衣料品回収キットで佐川急便の集荷を利用した組合員の氏名・住所・電話番号・メールアドレス。"
+    },
+    {
+      "count": 3853,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "カタログ企画「くらしと生協」で佐川急便の配送を利用した組合員。"
     }
   ],
   "data_types": [
@@ -41,9 +47,15 @@
       "type": "official",
       "title": "【宅配】佐川急便株式会社への不正アクセスに伴う個人情報流出の可能性について",
       "published_on": "2026-11-13",
-      "checked_on": "2026-11-16"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-26",
+      "summary": "カタログ企画「くらしと生協」の利用者3,853人を対象に追加。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-12-11",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,15 +22,31 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2466,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "非公表。"
+      "qualifier": "exact",
+      "description": "保護者のメールアドレスと識別番号。"
+    },
+    {
+      "count": 2411,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "子の生年月日。"
+    },
+    {
+      "count": 1006,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "保護者の姓。"
     }
   ],
   "data_types": [
-    "ルクミーを利用した保護者のメールアドレス・氏名",
-    "子の生年月日"
+    "保護者のメールアドレス",
+    "保護者の姓",
+    "保護者の識別番号",
+    "子の生年月日",
+    "子の年齢",
+    "施設番号"
   ],
   "related_vendor": "株式会社プレイド",
   "sources": [
@@ -39,9 +55,15 @@
       "type": "official",
       "title": "高砂市（市立こども園）のお知らせ",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "漏えいした情報の項目別件数を公表。保護者の氏名としていた項目は姓のみと訂正。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

@@ -10,16 +10,16 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-10-28",
   "incident_type": "attack",
   "leak_status": "suspected",
-  "summary": "8月27日にサーバー侵害を検知し、30日に顧客情報流出の可能性を公表。9月4日時点の調査では個人情報そのものの閲覧・取得の証跡は確認されていない。",
+  "summary": "8月27日にサーバー侵害を検知し、30日に顧客情報流出の可能性を公表。10月28日の最終報告では、個人情報の閲覧・取得の記録や持ち出しの形跡は確認されなかった。",
   "impact": [
     {
       "count": null,
       "unit": "people",
       "qualifier": "unknown",
-      "description": "対象規模は未公表・調査中"
+      "description": "対象規模は未公表。"
     }
   ],
   "data_types": [
@@ -38,11 +38,17 @@
       "type": "official",
       "title": "通販サーバーへの不正アクセス",
       "published_on": "2026-08-30",
-      "checked_on": "2026-10-15"
+      "checked_on": "2026-12-14"
     }
   ],
-  "notes": "初報と9月4日の中間報告が同じ公式ページに掲載されている。",
-  "updates": [],
+  "notes": "初報・中間報告・最終報告が同じ公式ページに掲載されている。",
+  "updates": [
+    {
+      "date": "2026-10-28",
+      "summary": "最終報告。個人情報が閲覧・取得された記録や持ち出しの形跡は確認されなかったと公表。",
+      "source_index": 0
+    }
+  ],
   "verification": "official",
   "related_vendor": null
 }

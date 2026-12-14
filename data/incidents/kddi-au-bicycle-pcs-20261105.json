@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-11-25",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,10 +25,16 @@
       "count": null,
       "unit": "people",
       "qualifier": "unknown",
-      "description": "影響範囲は委託先で調査中。"
+      "description": "人数は未公表。"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス（一部）",
+    "会員識別子"
+  ],
   "related_vendor": "プレステージ・コアソリューション",
   "sources": [
     {
@@ -36,9 +42,15 @@
       "type": "official",
       "title": "当社委託先プレステージ・コアソリューションへの不正アクセスによる「au自転車サポート」のお客さま情報の漏えいの可能性について",
       "published_on": "2026-11-05",
-      "checked_on": "2026-11-09"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "漏えいの可能性がある項目を公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "11月2日にPCSから報告。同社がPCSに提供した情報にパスワード・カード・口座・本人確認情報は含まれない。"
 }

@@ -4,16 +4,16 @@
     "name": "エイジレス",
     "sector": "企業・団体"
   },
-  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで個人情報を含む会話記録の一部が漏えいしたおそれ",
-  "summary": "Notion AIの処理委託先Fireworks AIへの不正アクセスで個人情報を含む会話記録の一部が漏えいしたおそれ。",
+  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで個人情報を含む会話記録の一部が漏えい",
+  "summary": "Notion AIの処理委託先Fireworks AIへの不正アクセスで個人情報を含む会話記録の一部が漏えい。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-12-01",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,12 +25,15 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "Notion AIの会話記録に含まれる個人情報。件数は調査中。"
+      "description": "Notion AIの会話記録に含まれる個人情報。件数は未公表。"
     }
   ],
   "data_types": [
     "Notion AIの会話記録",
-    "氏名"
+    "氏名",
+    "連絡先",
+    "職務経歴",
+    "年収"
   ],
   "related_vendor": "Fireworks AI",
   "sources": [
@@ -39,9 +42,15 @@
       "type": "official",
       "title": "当社利用サービス「Notion」の委託先への不正アクセスに伴う情報漏えいの可能性に関するお知らせ",
       "published_on": "2026-11-13",
-      "checked_on": "2026-11-16"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "summary": "調査の結果、Notion AIとの会話記録の一部の漏えいを確認。氏名・連絡先・職務経歴・年収等が含まれる。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

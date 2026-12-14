@@ -4,16 +4,16 @@
     "name": "土木学会",
     "sector": "企業・団体"
   },
-  "title": "メールニュース等の配信先情報への影響を調査",
-  "summary": "メールニュース等の配信先情報への影響を調査。",
+  "title": "アララへの不正アクセスでメールニュース等の配信先メールアドレスが流出",
+  "summary": "アララへの不正アクセスでメールニュース等の配信先メールアドレスが流出。",
   "published_on": "2026-10-29",
   "first_published_on": "2026-10-29",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-31",
+  "updated_on": "2026-11-09",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "対象件数は未公表または調査中。"
+      "description": "対象件数は未公表。"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "メールニュース等の配信先情報への影響を調査",
       "published_on": "2026-10-29",
-      "checked_on": "2026-10-31"
+      "checked_on": "2026-12-14"
     }
   ],
-  "updates": [],
-  "notes": "提供元の漏えいに学会登録アドレスが含まれるか調査中。提供元全体の件数を転用しない。"
+  "updates": [
+    {
+      "date": "2026-11-09",
+      "summary": "提供元から、学会の配信環境からメールアドレスが流出していたとの報告を受けたと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元全体の件数を転用しない。"
 }
