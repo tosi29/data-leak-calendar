@@ -1,0 +1,49 @@
+{
+  "id": "cm-22c13942-20261027",
+  "organization": {
+    "name": "シーラホールディングス（シニアテックマンション・Studio）",
+    "sector": "企業・団体"
+  },
+  "title": "「Studio」への不正アクセスで問い合わせ者の情報に漏えいの可能性",
+  "summary": "「シニアテックマンション」のサイトに使っていた「Studio」への不正アクセスで、9月10日までに問い合わせフォームを利用した人の情報に漏えいの可能性がある。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の脆弱性を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://syla-holdings.jp/news/press_release/4675/",
+      "type": "official",
+      "title": "WEBサイト制作ツール「Studio」への不正アクセスに伴う「シニアテックマンションHP」のお問い合わせフォームにご入力いただいた情報の漏洩の可能性について",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

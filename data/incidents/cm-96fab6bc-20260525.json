@@ -1,0 +1,49 @@
+{
+  "id": "cm-96fab6bc-20260525",
+  "organization": {
+    "name": "下松市（中学校給食センター）",
+    "sector": "自治体"
+  },
+  "title": "生徒24人のアレルギー情報が付いた献立表をホームページに誤掲載",
+  "summary": "給食の献立表を公開する際、生徒24人の個人情報が載った別シートを削除せずに掲載した。4月21日から5月13日まで閲覧でき、4件のアクセスがあった。",
+  "published_on": "2026-05-25",
+  "first_published_on": "2026-05-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-21",
+  "detected_on": "2026-05-13",
+  "updated_on": "2026-05-25",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開前に別シートの削除を忘れた。"
+  },
+  "impact": [
+    {
+      "count": 24,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となった情報。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "学年・組",
+    "アレルギー情報",
+    "エピペンの保有状況"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kudamatsu.lg.jp/chiiki/kouhou/documents/0525_tyugakkoukyusyokuhp.pdf",
+      "type": "official",
+      "title": "下松市中学校給食センターホームページにおける個人情報の誤掲載について",
+      "published_on": "2026-05-25",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm-8e58aefd-20261014",
+  "organization": {
+    "name": "豊富町（防災情報メール）",
+    "sector": "自治体"
+  },
+  "title": "防災情報メールの提供元アルカディアへの不正アクセスで漏えいの可能性",
+  "summary": "防災情報メールの配信に使う「SpeeCAN RAIDEN」が不正アクセスを受けた。町は12月10日、漏えいを裏付ける事実は確認されていないが、可能性は否定できないとした。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "登録者情報（項目未公表）"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.town.toyotomi.hokkaido.jp/section/soumuka/vvrb7v000000zq20.html",
+      "type": "official",
+      "title": "豊富町防災情報メール配信サービスにおける不正アクセス事案及び本町の対応について",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "summary": "漏えいを裏付ける事実は確認されていないが、可能性を完全には否定できないと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "提供元の事案と対象が重複する。"
+}

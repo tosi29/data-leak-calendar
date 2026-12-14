@@ -1,5 +1,7 @@
 # 調査記録
 
+- [掲載の捕捉率の測定（2回目）：300組織を無作為抽出、新規14件](../research-2026-12-14-capture-rate-2.md)
+
 - [都道府県労働局の調査：新規9件](../research-2026-12-13-labour-bureaus.md)
 
 - [掲載が少ない道県の調査：新規12件](../research-2026-12-13-quiet-prefectures.md)

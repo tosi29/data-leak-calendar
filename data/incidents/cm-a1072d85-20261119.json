@@ -1,0 +1,49 @@
+{
+  "id": "cm-a1072d85-20261119",
+  "organization": {
+    "name": "シーラホールディングス（Notion AI）",
+    "sector": "企業・団体"
+  },
+  "title": "「Notion AI」の委託先への不正アクセスで顧客や取引先の情報に流出の可能性",
+  "summary": "社員が使う「Notion AI」の処理を担うFireworks AIが不正アクセスを受け、10月5日から24日の対話内容の一部が流出した可能性がある。顧客や取引先の担当者名などを含む可能性がある。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-10",
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理を委託されたFireworks AIの環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "担当者名",
+    "打ち合わせ内容",
+    "業務情報"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://syla-holdings.jp/news/press_release/4724/",
+      "type": "official",
+      "title": "当社が利用するクラウドサービス「Notion」における第三者サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

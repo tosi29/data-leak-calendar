@@ -1,0 +1,51 @@
+{
+  "id": "cm-4d7f7944-20260629",
+  "organization": {
+    "name": "川崎市（麻生区役所）",
+    "sector": "自治体"
+  },
+  "title": "障害児通所の受給者証を別の人へ誤送付",
+  "summary": "障害児通所受給者証1人分を、別の受給者の証と取り違えて送付した。誤送付した証は回収した。",
+  "published_on": "2026-06-29",
+  "first_published_on": "2026-06-29",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-18",
+  "detected_on": "2026-03-26",
+  "updated_on": "2026-06-29",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "同じ時間帯に印刷された別人の証を取り違え、二重確認も行わなかった。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "受給者1人。保護者の情報も記載されていた。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "保護者の氏名",
+    "保護者の住所",
+    "保護者の生年月日",
+    "受給者証番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kawasaki.jp/templates/prs/asao/0000188384.html",
+      "type": "official",
+      "title": "川崎市 : 【報道発表資料】 障害児通所受給者証の誤送付に伴う個人情報の漏えいについて",
+      "published_on": "2026-06-29",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

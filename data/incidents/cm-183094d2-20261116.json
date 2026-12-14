@@ -1,0 +1,59 @@
+{
+  "id": "cm-183094d2-20261116",
+  "organization": {
+    "name": "ヒビノ（Hibino.com）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインストアのメール配信に使う「アララメッセージ」への不正アクセスで4,575件が流出",
+  "summary": "「Hibino.com」のメールマガジン配信に使う「MakeRepeater」が利用する「アララメッセージ」が不正アクセスを受け、メールアドレス4,575件が流出した。うち14件は自社のもの。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4575,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客4,561件と自社の確認用14件の合計。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "GMOメイクショップ／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.hibino.co.jp/topics/2026/261116_info.html",
+      "type": "official",
+      "title": "委託先メール配信サービスへの不正アクセスによるお客様情報の流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "url": "https://www.hibino.co.jp/topics/2026/261124_info.html",
+      "type": "official",
+      "title": "【第2報】委託先メール配信サービスへの不正アクセスによるお客様情報の流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-24",
+      "summary": "第2報で、流出したメールアドレスを4,370件から4,575件に訂正。",
+      "source_index": 1
+    }
+  ],
+  "notes": "提供元の事案と対象が重複する。"
+}

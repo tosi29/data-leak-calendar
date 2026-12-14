@@ -1,0 +1,47 @@
+{
+  "id": "cm-c9b7a34a-20261019",
+  "organization": {
+    "name": "浜田市（NET119）",
+    "sector": "自治体"
+  },
+  "title": "緊急通報に使う「NET119」の提供元アルカディアへの不正アクセスで登録者の情報に漏えいの可能性",
+  "summary": "市消防本部が使う「NET119緊急通報システム」の提供元アルカディアが不正アクセスを受け、登録者のメールアドレスなどに漏えいの可能性がある。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルカディアの情報配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "登録者情報"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.hamada.shimane.jp/www/contents/1792116139888/index.html",
+      "type": "official",
+      "title": "NET119緊急通報システムの不正アクセスに伴う注意喚起について",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}

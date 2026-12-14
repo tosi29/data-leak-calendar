@@ -1,0 +1,54 @@
+{
+  "id": "cm-8e81c223-20260514",
+  "organization": {
+    "name": "シーラホールディングス（いえらぶCLOUD）",
+    "sector": "企業・団体"
+  },
+  "title": "「いえらぶCLOUD」への不正アクセスで顧客情報が流出",
+  "summary": "利用するクラウドサービスへの不正アクセスで、一部の顧客情報の流出を確認した。対象者にはいえらぶGROUPが個別に連絡する。",
+  "published_on": "2026-05-14",
+  "first_published_on": "2026-05-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-05-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "いえらぶGROUPの「いえらぶCLOUD」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "性別",
+    "生年月日",
+    "職業",
+    "年収",
+    "希望条件",
+    "顧客とのやり取り"
+  ],
+  "related_vendor": "株式会社いえらぶGROUP",
+  "sources": [
+    {
+      "url": "https://syla-holdings.jp/news/topic/3988/",
+      "type": "official",
+      "title": "当社が利用する外部システムによる、お客様情報の流出に関するお詫びとご報告",
+      "published_on": "2026-05-14",
+      "checked_on": "2026-12-14"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。"
+}
