@@ -4,14 +4,14 @@
     "name": "ホワイトエッセンス（歯科衛生士転職サイト「メグリー」）",
     "sector": "企業・団体"
   },
-  "title": "転職サイト「メグリー」への侵入で登録者情報に漏えいのおそれ",
-  "summary": "転職サイト「メグリー」への侵入で登録者情報に漏えいのおそれ。",
+  "title": "転職サイト「メグリー」への不正アクセスで登録者情報に漏えいのおそれ",
+  "summary": "歯科衛生士転職サイト「メグリー」で不審なファイルの設置を2月18日に確認した。調査の結果、データベースが窃取された可能性が高いと公表した。",
   "published_on": "2026-03-06",
   "first_published_on": "2026-03-06",
   "publication_kind": "initial",
   "occurred_on": null,
-  "detected_on": null,
-  "updated_on": "2026-11-01",
+  "detected_on": "2026-02-18",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -35,8 +35,11 @@
     "メールアドレス",
     "職歴",
     "資格",
+    "歯科医院名",
     "ログインID",
-    "パスワード"
+    "パスワード（ハッシュ化）",
+    "ポイント購入・使用履歴",
+    "問い合わせ内容"
   ],
   "related_vendor": null,
   "sources": [
@@ -46,8 +49,21 @@
       "title": "転職サイト「メグリー」への侵入で登録者情報に漏えいのおそれ",
       "published_on": "2026-03-06",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://www.whiteessence.co.jp/news/?action=detail&id=47&p=1",
+      "title": "「メグリー」への不正アクセスに基づく個人データの漏えいの可能性に関するお知らせ",
+      "type": "official",
+      "published_on": "2026-04-17",
+      "checked_on": "2026-10-26"
     }
   ],
-  "updates": [],
-  "notes": "2月18日に不審なファイル設置を確認。具体的な外部流出の形跡は未確認。"
+  "updates": [
+    {
+      "date": "2026-04-17",
+      "summary": "調査結果を公表。データベースが窃取された可能性が高いと説明。",
+      "source_index": 1
+    }
+  ],
+  "notes": "8月に公表した予約サイトの事案とは別。"
 }

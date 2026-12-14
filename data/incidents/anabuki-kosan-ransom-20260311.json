@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "ランサムウェア被害で個人情報を含む情報の漏えいを確認",
-  "summary": "ランサムウェア被害で個人情報を含む情報の漏えいを確認。",
+  "summary": "ランサムウェア攻撃を受け、個人情報の外部への漏えいを確認した。不動産取引の顧客、中途採用の候補者、役員・従業員・退職者の情報の一部が対象。",
   "published_on": "2026-03-11",
   "first_published_on": null,
   "publication_kind": "followup",
   "occurred_on": null,
-  "detected_on": null,
-  "updated_on": "2026-11-01",
+  "detected_on": "2026-02-03",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -29,7 +29,12 @@
     }
   ],
   "data_types": [
-    "個人情報（項目・範囲を調査中）"
+    "氏名",
+    "住所",
+    "電話番号",
+    "職務経歴",
+    "生年月日",
+    "異動履歴"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +44,21 @@
       "title": "ランサムウェア被害で個人情報を含む情報の漏えいを確認",
       "published_on": "2026-03-11",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://www.anabuki.ne.jp/cms_upload/news/429/20260403_higaihassei4.pdf",
+      "type": "official",
+      "title": "ランサムウェア攻撃に伴う個人情報の外部漏えいを確認",
+      "published_on": "2026-04-03",
+      "checked_on": "2026-10-27"
     }
   ],
-  "updates": [],
-  "notes": "第3報。2月4日の障害告知と区別し、個人情報漏えいを確認した3月11日の公表で掲載。カード情報は保有しない。"
+  "updates": [
+    {
+      "date": "2026-04-03",
+      "summary": "第4報で、不動産取引の顧客、中途採用の候補者、役員・従業員・退職者の情報の一部が漏えいしたか、その可能性があると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "第3報で漏えいを確認。対象者・項目・件数には未確定の部分が残る。カード情報は保有せず、JOINTアルファ会員情報は対象外。"
 }

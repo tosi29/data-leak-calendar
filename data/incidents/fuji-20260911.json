@@ -4,16 +4,16 @@
     "name": "富士市",
     "sector": "自治体・公的機関"
   },
-  "title": "採用試験の動画選考で利用したApplyNowへの攻撃により、受験者・担当者の情報が漏えいした可能性",
+  "title": "採用試験の動画選考で利用したApplyNowへの不正アクセスで受験者・担当者の情報が漏えい",
   "published_on": "2026-09-11",
   "occurred_on": null,
   "detected_on": "2026-09-10",
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-12-14",
   "first_published_on": "2026-09-11",
   "publication_kind": "initial",
   "verification": "official",
-  "leak_status": "suspected",
-  "summary": "採用試験の動画選考で利用したApplyNowへの攻撃により、受験者・担当者の情報が漏えいした可能性。",
+  "leak_status": "confirmed",
+  "summary": "職員採用試験の動画選考で利用したApplyNowが不正アクセスを受け、受験者と担当者の情報が漏えいした。",
   "impact": [
     {
       "count": 800,
@@ -42,10 +42,23 @@
       "title": "本市職員採用試験（プレゼンテーション動画試験）を受験された方の個人情報の不正流出の可能性について【お知らせとお詫び】 | 静岡県富士市",
       "published_on": "2026-09-11",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.city.fuji.shizuoka.jp/1005250000/p007786.html",
+      "type": "official",
+      "title": "本市職員採用試験（プレゼンテーション動画試験）を受験された方の個人情報の不正流出ついて【最終報】",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-13"
     }
   ],
   "notes": "原文は約800件。動画データ自体は対象外。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-16",
+      "summary": "最終報で、受験者の個人情報が漏えいしたと公表。",
+      "source_index": 1
+    }
+  ],
   "incident_type": "attack",
   "vendors": [
     {
@@ -62,6 +75,10 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
         "status": "reviewed"
       }
     ]

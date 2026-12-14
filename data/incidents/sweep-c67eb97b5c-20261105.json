@@ -4,28 +4,28 @@
     "name": "すとぷり ふぁみりーくらぶ",
     "sector": "企業・団体"
   },
-  "title": "ファンクラブ（運営会社 Fanplus）がメールマガジン等の配信に使う外部メール配信サービス「アララメッセージ」（アララ）が第三者の不正アクセスを受け、メールアドレスの漏えいが確認された",
-  "summary": "ファンクラブ（運営会社 Fanplus）がメールマガジン等の配信に使う外部メール配信サービス「アララメッセージ」（アララ）が第三者の不正アクセスを受け、メールアドレスの漏えいが確認された。告知時点では会員のメールアドレスが漏えい対象に含まれるかは判明しておらず、影響範囲を確認中。 対象情報：メールアドレスなど。",
+  "title": "ファンクラブのメール配信に使う「アララメッセージ」への不正アクセスで会員のメールアドレスが漏えい",
+  "summary": "運営会社のFanplusがメールマガジンの配信に使う「アララメッセージ」が不正アクセスを受け、ファンクラブ会員のメールアドレスが漏えいした。",
   "published_on": "2026-11-05",
   "first_published_on": "2026-11-05",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-12-14",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
     "certainty": "unknown",
-    "detail": "ファンクラブ（運営会社 Fanplus）がメールマガジン等の配信に使う外部メール配信サービス「アララメッセージ」（アララ）が第三者の不正アクセス。"
+    "detail": "メール配信に使う外部サービスへの第三者の不正アクセス。"
   },
   "impact": [
     {
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "非公表。"
+      "description": "メールマガジンを配信した会員のメールアドレス。件数は公表されていない。"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "【重要】外部メール配信サービスへの不正アクセスに関するお知らせとご注意｜ すとぷり｜すとぷり ふぁみりーくらぶ",
       "published_on": "2026-11-05",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://strawberryprince.stpr.com/news/detail/95968",
+      "type": "official",
+      "title": "【続報】外部メール配信サービスへの不正アクセスに伴うメールアドレス漏えいに関するお詫びとご報告",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-11",
+      "summary": "続報で、ファンクラブ会員のメールアドレスも漏えいの対象に含まれると公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

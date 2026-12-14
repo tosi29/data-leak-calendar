@@ -1,17 +1,17 @@
 {
   "id": "sweep-c7780e4b0d-20261109",
   "organization": {
-    "name": "八王子市",
+    "name": "八王子市（たにぞうファミリーコンサート）",
     "sector": "自治体"
   },
-  "title": "チケット販売・申込に使う「teket」への不正アクセスでチケット購入者等の情報が流出",
-  "summary": "チケット販売・申込に使う「teket」への不正アクセスでチケット購入者等の情報が流出。",
+  "title": "日野市と共同開催のコンサートのチケット販売に使う「teket」への不正アクセスで申込者の氏名・メールアドレスが漏えい",
+  "summary": "日野市と共同開催のコンサートのチケット販売に使う「teket」への不正アクセスで申込者の氏名・メールアドレスが漏えい。",
   "published_on": "2026-11-09",
   "first_published_on": "2026-11-09",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-09",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,13 +25,12 @@
       "count": null,
       "unit": "people",
       "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "description": "コンサートの申込者。件数は確認中。"
     }
   ],
   "data_types": [
     "氏名",
-    "メールアドレス",
-    "チケット情報"
+    "メールアドレス"
   ],
   "related_vendor": "株式会社teket",
   "sources": [
@@ -41,8 +40,21 @@
       "title": "チケット販売サービス「teket」における個人情報流出について",
       "published_on": "2026-11-09",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/shisei/001/001/009/001/p033364_d/fil/081118t.pdf",
+      "type": "official",
+      "title": "「たにぞうファミリーコンサート」申込者の個人情報漏えいについて",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-11-20"
     }
   ],
-  "updates": [],
-  "notes": ""
+  "updates": [
+    {
+      "date": "2026-11-18",
+      "summary": "報道発表を公表。件数は引き続き確認中。",
+      "source_index": 1
+    }
+  ],
+  "notes": "契約者の日野市の公表は別記録。"
 }

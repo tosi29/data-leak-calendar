@@ -8,7 +8,7 @@
   "published_on": "2026-08-12",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-12-14",
   "first_published_on": "2026-08-12",
   "publication_kind": "initial",
   "verification": "secondary",
@@ -24,9 +24,14 @@
   ],
   "data_types": [
     "氏名",
-    "連絡先",
-    "暗号化パスワード",
-    "サービス利用情報"
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "勤務先",
+    "ログインID",
+    "暗号化されたパスワード"
   ],
   "cause": {
     "category": "vulnerability",
@@ -48,10 +53,30 @@
       "title": "個人情報漏えいに関する初報",
       "published_on": "2026-08-12",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.whiteessence.co.jp/news/?action=detail&id=56",
+      "type": "official",
+      "title": "個人情報の漏えいに関するお知らせ",
+      "published_on": "2026-10-05",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/10/27/56575.html",
+      "type": "news",
+      "title": "ホワイトエッセンスへの不正アクセス、予約サイトのプログラムに存在した脆弱性を悪用",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-13"
     }
   ],
-  "notes": "公式ページは本文が画像のため、本文を確認できたITmediaの報道に基づく。8月初報の調査結果。 カレンダー掲載日を確認済みの8月の初報日に修正。続報の調査結果は同じ事案に統合。",
-  "updates": [],
+  "notes": "8月12日の初報を掲載日とする。転職サイト「メグリー」の事案とは別。",
+  "updates": [
+    {
+      "date": "2026-10-05",
+      "summary": "調査結果を公表し、約105万アカウント分の情報が外部へ持ち出されたと説明。",
+      "source_index": 2
+    }
+  ],
   "incident_type": "attack",
   "vendor_research": {
     "checked_on": "2026-10-15",
@@ -64,6 +89,14 @@
       },
       {
         "source_index": 1,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 2,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 3,
         "status": "reviewed"
       }
     ]
