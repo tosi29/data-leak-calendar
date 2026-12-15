@@ -1,0 +1,46 @@
+{
+  "id": "cm-072f5914-20260520",
+  "organization": {
+    "name": "羽島市",
+    "sector": "自治体"
+  },
+  "title": "住民監査請求の監査結果を公開したPDFで、黒塗りした請求人の情報が読める状態に",
+  "summary": "住民監査請求の監査結果をホームページに公開した際、請求人2人の個人情報を黒塗りしたPDFに文字情報が残り、黒塗り部分を確認できる状態だった。請求人の指摘を受けて約1日後に削除・差し替えた。",
+  "published_on": "2026-05-20",
+  "first_published_on": "2026-05-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-12",
+  "detected_on": "2026-05-13",
+  "updated_on": "2026-05-20",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "redaction_error",
+    "certainty": "confirmed",
+    "detail": "Wordで黒塗りしてからPDF化したため、データ内に文字情報が残っていた。公開前の確認も不十分だった。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "住民監査請求の請求人2人。"
+    }
+  ],
+  "data_types": [
+    "請求人の個人情報の一部"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.hashima.lg.jp/6837.html",
+      "type": "official",
+      "title": "住民監査請求監査結果の市ホームページ公開に伴う個人情報漏えい",
+      "published_on": "2026-05-20",
+      "checked_on": "2026-12-15"
+    }
+  ],
+  "updates": [],
+  "notes": "公開は5月12日10時8分から5月13日16時13分まで。"
+}

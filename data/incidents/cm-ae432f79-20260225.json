@@ -1,0 +1,53 @@
+{
+  "id": "cm-ae432f79-20260225",
+  "organization": {
+    "name": "丸大食品",
+    "sector": "企業・団体"
+  },
+  "title": "メールサービスの委託先TOKAIコミュニケーションズへの不正アクセスで、隔離された受信メールの内容に漏えいの可能性",
+  "summary": "利用するTOKAIコミュニケーションズのメールサービス（スパムメール隔離サービス）への不正アクセスについて、委託先の調査完了を受けて報告。スパム判定で隔離された当社宛てメールの内容が漏えいした可能性があり、個人を特定できる情報を含む取引先等には個別に連絡した。",
+  "published_on": "2026-02-25",
+  "first_published_on": "2025-12-24",
+  "publication_kind": "followup",
+  "occurred_on": "2025-12-19",
+  "detected_on": null,
+  "updated_on": "2026-02-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "unknown",
+    "detail": "委託先TOKAIコミュニケーションズのメールサービスのサーバー機器に第三者が不正アクセスした。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "スパム判定で隔離された当社宛てメール。件数は公表されていない。"
+    }
+  ],
+  "data_types": [
+    "隔離された受信メールの内容"
+  ],
+  "related_vendor": "株式会社TOKAIコミュニケーションズ",
+  "sources": [
+    {
+      "url": "https://www.marudai.jp/news/cts/00001313.pdf",
+      "type": "official",
+      "title": "当社が利用するメールサービスへの不正アクセスに関するご報告",
+      "published_on": "2026-02-25",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://www.marudai.jp/news/cts/00001255.pdf",
+      "type": "official",
+      "title": "弊社が利用するメールサービスへの不正アクセスに関するお知らせ",
+      "published_on": "2025-12-24",
+      "checked_on": "2026-12-15"
+    }
+  ],
+  "updates": [],
+  "notes": "初報は2025年12月24日で収集開始前。メールアカウントやログ情報を管理するサーバーの情報は、委託先の調査で漏えいしていないと確認された。"
+}
