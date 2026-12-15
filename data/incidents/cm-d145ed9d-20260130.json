@@ -1,0 +1,56 @@
+{
+  "id": "cm-d145ed9d-20260130",
+  "organization": {
+    "name": "川崎市（総務事務センター）",
+    "sector": "自治体"
+  },
+  "title": "職員8,868人分の給与振込データが載った2016年の文書が所在不明、誤廃棄の可能性",
+  "summary": "市長事務部局等の職員8,868人分の給与振込データ（2016年2・3月分）が載った文書の所在が分からなくなった。2023年の事務室移転時に、他の文書とともに誤って廃棄した可能性が高いと説明している。",
+  "published_on": "2026-01-30",
+  "first_published_on": "2026-01-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-01-16",
+  "updated_on": "2026-01-30",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "保存期間を延長した際に保管箱の廃棄年度を変更しておらず、事務室移転時の書類整理で誤って廃棄した可能性が高い。"
+  },
+  "impact": [
+    {
+      "count": 8868,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "市長事務部局等の職員。上下水道局・交通局・病院局・消防局・教育委員会の職員は含まない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "職員番号",
+    "給与振込口座",
+    "給与支給額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.kawasaki.jp/170/page/0000184241.html",
+      "type": "official",
+      "title": "本市職員の給与振込に係る文書の所在不明について",
+      "published_on": "2026-01-30",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000184/184241/bunsyo.pdf",
+      "type": "official",
+      "title": "本市職員の給与支給に係る文書の所在不明について",
+      "published_on": "2026-01-30",
+      "checked_on": "2026-12-15"
+    }
+  ],
+  "updates": [],
+  "notes": "文書は「預金口座振替による振込受付書」。"
+}

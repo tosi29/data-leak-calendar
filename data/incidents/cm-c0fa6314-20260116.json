@@ -1,0 +1,47 @@
+{
+  "id": "cm-c0fa6314-20260116",
+  "organization": {
+    "name": "延岡市（国民健康保険課）",
+    "sector": "自治体"
+  },
+  "title": "後期高齢者医療の葬祭費の支給決定通知を別の申請者へ誤送付",
+  "summary": "葬祭費の申請内容をシステムに入力する際に送付先を誤り、同じ日に申請した別の喪主へ支給決定通知（圧着はがき）を2通送付した。誤送付した通知は回収した。",
+  "published_on": "2026-01-16",
+  "first_published_on": "2026-01-16",
+  "publication_kind": "initial",
+  "occurred_on": "2025-12-22",
+  "detected_on": "2025-12-25",
+  "updated_on": "2026-01-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "担当者がシステムに送付先を誤入力し、入力後の照合でも見落とした。通知は宮崎県後期高齢者医療広域連合から送付された。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "誤送付1件。別の喪主の父（故人）の氏名等が記載されていた。"
+    }
+  ],
+  "data_types": [
+    "故人の氏名等",
+    "葬祭費の支給決定に関する情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/22/42286.html",
+      "type": "official",
+      "title": "後期高齢者医療給付支給決定通知書の誤送付に伴う個人情報の漏えいについて",
+      "published_on": "2026-01-16",
+      "checked_on": "2026-12-15"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

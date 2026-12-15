@@ -1,0 +1,61 @@
+{
+  "id": "cm-3046e413-20260820",
+  "organization": {
+    "name": "佐倉市（部活動地域展開事業）",
+    "sector": "自治体"
+  },
+  "title": "部活動の受託事業者がアプリで配信対象を誤り、保護者・指導者の氏名が別クラブの登録者に表示",
+  "summary": "部活動地域展開事業の受託事業者アーシャルデザインが、連絡用アプリでクラブ単位のグループを作る際に配信対象を誤り、全登録者を含むグループを作成した。約30分間、保護者と指導者の氏名などが対象外の登録者から見える状態だった。",
+  "published_on": "2026-08-20",
+  "first_published_on": "2026-08-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-07-29",
+  "detected_on": "2026-07-29",
+  "updated_on": "2026-08-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "受託事業者の担当者が、グループ作成時に配信対象を限定する設定を誤り、対象外の区分を含めたまま配信した。"
+  },
+  "impact": [
+    {
+      "count": 1252,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "配信対象となり得た登録者数。"
+    },
+    {
+      "count": 221,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "メッセージを既読にした登録者の最大数。1,252人の内数。"
+    }
+  ],
+  "data_types": [
+    "保護者の氏名",
+    "指導者の氏名",
+    "登録競技・登録地区（一部の参加者が投稿）"
+  ],
+  "related_vendor": "株式会社アーシャルデザイン",
+  "sources": [
+    {
+      "url": "https://www.city.sakura.lg.jp/soshiki/shidoka/oshirase/22306.html",
+      "type": "official",
+      "title": "佐倉市部活動地域展開事業業務受託事業者における情報漏えいについて",
+      "published_on": "2026-08-20",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://www.city.sakura.lg.jp/material/files/group/59/jyouhouroueihouoku.pdf",
+      "type": "official",
+      "title": "佐倉市部活動地域展開事業業務受託事業者における情報漏えいについて（報告）",
+      "published_on": "2026-08-20",
+      "checked_on": "2026-12-15"
+    }
+  ],
+  "updates": [],
+  "notes": "7月31日にアプリ内で報告と謝罪を掲載。市のホームページでの公表は8月20日。メールアドレスや電話番号は含まれないと説明。"
+}
