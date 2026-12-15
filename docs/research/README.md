@@ -1,6 +1,6 @@
 # 調査記録
 
-- [掲載の捕捉率の測定（1～9月）：537組織で74%、新規6件](../research-2026-12-15-capture-rate-jan-sep.md)
+- [掲載の捕捉率の測定（1～9月）：537組織で74%、新規8件](../research-2026-12-15-capture-rate-jan-sep.md)
 
 - [掲載済み事案の重複確認：16組を統合](../research-2026-12-14-duplicates.md)
 

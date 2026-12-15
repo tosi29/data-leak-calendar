@@ -2,15 +2,15 @@
   "checked_on": "2026-12-15",
   "checked_at": "2026-12-15T16:51:41+09:00",
   "coverage_start": "2026-01-16",
-  "coverage_end": "2026-08-20",
+  "coverage_end": "2026-08-31",
   "measurement_window": [
     "2026-01-01",
     "2026-09-30"
   ],
   "stats": {
-    "added": 6,
+    "added": 8,
     "incidents_before": 6333,
-    "incidents_after": 6339,
+    "incidents_after": 6341,
     "candidates_after": 121,
     "queries": 1340,
     "search_results": 5212,
@@ -347,7 +347,7 @@
       "url": "https://www.city.kazo.lg.jp/soshiki/kyouiku/osirase/44764.html",
       "incident_key": "kazo-haicheese",
       "matched_incident_id": null,
-      "added_incident_id": null,
+      "added_incident_id": "cm-570d5b2a-20260624",
       "note": "はいチーズ！フォトへの不正アクセス。市の対象者・件数の記載なし"
     },
     {
@@ -507,7 +507,7 @@
       "url": "https://www.city.sakura.lg.jp/school/shirogane_es/11721.html",
       "incident_key": "sakura-haicheese",
       "matched_incident_id": null,
-      "added_incident_id": null,
+      "added_incident_id": "cm-2a5ea0fb-20260831",
       "note": "市立小学校がはいチーズ！フォトの不正アクセスを案内。対象者・件数の記載なし"
     },
     {
@@ -4334,13 +4334,11 @@
     "cm-072f5914-20260520",
     "cm-d145ed9d-20260130",
     "cm-3046e413-20260820",
-    "cm-ae432f79-20260225"
+    "cm-ae432f79-20260225",
+    "cm-570d5b2a-20260624",
+    "cm-2a5ea0fb-20260831"
   ],
   "excluded": [
-    {
-      "organization": "加須市、佐倉市立白銀小学校（はいチーズ！フォト）",
-      "reason": "写真販売サービスへの不正アクセスの案内で、自組織の対象者や件数が示されていないため。前回までと同じく、測定では漏れに数え、掲載はしていない。"
-    },
     {
       "organization": "タカラスタンダード、菊川市（TOKAIコミュニケーションズ）",
       "reason": "初報が2025年で、期間内の続報で漏えいの痕跡なし、または漏えいしていないと確認されたため。"
