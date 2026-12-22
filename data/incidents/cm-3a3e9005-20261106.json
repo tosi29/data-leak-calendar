@@ -1,0 +1,57 @@
+{
+  "id": "cm-3a3e9005-20261106",
+  "organization": {
+    "name": "名鉄協商（カーリース・カーシェアリングの緊急時対応）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先プレステージ・コアソリューションへの不正アクセスでロードサービス利用者の個人情報27件・企業情報185件が漏えい",
+  "summary": "カーリースとカーシェアリングの事故・故障時の対応を一部委託するプレステージ・コアソリューションの業務システムが不正アクセスを受け、ロードサービスを利用した顧客の個人情報27件と企業情報185件が漏えいした。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレステージ・コアソリューションへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 27,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人情報"
+    },
+    {
+      "count": 185,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "企業情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "車両情報",
+    "事故・故障の受付情報"
+  ],
+  "related_vendor": "プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.mkyosho.co.jp/news/2026/11/06/13-875/",
+      "type": "official",
+      "title": "弊社委託先の業務システムへの不正アクセスにつきまして",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

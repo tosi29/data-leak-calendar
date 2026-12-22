@@ -1,0 +1,50 @@
+{
+  "id": "cm-e8ed3e9c-20261125",
+  "organization": {
+    "name": "味の素ダイレクト",
+    "sector": "企業・団体"
+  },
+  "title": "利用する「KARTE」への不正アクセスで顧客番号・生年月日などに漏えいのおそれ",
+  "summary": "サイトでの情報案内に使うプレイドの「KARTE」が11月13日に不正アクセスを受け、顧客番号・年齢・性別・生年月日・居住地域が漏えいしたおそれがある。氏名やメールアドレスなどは対象に含まれない。件数は公表していない。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表していない。"
+    }
+  ],
+  "data_types": [
+    "顧客番号",
+    "年齢",
+    "性別",
+    "生年月日",
+    "居住地域"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://gooodgooodtable.ajinomoto.co.jp/sp/info/",
+      "type": "official",
+      "title": "お知らせ一覧",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

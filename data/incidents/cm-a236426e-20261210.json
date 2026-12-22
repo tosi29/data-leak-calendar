@@ -1,0 +1,51 @@
+{
+  "id": "cm-a236426e-20261210",
+  "organization": {
+    "name": "徳島県（看護職員向け研修・manaable）",
+    "sector": "自治体"
+  },
+  "title": "委託先の看護協会が使う「manaable」への不正アクセスで研修180事業の約1,500件に漏えいの可能性",
+  "summary": "看護職員向け研修を委託する徳島県看護協会が使う「manaable」が不正アクセスを受け、県の委託・補助事業180事業で約1,500件の不正アクセスを確認した。申込者の氏名・住所などが漏えいした可能性がある。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-03",
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "manaable株式会社への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1500,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "県の委託・補助事業への不正アクセス件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "manaable株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.tokushima.lg.jp/ippannokata/kenko/iryo/7318487/",
+      "type": "official",
+      "title": "（注意喚起）看護職員向け研修管理システムに係る個人情報漏えいの可能性について",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

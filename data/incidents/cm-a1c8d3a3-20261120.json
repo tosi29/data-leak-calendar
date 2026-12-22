@@ -1,0 +1,56 @@
+{
+  "id": "cm-a1c8d3a3-20261120",
+  "organization": {
+    "name": "L.L.Bean（公式オンラインストア・KARTE）",
+    "sector": "企業・団体"
+  },
+  "title": "過去に利用した「KARTE」への不正アクセスで登録者104,490件の個人情報が漏えい",
+  "summary": "過去に契約していたプレイドの「KARTE」が不正アクセスを受け、2023年3月時点で公式オンラインストアに登録していた顧客のうち104,490件の個人情報が漏えいした。契約終了後もプレイドのシステムに情報が残っていた。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 104490,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいを確認した個人情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "メールアドレス",
+    "会員ID"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.llbean.co.jp/news/info-20261126.html",
+      "type": "official",
+      "title": "(続報) 過去の委託先への不正アクセスに伴うお客様情報漏洩に関するお知らせとお詫び",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-26",
+      "summary": "プレイドから受領した流出データを精査し、104,490件の漏えいを確認したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "11月20日の初回公表は、続報の記載による。"
+}

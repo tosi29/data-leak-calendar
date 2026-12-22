@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-12-10",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -26,6 +26,12 @@
       "unit": "records",
       "qualifier": "exact",
       "description": "漏えいのおそれがあるメール配信先の情報。"
+    },
+    {
+      "count": 47,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいを確認したスマート申請システムなどのメールアドレス"
     }
   ],
   "data_types": [
@@ -39,8 +45,21 @@
       "title": "メール配信サービスへの不正アクセスに関するお知らせ",
       "published_on": "2026-11-05",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.city.obanazawa.yamagata.jp/news/4648",
+      "type": "official",
+      "title": "「アララメッセージ」への不正アクセスによるメールアドレス流出に関するご報告",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "summary": "スマート申請システム43件とマイナンバーカード交付予約・管理システム4件のメールアドレスの漏えいを確認したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
 }

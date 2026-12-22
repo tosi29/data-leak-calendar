@@ -1,0 +1,59 @@
+{
+  "id": "cm-8f21f405-20261214",
+  "organization": {
+    "name": "広島「食」の観光キャンペーン実行委員会",
+    "sector": "自治体"
+  },
+  "title": "「eventos」への不正アクセスでスタンプラリー参加者最大5,662人の情報に漏えいの可能性",
+  "summary": "運営を受託する中国新聞社が使うbravesoftの「eventos」が不正アクセスを受け、「広島てっぱんバル」と「瀬戸内かき海鮮食堂」のデジタルスタンプラリー参加者、最大5,662人（重複を含む）の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "bravesoftへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5662,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "スタンプを取得した参加者（重複を含む）"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "住所",
+    "電話番号",
+    "性別",
+    "生年月日",
+    "たるポ会員識別番号"
+  ],
+  "related_vendor": "bravesoft",
+  "sources": [
+    {
+      "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/055/844/pressrelease.pdf",
+      "type": "official",
+      "title": "bravesoft 株式会社で発生した不正アクセスに伴う個人情報の漏えいの可能性について",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.chugoku-np.co.jp/articles/-/939630",
+      "type": "news",
+      "title": "広島「食」の観光キャンペーン、最大5662人分の個人情報流出の恐れ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

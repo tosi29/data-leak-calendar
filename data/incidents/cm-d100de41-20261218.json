@@ -1,0 +1,56 @@
+{
+  "id": "cm-d100de41-20261218",
+  "organization": {
+    "name": "山梨中銀リース",
+    "sector": "企業・団体"
+  },
+  "title": "自動車メンテナンスリースの再委託先への不正アクセスで顧客11先の情報が漏えい",
+  "summary": "自動車メンテナンスリースの委託先である住友三井オートサービスの再委託先、プレステージ・コアソリューションのシステムが不正アクセスを受け、顧客11先（車両情報等14件）の情報が持ち出された。先数は今後変わる可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレステージ・コアソリューションへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 11,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象の顧客（先数）"
+    },
+    {
+      "count": 14,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "車両情報等"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "車両情報",
+    "事故・故障の受付情報"
+  ],
+  "related_vendor": "プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.yclease.jp/pdf/news_20261218.pdf",
+      "type": "official",
+      "title": "お客さま情報漏えいについてのお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

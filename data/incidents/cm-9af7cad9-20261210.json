@@ -1,0 +1,53 @@
+{
+  "id": "cm-9af7cad9-20261210",
+  "organization": {
+    "name": "WARC（Notion AI）",
+    "sector": "企業・団体"
+  },
+  "title": "「Notion AI」の委託先への不正アクセスで従業員29名のチャット本文1,371件に漏えいの可能性",
+  "summary": "業務で使う「Notion AI」の委託先Fireworks AIが不正アクセスを受け、従業員29名が10月5日から24日に入力したチャット本文と回答1,371件が漏えいした可能性がある。確認した27名分に、従業員4名の氏名が含まれていた。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Fireworks AIへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 29,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象の従業員"
+    },
+    {
+      "count": 1371,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "チャット本文（発言単位）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "チャット本文"
+  ],
+  "related_vendor": "Fireworks AI",
+  "sources": [
+    {
+      "url": "https://note.com/warc/n/n42df1c78ed8e",
+      "type": "official",
+      "title": "外部クラウドツールの委託先への不正アクセスによる情報漏えいのおそれに関するお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

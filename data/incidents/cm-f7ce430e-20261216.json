@@ -1,0 +1,50 @@
+{
+  "id": "cm-f7ce430e-20261216",
+  "organization": {
+    "name": "愛知・名古屋観光誘客協議会（旅ろっ！愛知）",
+    "sector": "自治体"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで観光プログラム予約最大3,407人の情報に漏えいの可能性",
+  "summary": "観光プログラム販売サイト「旅ろっ！愛知」の運営を受託する名鉄観光サービスのWEBシステムが不正アクセスを受け、2023年7月以降に予約した最大3,407人の氏名・住所などが漏えいした可能性がある。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3407,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "2023年7月以降の観光プログラムの予約"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "連絡先"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.pref.aichi.jp/press-release/tabiro-aichi20261216.html",
+      "type": "official",
+      "title": "愛知・名古屋観光誘客協議会（旅ろっ！愛知）の公表資料",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次情報に基づく。"
+}

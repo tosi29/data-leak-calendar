@@ -1,0 +1,47 @@
+{
+  "id": "cm-012c4049-20261222",
+  "organization": {
+    "name": "電力・ガス取引監視等委員会（デントリネット）",
+    "sector": "国・公的機関"
+  },
+  "title": "「デントリネット」への不正アクセスで小売事業者などの氏名・メールアドレス2,003件に漏えいの可能性",
+  "summary": "電力・ガスの小売事業者が取引報を提出する「デントリネット」が不正アクセスを受け、氏名やメールアドレスなど2,003件が漏えいした可能性がある。うち1,946件は経済産業省以外の人の情報。10月28日に運用を停止し、2027年3月下旬の復旧を予定している。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-28",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2003,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人情報（うち経済産業省以外1,946件）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.meti.go.jp/press/2026/12/20261222004.html",
+      "type": "official",
+      "title": "電力・ガス取引監視等委員会ウェブサイトへの不正アクセスによる個人情報の漏えいの可能性について（METI/経済産業省）",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

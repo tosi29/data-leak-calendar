@@ -4,14 +4,14 @@
     "name": "オリエンタルランド等3社（東京ディズニーリゾート）",
     "sector": "企業・団体"
   },
-  "title": "「eventos」への不正アクセスでファンダフル・ディズニー会員サービスなどの個人情報が漏えいした可能性",
-  "summary": "ファンダフル・ディズニーの会員サービス、ウェディング相談、リゾートライナーの貸切抽選などで利用する「eventos」が不正アクセスを受け、利用者の個人情報が漏えいした可能性がある。12月11日から対象サービスを停止し、項目と件数を調査している。",
+  "title": "「eventos」への不正アクセスでファンダフル・ディズニー会員サービスなどの個人情報最大約40万件に漏えいの可能性",
+  "summary": "ファンダフル・ディズニーの会員サービス、ウェディング相談、リゾートライナーの貸切抽選などで利用する「eventos」が不正アクセスを受け、利用者の個人情報最大約40万件が漏えいした可能性がある。12月11日から対象サービスを停止している。",
   "published_on": "2026-12-12",
   "first_published_on": "2026-12-12",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-21",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,13 +22,20 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "対象者数と項目は調査中。"
+      "count": 400000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "3社の合計"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "メールアドレス",
+    "住所"
+  ],
   "related_vendor": "bravesoft株式会社",
   "sources": [
     {
@@ -37,8 +44,28 @@
       "title": "委託先への不正アクセスによる個人情報漏えいの可能性について",
       "published_on": "2026-12-12",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261221de95330",
+      "type": "news",
+      "title": "オリエンタルランドなど 個人情報最大約40万件漏えい可能性",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6e0957168af7592e4f619c76eca7c2c22297c7d2",
+      "type": "news",
+      "title": "オリエンタルランド、個人情報漏洩の可能性で続報 氏名、生年月日、住所など（スポニチアネックス） - Yahoo!ニュース",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "続報で、漏えいした可能性がある個人情報は最大約40万件と公表。",
+      "source_index": 2
+    }
+  ],
   "notes": "提供元の事案（bravesoft-eventos-20261211）と対象が重複する。"
 }

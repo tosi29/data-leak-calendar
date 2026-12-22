@@ -1,0 +1,46 @@
+{
+  "id": "cm-9c772519-20261222",
+  "organization": {
+    "name": "広島県教育委員会（県立広島中学校・高等学校）",
+    "sector": "教育・研究"
+  },
+  "title": "給食管理システムへのサイバー攻撃で寄宿舎の生徒・職員など約500人の情報に流出のおそれ",
+  "summary": "県立広島中学校・高等学校が契約する事業者の給食管理システムがサイバー攻撃を受け、寄宿舎を利用する生徒や職員など約500人の個人情報が流出したおそれがある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "給食管理システムの契約事業者への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 500,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "寄宿舎を利用する生徒・職員など"
+    }
+  ],
+  "data_types": [
+    "生徒・職員の個人情報"
+  ],
+  "related_vendor": "給食管理システムの契約事業者",
+  "sources": [
+    {
+      "url": "https://www.chugoku-np.co.jp/articles/-/943887",
+      "type": "news",
+      "title": "県立広島中・高、500人分の個人情報流出か",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

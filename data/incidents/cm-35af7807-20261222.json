@@ -1,0 +1,58 @@
+{
+  "id": "cm-35af7807-20261222",
+  "organization": {
+    "name": "北海道空知総合振興局（空知のツアー事業）",
+    "sector": "自治体"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで空知のツアー応募者最大58名の情報に漏えいの可能性",
+  "summary": "委託先の名鉄観光サービスのWEBシステムが12月10日に不正アクセスを受け、空知の魅力発信事業と観光誘客事業で募集した4つのツアーの応募者、最大58名（5名・20名・17名・16名）の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 58,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "キャンセル・キャンセル待ちを含む応募者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.sorachi.pref.hokkaido.lg.jp/ts/tss/277956.html",
+      "type": "official",
+      "title": "委託事業における業務委託先からの個人情報の漏えいの可能性について - 空知総合振興局地域創生部地域政策課",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.sorachi.pref.hokkaido.lg.jp/ss/srk/277975.html",
+      "type": "official",
+      "title": "委託事業における業務委託先からの個人情報の漏えいの可能性について - 空知総合振興局産業振興部商工労働観光課",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "人数は、2つの公表資料にある4ツアーの対象人数の合計。"
+}

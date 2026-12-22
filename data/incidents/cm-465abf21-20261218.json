@@ -1,0 +1,55 @@
+{
+  "id": "cm-465abf21-20261218",
+  "organization": {
+    "name": "神戸市看護大学（学務システム）",
+    "sector": "教育・研究"
+  },
+  "title": "学務システムへの不正アクセスで1996年の開学以来の在籍学生の情報に流出の可能性",
+  "summary": "学務システムに12月9日と10日の不審なアクセスの痕跡があり、サーバー内の全データが外部へ流出した可能性がある。1996年の開学以来在籍した学生の氏名・成績などのほか、家族や保証人、受験者の情報も含む。人数は公表していない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "学務システムへの外部からの不正アクセス。国の通知に基づく脆弱性の修正対応中に判明した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "開学以来在籍した学生と、その家族・保証人、受験者。人数は公表していない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "顔写真",
+    "連絡先",
+    "学籍",
+    "成績",
+    "家族の氏名・住所",
+    "保証人の連絡先",
+    "受験者情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kobe-ccn.ac.jp/30590/",
+      "type": "official",
+      "title": "学務システムへの不正アクセスによる個人情報流出の可能性について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

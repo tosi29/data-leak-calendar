@@ -1,0 +1,55 @@
+{
+  "id": "cm-e8e7bfed-20261222",
+  "organization": {
+    "name": "鹿児島県（かごしま「推しの旅」誘客促進事業）",
+    "sector": "自治体"
+  },
+  "title": "観光キャンペーン業務の再委託先への不正アクセスで当選者23人の情報に漏えいのおそれ",
+  "summary": "観光キャンペーンの業務を再委託先として受けていた県外企業のデータベースが12月13日に不正アクセスを受け、「かごしま『推しの旅』誘客促進事業」の当選者23人の氏名・住所・電話番号が漏えいしたおそれがある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "キャンペーン業務の再委託先への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 23,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "キャンペーンの当選者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "キャンペーン業務の再委託先",
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/aa68129a5590182c634bbbeecfc4a89c4f0a7c8a",
+      "type": "news",
+      "title": "鹿児島県「推しの旅」誘客促進事業の当選者23人分の個人情報が流出 不正アクセス 県PR観光課「重く受け止めている」（鹿児島ニュースＫＴＳ） - Yahoo!ニュース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d7263f56937d2fe3452203bae07009a3aa41347d",
+      "type": "news",
+      "title": "当選者の個人情報漏えいの恐れ 県が委託する事業者の外注先が不正アクセス（ＫＹＴ鹿児島読売テレビ） - Yahoo!ニュース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

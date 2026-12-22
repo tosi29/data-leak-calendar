@@ -1,0 +1,51 @@
+{
+  "id": "cm-874e776b-20261216",
+  "organization": {
+    "name": "浜松いわた信用金庫（未来塾）",
+    "sector": "企業・団体"
+  },
+  "title": "会員組織「未来塾」の専用サイトへの不正アクセスで会員1,536名の情報が漏えいした可能性",
+  "summary": "会員組織「未来塾」の会員専用サイトが12月13日に不正アクセスを受け、会員情報の一部が漏えいした。漏えいした可能性がある情報は、退会者と前身の会の会員を含む1,536名分で、内容と人数は調査中。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1536,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした可能性がある会員（退会者などを含む）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "顔写真",
+    "会社情報",
+    "メールアドレス",
+    "取引店舗",
+    "役職"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://hamamatsu-iwata.jp/notice/docs/20261216.pdf",
+      "type": "official",
+      "title": "「未来塾」会員専用サイトへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

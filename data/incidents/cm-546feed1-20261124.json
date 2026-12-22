@@ -1,0 +1,64 @@
+{
+  "id": "cm-546feed1-20261124",
+  "organization": {
+    "name": "アンダーアーマー公式サイト（UA.com）",
+    "sector": "企業・団体"
+  },
+  "title": "運営委託先の管理システムへの不正アクセスで顧客一覧画面を閲覧された可能性",
+  "summary": "サイトの運営委託先の管理システムが11月23日に不正アクセスを受け、氏名・メールアドレス・電話番号などを表示する顧客一覧画面が閲覧された可能性がある。住所と性別を閲覧された顧客が1件確認された。一覧画面で実際に閲覧された顧客は特定できていない。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-23",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト運営委託先の管理システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "住所と性別の閲覧を確認した顧客"
+    },
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "顧客一覧画面を閲覧された可能性がある顧客。人数は公表していない。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "顧客番号",
+    "メールアドレス",
+    "電話番号",
+    "メールマガジンの配信設定",
+    "住所",
+    "性別"
+  ],
+  "related_vendor": "サイトの運営委託先",
+  "sources": [
+    {
+      "url": "https://www.underarmour.co.jp/pages/customer-important/",
+      "type": "official",
+      "title": "重要なお知らせ -アンダーアーマー公式サイト",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "住所と性別を閲覧された顧客1名に個別に連絡したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

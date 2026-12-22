@@ -1,0 +1,54 @@
+{
+  "id": "cm-df7bbe24-20261222",
+  "organization": {
+    "name": "長崎県（河川砂防情報システム）",
+    "sector": "自治体"
+  },
+  "title": "河川砂防情報システムへのサイバー攻撃で防災担当者など最大177人の氏名・メールアドレスに流出の可能性",
+  "summary": "雨量や河川の水位を知らせる「長崎県河川砂防情報システム」がサイバー攻撃を受け、登録していた県や市町の防災担当者など最大177人の氏名とメールアドレスが流出した可能性がある。システムは停止している。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-13",
+  "updated_on": "2026-12-22",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "「.NET Framework」の脆弱性を悪用した攻撃を受けた可能性。"
+  },
+  "impact": [
+    {
+      "count": 177,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "登録していた防災担当者など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "サーバーの委託先",
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/289a7964102da85ff7f1907cac81ebecc9a9dbe1",
+      "type": "news",
+      "title": "【長崎】県河川防災システムにサイバー攻撃か １７７人分の名前とメールアドレス流出の可能性（長崎文化放送） - Yahoo!ニュース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/ecf74225d64f2b4b6b1a258fe5a4f405ab4669b6",
+      "type": "news",
+      "title": "防災担当職員の個人情報 最大177人分が流出か...「県河川砂防情報システム」登録の名前やメルアドなど （KTNテレビ長崎） - Yahoo!ニュース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
