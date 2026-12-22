@@ -1,0 +1,54 @@
+{
+  "id": "cm-5a120c3f-20261218",
+  "organization": {
+    "name": "三重県（介護関係研修）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の委託研修の申込者情報62件が流出、208件に疑い",
+  "summary": "介護労働安定センターが使う研修予約システム「リザエン」が不正アクセスを受け、県が委託する研修の申込者の役職・氏名などが流出した。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 62,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出した件数"
+    },
+    {
+      "count": 208,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出した疑いのある件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "役職",
+    "法人名・団体名"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.pref.mie.lg.jp/TOPICS/m0015900144.htm",
+      "type": "official",
+      "title": "三重県（介護関係研修）の公表資料",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

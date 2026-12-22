@@ -1,0 +1,46 @@
+{
+  "id": "cm-4fcbb292-20261214",
+  "organization": {
+    "name": "鳥取県（職員採用試験）",
+    "sector": "自治体"
+  },
+  "title": "適性検査のメール配信への不正アクセスで受験者43名のメールアドレスに漏えいの可能性",
+  "summary": "職員採用試験の適性検査を担う事業者が使う外部メール配信サービスが不正アクセスを受け、受験者のメールアドレスが漏えいした可能性がある。氏名・住所・合否は対象外。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 43,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "職員採用試験の受験者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nnn.co.jp/articles/-/845662",
+      "type": "news",
+      "title": "県の採用試験受験者４３人メアド漏えいか 民間検査事業者が不正アクセス被害",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

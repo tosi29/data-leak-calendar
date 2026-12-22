@@ -1,0 +1,48 @@
+{
+  "id": "cm-0564855d-20261217",
+  "organization": {
+    "name": "SDエンターテイメント",
+    "sector": "企業・団体"
+  },
+  "title": "報酬管理サーバーのランサムウェア被害でインストラクターの口座情報に漏えいのおそれ",
+  "summary": "業務委託インストラクターの報酬管理サーバーが脆弱性を突かれ、ランサムウェアで暗号化された。2014年7月以降に登録した人の氏名・住所・口座情報が漏えいした可能性がある。持ち出しは確認されていない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サーバーの脆弱性を悪用したランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/20/000000_12",
+      "type": "news",
+      "title": "SDエンターテイメントの公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

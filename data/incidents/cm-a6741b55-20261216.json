@@ -1,0 +1,50 @@
+{
+  "id": "cm-a6741b55-20261216",
+  "organization": {
+    "name": "エキスパート（旧チャプロ）",
+    "sector": "企業・団体"
+  },
+  "title": "終了したサービスへの不正アクセスで販売代理店の氏名・住所などが流出",
+  "summary": "終了した「チャプロ」が不正アクセスを受け、一部の販売代理店の情報の流出が確認された。過去に登録されたAPIキーも漏えいした可能性がある。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "organizations",
+      "qualifier": "unknown",
+      "description": "対象件数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "代理店登録情報",
+    "APIキー"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://expt7.com/info-1216",
+      "type": "official",
+      "title": "【第1報】旧チャプロにおける不正アクセスによる個人情報等の流出に関するお詫びとお知らせ - 株式会社エキスパート",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

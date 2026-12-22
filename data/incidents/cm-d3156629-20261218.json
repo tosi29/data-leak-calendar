@@ -1,0 +1,72 @@
+{
+  "id": "cm-d3156629-20261218",
+  "organization": {
+    "name": "インプレスホールディングス（CLUB Impress・CLUB YAMAKEI・リットーミュージック会員）",
+    "sector": "企業・団体"
+  },
+  "title": "会員管理サーバーへの不正アクセスでグループ3社の会員情報に漏えいの可能性",
+  "summary": "グループの会員管理サーバーが不正アクセスを受け、インプレス・山と溪谷社・リットーミュージックの会員の氏名・メールアドレス・住所・ハッシュ化されたパスワードなどが漏えいした可能性がある。カード情報は含まれない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の会員数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "購入履歴",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.rittor-music.co.jp/news/detail/21519/",
+      "type": "official",
+      "title": "【重要】「リットーミュージック会員」サイトへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.yamakei.co.jp/news/apology/20261221.html",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏洩の可能性について（速報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.impressholdings.com/pdf.php?neid=950",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "山と溪谷社が、会員の電話番号と登録・購入履歴も対象になる可能性があると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

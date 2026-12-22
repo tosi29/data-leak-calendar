@@ -1,0 +1,49 @@
+{
+  "id": "cm-30907d8a-20261214",
+  "organization": {
+    "name": "テレビ東京ダイレクト・テレビ東京・BSテレビ東京",
+    "sector": "企業・団体"
+  },
+  "title": "ヤマダデンキのリフォーム管理システムへの不正アクセスで通販番組経由の申込者3,447人の情報に漏えいの可能性",
+  "summary": "テレビ通販番組経由のリフォーム申込者の情報を連携していたヤマダデンキのリフォーム管理システムが不正アクセスを受けた。氏名・住所・電話番号・見積データなどが漏えいした可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ヤマダデンキへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3447,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "リフォームの申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "見積情報"
+  ],
+  "related_vendor": "ヤマダデンキ",
+  "sources": [
+    {
+      "url": "https://www.tv-tokyo.co.jp/kaisha/pdf/20261214.pdf",
+      "type": "official",
+      "title": "テレビ東京ダイレクト・テレビ東京・BSテレビ東京の公表資料",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

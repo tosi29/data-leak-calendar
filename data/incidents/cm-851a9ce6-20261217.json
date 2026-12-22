@@ -1,0 +1,49 @@
+{
+  "id": "cm-851a9ce6-20261217",
+  "organization": {
+    "name": "東京電力パワーグリッド（M-Talk）",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせチャット「M-Talk」への不正アクセスで顧客約240件の情報に漏えいの可能性",
+  "summary": "問い合わせ窓口で使うアルファコムのチャットサービス「M-Talk」が不正アクセスを受け、6月2日から12月2日に登録された顧客情報が漏えいした可能性がある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アルファコムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 240,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "登録された顧客情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "FAX番号"
+  ],
+  "related_vendor": "アルファコム",
+  "sources": [
+    {
+      "url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf",
+      "type": "official",
+      "title": "お客さま情報の漏えいの可能性に関するお詫び",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-89ed0a98-20261215",
+  "organization": {
+    "name": "外為どっとコム（マイページ等）",
+    "sector": "企業・団体"
+  },
+  "title": "顧客のID・パスワードを使った不正ログインで対象口座の個人情報への影響を調査",
+  "summary": "第三者が顧客のログインIDとパスワードで不正ログインし、マイページなど4サービスを一時停止した。対象口座をロックし、個人情報への影響を調査している。資産の被害は確認されていない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "secondary",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "顧客のID・パスワードを使った不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "対象口座数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "マイページの登録情報（調査中）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/18/000000_11",
+      "type": "news",
+      "title": "外為どっとコム（マイページ等）の公表資料",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

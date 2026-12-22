@@ -1,0 +1,51 @@
+{
+  "id": "cm-95b99f56-20261218",
+  "organization": {
+    "name": "JPX総研（J-Quants DataCube）",
+    "sector": "企業・団体"
+  },
+  "title": "決済サービスのAPIキーの不正利用で最大延べ200件の支払い情報が取得された可能性",
+  "summary": "「J-Quants DataCube」の決済サービス用のAPIキーが不正に利用され、決済代行事業者から氏名・住所・メールアドレス・カードの下4桁などが取得された可能性がある。カード番号の全桁は含まれない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "決済サービス用APIキーの不正利用。"
+  },
+  "impact": [
+    {
+      "count": 200,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "支払い情報（延べ）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "法人名",
+    "カード番号下4桁",
+    "有効期限"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html",
+      "type": "official",
+      "title": "J-Quants DataCubeの決済サービスにおける不正アクセスについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

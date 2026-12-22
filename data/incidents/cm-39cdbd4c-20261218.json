@@ -1,0 +1,57 @@
+{
+  "id": "cm-39cdbd4c-20261218",
+  "organization": {
+    "name": "EXIDEA（WiMAX比較.com）",
+    "sector": "企業・団体"
+  },
+  "title": "ギフト券キャンペーンの申請システムへの不正アクセスで申込者25,343件の情報が漏えい",
+  "summary": "「WiMAX比較.com」のギフト券キャンペーンの申請を管理するシステムが不正アクセスを受け、申込者の氏名・メールアドレス・契約IDなどが管理画面で閲覧された。15件はファイルの出力も確認された。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 25343,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "キャンペーンの申込者"
+    },
+    {
+      "count": 151,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うち電話番号を含むもの"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "メールアドレス",
+    "契約ID",
+    "電話番号",
+    "ギフトコードの一部"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://exidea.co.jp/news/20261218/",
+      "type": "official",
+      "title": "【重要】ギフト券キャンペーン申請システムへの不正アクセスによる個人情報漏洩に関するお詫びとお問い合わせ窓口のご案内 - 株式会社EXIDEA",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

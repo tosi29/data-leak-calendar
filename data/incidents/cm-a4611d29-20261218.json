@@ -1,0 +1,50 @@
+{
+  "id": "cm-a4611d29-20261218",
+  "organization": {
+    "name": "岐阜県（介護・障害福祉の研修）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の委託研修の受講者など883件の情報に漏えいの可能性",
+  "summary": "介護労働安定センターが使う研修予約システム「リザエン」が不正アクセスを受け、県が実施した研修の受講者などの情報が漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 883,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "研修の受講者などの情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "役職",
+    "職種",
+    "メールアドレス"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/528630.pdf",
+      "type": "official",
+      "title": "個人情報等の漏えいについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

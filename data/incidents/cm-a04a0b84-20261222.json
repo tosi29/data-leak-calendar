@@ -1,0 +1,67 @@
+{
+  "id": "cm-a04a0b84-20261222",
+  "organization": {
+    "name": "ココスジャパン（ココスのテイクアウト）",
+    "sector": "企業・団体"
+  },
+  "title": "テイクアウト注文の連携ファイルへの不正アクセスで1,149,405件の情報が漏えい",
+  "summary": "「ココスのテイクアウト」の顧客情報を連携するための一時保管ファイルが12月17日に不正アクセスを受けた。ハッシュ化された連絡先と、氏名・電話番号が漏えいし、一部にはメールアドレスとカード番号の上6桁・下2桁が含まれる。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1149405,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客情報"
+    },
+    {
+      "count": 864127,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うちハッシュ化された連絡先"
+    },
+    {
+      "count": 285278,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うち氏名・電話番号"
+    },
+    {
+      "count": 65869,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うちカード番号の一部を含むもの"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "クレジットカード番号の一部"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.cocos-jpn.co.jp/news/2026/important/1222-126270.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

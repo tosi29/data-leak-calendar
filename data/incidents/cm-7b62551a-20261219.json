@@ -1,0 +1,59 @@
+{
+  "id": "cm-7b62551a-20261219",
+  "organization": {
+    "name": "トレイダーズ証券（みんなのFX・LIGHT FX）",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページへの不正アクセスでキャンペーン・セミナー申込者の情報に漏えいの可能性",
+  "summary": "「みんなのFX」と「LIGHT FX」のホームページが不正アクセスを受け、サーバー内のファイルの一部が取得された可能性がある。過去のキャンペーンやセミナーの申込者の情報が含まれる可能性がある。取引システムへの侵害は確認されていない。",
+  "published_on": "2026-12-19",
+  "first_published_on": "2026-12-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "取得された情報は調査中"
+    }
+  ],
+  "data_types": [
+    "キャンペーン・セミナー申込者の情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://traderssec.com/news/2026/12190102/",
+      "type": "official",
+      "title": "【重要】当社ホームページへの不正アクセスおよび緊急メンテナンス終了について – トレイダーズ証券",
+      "published_on": "2026-12-19",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://traderssec.com/pdf/20261221-security-notice.pdf",
+      "type": "official",
+      "title": "よるお客様情報の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "申込者の情報が取得された可能性があると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

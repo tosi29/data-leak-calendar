@@ -1,0 +1,56 @@
+{
+  "id": "cm-c4c6a44e-20261218",
+  "organization": {
+    "name": "アステリア・アステリアキャンバス（Platio Canvas・Click）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリ開発ツール2製品への不正アクセスで利用者36,171件のメールアドレスなどが漏えい",
+  "summary": "「Platio Canvas」と「Click」が12月17日に不正アクセスを受け、利用者のメールアドレス・ユーザー名・ハッシュ化されたパスワード・二段階認証のリカバリーコードなどが漏えいした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 231,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "Platio Canvasの利用者情報"
+    },
+    {
+      "count": 35940,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "Clickの利用者情報"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ユーザー名",
+    "会社名",
+    "ハッシュ化されたパスワード",
+    "二段階認証のリカバリーコード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jp.asteria.com/news/2026121847223/",
+      "type": "official",
+      "title": "当社および連結子会社が提供する「Platio Canvas」「Click」における不正アクセスおよび情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

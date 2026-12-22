@@ -1,0 +1,53 @@
+{
+  "id": "cm-6309478d-20261211",
+  "organization": {
+    "name": "ソニー・ライフケア・プラウドライフ（はなことば）",
+    "sector": "医療・福祉"
+  },
+  "title": "介護ソフト「Care-wing」への不正アクセスで8事業所の一部利用者の情報が漏えい",
+  "summary": "訪問介護・訪問看護に使うロジックの「Care-wing」が不正アクセスを受け、「はなことば」の8事業所の一部の利用者の氏名・住所などが漏えいした。病歴や介護記録の漏えいは確認されていない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ロジックへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "対象の事業所"
+    },
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": "ロジック",
+  "sources": [
+    {
+      "url": "https://www.sonylifecare.co.jp/news/pdf/release20261211.pdf",
+      "type": "official",
+      "title": "クラウドサービス「Care-wing」への不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

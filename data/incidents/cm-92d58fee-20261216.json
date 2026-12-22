@@ -1,0 +1,46 @@
+{
+  "id": "cm-92d58fee-20261216",
+  "organization": {
+    "name": "USEN-ALMEX（Wincal）",
+    "sector": "企業・団体"
+  },
+  "title": "ビジネスホテル向け予約管理システムへの不正アクセスで予約者情報への影響を調査",
+  "summary": "予約管理システム「Wincal」のサーバー5台で不正アクセスを確認した。対象施設の予約者の個人情報に漏えいの可能性があるかを調査している。カード情報は保持していない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "影響範囲は調査中"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.usen-almex.jp/news/release/20261216.html",
+      "type": "official",
+      "title": "ホテル予約管理システム「Wincal」 サーバーへの不正アクセス発生に関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

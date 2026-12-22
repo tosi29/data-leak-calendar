@@ -1,0 +1,49 @@
+{
+  "id": "cm-3e14da32-20261221",
+  "organization": {
+    "name": "ミルボン（milbon:iD）",
+    "sector": "企業・団体"
+  },
+  "title": "受発注・出荷データ連携サーバーへの不正アクセスで通販の納品先氏名などに漏えいのおそれ",
+  "summary": "受発注・出荷データを連携するサーバーが不正アクセスを受け、「milbon:iD」の2023年1月から2026年12月の出荷分に含まれる納品先の氏名・購入商品・送り状番号などが漏えいしたおそれがある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "購入商品",
+    "送り状番号",
+    "美容室名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.milbon.com/ja/news/detail_003255.html",
+      "type": "official",
+      "title": "当社サーバーへの不正アクセスによる個人情報等の漏えいのおそれに関するお詫びとお知らせ（第１報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

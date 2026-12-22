@@ -1,0 +1,58 @@
+{
+  "id": "cm-bee58844-20261217",
+  "organization": {
+    "name": "岐阜県（親子環境学習ツアー）",
+    "sector": "自治体"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで親子環境学習ツアー申込者約330名の情報に漏えいの可能性",
+  "summary": "「脱炭素社会ぎふを支える人づくりツアー」を委託する名鉄観光サービスが不正アクセスを受け、申込者の氏名・住所・連絡先などが漏えいした可能性がある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 330,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "ツアーの申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "年齢",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532667.html",
+      "type": "official",
+      "title": "「脱炭素社会ぎふを支える人づくりツアー」受託事業者への不正アクセスに伴う個人情報漏えいの可能性について - 岐阜県公式ホームページ（環境生活政策課）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/528322.pdf",
+      "type": "official",
+      "title": "不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-198fa2fa-20261217",
+  "organization": {
+    "name": "Hamee（iFace公式サイト）",
+    "sector": "企業・団体"
+  },
+  "title": "レビューサービス「Yotpo」への不正アクセスで購入者267,982件の情報が漏えい",
+  "summary": "「iFace」公式サイトで使うYotpoのシステムが不正アクセスを受け、氏名・連絡先・注文情報の一部が漏えいした。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Yotpoへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 267982,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客情報（メールアドレス単位）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "注文番号",
+    "注文情報"
+  ],
+  "related_vendor": "Yotpo",
+  "sources": [
+    {
+      "url": "https://jp.iface.com/blogs/news/info-10021",
+      "type": "official",
+      "title": "【重要】外部サービスへの不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": "2026-12-05",
   "detected_on": null,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -32,7 +32,9 @@
     "氏名",
     "電話番号",
     "メールアドレス",
-    "住所"
+    "住所",
+    "会員ID",
+    "交通系ICカードID"
   ],
   "related_vendor": "株式会社アクティバリューズ",
   "sources": [
@@ -41,9 +43,15 @@
       "type": "official",
       "title": "申込・問い合わせ受付システム「talkappi INQUIRY/ORDER」への不正アクセスに伴う個人情報漏えいの可能性について",
       "published_on": "2026-12-07",
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "漏えいしたおそれのある項目に、会員IDと交通系ICカードのIDなどを追加。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

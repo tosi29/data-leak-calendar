@@ -1,0 +1,67 @@
+{
+  "id": "cm-645ad28e-20261217",
+  "organization": {
+    "name": "エン",
+    "sector": "企業・団体"
+  },
+  "title": "開発環境への不正アクセスで過去の利用者情報やメールアドレス約22万件に漏えいの可能性",
+  "summary": "開発環境が不正アクセスを受け、残っていた過去の個人情報が流出した可能性がある。「チャレンジ!はたらく」の利用者23,371件、エン派遣・エンバイトの利用者71件と配信エラーのメールアドレス198,967件が対象。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 23371,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「チャレンジ!はたらく」の利用者"
+    },
+    {
+      "count": 71,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "エン派遣・エンバイトの利用者"
+    },
+    {
+      "count": 198967,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "配信エラーのメールアドレス"
+    },
+    {
+      "count": 1722,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "企業"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.en-japan.com/newsrelease/2026/46720.html",
+      "type": "official",
+      "title": "当社開発環境への不正アクセス発生に関するお詫びとご報告",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

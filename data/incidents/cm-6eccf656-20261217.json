@@ -1,0 +1,67 @@
+{
+  "id": "cm-6eccf656-20261217",
+  "organization": {
+    "name": "山口フィナンシャルグループ（山口銀行・もみじ銀行・北九州銀行のアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの委託先SBIネオバンキングシステムへの不正アクセスで3銀行の利用者情報に流出の可能性",
+  "summary": "3銀行の「スマホポータルアプリ」の運営を委託するSBIネオバンキングシステムが不正アクセスを受け、利用者の情報の一部が流出した可能性がある。アプリの全サービスを停止した。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "SBIネオバンキングシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象範囲は確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "生年月日",
+    "メールアドレス",
+    "口座番号",
+    "振込先情報",
+    "通帳メモ",
+    "アクセストークン"
+  ],
+  "related_vendor": "SBIネオバンキングシステム",
+  "sources": [
+    {
+      "url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
+      "type": "official",
+      "title": "の流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.momijibank.co.jp/portal/news/assets_news/news_20261217.pdf",
+      "type": "official",
+      "title": "の流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.ymfg.co.jp/files/76368d8eae0bfa136fa33a146a1c0957ccb7ed3be937745d5a18369306c25987",
+      "type": "official",
+      "title": "の流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,61 @@
+{
+  "id": "cm-8fb07242-20261218",
+  "organization": {
+    "name": "IVRy（アイブリー）",
+    "sector": "企業・団体"
+  },
+  "title": "流出したパスワードによる不正ログインで管理画面から個人情報125件が漏えい",
+  "summary": "「アイブリー」などで、危殆化したパスワードを使った不正ログインがあった。従業員向けの管理画面を通じて利用者の氏名・連絡先などが漏えいし、「IVRy Context Hub」では顧客13社のデータの一部が閲覧された。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "危殆化したパスワードを使った不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 125,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アイブリーの利用者・事業者情報"
+    },
+    {
+      "count": 13,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "データの一部を閲覧された顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ivry.jp/corporate/news/q41w0mkyn/",
+      "type": "official",
+      "title": "「アイブリー」を含む当社サービスへの不正ログインに伴う、情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "「アイブリー」から個人情報125件の漏えいを確認したと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

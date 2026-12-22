@@ -1,0 +1,50 @@
+{
+  "id": "cm-8a797618-20261215",
+  "organization": {
+    "name": "日経HR（キャリエデュ・社会人基礎力診断）",
+    "sector": "企業・団体"
+  },
+  "title": "クラウド環境への不正アクセスで会員の氏名・勤務先などが漏えい",
+  "summary": "「キャリエデュ」と「社会人基礎力診断」を運営するサーバーが12月8日から9日にかけて不正アクセスを受け、会員の個人情報が漏えいした。対象の会員数は確認中。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-08",
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の会員数は確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "勤務先",
+    "学校名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nikkeihr.co.jp/news/2026/1215646.html",
+      "type": "official",
+      "title": "【重要なお知らせ】不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

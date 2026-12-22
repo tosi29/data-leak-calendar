@@ -1,0 +1,50 @@
+{
+  "id": "cm-63c46330-20261221",
+  "organization": {
+    "name": "ミルボン（エデュケーションiD等）",
+    "sector": "企業・団体"
+  },
+  "title": "ワークフローの委託先への不正アクセスで取引代理店・美容室の連絡先に漏えいの可能性",
+  "summary": "社内の申請・承認ワークフローを委託する企業が不正アクセスを受け、取引代理店や美容室の名称・住所・電話番号・メールアドレスなどが漏えいした可能性がある。外部への送信を示す事実は確認されていない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は調査中"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "納品書"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.milbon.com/ja/news/detail_003254.html",
+      "type": "official",
+      "title": "当社委託先への不正アクセスによる個人情報等の漏えいまたは漏えいのおそれに関するお詫びとお知らせ（第１報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

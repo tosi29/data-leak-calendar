@@ -1,0 +1,51 @@
+{
+  "id": "cm-44f5c5c3-20261214",
+  "organization": {
+    "name": "エネプロ",
+    "sector": "企業・団体"
+  },
+  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "Web検針票に使う「EGG-NAVI」が不正アクセスを受け、提供元から顧客情報を含むデータが流出したと報告を受けた。同社の顧客への影響は確認中。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「EGG-NAVI」のシステム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の有無は確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://www.enepro.com/topics/important/post-2919/",
+      "type": "official",
+      "title": "【重要】Web 検針票サービス「EGG-NAVI」への不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

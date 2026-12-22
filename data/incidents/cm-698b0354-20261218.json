@@ -1,0 +1,46 @@
+{
+  "id": "cm-698b0354-20261218",
+  "organization": {
+    "name": "南都銀行（南都銀行アプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの提携先SBIネオバンキングシステムへの不正アクセスで顧客19名の口座番号などが漏えい",
+  "summary": "「南都銀行アプリ」の提携先SBIネオバンキングシステムが不正アクセスを受け、顧客情報の一部が外部に持ち出された。アプリは一時停止している。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "SBIネオバンキングシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 19,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客（22口座）"
+    }
+  ],
+  "data_types": [
+    "口座番号"
+  ],
+  "related_vendor": "SBIネオバンキングシステム",
+  "sources": [
+    {
+      "url": "https://www.nantobank.co.jp/news/oshirase/20261218.html",
+      "type": "official",
+      "title": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

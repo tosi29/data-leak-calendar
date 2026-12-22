@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで自動車保険の顧客情報約22.8万件が漏えい",
-  "summary": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで自動車保険の顧客情報約22.8万件が漏えい。",
+  "summary": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで自動車保険の顧客情報約22.8万件が漏えい。口座情報65件も対象。",
   "published_on": "2026-11-09",
   "first_published_on": "2026-11-09",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-29",
-  "updated_on": "2026-11-09",
+  "updated_on": "2026-12-15",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,7 +25,13 @@
       "count": 228000,
       "unit": "records",
       "qualifier": "approximate",
-      "description": "11月9日9時時点。一部の自動車保険の顧客。"
+      "description": "一部の自動車保険の顧客（11月9日時点）"
+    },
+    {
+      "count": 65,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "口座情報"
     }
   ],
   "data_types": [
@@ -33,7 +39,8 @@
     "住所",
     "電話番号",
     "車両情報（登録番号・車台番号等）",
-    "事故・故障の受付に関する情報"
+    "事故・故障の受付に関する情報",
+    "口座情報"
   ],
   "related_vendor": "プレステージ・コアソリューション",
   "sources": [
@@ -43,8 +50,21 @@
       "title": "業務委託先への不正アクセスに伴う情報漏えいについて",
       "published_on": "2026-11-09",
       "checked_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.ms-ins.com/news/fy2026/pdf/1215_1.pdf",
+      "type": "official",
+      "title": "業務委託先への不正アクセスに伴う情報漏えいについて（第２報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "summary": "第2報で、立替費用の精算のために聴取した口座情報65件の漏えいも判明したと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "11月4日にPCSから報告。クレジットカード情報・口座情報は含まれない。同社の契約者専用ページ（11月3日公表）、MSコンパス（11月9日公表）とは別事案。"
 }

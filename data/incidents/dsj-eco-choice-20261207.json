@@ -4,16 +4,16 @@
     "name": "ディエスジャパン（注文サイト「eco-choice」）",
     "sector": "企業・団体"
   },
-  "title": "注文サイト「eco-choice」のWebサーバーへの不正アクセスで個人情報が漏えいした可能性",
-  "summary": "運営する注文サイト「eco-choice」のWebサーバーに第三者からの不正アクセスがあったことを確認し、個人情報漏えいの可能性があるとして影響範囲を調査している。通信を遮断しサイトを一時停止した。",
+  "title": "注文サイト「eco-choice」への不正アクセスで1,636名の氏名・住所などが漏えい",
+  "summary": "注文サイト「eco-choice」のWebサーバーが不正アクセスを受け、送信済みメールの控えなどから1,636名の氏名・住所・連絡先が漏えいした。平文のログインパスワードを含むデータベースの情報最大41,985件も漏えいのおそれがある。",
   "published_on": "2026-12-07",
   "first_published_on": "2026-12-07",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-18",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,13 +22,21 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 1636,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "qualifier": "exact",
+      "description": "漏えいを確認した人数"
+    },
+    {
+      "count": 41985,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれがあるデータベースの情報"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "ログインパスワード"
+  ],
   "related_vendor": null,
   "sources": [
     {
@@ -37,8 +45,21 @@
       "title": "「eco-choice Webサイト」への不正アクセスによる個人情報漏えいの可能性について",
       "published_on": "2026-12-07",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.dsj.co.jp/20261218-1/",
+      "type": "official",
+      "title": "「eco-choice Webサイト」への不正アクセスによる個人情報漏えいに関するご報告（第2報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "第2報で、送信済みメールの控えなどから1,636名の漏えいを確認したと公表。平文のパスワードを含む最大41,985件も漏えいのおそれがある。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

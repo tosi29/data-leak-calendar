@@ -1,0 +1,50 @@
+{
+  "id": "cm-bc671b39-20261218",
+  "organization": {
+    "name": "メルカリ（社内システムのAPI）",
+    "sector": "企業・団体"
+  },
+  "title": "社内システムのAPI設定不備で管理メモなど7,216名分の情報に流出の可能性",
+  "summary": "サービスの利用状態を管理する社内システムのAPIの一部が、外部から利用できる設定になっていた。記録の一部が流出した可能性があり、管理メモには氏名・住所・電話番号などが含まれていた。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "社内システムのAPIの公開設定の不備。"
+  },
+  "impact": [
+    {
+      "count": 7216,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "管理メモなどに情報が含まれていた人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://about.mercari.com/press/news/articles/20261218_incidentreport/",
+      "type": "official",
+      "title": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

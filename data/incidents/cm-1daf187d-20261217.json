@@ -1,0 +1,53 @@
+{
+  "id": "cm-1daf187d-20261217",
+  "organization": {
+    "name": "アズスタッフ",
+    "sector": "企業・団体"
+  },
+  "title": "Webサイトへの不正アクセスで応募者の氏名・住所などに漏えいの可能性",
+  "summary": "Webサイトが不正アクセスを受け、問い合わせや仕事に応募した人の氏名・住所・連絡先と、従業員の社員番号や暗号化されたパスワードなどが漏えいした可能性がある。持ち出された記録は確認されていない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数の記載なし"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "職歴",
+    "社員番号",
+    "暗号化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.azstaff.co.jp/news/5032/",
+      "type": "official",
+      "title": "アズスタッフの公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,57 @@
+{
+  "id": "cm-1d5d6a87-20261218",
+  "organization": {
+    "name": "ノジマ（ノジマモバイル会員）",
+    "sector": "企業・団体"
+  },
+  "title": "データ分析用システムへの不正アクセスで会員情報最大約1,848万件と従業員398名の情報が漏えい",
+  "summary": "社内のデータ分析用システムが不正アクセスを受け、ノジマモバイル会員のメールアドレス・生年月日・町域までの住所などが漏えいした。氏名・電話番号・カード情報は含まれない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 18480000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "ノジマモバイル会員の情報"
+    },
+    {
+      "count": 398,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "従業員"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "郵便番号",
+    "住所（町域まで）",
+    "会員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

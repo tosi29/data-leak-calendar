@@ -1,0 +1,49 @@
+{
+  "id": "cm-2470d77f-20261214",
+  "organization": {
+    "name": "一祐会（藤本病院グループ）",
+    "sector": "医療・福祉"
+  },
+  "title": "レンタルサーバー「WADAX」への不正アクセスで法人のメールや患者名を含む帳票に漏えいのおそれ",
+  "summary": "利用するレンタルサーバー「WADAX byGMO」が不正アクセスを受け、法人のメール、問い合わせフォームの送信内容、患者や職員の名前が載った帳票が漏えいしたおそれがある。電子カルテへの影響はない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "GMOグローバルサイン・ホールディングスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "問い合わせ内容",
+    "手術室予定表"
+  ],
+  "related_vendor": "GMOグローバルサイン・ホールディングス",
+  "sources": [
+    {
+      "url": "https://www.fujimoto-hp.com/hp-info/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A/",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏えいのおそれについてのお詫びとお知らせ（第2報／12月14日現在）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

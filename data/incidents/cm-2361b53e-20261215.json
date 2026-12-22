@@ -1,0 +1,49 @@
+{
+  "id": "cm-2361b53e-20261215",
+  "organization": {
+    "name": "大阪市（福祉局・情報公開の部分公開文書）",
+    "sector": "自治体"
+  },
+  "title": "情報公開で提供したPDFの黒塗りが不十分で苦情・相談記録など2,060件が読める状態に",
+  "summary": "障がい福祉サービス事業所の運営指導に関する部分公開文書で、黒塗り部分の文字が読み取れるPDFを請求者へ提供した。苦情・相談の記録や情報提供者の氏名・住所などが含まれる。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "redaction_error",
+    "certainty": "confirmed",
+    "detail": "黒塗りをデータ編集のみで行い、文字情報が残っていた。"
+  },
+  "impact": [
+    {
+      "count": 2060,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "読み取れる状態だった非公開情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "苦情・相談の記録"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html",
+      "type": "official",
+      "title": "大阪市：報道発表資料 福祉局における情報公開請求にかかる個人情報等の漏えいについて",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

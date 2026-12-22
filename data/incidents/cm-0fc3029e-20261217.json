@@ -1,0 +1,65 @@
+{
+  "id": "cm-0fc3029e-20261217",
+  "organization": {
+    "name": "宮崎銀行（みやぎんアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの委託先SBIネオバンキングシステムへの不正アクセスで顧客の口座番号などが漏えい",
+  "summary": "「みやぎんアプリ」の業務を委託するSBIネオバンキングシステムが不正アクセスを受け、顧客の氏名・口座番号・連絡先などが漏えいした。対象は約1,600人と報じられている。アクセストークンは無効化済み。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "SBIネオバンキングシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1600,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "情報が漏えいした顧客（報道）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "メールアドレス",
+    "顧客番号",
+    "口座番号",
+    "アクセストークン"
+  ],
+  "related_vendor": "SBIネオバンキングシステム",
+  "sources": [
+    {
+      "url": "https://www.miyagin.co.jp/cms-hjeg2ccyg8jy/wp-content/uploads/2026/12/20261217.pdf",
+      "type": "official",
+      "title": "不正アクセスによるお客さま情報の漏えいについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95764",
+      "type": "news",
+      "title": "宮崎銀行 アプリ不正アクセスで個人情報漏えいは約1600人分か",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "対象の顧客が約1,600人と報じられる。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

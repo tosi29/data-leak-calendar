@@ -1,0 +1,54 @@
+{
+  "id": "cm-91438137-20261216",
+  "organization": {
+    "name": "全国健康保険協会京都支部",
+    "sector": "国・公的機関"
+  },
+  "title": "健診の委託先が契約に反して再委託し、被扶養者16,689件の氏名・住所を外部業者に提供",
+  "summary": "健診を委託する実施機関が契約に反して業務の一部を外部業者に再委託し、被扶養者の郵便番号・住所・氏名を提供していた。外部業者の事務処理の誤りで14件が第三者に渡り、全件回収した。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "improper_sharing",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "委託先による契約に反した再委託と、再委託先の事務処理の誤り。"
+  },
+  "impact": [
+    {
+      "count": 16689,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "外部業者に提供された情報"
+    },
+    {
+      "count": 14,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "第三者に渡った情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "郵便番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kyoukaikenpo.or.jp/shibu/kyoto/news/r08_dec/7451.html",
+      "type": "official",
+      "title": "個人情報漏洩に関するご報告とお詫び",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

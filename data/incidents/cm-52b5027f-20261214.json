@@ -1,0 +1,57 @@
+{
+  "id": "cm-52b5027f-20261214",
+  "organization": {
+    "name": "高浜酸素",
+    "sector": "企業・団体"
+  },
+  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報が漏えい",
+  "summary": "Web検針票に使う「EGG-NAVI」が不正アクセスを受け、顧客の氏名・住所・連絡先・ログインIDとパスワードなどが流出した。口座とカードの情報は登録していない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「EGG-NAVI」のシステム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の顧客数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://i-sanso.jp/pages/95/detail=1/b_id=663/r_id=105/",
+      "type": "official",
+      "title": "【12/19更新】EGG-NAVI への不正アクセスによるお客様情報の漏えい (お詫びとお知らせ)",
+      "published_on": "2026-12-19",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "summary": "流出した情報が調査で確定したことと、サービスの再開を公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

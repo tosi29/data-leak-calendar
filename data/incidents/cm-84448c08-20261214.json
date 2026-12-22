@@ -1,0 +1,70 @@
+{
+  "id": "cm-84448c08-20261214",
+  "organization": {
+    "name": "CCNet（スマートフォンアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの設定情報を取得するシステムへの不正アクセスで顧客9件の情報が漏えい",
+  "summary": "アプリの開発保守を委託する知多メディアスネットワークのシステムが12月13日に不正アクセスを受け、顧客の氏名・住所・電話番号・契約内容などが漏えいした。口座とカード番号の漏えいは確認されていない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "知多メディアスネットワークへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "情報が漏えいした顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "契約情報"
+  ],
+  "related_vendor": "知多メディアスネットワーク",
+  "sources": [
+    {
+      "url": "https://www.ccnw.co.jp/news/043795.html",
+      "type": "official",
+      "title": "【重要】CCNetアプリの一時停止に関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.ccnw.co.jp/news/043832.html",
+      "type": "official",
+      "title": "【重要】「CCNetアプリ」への不正アクセスに伴うお客様情報の漏えいおよびサービス停止に関するお詫びとお知らせ",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.ccnw.co.jp/news/043843.html",
+      "type": "official",
+      "title": "CCNetアプリのサービス停止に関するお知らせ（第二報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "アプリの提供再開を案内。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

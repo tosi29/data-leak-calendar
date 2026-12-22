@@ -4,16 +4,16 @@
     "name": "株式会社cotta",
     "sector": "企業・団体"
   },
-  "title": "オンラインショップへの不審なアクセスと個人情報への影響を調査",
-  "summary": "不審なアクセスを検知し、個人情報・カード情報の流出有無を外部専門機関と調査。予防措置としてカード決済と一部機能を停止した。",
+  "title": "オンラインショップへの不正アクセスで会員・注文情報とパスワードに漏えいのおそれ",
+  "summary": "オンラインショップが不正アクセスを受け、会員・注文情報が複数回不正に出力された。氏名・住所・連絡先・購入履歴・パスワードなどが漏えいしたおそれがある。件数とカード情報への影響は調査中。",
   "published_on": "2026-10-26",
   "first_published_on": "2026-10-26",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-26",
+  "updated_on": "2026-12-21",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "unknown",
   "cause": {
     "category": "unknown",
@@ -29,7 +29,14 @@
     }
   ],
   "data_types": [
-    "顧客の個人情報・クレジットカード情報（影響調査中）"
+    "顧客の個人情報・クレジットカード情報（影響調査中）",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "購入履歴",
+    "パスワード"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +46,21 @@
       "title": "オンラインショップへの不審なアクセスと個人情報への影響を調査",
       "published_on": "2026-10-26",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.cotta.co.jp/wp/wp-content/uploads/2026/12/security-incident-2026-02.pdf",
+      "type": "official",
+      "title": "個人情報漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "会員・注文情報が遅くとも2022年2月以降に複数回不正に出力され、ログイン時のメールアドレスやパスワードも記録されていたと公表。カード情報への影響は調査中。",
+      "source_index": 1
+    }
+  ],
   "notes": "決済停止は予防措置。流出やカード不正利用が確認されたとの認定ではない。"
 }

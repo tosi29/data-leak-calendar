@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "クリエイター支援サービス「Ci-en」のシステムの不備を突いた不正アクセスでクリエイターの取引に関する個人情報が流出した可能性が高い",
-  "summary": "クリエイター支援サービス「Ci-en」のシステムの不備を突いた不正アクセスでクリエイターの取引に関する個人情報が流出した可能性が高い。",
+  "summary": "「Ci-en」のシステムの不備を突いた不正アクセスが10月26日にあり、クリエイター24,756名のIDなどと、うち16,938名の口座情報が閲覧・取得できる状態だった。流出した可能性が高い。",
   "published_on": "2026-11-25",
   "first_published_on": "2026-11-25",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-25",
+  "updated_on": "2026-12-18",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,14 +22,21 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 24756,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数の記載なし。"
+      "qualifier": "exact",
+      "description": "クリエイター"
+    },
+    {
+      "count": 16938,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "うち口座情報を含む人"
     }
   ],
   "data_types": [
-    "取引に関する個人情報"
+    "取引に関する個人情報",
+    "振込先口座情報"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +46,21 @@
       "title": "Ci-enにおける個人情報漏えいの可能性に関するお詫びとお知らせ - 株式会社エイシス",
       "published_on": "2026-11-25",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.eisys.co.jp/news/1801",
+      "type": "official",
+      "title": "Ci-enにおける個人情報漏えいに関するお詫びとお知らせ（続報） - 株式会社エイシス",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "続報で、クリエイター24,756名のIDなどと、うち16,938名の口座情報が閲覧・取得できる状態だったと公表。不正アクセスは10月26日に発生していた。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

@@ -1,0 +1,63 @@
+{
+  "id": "cm-044e979f-20261120",
+  "organization": {
+    "name": "SEモバイル・アンド・オンライン（スマリッジ）",
+    "sector": "企業・団体"
+  },
+  "title": "オンライン結婚相談所「スマリッジ」への不正アクセスで会員など最大3,810人の情報に漏えいのおそれ",
+  "summary": "オンライン結婚相談所「スマリッジ」のサイトが不正アクセスを受けた。会員や退会者などの氏名・住所・メールアドレスなど、最大3,810人分が漏えいしたおそれがある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3810,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれがある会員・退会者など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261120583955.pdf",
+      "type": "official",
+      "title": "サービス一時停止に関するお知らせ（第一報）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261215597009.pdf",
+      "type": "official",
+      "title": "サービス一時停止に関するお知らせ（最終報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "summary": "最終報で、最大3,810人分の個人情報に漏えいのおそれがあると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

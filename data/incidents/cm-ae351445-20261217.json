@@ -1,0 +1,49 @@
+{
+  "id": "cm-ae351445-20261217",
+  "organization": {
+    "name": "E-Grant（うちでのこづち）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信の委託先NHNテコラスへの不正アクセスで顧客と配信先のメールアドレスなどが漏えい",
+  "summary": "「うちでのこづち」のメール配信を委託するNHNテコラスの「MMDS」が不正アクセスを受け、メールアドレスや送信に使う秘密鍵、配送待ちのメールなどが漏えいしたものとして扱われる。範囲は顧客ごとに異なり、件数は調査中。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NHNテコラスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は調査中"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "メール本文",
+    "送信記録",
+    "DKIM秘密鍵"
+  ],
+  "related_vendor": "NHNテコラス",
+  "sources": [
+    {
+      "url": "https://www.e-grant.co.jp/news/20261217/",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

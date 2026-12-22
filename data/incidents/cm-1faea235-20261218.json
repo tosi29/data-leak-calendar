@@ -1,0 +1,50 @@
+{
+  "id": "cm-1faea235-20261218",
+  "organization": {
+    "name": "新エネルギー・産業技術総合開発機構（NEDO）",
+    "sector": "国・公的機関"
+  },
+  "title": "情報システムへの不正アクセスで1,819名の氏名・所属・連絡先が漏えい",
+  "summary": "情報システムが10月29日から30日にかけて不正アクセスを受け、氏名・所属・役職・電話番号・メールアドレスの全部または一部が漏えいした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1819,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "情報が漏えいした人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属",
+    "役職",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nedo.go.jp/news/other/ZZAN_100078.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

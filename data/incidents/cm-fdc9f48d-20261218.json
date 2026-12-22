@@ -1,0 +1,61 @@
+{
+  "id": "cm-fdc9f48d-20261218",
+  "organization": {
+    "name": "YOLO JAPAN",
+    "sector": "企業・団体"
+  },
+  "title": "エラー画面に出た認証情報を悪用され請求明細最大20,986件などに流出のおそれ",
+  "summary": "公開サービスのエラー画面に表示された認証情報が悪用され、取引先の情報や請求明細などが取得された。代理店の振込先口座や企業担当者・外国人スタッフの情報も対象。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "エラー画面に認証情報が表示される不備。"
+  },
+  "impact": [
+    {
+      "count": 20986,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "請求明細"
+    },
+    {
+      "count": 23,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "代理店の振込先口座情報"
+    },
+    {
+      "count": 742,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "パスワードを無効化した企業担当者"
+    }
+  ],
+  "data_types": [
+    "取引先情報",
+    "請求明細",
+    "口座情報",
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/22/213514",
+      "type": "news",
+      "title": "YOLO JAPANの公表資料",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

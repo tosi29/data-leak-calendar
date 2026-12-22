@@ -1,0 +1,63 @@
+{
+  "id": "cm-71dcf533-20261221",
+  "organization": {
+    "name": "東日本旅客鉄道（JRE MALL）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイト「JRE MALL」への不正アクセスで最大150,268人の会員・注文情報が漏えい",
+  "summary": "「JRE MALL」が不正アクセスを受け、氏名・住所・連絡先・購入商品などの会員情報と注文情報が取得された。JRE IDのユーザーID 423件も取得された。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 150268,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "会員"
+    },
+    {
+      "count": 234035,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "注文"
+    },
+    {
+      "count": 423,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "JRE IDのユーザーID"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "購入商品",
+    "注文情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jreast.co.jp/press/2026/20261221_ho02.pdf",
+      "type": "official",
+      "title": "「JRE MALL」における不正アクセスによるお客さま情報の漏えいについて",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

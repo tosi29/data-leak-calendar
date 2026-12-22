@@ -1,0 +1,58 @@
+{
+  "id": "cm-6cdefad3-20261211",
+  "organization": {
+    "name": "熊本放送（RKKのアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "「eventos」への不正アクセスでアプリ会員13,011件の氏名・住所などが漏えい",
+  "summary": "「RKKのアプリ」で使うbravesoftの「eventos」が不正アクセスを受け、会員のメールアドレス・氏名・住所などが取得された。電話番号・生年月日・性別は登録した人のみ。パスワードの漏えいはない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "bravesoftへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 13011,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アプリの会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "bravesoft",
+  "sources": [
+    {
+      "url": "https://rkk.eventos.tokyo/web/portal/830/module/information/7105/530",
+      "type": "official",
+      "title": "熊本放送（RKKのアプリ）の公表資料",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://leakindex.jp/incidents/3479",
+      "type": "reference",
+      "title": "熊本放送の個人情報漏洩 1万3,011件・情報流出【2026年12月11日公表】",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次情報に基づく。"
+}

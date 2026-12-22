@@ -1,0 +1,50 @@
+{
+  "id": "cm-eb741c7a-20261218",
+  "organization": {
+    "name": "介護労働安定センター（リザエン）",
+    "sector": "国・公的機関"
+  },
+  "title": "研修予約システム「リザエン」への不正アクセスで申込者情報最大21,943件が漏えい",
+  "summary": "セミナーなどの申込に使う「リザエン」（鈴与シンワート提供）が12月13日から14日にかけて不正アクセスを受け、申込者の氏名・連絡先などが漏えいした。実人員は調査中。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 21943,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "申込者の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "法人名・団体名"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf",
+      "type": "official",
+      "title": "各種セミナー等の申込システムへの不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

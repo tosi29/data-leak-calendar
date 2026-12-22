@@ -1,0 +1,58 @@
+{
+  "id": "cm-bc5f9090-20261213",
+  "organization": {
+    "name": "佐久市（佐久にくらす）",
+    "sector": "自治体"
+  },
+  "title": "移住情報サイトへの不正アクセスで問い合わせ450件の氏名・連絡先などが漏えい、またはその可能性",
+  "summary": "移住・空き家情報サイト「佐久にくらす」が不正アクセスを受け、問い合わせをした利用者の氏名・連絡先・内容と、関係事業者のログインIDやパスワードなどが漏えいした、またはその可能性がある。",
+  "published_on": "2026-12-13",
+  "first_published_on": "2026-12-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 450,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の問い合わせ（実人数263人）"
+    },
+    {
+      "count": 29,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "関係事業者・管理者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "メールアドレス",
+    "電話番号",
+    "FAX番号",
+    "問い合わせ内容",
+    "ログインID・パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.saku.nagano.jp/kanko/ijyuteijyu/know/sakunikurasu_oshirase.html",
+      "type": "official",
+      "title": "「佐久にくらす」への 不正アクセスに伴う個人情報漏えいおよびその可能性について",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

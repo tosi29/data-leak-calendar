@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "osina会員・取引先担当者等の情報漏えい",
-  "summary": "データ分析ツールの脆弱性を悪用した侵入で個人情報が流出。個人情報保護委員会への速報対象者数は235,329人。",
+  "summary": "データ分析ツールの脆弱性を悪用した侵入で、「osina」会員など235,342人の個人情報が流出した。",
   "published_on": "2026-10-29",
   "first_published_on": "2026-10-29",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-14",
-  "updated_on": "2026-10-29",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 235329,
+      "count": 235342,
       "unit": "people",
       "qualifier": "exact",
-      "description": "公表された対象規模。実際の流出確認範囲とは区別する。"
+      "description": "会員・取引先担当者など"
     }
   ],
   "data_types": [
@@ -46,8 +46,21 @@
       "title": "osina会員・取引先担当者等の情報漏えい",
       "published_on": "2026-10-29",
       "checked_on": "2026-10-29"
+    },
+    {
+      "url": "https://www.nel-all.com/news/647/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関する調査結果と再発防止策のご報告",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "調査結果で、対象者数を235,329人から235,342人に訂正。",
+      "source_index": 1
+    }
+  ],
   "notes": "235,329人は10月17日提出の速報の人数。会員のメールアドレス・パスワードは保有していないが、取引先担当者の同項目は対象。カード情報は取り扱っていない。"
 }

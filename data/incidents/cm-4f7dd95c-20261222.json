@@ -1,0 +1,46 @@
+{
+  "id": "cm-4f7dd95c-20261222",
+  "organization": {
+    "name": "カシオ計算機（Yotpo）",
+    "sector": "企業・団体"
+  },
+  "title": "レビューサービス「Yotpo」への不正アクセスで1,350,867件の情報が漏えい",
+  "summary": "業務を委託するYotpoのシステムが不正アクセスを受け、顧客情報が漏えいした。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Yotpoへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1350867,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした顧客情報"
+    }
+  ],
+  "data_types": [
+    "顧客情報（項目は出典参照）"
+  ],
+  "related_vendor": "Yotpo",
+  "sources": [
+    {
+      "url": "https://www.casio.co.jp/release/2026/1222-yotpo/",
+      "type": "official",
+      "title": "業務委託先Yotpo社への不正アクセスによる情報漏えいに関するお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

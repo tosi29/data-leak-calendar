@@ -1,0 +1,71 @@
+{
+  "id": "cm-cfa02f88-20261211",
+  "organization": {
+    "name": "AQライフ（EGG-NAVI）",
+    "sector": "企業・団体"
+  },
+  "title": "ガス会社向け「EGG-NAVI」への不正アクセスで約81万行の顧客データが外部へ送信",
+  "summary": "ガス会社などに提供するWeb明細サービス「EGG-NAVI」が不正アクセスを受け、利用者の氏名・住所・連絡先・ログインID・パスワードなどが外部へ送信された。行数は実人数を示すものではない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 810000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "外部へ送信されたデータの行数（実人数ではない）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://aqlife.co.jp/post20261213-2/",
+      "type": "official",
+      "title": "【第二報】不正アクセスによるお客様情報の漏洩に関するお詫びとご報告",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://aqlife.co.jp/post20261211/",
+      "type": "official",
+      "title": "不正アクセスによるお客様情報の漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://aqlife.co.jp/post20261213/",
+      "type": "official",
+      "title": "【重要】Web請求・顧客ポータルサービス（egg-navi.jp）をご利用のお客様へ",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-13",
+      "summary": "外部へ送信されたデータが約81万行にのぼることを公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-056b7950-20261216",
+  "organization": {
+    "name": "リブインコンフォート（オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「MMDS」への不正アクセスで顧客のメールアドレスや配信メールに漏えいのおそれ",
+  "summary": "「うちでのこづち」を通じてメール配信に使う「MMDS」が不正アクセスを受け、宛先のメールアドレスや配信記録、配送待ちのメールなどが漏えいしたものとして扱われている。対象範囲は確認中。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NHNテコラスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象範囲と件数は未確定"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "メール本文",
+    "送信記録"
+  ],
+  "related_vendor": "NHNテコラス",
+  "sources": [
+    {
+      "url": "https://shop.liveincomfort.co.jp/blog/2026/12/16/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e3%83%a1%e3%83%bc%e3%83%ab%e9%85%8d%e4%bf%a1%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab/",
+      "type": "official",
+      "title": "【重要】メール配信サービスへの不正アクセスに関するお詫びとお知らせ – リブインコンフォート",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

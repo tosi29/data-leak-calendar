@@ -1,0 +1,58 @@
+{
+  "id": "cm-da9425ea-20261216",
+  "organization": {
+    "name": "東洋大学（高校教員マイページ）",
+    "sector": "教育・研究"
+  },
+  "title": "入試サイトの委託先への不正アクセスで高校教員約4,500名の情報に漏えいのおそれ",
+  "summary": "入試情報サイトの「高校教員マイページ」を運営する受託会社のサーバーが不正アクセスを受け、教員のメールアドレス・パスワード・氏名などが漏えいしたおそれがある。受験生の情報は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4500,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "高校教員"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "パスワード",
+    "氏名",
+    "性別",
+    "役職",
+    "学校名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.toyo.ac.jp/news/20261216-20828.html",
+      "type": "official",
+      "title": "「高校教員マイページ」関連サーバーへの不正アクセスについて（お詫び）",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.toyo.ac.jp/nyushi/news/2026/20261216_02/",
+      "type": "official",
+      "title": "「高校教員マイページ」関連サーバーへの不正アクセスについて（お詫び）",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,16 +4,16 @@
     "name": "鈴鹿市",
     "sector": "自治体"
   },
-  "title": "マイナンバーカード交付予約システムのメール配信に使うアララへの不正アクセスで予約者のメールアドレスに漏えいの可能性",
-  "summary": "マイナンバーカード交付予約システムのメール配信に使うアララへの不正アクセスで予約者のメールアドレスに漏えいの可能性。",
+  "title": "マイナンバーカード交付予約システムのメール配信に使うアララへの不正アクセスで予約者のメールアドレスが漏えい",
+  "summary": "マイナンバーカード交付予約システムのメール配信に使うアララのサービスが不正アクセスを受け、7月1日から10月31日に予約完了・確認メールを送ったメールアドレスが漏えいした。",
   "published_on": "2026-11-05",
   "first_published_on": "2026-11-05",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-12-17",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -25,7 +25,7 @@
       "count": null,
       "unit": "records",
       "qualifier": "unknown",
-      "description": "流出の有無は調査中。"
+      "description": "対象の件数は示されていない"
     }
   ],
   "data_types": [
@@ -38,9 +38,15 @@
       "type": "official",
       "title": "不正アクセスに伴うメールアドレス漏洩の可能性と一部サービスの停止",
       "published_on": "2026-11-05",
-      "checked_on": "2026-11-08"
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "7月1日から10月31日に予約完了・確認メールを送ったメールアドレスの漏えいが判明したと公表。ほかの情報は漏えいしていない。",
+      "source_index": 0
+    }
+  ],
   "notes": "受託事業者オフィスメーションを通じて報告。予約管理システム自体への不正アクセスはなく、予約確認メール送信を停止。"
 }

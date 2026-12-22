@@ -1,0 +1,48 @@
+{
+  "id": "cm-e3893cce-20261217",
+  "organization": {
+    "name": "富士急トラベル（旅行予約システム）",
+    "sector": "企業・団体"
+  },
+  "title": "旅行予約システムへの不正アクセスで申込者名・電話番号などに持ち出しの可能性",
+  "summary": "旅行予約システムのサーバーが12月9日夜から10日朝にかけて不正アクセスを受け、申込者名・電話番号・旅行商品名などが持ち出された可能性がある。件数は調査中。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ソフトウェアの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "旅行の予約情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fujikyu-travel.co.jp/news/20261217.html",
+      "type": "official",
+      "title": "【重要なお知らせ】旅行予約システムへの不正アクセスに伴う個人情報漏洩の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

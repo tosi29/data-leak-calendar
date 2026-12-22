@@ -1,0 +1,50 @@
+{
+  "id": "cm-c7f5a755-20261215",
+  "organization": {
+    "name": "船橋市（ひとり親家庭等日常生活支援事業）",
+    "sector": "自治体"
+  },
+  "title": "委託先ベアーズへの不正アクセスで支援事業の利用者情報に漏えいの可能性",
+  "summary": "ひとり親家庭等日常生活支援事業を委託するベアーズの基幹システムが不正アクセスを受け、利用者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ベアーズへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": "ベアーズ",
+  "sources": [
+    {
+      "url": "https://www.city.funabashi.lg.jp/kodomo/teate/003/01/p153000.html",
+      "type": "official",
+      "title": "「ひとり親家庭等日常生活支援事業」における第三者からの不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

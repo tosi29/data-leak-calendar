@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "年間パスポート販売に使うaccesso社のプラットフォームの脆弱性を突いた不正アクセスで購入者約15万人の個人情報が漏えいした可能性",
-  "summary": "年間パスポート販売に使うaccesso社のプラットフォームの脆弱性を突いた不正アクセスで購入者約15万人の個人情報が漏えいした可能性。",
+  "summary": "accesso社のチケットシステムの脆弱性を突いた不正アクセスで、年間パスポート購入者約15万人の個人情報が漏えいした可能性がある。12月11日にチケット購入者約7万名も対象と公表した。",
   "published_on": "2026-11-18",
   "first_published_on": "2026-11-18",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-12-11",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,7 +25,13 @@
       "count": 150000,
       "unit": "people",
       "qualifier": "approximate",
-      "description": "年間パスポート購入者（有効期限切れを含む）。"
+      "description": "年間パスポート購入者（有効期限切れを含む）"
+    },
+    {
+      "count": 70000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "チケット購入者（12月11日公表）"
     }
   ],
   "data_types": [
@@ -45,8 +51,21 @@
       "title": "年間パスポートご購入者様の個人情報への不正アクセスに関するお詫びとお知らせ",
       "published_on": "2026-11-18",
       "checked_on": "2026-11-20"
+    },
+    {
+      "url": "https://www.legoland.jp/operation/news/news-release/news20261211/",
+      "type": "official",
+      "title": "【公式】その他の情報",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "チケット購入者約7万名の氏名・居住地域などにも影響の可能性があると公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "9月25日公表のホテル予約プラットフォームの事案は別記録。"
 }

@@ -1,0 +1,50 @@
+{
+  "id": "cm-153fbfcb-20261217",
+  "organization": {
+    "name": "オルドット（Olu.）",
+    "sector": "企業・団体"
+  },
+  "title": "レビューサービスへの不正アクセスで通販の注文者約87,000人の情報が流出",
+  "summary": "公式通販のレビュー機能に使う外部サービスが不正アクセスを受け、2021年10月から2026年11月に注文した人の氏名・連絡先・注文情報が流出した。住所・決済情報・パスワードは含まれない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 87000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "注文した顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "注文番号",
+    "注文情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/21/000000_4",
+      "type": "news",
+      "title": "オルドット（Olu.）の公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

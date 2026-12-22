@@ -1,0 +1,50 @@
+{
+  "id": "cm-9805532b-20261217",
+  "organization": {
+    "name": "ハンズ（新商品の提案受付フォーム）",
+    "sector": "企業・団体"
+  },
+  "title": "新商品の提案受付フォームへの不正アクセスで取引希望企業の担当者情報31件が漏えい",
+  "summary": "ホームページの「新商品のご提案受付」フォームが不正アクセスを受け、2021年8月から2026年10月に提案した一部企業の会社名・氏名・連絡先・提案内容が漏えいした。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 31,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "提案者の情報"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "提案内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://info.hands.net/information/20261217_handsunauthorizedaccess.pdf",
+      "type": "official",
+      "title": "弊社ホームページ「新商品のご提案受付」フォームへの不正アクセスによる情報漏洩に関する",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

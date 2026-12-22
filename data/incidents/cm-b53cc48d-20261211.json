@@ -1,0 +1,47 @@
+{
+  "id": "cm-b53cc48d-20261211",
+  "organization": {
+    "name": "ビズリーチ（HRMOS採用）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで採用管理サービスの利用者のメールアドレスなど230,698件が漏えい",
+  "summary": "採用管理システム「HRMOS採用」で使っていた「KARTE」への不正アクセスで、企業・人材紹介会社の利用者のメールアドレスと内部IDが漏えいした。応募者の情報とパスワードは含まれない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 230698,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アカウント利用者の情報"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ユーザーID"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://hrmos.co/info/news/261211-2/",
+      "type": "official",
+      "title": "外部システム「KARTE」への不正アクセスに伴う一部ユーザー情報の漏えいに関するお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

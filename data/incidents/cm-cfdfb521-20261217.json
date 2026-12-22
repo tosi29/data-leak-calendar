@@ -1,0 +1,49 @@
+{
+  "id": "cm-cfdfb521-20261217",
+  "organization": {
+    "name": "ソニー銀行（顧客情報照会機能）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイトへの不正アクセスで顧客121名の氏名・住所・口座番号が漏えい",
+  "summary": "ウェブサイトの顧客情報照会機能の一部が不正アクセスを受けた。パスワードやデビットカード番号は含まれず、不正な取引は確認されていない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-15",
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 121,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "支店番号",
+    "口座番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://sonybank.jp/info/2026/1217-02.html",
+      "type": "official",
+      "title": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて（漢字氏名、住所、店番、口座番号：121名）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

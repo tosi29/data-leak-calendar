@@ -1,0 +1,50 @@
+{
+  "id": "cm-647a2625-20261221",
+  "organization": {
+    "name": "奈良県（介護生産性向上総合相談センター）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の委託研修に申し込んだ事業所3件の情報が漏えい",
+  "summary": "介護労働安定センターが使う研修予約システム「リザエン」が不正アクセスを受け、県が委託する事業の研修に申し込んだ事業所の担当者名や連絡先などが漏えいした。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "研修に申し込んだ事業所"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "役職",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.pref.nara.lg.jp/n067/p015063.html",
+      "type": "official",
+      "title": "県の委託事業で利用する研修申込システムへの不正アクセスによる個人情報漏えいについて / 奈良県",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

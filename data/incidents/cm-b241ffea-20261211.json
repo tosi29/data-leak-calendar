@@ -1,0 +1,46 @@
+{
+  "id": "cm-b241ffea-20261211",
+  "organization": {
+    "name": "中電不動産（採用適性検査）",
+    "sector": "企業・団体"
+  },
+  "title": "適性検査のメール配信への不正アクセスで受検者136名のメールアドレスに漏えいの可能性",
+  "summary": "採用で使う「TAP総合適性検査」のメール配信サービスが不正アクセスを受け、受検者のメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "日本文化科学社への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 136,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "適性検査の受検者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "日本文化科学社",
+  "sources": [
+    {
+      "url": "https://www.chudenfudosan.co.jp/index.php/info/499.html",
+      "type": "official",
+      "title": "弊社採用活動における応募者のメールアドレス漏えいの可能性について",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-548e8496-20261218",
+  "organization": {
+    "name": "一宮市（木曽川上下流域交流会ツアー）",
+    "sector": "自治体"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで交流ツアー参加者最大約700件の情報に漏えいの可能性",
+  "summary": "交流ツアーを委託した名鉄観光サービスのサーバーが不正アクセスを受け、参加者の氏名・生年月日・性別・住所・連絡先が漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 700,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "調査対象の参加者情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "連絡先"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.city.ichinomiya.aichi.jp/shisei/houdouhappyo/1068631/1076838/1077760.html",
+      "type": "official",
+      "title": "2026年12月18日報道発表 木曽川上下流域交流会ツアー委託業者への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

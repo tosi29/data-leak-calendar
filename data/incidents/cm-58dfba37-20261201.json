@@ -1,0 +1,49 @@
+{
+  "id": "cm-58dfba37-20261201",
+  "organization": {
+    "name": "森ビルホスピタリティコーポレーション（会員専用システム）",
+    "sector": "企業・団体"
+  },
+  "title": "会員専用システムへの不正アクセスで最大1,200名の氏名・パスワードなどが漏えい",
+  "summary": "会員専用システムが不正アクセスを受け、IDを発行している会員の氏名・メールアドレス・パスワード・会員番号が対象となった。会員情報を管理する別のシステムへの不正アクセスは確認されていない。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1200,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "パスワード",
+    "会員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201",
+      "type": "official",
+      "title": "個人情報漏洩の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

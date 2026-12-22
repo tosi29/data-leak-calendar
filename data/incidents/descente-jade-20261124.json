@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": "2026-11-23",
   "detected_on": null,
-  "updated_on": "2026-11-24",
+  "updated_on": "2026-12-18",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -33,7 +33,9 @@
     "メールアドレス",
     "電話番号",
     "住所",
-    "生年月日"
+    "生年月日",
+    "性別",
+    "アンケート回答"
   ],
   "related_vendor": "株式会社ジェイドグループ",
   "sources": [
@@ -43,8 +45,21 @@
       "title": "【重要なお知らせ】不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ - DESCENTE LTD.",
       "published_on": "2026-11-24",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.descente.co.jp/jp/important/261218imp/",
+      "type": "official",
+      "title": "【重要なお知らせ】不正アクセスによる個人情報漏えいに関する調査結果のご報告 - DESCENTE LTD.",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "調査結果で、会員の氏名・連絡先・生年月日などが閲覧できる状態にあり、アンケート回答は出力の形跡があったと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

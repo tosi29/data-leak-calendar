@@ -1,0 +1,48 @@
+{
+  "id": "cm-960e4167-20261210",
+  "organization": {
+    "name": "バッカス（オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "再委託先の物流サービスへの不正アクセスで過去の顧客120件の情報に漏えいの可能性",
+  "summary": "再委託先スタークスの「クラウドロジ」が使うMetabaseが不正アクセスを受け、過去の顧客の氏名・住所・注文情報などが漏えいした可能性が極めて高い。カード番号は含まれない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "再委託先が使う「Metabase」への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 120,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "過去の顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "注文情報"
+  ],
+  "related_vendor": "スタークス",
+  "sources": [
+    {
+      "url": "https://bacchus-inc.jp/shop/information/20261210",
+      "type": "official",
+      "title": "【重要】外部サービスへの不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

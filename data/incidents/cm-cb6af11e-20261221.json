@@ -1,0 +1,48 @@
+{
+  "id": "cm-cb6af11e-20261221",
+  "organization": {
+    "name": "ヒマラヤ（キャンプ場サイト・Studio）",
+    "sector": "企業・団体"
+  },
+  "title": "「Studio」への不正アクセスでキャンプ場への問い合わせ855件に漏えいの可能性",
+  "summary": "キャンプ場のサイトに使う「Studio」の提供元が不正アクセスを受け、「大津谷公園キャンプサイト」などの問い合わせフォームの入力情報が漏えいした可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Studioへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 855,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームの入力情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.hmry.jp/news/news-5292/",
+      "type": "official",
+      "title": "Studio株式会社への不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "cm-33c7d6b3-20261218",
+  "organization": {
+    "name": "カバヤ食品",
+    "sector": "企業・団体"
+  },
+  "title": "運用サーバーへの不正アクセスで基幹システムを遮断、情報流出の有無を調査",
+  "summary": "運用するサーバーへの不正アクセスを12月17日に確認し、基幹システムとネットワークを遮断した。受注や出荷に影響が出ており、個人情報の流出の有無を調査している。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "流出の有無を調査中"
+    }
+  ],
+  "data_types": [
+    "未公表（調査中）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kabaya.co.jp/news/sgrampttng.html",
+      "type": "official",
+      "title": "ニュースリリース",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://files.microcms-assets.io/assets/b859a00b107244d0aac35738e3dda393/80fc7f13650646cba0884b5f85b47a68/%E3%80%90%E3%82%AB%E3%83%90%E3%83%A4%E9%A3%9F%E5%93%81%E3%80%91261218_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%9A%9C%E5%AE%B3.pdf",
+      "type": "official",
+      "title": "不正アクセスによるシステム障害発生のお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

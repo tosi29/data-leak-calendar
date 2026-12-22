@@ -4,16 +4,16 @@
     "name": "東急パワーサプライ（料金計算システム）",
     "sector": "企業・団体"
   },
-  "title": "料金計算システムで不正アクセスとみられる不審な通信を確認し、マイページ等を停止して顧客情報への影響を調査",
-  "summary": "料金計算システムで第三者による不正アクセスとみられる不審な通信を確認し、当該システムと連携するお客さまセンター・マイページ・申込フォーム・公式アプリなどを停止した。顧客情報への影響の有無を含め、外部の専門調査会社と調査している。",
+  "title": "料金計算システムへの不正アクセスで顧客最大65.3万件の氏名・口座情報などに漏えいの可能性",
+  "summary": "料金計算システムのデータベースに外部から接触があり、顧客の氏名・住所・電話番号・メールアドレス・マイページのパスワード・口座情報などが漏えいした可能性がある。一部のサービスを停止した。",
   "published_on": "2026-12-09",
   "first_published_on": "2026-12-09",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-18",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,13 +22,26 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "count": 650000,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "家庭向けの顧客"
+    },
+    {
+      "count": 3000,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "法人向けの顧客"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "パスワード",
+    "口座情報"
+  ],
   "related_vendor": null,
   "sources": [
     {
@@ -37,8 +50,33 @@
       "title": "【重要】料金計算システムへの不正アクセス発生に伴う一部サービスの停止について",
       "published_on": "2026-12-09",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12142000/",
+      "type": "official",
+      "title": "【重要】料金計算システムへの不正アクセス発生に伴うお客さま情報漏えいの可能性について - お知らせ - 東急でんき＆ガス",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12181500/",
+      "type": "official",
+      "title": "【12月18日17:30】【重要】料金計算システムへの不正アクセス発生に伴うお客さま情報漏えいの可能性について - お知らせ - 東急でんき＆ガス",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "続報で、家庭向け最大65万件・法人向け最大3千件の顧客情報が漏えいした可能性があると公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "クレジットカード情報の一部は漏えいしていないことが確定したとして、対象から外した。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

@@ -1,0 +1,56 @@
+{
+  "id": "cm-fd71b7b8-20261218",
+  "organization": {
+    "name": "岐阜県教育委員会（農業高校生海外実習派遣等）",
+    "sector": "自治体"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで海外派遣事業の参加者114名のパスポート番号などに漏えいの可能性",
+  "summary": "海外派遣・交流事業を委託した名鉄観光サービスが不正アクセスを受け、令和5～8年度の参加者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 114,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "事業の参加者（47名と67名の計）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "パスポート番号"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532896.html",
+      "type": "official",
+      "title": "「農業高校生海外実習派遣事業」「海外交流支援事業」における 不正アクセスに伴う個人情報漏えいの可能性について - 岐阜県公式ホームページ（高校教育課）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/528602.pdf",
+      "type": "official",
+      "title": "不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

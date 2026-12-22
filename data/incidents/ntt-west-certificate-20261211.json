@@ -4,16 +4,16 @@
     "name": "NTT西日本（証明書発行サービス）",
     "sector": "企業・団体"
   },
-  "title": "大学等向け証明書発行サービスへの不正アクセスで在学生・卒業生の証明書が取得された可能性",
-  "summary": "大学等が利用する証明書発行サービスで12月10日に不審なログを確認し、サービスを停止した。第三者が証明書を不正にダウンロードした可能性があり、対象と件数は調査中。",
+  "title": "大学等向け証明書発行サービスへの不正アクセスで9大学約12万人の証明書が漏えい",
+  "summary": "大学等が利用する証明書発行サービスが脆弱性を突いた不正アクセスを受け、9大学の約12万人の証明書のPDFの一部が漏えいした。12月10日からサービスを停止している。",
   "published_on": "2026-12-11",
   "first_published_on": "2026-12-11",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-12-10",
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-17",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 120000,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "対象の学校と件数は調査中。"
+      "qualifier": "approximate",
+      "description": "9大学の証明書発行サービスの利用者"
+    },
+    {
+      "count": 9,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "対象の大学"
     }
   ],
   "data_types": [
@@ -39,8 +45,21 @@
       "title": "【初報】「証明書発行サービス」への不正アクセスについて",
       "published_on": "2026-12-11",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "type": "official",
+      "title": "【第二報】「証明書発行サービス」への不正アクセスについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "第2報で、9大学の約12万人の各種証明書が外部に漏えいしたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "利用する大学の公表は別に記録する。"
 }

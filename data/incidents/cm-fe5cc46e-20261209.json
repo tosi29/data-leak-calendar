@@ -1,0 +1,59 @@
+{
+  "id": "cm-fe5cc46e-20261209",
+  "organization": {
+    "name": "ADWAYS DEEE（AppDriver）",
+    "sector": "企業・団体"
+  },
+  "title": "広告配信サービスのデータが第三者に取得され延べ約14.3万人分の情報が漏えい",
+  "summary": "リワード広告「AppDriver」のデータが第三者に取得され、導入企業63社に関わるユーザーIDなど延べ約14.3万人分の情報が漏えいした。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 143000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "情報が漏えいした人数（延べ）"
+    },
+    {
+      "count": 63,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "導入企業"
+    }
+  ],
+  "data_types": [
+    "ユーザーID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://adways-deee.net/important/article261209",
+      "type": "official",
+      "title": "ADWAYS DEEE",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://leakindex.jp/incidents/3534",
+      "type": "reference",
+      "title": "ADWAYS DEEEの個人情報漏洩 約14万3,000人・情報流出【2026年12月9日公表】",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次情報に基づく。"
+}

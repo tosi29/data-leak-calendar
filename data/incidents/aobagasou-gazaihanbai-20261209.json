@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "ECサイト「画材販売jp」のサーバーへの不正アクセスで会員・注文情報が流出した可能性",
-  "summary": "ECサイト「画材販売jp」のサーバーへの不正アクセスが12月9日に判明し、データベースの会員情報と注文情報が外部へ流出した可能性がある。サイトを停止して調査している。",
+  "summary": "ECサイト「画材販売jp」のサーバーへの不正アクセスが12月9日に判明し、データベースの会員・注文者・届け先の情報最大約11万件が外部へ流出した可能性がある。サイトを停止して調査している。",
   "published_on": "2026-12-09",
   "first_published_on": "2026-12-09",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-12-09",
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は調査中。"
+      "count": 110000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "会員・注文者・届け先の情報"
     }
   ],
   "data_types": [
@@ -40,8 +40,21 @@
       "title": "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第一報）",
       "published_on": "2026-12-09",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.aobagasou.com/post/%E3%80%90%E7%94%BB%E6%9D%90%E8%B2%A9%E5%A3%B2jp%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A0%B1%EF%BC%89",
+      "type": "official",
+      "title": "【画材販売jp】不正アクセスに関するお詫びとご報告（第二報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "第二報で、会員・注文者・届け先の最大約11万件に流出の可能性があると公表。カード番号とセキュリティコードは含まれない。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

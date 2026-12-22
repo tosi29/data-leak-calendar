@@ -8,7 +8,7 @@
   "published_on": "2026-09-25",
   "occurred_on": null,
   "detected_on": "2026-09-25",
-  "updated_on": "2026-11-25",
+  "updated_on": "2026-12-16",
   "leak_status": "confirmed",
   "summary": "タイムズカーのWebシステムから会員情報が取得されたことを確認。続報で本人確認書類の対象規模も公表。",
   "impact": [
@@ -82,6 +82,20 @@
       "title": "タイムズカーWeb システムへの不正アクセスに関するお見舞金のご案内（第6報） | カーシェアリングのタイムズカー（旧：タイムズカーシェア）",
       "published_on": "2026-11-25",
       "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.park24.co.jp/news/2026/12/20261215-1.html",
+      "type": "official",
+      "title": "タイムズカーWebシステムへの不正アクセスによる個人情報漏えいに関する再発防止策およびガバナンス強化策について（タイムズカーWebシステムへの不正アクセスによる情報漏えい関連・第7報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.ppc.go.jp/files/pdf/261216_houdou.pdf",
+      "type": "official",
+      "title": "情報の保護に関する法律に基づく行政上の対応について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
     }
   ],
   "notes": "約160万件は従来の本人確認画像の影響見込み。第5報では約146万件の暗号化画像に外部送信痕跡を確認。暗号化画像が直ちに閲覧可能だったことを意味しない。連携IDの漏えいは9件から4件へ訂正され、WESTER IDは0件。",
@@ -110,6 +124,16 @@
       "date": "2026-11-25",
       "summary": "第6報で、本人確認書類の画像データへのアクセスと外部送信の痕跡が確認された客に、3,000円相当のお見舞金を案内。",
       "source_index": 5
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "第7報で、調査委員会の検証を受けた再発防止策とガバナンスの強化策を公表。",
+      "source_index": 6
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "個人情報保護委員会が、パーク24とタイムズモビリティに個人情報保護法に基づく指導を行った。",
+      "source_index": 7
     }
   ],
   "first_published_on": "2026-09-25",
@@ -145,6 +169,14 @@
       {
         "source_index": 5,
         "status": "partial"
+      },
+      {
+        "source_index": 6,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 7,
+        "status": "reviewed"
       }
     ]
   }

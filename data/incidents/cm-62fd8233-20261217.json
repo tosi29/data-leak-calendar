@@ -1,0 +1,48 @@
+{
+  "id": "cm-62fd8233-20261217",
+  "organization": {
+    "name": "エスエスボディーガード（防犯グッズの販売店ボディーガード）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトの決済改ざんで634名のカード情報に漏えいの可能性",
+  "summary": "通販サイトの決済システムが脆弱性を突かれて改ざんされ、6月12日から8月7日にカード決済をした顧客の情報が漏えいした可能性がある。一部は不正利用された可能性もある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-12",
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "決済システムの脆弱性を突いた改ざん。"
+  },
+  "impact": [
+    {
+      "count": 634,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "カード決済をした顧客"
+    }
+  ],
+  "data_types": [
+    "クレジットカード番号",
+    "有効期限",
+    "セキュリティコード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.body-guard.jp/blog/page-27269.html",
+      "type": "official",
+      "title": "弊社が運営する「防犯グッズの販売店ボディーガード」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

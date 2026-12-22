@@ -1,0 +1,47 @@
+{
+  "id": "cm-d3f90f71-20261214",
+  "organization": {
+    "name": "日本文化科学社（TAP適性検査）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信に使う「MMDS」への不正アクセスで適性検査の受検者のメールアドレスなどに漏えいの可能性",
+  "summary": "TAP適性検査のメール配信に使うNHNテコラスの「MMDS」が不正アクセスを受け、直近3カ月程度の送受信アドレスと12月6～7日に送ったメールの本文などが漏えいした可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-06",
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NHNテコラスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "範囲は調査中"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "メール本文"
+  ],
+  "related_vendor": "NHNテコラス",
+  "sources": [
+    {
+      "url": "https://www.nichibun.co.jp/NEWS/important/news_20261214.html",
+      "type": "official",
+      "title": "2026年12月14日 【お詫びとお知らせ】提携先メール配信システムへの不正アクセスによるメールアドレス漏えいの可能性に関しまして",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,61 @@
+{
+  "id": "cm-83d10105-20261216",
+  "organization": {
+    "name": "竹中工務店",
+    "sector": "企業・団体"
+  },
+  "title": "利用するシステムへの不正アクセスで顧客・協力会社・従業員ら約980名の情報が漏えい",
+  "summary": "利用するシステムへの不正アクセスを11月24日に検知した。一部のファイルが外部にダウンロードされ、会社名・氏名・連絡先などが漏えいした。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-24",
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 160,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "顧客・設計事務所"
+    },
+    {
+      "count": 530,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "協力会社"
+    },
+    {
+      "count": 290,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "従業員など"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.takenaka.co.jp/newslog/2026/12/03/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,14 +4,14 @@
     "name": "overflow（Offers）",
     "sector": "企業・団体"
   },
-  "title": "2023年12月まで連携していた「KARTE」への不正アクセスでプレイドのサーバーに残っていたOffers会員情報最大29,950件が漏えい",
-  "summary": "2023年12月まで連携していた「KARTE」への不正アクセスでプレイドのサーバーに残っていたOffers会員情報最大29,950件が漏えい。",
+  "title": "2023年12月まで連携していた「KARTE」への不正アクセスでプレイドのサーバーに残っていたOffers会員16,080名の情報が漏えい",
+  "summary": "2023年12月まで連携していた「KARTE」への不正アクセスで、プレイドのサーバーに残っていたワーカー14,738名と企業の担当者1,342名の氏名・メールアドレスなどが漏えいした。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-12-17",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": 29950,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "ワーカー・企業担当者の会員情報（重複を含む。人数は確認中）。"
+      "count": 14738,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ワーカー"
+    },
+    {
+      "count": 1342,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "企業の担当者"
     }
   ],
   "data_types": [
@@ -41,9 +47,15 @@
       "type": "official",
       "title": "外部サービスへの不正アクセスによる個人情報の漏えいについて（お詫び）",
       "published_on": "2026-11-17",
-      "checked_on": "2026-11-18"
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "続報で、漏えいした人数をワーカー14,738名、企業の担当者1,342名と公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

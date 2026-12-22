@@ -1,0 +1,53 @@
+{
+  "id": "cm-f9a212b4-20261218",
+  "organization": {
+    "name": "パスコ（PADMS Gate）",
+    "sector": "企業・団体"
+  },
+  "title": ".NET Frameworkの脆弱性を突いた不正アクセスで登録者の氏名・連絡先に漏えいのおそれ",
+  "summary": "Webサービス「PADMS Gate」で.NET Frameworkの脆弱性に起因する不正アクセスの痕跡が見つかり、登録者の氏名・組織名・連絡先が漏えいしたおそれがある。「PasCAL Voice」に漏えいのおそれはない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": ".NET Frameworkの脆弱性に起因する不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名",
+    "部署名",
+    "役職",
+    "住所",
+    "電話番号",
+    "FAX番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pasco.co.jp/press/2026/download/PPR20261218.pdf",
+      "type": "official",
+      "title": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

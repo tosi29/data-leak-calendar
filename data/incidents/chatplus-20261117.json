@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "「ChatPlus」等で使うWebサーバーへの不正アクセスで利用企業から預かる個人データが閲覧・取得された可能性",
-  "summary": "「ChatPlus」等で使うWebサーバーへの不正アクセスで利用企業から預かる個人データが閲覧・取得された可能性。",
+  "summary": "「ChatPlus」等で使うWebサーバーが不正アクセスを受け、利用企業の担当者の情報12,237件と、同社サイトの訪問者・問い合わせの情報6,901件が漏えいしたおそれがある。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-17",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 12237,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "サービス利用者から預かる個人データ。影響範囲は調査中。"
+      "qualifier": "exact",
+      "description": "利用企業の担当者の情報"
+    },
+    {
+      "count": 6901,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "同社サイトの訪問者・問い合わせの情報"
     }
   ],
   "data_types": [
@@ -46,6 +52,13 @@
       "title": "当社サービスへの不正アクセスに関するお知らせ（第二報）",
       "published_on": "2026-12-08",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261217598520.pdf",
+      "type": "official",
+      "title": "当社サービスに対する不正アクセスに関するお知らせ（第三報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -53,6 +66,11 @@
       "date": "2026-12-08",
       "summary": "第二報で、侵入経路と手法を特定したと公表。情報の外部持ち出しの有無と対象となる利用企業・データの範囲は引き続き調査中。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "第三報で、漏えいのおそれがある件数を公表。利用企業の担当者の情報12,237件と、同社サイトの訪問者・問い合わせの情報6,901件。",
+      "source_index": 2
     }
   ],
   "notes": ""

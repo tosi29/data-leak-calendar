@@ -1,0 +1,47 @@
+{
+  "id": "cm-98f4be63-20261215",
+  "organization": {
+    "name": "dinos（LINE配信）",
+    "sector": "企業・団体"
+  },
+  "title": "LINE配信の委託先の設定不備で最大4,036,002人の顧客識別子などが外部から閲覧できる状態に",
+  "summary": "LINE配信を委託するFLINTERSのシステムの設定不備により、2019年3月から2026年10月8日まで、顧客の識別子や通販サイトのアクセスログが外部からアクセスできる状態だった。確認できる記録では外部からのアクセスは見つかっていない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "委託先のシステムの設定不備。"
+  },
+  "impact": [
+    {
+      "count": 4036002,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "対象の顧客"
+    }
+  ],
+  "data_types": [
+    "顧客識別子",
+    "アクセスログ"
+  ],
+  "related_vendor": "FLINTERS",
+  "sources": [
+    {
+      "url": "https://dinos-corp.co.jp/whatsnew/2026/12/post-61.html",
+      "type": "official",
+      "title": "委託先におけるシステムの設定不備によりお客様情報の一部が外部からアクセスされうる状態にあったことについてのお詫び ニュースリリース",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

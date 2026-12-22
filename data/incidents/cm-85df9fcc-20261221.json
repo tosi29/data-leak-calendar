@@ -1,0 +1,46 @@
+{
+  "id": "cm-85df9fcc-20261221",
+  "organization": {
+    "name": "アカデミスト（academist）",
+    "sector": "企業・団体"
+  },
+  "title": "プロジェクト実施者のアカウントへの不正ログインで支援者110名の情報が漏えい",
+  "summary": "クラウドファンディング「academist」で、プロジェクト実施者1名のアカウントに不正ログインがあり、1件のプロジェクトの支援者の情報が閲覧・出力された。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-21",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "プロジェクト実施者のアカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 110,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "プロジェクトの支援者"
+    }
+  ],
+  "data_types": [
+    "支援者の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.corp.academist-cf.com/post/news261221",
+      "type": "official",
+      "title": "不正ログインによる支援者情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

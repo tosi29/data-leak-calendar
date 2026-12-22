@@ -1,0 +1,47 @@
+{
+  "id": "cm-aaa9915a-20261218",
+  "organization": {
+    "name": "ベネフィット・ワン（ベネフィット・ステーション）",
+    "sector": "企業・団体"
+  },
+  "title": "管理システムの脆弱性を突かれ2,161人のお客様番号と金券コードが流出、一部は使用済みに",
+  "summary": "「ベネフィット・ステーション」の管理システムが脆弱性を突いた不正アクセスを受け、お客様番号と金券コードが流出した。一部の金券は利用者が使う前に使用済みになっていた。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "管理システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2161,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "現時点で確認された対象者"
+    }
+  ],
+  "data_types": [
+    "お客様番号",
+    "金券コード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.benefit-one.co.jp/files/pdf/news/2026/20261218.pdf",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

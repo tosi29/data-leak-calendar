@@ -1,0 +1,46 @@
+{
+  "id": "cm-bd519e61-20261217",
+  "organization": {
+    "name": "アットホーム（メンバーズポイント）",
+    "sector": "企業・団体"
+  },
+  "title": "ポイントサービスの委託先への不正アクセスで加盟不動産会社のメールアドレス93,093件が漏えい",
+  "summary": "クレアンスメアードに運用を委託する加盟店向け「メンバーズポイント」が11月30日に不正アクセスを受け、加盟不動産会社のメールアドレスが漏えいした。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-30",
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クレアンスメアードへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 93093,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "加盟不動産会社のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "クレアンスメアード",
+  "sources": [
+    {
+      "url": "https://www.athome.co.jp/corporate/news/topics/oshirase2-202612/",
+      "type": "official",
+      "title": "アットホーム「メンバーズポイント」における不正アクセスによる個人情報漏えいのお詫びとご報告",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

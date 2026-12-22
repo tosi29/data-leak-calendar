@@ -1,0 +1,67 @@
+{
+  "id": "cm-ce4c91f0-20261222",
+  "organization": {
+    "name": "REALITY",
+    "sector": "企業・団体"
+  },
+  "title": "配信アプリ「REALITY」への不正アクセスで最大7,000,788件のユーザーIDなどが流出",
+  "summary": "「REALITY」が不正アクセスを受け、ユーザーIDのほか、一部のコイン購入数・ユーザー名・端末の識別情報が閲覧・流出した。氏名・住所・電話番号・口座情報が閲覧された形跡は確認されていない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7000788,
+      "unit": "accounts",
+      "qualifier": "maximum",
+      "description": "ユーザーID"
+    },
+    {
+      "count": 44818,
+      "unit": "accounts",
+      "qualifier": "maximum",
+      "description": "購入したコイン数"
+    },
+    {
+      "count": 11155,
+      "unit": "accounts",
+      "qualifier": "maximum",
+      "description": "ユーザー名"
+    },
+    {
+      "count": 136517,
+      "unit": "accounts",
+      "qualifier": "maximum",
+      "description": "端末の識別情報"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "ユーザー名",
+    "端末識別情報",
+    "コイン購入数"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://reality.inc/news/000596/",
+      "type": "official",
+      "title": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

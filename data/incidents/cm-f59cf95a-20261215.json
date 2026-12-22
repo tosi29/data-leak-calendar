@@ -1,0 +1,53 @@
+{
+  "id": "cm-f59cf95a-20261215",
+  "organization": {
+    "name": "愛知県（あいち県民の日記念イベント2026）",
+    "sector": "自治体"
+  },
+  "title": "LivePocketのメール配信委託先への不正アクセスで申込者のメールアドレス最大2,602件に漏えいの可能性",
+  "summary": "イベントの委託先が使った「LivePocket」のメール配信を担うNHNテコラスが不正アクセスを受け、申込者宛てメールの送信記録が漏えいした可能性がある。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NHNテコラスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2602,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "申込者のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "NHNテコラス",
+  "sources": [
+    {
+      "url": "https://www.pref.aichi.jp/press-release/aichiday20261215.html",
+      "type": "official",
+      "title": "愛知県（あいち県民の日記念イベント2026）の公表資料",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://leakindex.jp/incidents/3550",
+      "type": "reference",
+      "title": "愛知県の個人情報漏洩の恐れ 最大2,602件・流出の可能性【2026年12月15日公表】",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次情報に基づく。"
+}

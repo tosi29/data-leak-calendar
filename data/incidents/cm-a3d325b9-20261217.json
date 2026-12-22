@@ -1,0 +1,58 @@
+{
+  "id": "cm-a3d325b9-20261217",
+  "organization": {
+    "name": "不動産証券化協会（認定マスター資格制度）",
+    "sector": "企業・団体"
+  },
+  "title": "資格管理システムのファイルへの不正アクセスで更新対象者約4,800名の情報などが漏えい",
+  "summary": "認定マスター資格制度の情報管理システムでクラウド上に保存していたファイルが不正アクセスを受けた。資格更新対象者一覧の氏名・認定番号と、受講者のレポートなどが漏えいした。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4800,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "資格更新対象者"
+    },
+    {
+      "count": 600,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "受講者のレポート"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "認定番号",
+    "受講者のレポート",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ares.or.jp/news/uploads/20261217_kojinjoho.pdf",
+      "type": "official",
+      "title": "不動産証券化協会認定マスター資格制度における個人情報の漏えいについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

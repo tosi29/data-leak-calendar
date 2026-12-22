@@ -1,0 +1,48 @@
+{
+  "id": "cm-4bd80213-20261218",
+  "organization": {
+    "name": "茨城県（介護職員等処遇改善加算の支援事業）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の支援事業の申込者情報最大3件に漏えいの可能性",
+  "summary": "介護労働安定センターが使う研修予約システム「リザエン」が不正アクセスを受け、県の支援事業の申込者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "申込者の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html",
+      "type": "official",
+      "title": "（公財）介護労働安定センターが利用している申込システム「リザエン」における個人情報漏えいの可能性について／茨城県",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

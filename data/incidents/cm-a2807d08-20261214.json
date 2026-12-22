@@ -1,0 +1,57 @@
+{
+  "id": "cm-a2807d08-20261214",
+  "organization": {
+    "name": "東急ホテルズ＆リゾーツ",
+    "sector": "企業・団体"
+  },
+  "title": "受付フォームに使うアクティバリューズのシステムへの不正アクセスで6施設の2,779件に漏えいの可能性",
+  "summary": "二子玉川エクセルホテル東急など6施設の受付フォームに使うアクティバリューズのシステムが不正アクセスを受け、氏名・住所・連絡先・アレルギー情報などが漏えいした可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "委託先のフォームサービスのアクセス制限不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2779,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "フォームの入力情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "アレルギー情報"
+  ],
+  "related_vendor": "アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://www.tokyuhotels.co.jp/tokyuhotels/information/261214/activalues_ja.pdf",
+      "type": "official",
+      "title": "東急ホテルズ＆リゾーツの公表資料",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://leakindex.jp/incidents/3533",
+      "type": "reference",
+      "title": "東急ホテルズ＆リゾーツの個人情報漏洩の恐れ 2,779件・流出の可能性【2026年12月14日公表】",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次情報に基づく。"
+}

@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "管理・運営するサーバー環境への不正アクセスで一部のメールサービス等の個人情報を含むデータが不正に取得・送信",
-  "summary": "2026年10月14日に管理・運営するサーバー環境への第三者による不正アクセスを検知し、一部のメールサービス等で個人情報を含むデータが不正に取得・送信されたことが判明した。11月27日の続報で件数を公表した。医療機関向け診療予約システム等は調査中。",
+  "summary": "2026年10月14日に管理・運営するサーバー環境への第三者による不正アクセスを検知し、一部のメールサービス等で個人情報を含むデータが不正に取得・送信されたことが判明した。対象は登録情報37,816件で、うち36,870件はパスワードの項目。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-14",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-12-15",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,11 +25,18 @@
       "count": 37816,
       "unit": "records",
       "qualifier": "exact",
-      "description": "11月27日の続報で公表。"
+      "description": "「@Securemail Plus Base」の登録情報"
+    },
+    {
+      "count": 36870,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うちパスワードの項目"
     }
   ],
   "data_types": [
-    "個人情報を含むデータ"
+    "個人情報を含むデータ",
+    "パスワード"
   ],
   "related_vendor": null,
   "sources": [
@@ -46,6 +53,13 @@
       "title": "当社システムへの不正なアクセスに関するご報告（第二報）追記 | メール誤送信防止、添付ファイル保護、なりすましメール対策、メール認証強化 DMARC/BIMI, S/MIME電子署名ならケイティケイソリューションズ",
       "published_on": "2026-11-27",
       "checked_on": "2026-11-29"
+    },
+    {
+      "url": "https://www.ktk-sol.co.jp/news/19571.html",
+      "type": "official",
+      "title": "当社システムへの不正なアクセスに関するご報告（第四報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -53,6 +67,11 @@
       "date": "2026-11-27",
       "summary": "続報で、個人情報を含むデータ37,816件が不正に取得・送信されたと公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "第四報で調査の完了を公表。登録情報37,816件と、パスワードの項目36,870件の取得を確認した。",
+      "source_index": 2
     }
   ],
   "notes": ""

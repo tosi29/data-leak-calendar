@@ -1,0 +1,50 @@
+{
+  "id": "cm-de556f17-20261218",
+  "organization": {
+    "name": "つなぐネットコミュニケーションズ（Mcloud）",
+    "sector": "企業・団体"
+  },
+  "title": "マンション管理クラウド「Mcloud」への不正アクセスで26名の氏名・住所などが漏えい",
+  "summary": "マンション管理クラウド「Mcloud」が不正アクセスを受け、氏名・住所・取引銀行・口座番号の上4桁・施設の利用金額が漏えいした。口座番号の全桁とカード情報は含まれない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 26,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "情報が漏えいした人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "取引銀行",
+    "口座番号の一部",
+    "施設の利用金額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/21/000000_14",
+      "type": "news",
+      "title": "つなぐネットコミュニケーションズ（Mcloud）の公表資料",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "11月の事案は cm-4029be5a-20261204（e-mansion）。"
+}

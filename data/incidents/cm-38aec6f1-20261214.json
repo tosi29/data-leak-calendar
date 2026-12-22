@@ -1,0 +1,65 @@
+{
+  "id": "cm-38aec6f1-20261214",
+  "organization": {
+    "name": "アドベンチャー（skyticket バス予約）",
+    "sector": "企業・団体"
+  },
+  "title": "バス予約サービスの不備で第三者が他人のマイページを閲覧、予約28,336件の情報が流出",
+  "summary": "「skyticket」のバス予約サービスに不備があり、12月5日から7日にかけて第三者が他の利用者のマイページを閲覧できた。予約約28,336件（予約者と同乗者約35,760名）の情報が流出し、153件は返金先口座を含む。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "マイページのシステム不備を突いた第三者の閲覧。"
+  },
+  "impact": [
+    {
+      "count": 28336,
+      "unit": "bookings",
+      "qualifier": "approximate",
+      "description": "流出した予約"
+    },
+    {
+      "count": 35760,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "予約者と同乗者"
+    },
+    {
+      "count": 153,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "返金先口座情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "年齢",
+    "電話番号",
+    "メールアドレス",
+    "会員ID",
+    "予約番号",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jp.adventurekk.com/news/skyticket-bus-unauthorized-access-notice/",
+      "type": "official",
+      "title": "バス予約サービスへの不正アクセスによるお客様情報の流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-7fbea0fd-20261215",
+  "organization": {
+    "name": "コロプラ",
+    "sector": "企業・団体"
+  },
+  "title": "盗まれた認証情報の悪用で社内のファイル名が流出、従業員の氏名など146件を含む",
+  "summary": "ジョーシスの外部サービスへの不正アクセスで盗まれた認証情報が使われ、一部の業務用端末で不正なプログラムが実行された。流出した社内のファイル名に従業員の氏名などが含まれていた。ゲームの利用者の情報は含まれない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "外部サービスへの不正アクセスで盗まれた認証情報の悪用。"
+  },
+  "impact": [
+    {
+      "count": 146,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ファイル名に含まれた従業員の氏名など"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "ジョーシス",
+  "sources": [
+    {
+      "url": "https://colopl.co.jp/news/other/2026121502.php",
+      "type": "official",
+      "title": "一部の業務用端末への不正アクセスについて",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

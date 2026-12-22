@@ -4,14 +4,14 @@
     "name": "リバスタ",
     "sector": "企業・団体"
   },
-  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで従業員の会話データの一部が漏えいした可能性",
-  "summary": "Notion AIの処理委託先Fireworks AIへの不正アクセスで従業員の会話データの一部が漏えいした可能性。",
+  "title": "Notion AIの処理委託先Fireworks AIへの不正アクセスで従業員の会話データに含まれる個人情報25件が漏えい",
+  "summary": "Notion AIの処理委託先Fireworks AIへの不正アクセスで、従業員とNotion AIのやり取りの一部が漏えいした。個人情報は25件が対象。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-12-18",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": 133,
+      "count": 25,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人情報（氏名・メールアドレス・電話番号・住所）"
+    },
+    {
+      "count": 23,
       "unit": "organizations",
-      "qualifier": "maximum",
-      "description": "影響を受けた取引先企業。個人情報の対象者数は調査中。"
+      "qualifier": "exact",
+      "description": "個別の連絡が必要な取引先企業"
     }
   ],
   "data_types": [
@@ -47,6 +53,13 @@
       "title": "クラウドサービス「Notion」の委託先への不正アクセスに伴う情報漏えいに関するお詫びとお知らせ（第2報）",
       "published_on": "2026-11-20",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://www.rvsta.co.jp/news/20261218-2/",
+      "type": "official",
+      "title": "クラウドサービス「Notion」の委託先への不正アクセスに伴う情報漏えいに関するお詫びとお知らせ（第4報・最終報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -54,6 +67,11 @@
       "date": "2026-11-20",
       "summary": "第2報で、2026年10月5～24日の従業員とNotion AIとの記録の一部の漏えいを11月16日に確認したと公表。影響を受けた取引先企業は最大133社で、個人情報の対象者数は調査中。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "最終報で、漏えいした個人情報を25件、個別の連絡が必要な取引先企業を23社と確定。",
+      "source_index": 2
     }
   ],
   "notes": ""

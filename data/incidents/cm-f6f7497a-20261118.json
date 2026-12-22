@@ -1,0 +1,74 @@
+{
+  "id": "cm-f6f7497a-20261118",
+  "organization": {
+    "name": "大崎電気工業",
+    "sector": "企業・団体"
+  },
+  "title": "VPN機器からの侵入とランサムウェア被害で中部電力パワーグリッドの顧客情報86,565件に漏えいの可能性",
+  "summary": "VPN機器の認証を突破されて社内ネットワークに侵入され、一部の仮想サーバーが暗号化された。自社情報の一部の漏えいが確認され、中部電力パワーグリッドから預かったお客さま番号と名義86,565件も漏えいの可能性を否定できない。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-15",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "VPN機器の認証を突破されて侵入された。"
+  },
+  "impact": [
+    {
+      "count": 86565,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "中部電力パワーグリッドから預かった顧客情報（漏えいの可能性）"
+    }
+  ],
+  "data_types": [
+    "お客さま番号",
+    "契約名義"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261118582902.pdf",
+      "type": "official",
+      "title": "ランサムウェアによるサイバー攻撃に伴う生産停止の発生に関するお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261120584422.pdf",
+      "type": "official",
+      "title": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261125586202.pdf",
+      "type": "official",
+      "title": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ （第三報）",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261218599553.pdf",
+      "type": "official",
+      "title": "不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "外部へ送信されたデータに自社情報の一部を確認。預かっていた顧客情報86,565件に漏えいの可能性。",
+      "source_index": 3
+    }
+  ],
+  "notes": ""
+}

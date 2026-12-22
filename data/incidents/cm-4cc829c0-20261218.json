@@ -1,0 +1,89 @@
+{
+  "id": "cm-4cc829c0-20261218",
+  "organization": {
+    "name": "キャッシュレス推進協議会（マイナポイント第2弾事務局）",
+    "sector": "企業・団体"
+  },
+  "title": "マイナポイント事業の事務局システムへの不正アクセスで問い合わせ記録57,795件などが漏えい",
+  "summary": "「マイナポイント第2弾」の事業ポータルが不正アクセスを受け、コールセンターへの問い合わせ記録と、決済事業者・自治体の担当者や事務局の従事者の情報が漏えいした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "設定不備を突いた事業ポータルへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 57795,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせ記録"
+    },
+    {
+      "count": 5929,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うち申請者の氏名・住所・電話番号を含む記録"
+    },
+    {
+      "count": 450,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "決済事業者の担当者"
+    },
+    {
+      "count": 494,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "自治体の担当者"
+    },
+    {
+      "count": 471,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "事務局業務の従事者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "問い合わせ内容",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.soumu.go.jp/main_content/001107676.pdf",
+      "type": "official",
+      "title": "マイナポイント第２弾事務局における情報漏えい事案",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.tokyo-np.co.jp/article/535835",
+      "type": "news",
+      "title": "マイナ普及事務局で漏えい 問い合わせ記録５万件など：東京新聞デジタル",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://paymentsjapan.or.jp/important-notice/20261218/",
+      "type": "official",
+      "title": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

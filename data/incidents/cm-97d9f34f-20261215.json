@@ -1,0 +1,50 @@
+{
+  "id": "cm-97d9f34f-20261215",
+  "organization": {
+    "name": "NCS&A（スーパーホテル向け宿泊予約サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "スーパーホテル向け宿泊予約サービスへの不正アクセスで会員55,079件の情報に漏えいの可能性",
+  "summary": "スーパーホテル向けの宿泊予約サービスが不正アクセスを受けた。予約者に不審なメールが届いており、情報漏えいの可能性が高いとしている。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 55079,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象の会員（調査継続中）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "宿泊予約情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://ncsa.jp/application/files/3317/9731/9957/oshirase_20261215.pdf",
+      "type": "official",
+      "title": "宿泊予約サービスへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

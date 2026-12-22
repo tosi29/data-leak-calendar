@@ -1,0 +1,51 @@
+{
+  "id": "cm-0f54da27-20261214",
+  "organization": {
+    "name": "東北大学生活協同組合",
+    "sector": "企業・団体"
+  },
+  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報が漏えい",
+  "summary": "ガス料金の明細確認に使う「EGG-NAVI」が不正アクセスを受け、預かっている利用者の情報が外部へ送信された。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「EGG-NAVI」のシステム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 308,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録データの件数（漏えい人数は未確定）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://www.tohoku.u-coop.or.jp/home/info/17399/",
+      "type": "official",
+      "title": "ガス料金明細確認システム「EGG-NAVI」への不正アクセスによる個人情報の漏えいについて（第一報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

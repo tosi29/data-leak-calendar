@@ -1,0 +1,49 @@
+{
+  "id": "cm-557481d5-20261218",
+  "organization": {
+    "name": "人吉市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税の受託事業者のチャットへの不正アクセスで寄附者の情報が閲覧可能な状態に",
+  "summary": "ふるさと納税業務を受託するサイバーレコードの業務用チャットが不正アクセスを受け、2018年8月から2023年4月の寄附者約70,000人のうち一部の氏名・住所・電話番号・生年月日などが閲覧できる状態だった。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員のフィッシング被害による業務用チャットへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 70000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "対象期間の寄附者。閲覧できたのは一部。"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.city.hitoyoshi.lg.jp/toppage/jyuyo/2524740",
+      "type": "official",
+      "title": "ふるさと納税の募集に関する業務受託事業者への不正アクセスについて / 人吉市",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,62 @@
+{
+  "id": "cm-aa096d66-20261030",
+  "organization": {
+    "name": "大阪府（万博記念公園バーベキュー場 b-base）",
+    "sector": "自治体"
+  },
+  "title": "バーベキュー場の予約サイトに不正プログラムを設置され利用者情報17,509件が閲覧できる状態に",
+  "summary": "万博記念公園のバーベキュー場「b-base」を運営する事業者のサイトに10月28日、不正なプログラムが設置された。翌日の削除まで、予約サイト利用者の氏名・住所・電話番号・メールアドレスが閲覧できる状態だった。外部へまとめて送信された可能性は低いとしている。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-28",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17509,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧できる状態だった利用者情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o070130/prs_51205.html",
+      "type": "official",
+      "title": "万博記念公園バーベキュー場ホームページの一時停止及び予約受付方法の変更について／大阪府（おおさかふ）ホームページ [Osaka Prefectural Government]",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o070130/prs_51208.html",
+      "type": "official",
+      "title": "万博記念公園バーベキュー場「b-base」ホームページでの情報漏えいのおそれについて／大阪府（おおさかふ）ホームページ [Osaka Prefectural Government]",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "調査結果を公表。閲覧できる状態だった利用者情報は17,509件。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

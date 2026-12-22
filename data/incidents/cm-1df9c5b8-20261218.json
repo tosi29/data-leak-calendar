@@ -1,0 +1,56 @@
+{
+  "id": "cm-1df9c5b8-20261218",
+  "organization": {
+    "name": "愛媛県（介護・障がい福祉の研修等）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の委託事業の申込者情報1,487件が漏えい",
+  "summary": "介護労働安定センターが使う研修予約システム「リザエン」が不正アクセスを受け、県が委託する事業の申込者の情報が漏えいした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1487,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "申込者の情報（精査中）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.pref.ehime.jp/page/167123.html",
+      "type": "official",
+      "title": "県の委託業者が使用する申込システムへの不正アクセスによる情報漏えいについて - 愛媛県庁公式ホームページ（長寿介護課）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.pref.ehime.jp/page/167087.html",
+      "type": "official",
+      "title": "県の委託業者が利用する申込システムへの不正アクセスによる情報漏えいについて - 愛媛県庁公式ホームページ（障がい福祉課）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

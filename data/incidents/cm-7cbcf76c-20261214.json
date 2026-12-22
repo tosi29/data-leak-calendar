@@ -1,0 +1,60 @@
+{
+  "id": "cm-7cbcf76c-20261214",
+  "organization": {
+    "name": "知多メディアスネットワーク（メディアスアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの設定情報を取得するシステムへの不正アクセスで顧客4件の情報が漏えい",
+  "summary": "「メディアスアプリ」の設定情報を取得するシステムが12月13日に不正アクセスを受け、顧客のお客様番号や生年月日などが漏えいした。うち1件ではクーポンの不正交換もあった。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "情報が漏えいした顧客"
+    }
+  ],
+  "data_types": [
+    "お客様番号",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.medias.co.jp/news/news0209556/",
+      "type": "official",
+      "title": "【重要】「メディアスアプリ」への不正アクセスに伴うお客様情報の漏えいおよびサービス停止に関するお詫びとお知らせ - 知多メディアスネットワーク",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.medias.co.jp/news/news0209628/",
+      "type": "official",
+      "title": "【重要】第二報 「メディアスアプリ」への不正アクセスに伴うお客様情報の漏えいおよびサービス停止に関するお詫びとお知らせ - 知多メディアスネットワーク",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "summary": "対象の顧客への連絡状況を公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

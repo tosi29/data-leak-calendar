@@ -1,0 +1,63 @@
+{
+  "id": "cm-961e64fc-20261218",
+  "organization": {
+    "name": "グローバルトラストネットワークス（GTN・HONEST）",
+    "sector": "企業・団体"
+  },
+  "title": "家賃保証システム「HONEST」への不正アクセスで契約者約41,400件の情報が漏えい",
+  "summary": "家賃保証システム「HONEST」が従業員アカウントを悪用した不正アクセスを受け、契約者の氏名・物件名・賃料の請求情報などが漏えいした。個人の賃貸人40件は口座情報も対象。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員アカウントの不正利用。"
+  },
+  "impact": [
+    {
+      "count": 41400,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "契約者の情報"
+    },
+    {
+      "count": 449,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "住所や支払状況も対象となるもの"
+    },
+    {
+      "count": 40,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人の賃貸人"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "物件名",
+    "部屋番号",
+    "賃料の請求情報",
+    "住所",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/21/000000_5",
+      "type": "news",
+      "title": "グローバルトラストネットワークス（GTN・HONEST）の公表資料",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

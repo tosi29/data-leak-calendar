@@ -1,0 +1,49 @@
+{
+  "id": "cm-2acd8a56-20261216",
+  "organization": {
+    "name": "サワイグループホールディングス（沢井製薬・メディサ新薬・化研生薬）",
+    "sector": "企業・団体"
+  },
+  "title": "支払処理サービス「SAPPHIRE」への不正アクセスで取引先の担当者連絡先・口座情報に漏えいの可能性",
+  "summary": "子会社3社が支払処理に使うMiletosの「SAPPHIRE」が不正アクセスを受け、登録していた情報の一部が取得された。取引先の担当者連絡先や振込先口座情報が含まれる可能性がある。患者の情報は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Miletosへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は精査中"
+    }
+  ],
+  "data_types": [
+    "取引先名",
+    "担当者連絡先",
+    "口座情報",
+    "取引情報"
+  ],
+  "related_vendor": "Miletos",
+  "sources": [
+    {
+      "url": "https://www.sawaigroup.holdings/release/detail/pr_151120",
+      "type": "official",
+      "title": "当社グループが利用するサービス「SAPPHIRE」への不正アクセスによる情報漏洩に関するお知らせ",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

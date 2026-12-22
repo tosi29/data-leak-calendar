@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "FXなびのユーザー情報等約619万件が取得されたおそれ",
-  "summary": "APIの機能を通じて第三者が情報を継続取得したおそれを公表。メールアドレス66,003件を含む。",
+  "summary": "APIの機能を通じて第三者がユーザー情報を継続的に取得したおそれがある。対象は約619万件で、うちメールアドレスは64,950件。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-23",
   "publication_kind": "initial",
   "occurred_on": "2026-04-27",
   "detected_on": "2026-10-17",
-  "updated_on": "2026-10-27",
+  "updated_on": "2026-12-17",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,7 +25,13 @@
       "count": 6190000,
       "unit": "records",
       "qualifier": "approximate",
-      "description": "公表された対象規模。漏えいの可能性を含む。"
+      "description": "取得されたおそれのある情報（個人情報に該当しないものを含む）"
+    },
+    {
+      "count": 64950,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うちメールアドレス"
     }
   ],
   "data_types": [
@@ -46,8 +52,21 @@
       "title": "FXなびのユーザー情報等約619万件が取得されたおそれ",
       "published_on": "2026-10-23",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261217598613.pdf",
+      "type": "official",
+      "title": "当社アプリ「FX なび」におけるユーザー情報等漏えいのおそれに関する調査結果及び再",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "第2報で、取得のおそれのある件数を約619万件と確定。うちメールアドレスは64,950件。",
+      "source_index": 1
+    }
+  ],
   "notes": "約619万件には個人情報に該当しない情報も含む。66,003件のメールアドレス等は内数。4月30日までの取得の可能性を10月の調査で把握。10月17日のアクセスとは区別されている。"
 }

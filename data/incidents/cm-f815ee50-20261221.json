@@ -1,0 +1,46 @@
+{
+  "id": "cm-f815ee50-20261221",
+  "organization": {
+    "name": "八十二長野銀行（諸届Web受付システム）",
+    "sector": "企業・団体"
+  },
+  "title": "届け出の受付システムへの不正アクセスで顧客情報の一部が閲覧された可能性",
+  "summary": "業務委託先が提供する「諸届Web受付システム」が12月6日に不正アクセスを受け、顧客情報の一部が閲覧された可能性がある。対象は約4万5千件とされる。インターネットバンキングへの不正アクセスは確認されていない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-06",
+  "detected_on": "2026-12-06",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 45000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "閲覧された可能性のある顧客情報"
+    }
+  ],
+  "data_types": [
+    "届け出に関する顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://bank.82group.jp/file.jsp?id=release/2026/pdf/news20261221.pdf",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

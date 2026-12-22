@@ -1,0 +1,46 @@
+{
+  "id": "cm-8514211a-20261217",
+  "organization": {
+    "name": "幼児活動研究会（ホームページ）",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページへの不正アクセスでエラーログ内のメールアドレスに漏えいの可能性",
+  "summary": "ホームページが不正アクセスを受け、一部のページが改ざんされた。問い合わせフォームのエラーログに含まれるメールアドレスが持ち出された可能性を否定できない。10月の不正アクセスとは別の事案。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "お知らせ管理画面の認証の不備を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数の記載なし"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261217598578.pdf",
+      "type": "official",
+      "title": "当社ホームページへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

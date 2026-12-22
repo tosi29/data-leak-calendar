@@ -1,0 +1,66 @@
+{
+  "id": "cm-f564a502-20261218",
+  "organization": {
+    "name": "順天堂大学（医学研究科・医学部）",
+    "sector": "教育・研究"
+  },
+  "title": "履修管理などのシステムへの不正アクセスで学生・教職員の情報に持ち出しの可能性",
+  "summary": "医学研究科・医学部の履修管理システム、ポートフォリオシステム、電子シラバスが海外から不正アクセスを受け、在学生・修了生・教職員の情報が持ち出された可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3147,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "博士課程の学生"
+    },
+    {
+      "count": 843,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "修士課程の学生"
+    },
+    {
+      "count": 212,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "基礎研究医ポートフォリオの学生"
+    },
+    {
+      "count": 6420,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "教職員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "暗号化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.juntendo.ac.jp/news/29537.html",
+      "type": "official",
+      "title": "【重要】不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

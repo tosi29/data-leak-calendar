@@ -1,0 +1,46 @@
+{
+  "id": "cm-f2a70427-20261219",
+  "organization": {
+    "name": "岐阜県（ぎふの消防団ポータルサイト）",
+    "sector": "自治体"
+  },
+  "title": "消防団ポータルサイトへの不正アクセスで応援事業所の連絡用アドレス480件に漏えいの可能性",
+  "summary": "「ぎふの消防団ポータルサイト」が不正アクセスを受け、応援事業所が県との連絡に使うメールアドレスが漏えいした可能性がある。サイトを停止している。",
+  "published_on": "2026-12-19",
+  "first_published_on": "2026-12-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 480,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "応援事業所の連絡用メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html",
+      "type": "official",
+      "title": "ぎふの消防団ポータルサイトへの不正アクセスに伴うデータの漏えいの可能性について - 岐阜県公式ホームページ（消防課）",
+      "published_on": "2026-12-19",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

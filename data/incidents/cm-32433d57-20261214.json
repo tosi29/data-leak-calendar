@@ -1,0 +1,50 @@
+{
+  "id": "cm-32433d57-20261214",
+  "organization": {
+    "name": "奥村組",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページへの不正アクセスで問い合わせ約3,800件の氏名・連絡先が漏えい、またはそのおそれ",
+  "summary": "ホームページが12月2日から8日にかけて不正アクセスを受け、問い合わせフォームに入力された氏名・連絡先・問い合わせ内容の一部または全部が漏えいした、またはそのおそれがある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-02",
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "ホームページの脆弱性を悪用されたとみられる。"
+  },
+  "impact": [
+    {
+      "count": 3800,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "問い合わせフォームの入力情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.okumuragumi.co.jp/newsrelease/2026/post-81.html",
+      "type": "official",
+      "title": "当社ホームページへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

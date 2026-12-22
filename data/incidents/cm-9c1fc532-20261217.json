@@ -1,0 +1,72 @@
+{
+  "id": "cm-9c1fc532-20261217",
+  "organization": {
+    "name": "SBIネオバンキングシステム（バンキングアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "バンキングアプリの開発管理システムへの不正アクセスで提供先金融機関の利用者情報が漏えい",
+  "summary": "金融機関向けバンキングアプリの開発管理システムが不正アクセスを受け、利用者の情報を含むサーバーログが取得された。取得したトークンを使った不正なアクセスも確認され、12月18日に提供先13行すべてのアプリを停止した。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Volt MX」の脆弱性を起点とした不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 13,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "アプリを停止した提供先金融機関"
+    },
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の利用者数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "メールアドレス",
+    "口座番号",
+    "振込先情報",
+    "取引メモ",
+    "アクセストークン"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sbineobanking.co.jp/news/20261217",
+      "type": "official",
+      "title": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.sbineobanking.co.jp/news/20261218",
+      "type": "official",
+      "title": "当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "第2報で原因の脆弱性を公表し、提供先13行すべてのアプリを停止。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

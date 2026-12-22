@@ -1,0 +1,47 @@
+{
+  "id": "cm-d829ded9-20261218",
+  "organization": {
+    "name": "高槻市教育委員会（i-FILTER@Cloud）",
+    "sector": "自治体"
+  },
+  "title": "「i-FILTER@Cloud」への不正アクセスで児童生徒の学習用アドレスと閲覧ログに閲覧のおそれ",
+  "summary": "1人1台端末で使うデジタルアーツの「i-FILTER@Cloud」に不正アクセスの痕跡があり、児童生徒の学習用メールアドレスとWeb閲覧ログが閲覧されたおそれがある。外部への持ち出しは確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "デジタルアーツへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "Web閲覧ログ"
+  ],
+  "related_vendor": "デジタルアーツ",
+  "sources": [
+    {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/90/188920.html",
+      "type": "official",
+      "title": "デジタルアーツ株式会社への不正アクセスについて - 高槻市ホームページ（教育政策課）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-09744c95-20261221",
+  "organization": {
+    "name": "丸井織物（UP-T）",
+    "sector": "企業・団体"
+  },
+  "title": "グッズ作成サービス「UP-T」のメール配信連携APIへの不正アクセスで一部顧客の氏名・住所などが漏えい",
+  "summary": "「UP-T」と外部メール配信サービスの連携に使うAPIが不正アクセスを受け、一部顧客の氏名・住所・連絡先・購入履歴が漏えいした。対象人数は調査中。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "購入履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.maruig.co.jp/11477",
+      "type": "official",
+      "title": "「UP-T」における不正アクセスによる個人情報漏えいに関するお知らせとお詫び - 丸井織物株式会社",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

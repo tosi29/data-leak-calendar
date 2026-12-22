@@ -4,16 +4,16 @@
     "name": "深川市（ふるさと納税）",
     "sector": "自治体"
   },
-  "title": "ふるさと納税業務の受託業者サイバーレコードへの不正アクセスで寄附者情報への影響を調査",
-  "summary": "受託業者サイバーレコードの従業員のChatworkアカウントが不正アクセスを受け、チャットの内容と添付ファイルが第三者に閲覧できる状態になった。市の情報が含まれるかは調査中としている。",
+  "title": "ふるさと納税の受託業者のチャットへの不正アクセスで寄附者ら約13,000人の情報が閲覧可能な状態に",
+  "summary": "受託業者サイバーレコードの従業員のChatworkアカウントが不正アクセスを受け、寄附者約8,900人と届け先約4,200人の氏名や、一部の住所・電話番号・メールアドレスが閲覧できる状態だった。",
   "published_on": "2026-12-04",
   "first_published_on": "2026-12-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-15",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "exposed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 13000,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "qualifier": "approximate",
+      "description": "寄附者と返礼品の届け先"
     }
   ],
   "data_types": [
@@ -44,9 +44,15 @@
       "type": "official",
       "title": "ふるさと納税における不正アクセスについて",
       "published_on": "2026-12-04",
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "summary": "寄附者約8,900人と届け先約4,200人の計約13,000人の情報が閲覧されたおそれがあると公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
 }

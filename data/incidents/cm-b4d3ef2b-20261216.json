@@ -1,0 +1,52 @@
+{
+  "id": "cm-b4d3ef2b-20261216",
+  "organization": {
+    "name": "アドウェイズ・ADWAYS DEEE（メールサーバー）",
+    "sector": "企業・団体"
+  },
+  "title": "グループのメールサーバーへの不正アクセスで送受信記録4,871件が漏えい",
+  "summary": "グループで使うメールサーバーが不正アクセスを受け、メールの送受信記録の一部が漏えいした。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4446,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アドウェイズ"
+    },
+    {
+      "count": 425,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ADWAYS DEEE"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://adways.net/caution/20261216_mail/",
+      "type": "official",
+      "title": "当社グループが利用するメールサーバーにおける個人情報の漏洩について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

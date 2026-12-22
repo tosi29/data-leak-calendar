@@ -1,0 +1,46 @@
+{
+  "id": "cm-536a69d1-20261221",
+  "organization": {
+    "name": "トランジットグループ",
+    "sector": "企業・団体"
+  },
+  "title": "採用面接システム「Interview Cloud」への不正アクセスで応募者10,078名の情報が漏えい",
+  "summary": "採用面接システム「Interview Cloud」が不正アクセスを受け、応募者の情報が漏えいした。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ApplyNowへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10078,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "採用の応募者"
+    }
+  ],
+  "data_types": [
+    "応募者の個人情報（項目は未確認）"
+  ],
+  "related_vendor": "ApplyNow",
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/22/000000_9",
+      "type": "news",
+      "title": "トランジットグループの公表資料",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公表日は未確認で、二次情報の掲載日による。"
+}

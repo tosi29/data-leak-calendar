@@ -1,0 +1,51 @@
+{
+  "id": "cm-597c6739-20261216",
+  "organization": {
+    "name": "WING HOBBY STORE",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトへの不正アクセスで顧客4,786名の氏名・住所・注文情報が漏えい",
+  "summary": "通販サイトが不正アクセスを受け、4月24日と10月10日に顧客の情報が取得されていた。カード情報とパスワードは含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-24",
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "システムのセキュリティ設定の不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4786,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://wing-hobby.com/",
+      "type": "official",
+      "title": "WING HOBBY STORE / TOPページ",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

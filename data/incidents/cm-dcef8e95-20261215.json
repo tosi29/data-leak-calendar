@@ -1,0 +1,49 @@
+{
+  "id": "cm-dcef8e95-20261215",
+  "organization": {
+    "name": "ネットスターズ（StarPay-Biz for Hotel）",
+    "sector": "企業・団体"
+  },
+  "title": "ホテル向け請求・支払いサービスのアクセス制御不備を突かれ取引データの一部に漏えいの可能性",
+  "summary": "「StarPay-Biz for Hotel」でアクセス制御の不備を悪用した不正アクセスがあり、予約代表者名や請求先のメールアドレスなどを含む取引データの一部が取得された可能性がある。決済のシステムは影響を受けていない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "アクセス制御の不備を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5440,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "公表資料で示された区分別の最大件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "取引情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.netstars.co.jp/notification/20031/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる情報漏えいの可能性について",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

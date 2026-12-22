@@ -1,0 +1,63 @@
+{
+  "id": "cm-9bff47c1-20261211",
+  "organization": {
+    "name": "こうべ未来都市機構（神戸ウェストメンバーズ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの中継サーバーへの不正アクセスで新規会員10件の情報に漏えいの可能性",
+  "summary": "「神戸ウェストメンバーズ」アプリの通信に使う業務委託先の中継サーバーが不正アクセスを受けた。12月9日・10日に新規登録した会員の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "新規登録した会員の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kfcc.co.jp/archives/2940",
+      "type": "official",
+      "title": "こうべ未来都市機構（神戸ウェストメンバーズ）の公表資料",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.kfcc.co.jp/archives/2945",
+      "type": "official",
+      "title": "こうべ未来都市機構（神戸ウェストメンバーズ）の公表資料",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "summary": "漏えいの可能性がある会員情報を10件と公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

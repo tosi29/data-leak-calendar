@@ -1,0 +1,65 @@
+{
+  "id": "cm-18f3a30d-20261217",
+  "organization": {
+    "name": "コナミデジタルエンタテインメント（コナミスタイル）",
+    "sector": "企業・団体"
+  },
+  "title": "通販「コナミスタイル」への不正アクセスで最大約224万件の登録情報に漏えいの可能性",
+  "summary": "通販サイト「コナミスタイル」が12月16日に不正アクセスを受けた。2003年7月以降の登録者の氏名・住所・購入履歴などと配送情報が漏えいした可能性がある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2240000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "登録者の情報"
+    },
+    {
+      "count": 6000000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "配送情報（延べ・重複を含む）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "住所",
+    "メールアドレス",
+    "購入履歴",
+    "ログインID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "type": "news",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも - ITmedia NEWS",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "type": "official",
+      "title": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

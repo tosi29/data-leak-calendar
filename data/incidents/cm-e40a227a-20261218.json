@@ -1,0 +1,48 @@
+{
+  "id": "cm-e40a227a-20261218",
+  "organization": {
+    "name": "厚生労働省（介護労働者の雇用管理責任者講習）",
+    "sector": "国・公的機関"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで国の講習の受講申込者992名の情報が漏えい",
+  "summary": "介護労働安定センターが使う研修予約システム「リザエン」が不正アクセスを受け、国が委託する講習の受講申込者の情報が漏えいした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "鈴与シンワートへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 992,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "令和7・8年度の受講申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "鈴与シンワート",
+  "sources": [
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+      "type": "official",
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

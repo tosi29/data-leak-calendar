@@ -1,0 +1,51 @@
+{
+  "id": "cm-8ed067b2-20261217",
+  "organization": {
+    "name": "岐阜県（全国ため池フォーラム）",
+    "sector": "自治体"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで「全国ため池フォーラム」参加者537名の情報に漏えいの可能性",
+  "summary": "「第28回全国ため池フォーラム」の運営を受託した名鉄観光サービスのシステムが不正アクセスを受け、参加登録者の氏名・所属・連絡先が漏えいした可能性がある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 537,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "参加登録者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属",
+    "住所",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/page/532583.html",
+      "type": "official",
+      "title": "お探しのページを見つけることができませんでした。- 岐阜県公式ホームページ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

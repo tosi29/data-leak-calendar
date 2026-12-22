@@ -11839,5 +11839,84 @@
       "https://aevus.jp/blog/karte-plaid-unauthorized-access-affected-companies-2026.html"
     ],
     "reason": "2026年12月13日：報道で内容を確認し、二次情報として掲載（cm-29022f8d-20261119）。"
+  },
+  {
+    "candidate": {
+      "id": "oct28-update-icc-support",
+      "organization": "石川コンピュータ・センター（サポートサイト）",
+      "reported_on": "2026-10-28",
+      "verification": "pending",
+      "reference_url": "https://www.icc.co.jp/news/2026/20261027.html",
+      "note": "2026年11月1日再調査：10月27日の公式本文は保管する認証情報や問い合わせ・添付の件数を説明するが、各情報の不正閲覧・取得範囲は未確定。保管件数を漏えい件数にはしない。 2026年11月13日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。",
+      "reviewed_on": "2026-11-29",
+      "checked_urls": [
+        "https://www.icc.co.jp/news/2026/20261027.html",
+        "https://www.icc.co.jp/news/2026/20261017.html",
+        "https://www.icc.co.jp/news/2026/"
+      ]
+    },
+    "reviewed_on": "2026-12-23",
+    "resolution": "published",
+    "incident_ids": [
+      "cm-b19cb2c1-20261017"
+    ],
+    "source_urls": [
+      "https://www.icc.co.jp/news/2026/20261017.html",
+      "https://www.icc.co.jp/news/2026/20261027.html",
+      "https://www.icc.co.jp/news/2026/20261214_1.html"
+    ],
+    "reason": "2026年12月23日：続報で個人情報への影響が示されたため掲載（cm-b19cb2c1-20261017）。"
+  },
+  {
+    "candidate": {
+      "id": "nov18-osaki-ransomware-review",
+      "organization": "大崎電気工業（ランサムウェア）",
+      "reported_on": "2026-11-18",
+      "verification": "pending",
+      "reference_url": "https://www.release.tdnet.info/inbs/140120261118582902.pdf",
+      "reviewed_on": "2026-11-29",
+      "checked_urls": [
+        "https://www.release.tdnet.info/inbs/140120261118582902.pdf",
+        "https://www.release.tdnet.info/inbs/140120261120584422.pdf",
+        "https://www.release.tdnet.info/inbs/140120261125586202.pdf"
+      ],
+      "note": "2026年11月18日調査：ランサムウェアによる生産停止を公表。データ流出の可能性は調査中で、個人情報への影響は記載がなく保留。 2026年11月20日再調査：第二報でVPN機器経由の侵入とダークウェブ上の技術情報の掲載を公表。個人情報の漏えいは確認されておらず継続。 2026年11月26日調査：11月25日の第三報で社内システムから外部のクラウド型ストレージへのデータ送信を確認したが、送信された情報の内容と範囲は調査中で個人情報への影響の記載がなく継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
+    },
+    "reviewed_on": "2026-12-23",
+    "resolution": "published",
+    "incident_ids": [
+      "cm-f6f7497a-20261118"
+    ],
+    "source_urls": [
+      "https://www.release.tdnet.info/inbs/140120261118582902.pdf",
+      "https://www.release.tdnet.info/inbs/140120261120584422.pdf",
+      "https://www.release.tdnet.info/inbs/140120261125586202.pdf",
+      "https://www.release.tdnet.info/inbs/140120261218599553.pdf"
+    ],
+    "reason": "2026年12月23日：続報で個人情報への影響が示されたため掲載（cm-f6f7497a-20261118）。"
+  },
+  {
+    "candidate": {
+      "id": "dec11-eyecity-review",
+      "organization": "アイシティ（マイページ・ほしいとき便）",
+      "reported_on": "2026-12-05",
+      "verification": "pending",
+      "reference_url": "https://www.eyecity.jp/news/view/20261205",
+      "reviewed_on": "2026-12-13",
+      "checked_urls": [
+        "https://www.eyecity.jp/news/view/20261205"
+      ],
+      "note": "2026年12月13日再調査：12月8日更新の公表でも影響範囲は調査中で、個人情報への影響は記載されていないため継続。"
+    },
+    "reviewed_on": "2026-12-23",
+    "resolution": "published",
+    "incident_ids": [
+      "cm-4255320f-20261205"
+    ],
+    "source_urls": [
+      "https://www.eyecity.jp/news/view/20261205/",
+      "https://www.eyecity.jp/news/view/20261215/"
+    ],
+    "reason": "2026年12月23日：続報で個人情報への影響が示されたため掲載（cm-4255320f-20261205）。"
   }
 ]

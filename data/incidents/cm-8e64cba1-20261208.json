@@ -1,0 +1,49 @@
+{
+  "id": "cm-8e64cba1-20261208",
+  "organization": {
+    "name": "北九州市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税の受託事業者のチャットへの不正アクセスで寄附者等約4,700件の情報が閲覧可能な状態に",
+  "summary": "ふるさと納税業務を受託するサイバーレコードの業務用チャットのアカウントが不正アクセスを受け、寄附者らの氏名・住所・生年月日・寄附金額などが閲覧できる状態だった。漏えいの形跡は確認されていない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員のフィッシング被害による業務用チャットへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4700,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "寄附者等の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "寄附金額"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://ssl.city.kitakyushu.lg.jp/contents/28500193_00001.html",
+      "type": "official",
+      "title": "ふるさと納税における不正アクセスについて - 北九州市",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

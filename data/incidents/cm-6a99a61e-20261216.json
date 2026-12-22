@@ -1,0 +1,51 @@
+{
+  "id": "cm-6a99a61e-20261216",
+  "organization": {
+    "name": "トリガー（TRIGGERオンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトの外部システムへの不正アクセスで顧客8,746名の情報が漏えい",
+  "summary": "「TRIGGERオンラインショップ」の運営に使う外部システムが不正アクセスを受け、顧客の情報が漏えいした。システム開発時の設定不備が原因とされる。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "システム開発時のセキュリティ設定の不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8746,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "システムフレンド",
+  "sources": [
+    {
+      "url": "https://www.st-trigger.co.jp/news/261216/",
+      "type": "official",
+      "title": "不正アクセスによるECサイト個人情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

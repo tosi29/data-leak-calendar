@@ -1,0 +1,51 @@
+{
+  "id": "cm-49273723-20261211",
+  "organization": {
+    "name": "仙台燃料社",
+    "sector": "企業・団体"
+  },
+  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報が漏えい",
+  "summary": "Web検針票に使う「EGG-NAVI」が不正アクセスを受け、顧客情報を含むファイルが外部へ送信され、情報の漏えいが確認された。項目と範囲は調査中。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「EGG-NAVI」のシステム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の顧客数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://nenryousha.jp/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

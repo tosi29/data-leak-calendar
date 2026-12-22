@@ -1,0 +1,50 @@
+{
+  "id": "cm-39a77c13-20261217",
+  "organization": {
+    "name": "愛媛銀行（ひめぎんアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "アプリの委託先SBIネオバンキングシステムへの不正アクセスで顧客の振込先口座などが漏えい",
+  "summary": "「ひめぎんアプリ」の業務を委託するSBIネオバンキングシステムが不正アクセスを受け、メールアドレスや振込先の口座番号・金額などが漏えいした。対象の顧客は確認中。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "SBIネオバンキングシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の顧客数は確認中"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "口座番号",
+    "振込金額",
+    "取引メモ",
+    "アクセストークン"
+  ],
+  "related_vendor": "SBIネオバンキングシステム",
+  "sources": [
+    {
+      "url": "https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf",
+      "type": "official",
+      "title": "不正アクセスによるお客さま情報の漏えいについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

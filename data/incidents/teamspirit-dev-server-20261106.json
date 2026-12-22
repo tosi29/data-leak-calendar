@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "開発用サーバーへの不正ログインと保管認証情報の悪用で顧客・従業員の個人情報28,824件が流出",
-  "summary": "開発用サーバーに不正ログインされ、保管されていた認証情報でクラウド環境からデータを取得された。契約企業の担当者・利用者や従業員等の個人情報28,824件（要配慮個人情報35件を含む）が流出。",
+  "summary": "開発用サーバーに不正ログインされ、保管されていた認証情報でクラウド環境からデータを取得された。契約企業の担当者・利用者や従業員等の個人情報28,824件（要配慮個人情報28件を含む）が流出。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": "2026-10-27",
   "detected_on": "2026-10-27",
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-18",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,13 +25,13 @@
       "count": 28824,
       "unit": "records",
       "qualifier": "exact",
-      "description": "重複を除いた個人情報件数。"
+      "description": "重複を除いた個人情報"
     },
     {
-      "count": 35,
+      "count": 28,
       "unit": "records",
       "qualifier": "exact",
-      "description": "上記に含まれる要配慮個人情報。内数。"
+      "description": "上記に含まれる要配慮個人情報"
     }
   ],
   "data_types": [
@@ -51,8 +51,21 @@
       "title": "不正アクセスによる情報漏えいに関するお詫びとお知らせ",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/",
+      "type": "official",
+      "title": "不正アクセスによる情報漏えいに関する調査の状況と再発防止策について（続報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "続報で、要配慮個人情報を35件から28件に訂正。開発用サーバーの設定不備や監視不足などが原因とした。",
+      "source_index": 1
+    }
+  ],
   "notes": "TeamSpirit本番環境の勤怠・工数データへの不正アクセスは未確認。未知の脆弱性によるものではないと説明。"
 }

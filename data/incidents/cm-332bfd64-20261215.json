@@ -1,0 +1,46 @@
+{
+  "id": "cm-332bfd64-20261215",
+  "organization": {
+    "name": "千葉県立保健医療大学（教務システム）",
+    "sector": "教育・研究"
+  },
+  "title": "教務システムのサーバーで不正なプログラムを検出、卒業生・保護者の情報に漏えいの可能性",
+  "summary": "教務システムに使うサーバーに不正なプログラムが仕込まれていたことを12月14日に確認した。保存していた個人情報が漏えいした可能性がある。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "標準Webサーバーソフトウェアへの攻撃に起因する不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "卒業生・保護者の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.chiba.lg.jp/hoidai/sotsugyose/system-sotsugyose-information.html",
+      "type": "official",
+      "title": "標準Webサーバーソフトウェアへの攻撃に起因する不正アクセスによる個人情報等の漏えいの可能性に関するお知らせ／千葉県立保健医療大学",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

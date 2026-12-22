@@ -1,0 +1,49 @@
+{
+  "id": "cm-03ea4ec8-20261218",
+  "organization": {
+    "name": "FCE（FCE プロンプトゲート）",
+    "sector": "企業・団体"
+  },
+  "title": "生成AIサービスの提供元への不正アクセスで登録者最大8,202名の情報に漏えいのおそれ",
+  "summary": "生成AI活用サービス「FCE プロンプトゲート」のOEM提供元が不正アクセスを受け、登録者の氏名・メールアドレスと、登録企業・学校の代表者名などが漏えいしたおそれがある。持ち出しの痕跡は確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8202,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "サービスの登録者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261218599517.pdf",
+      "type": "official",
+      "title": "個人情報（氏名・メールアドレス）漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

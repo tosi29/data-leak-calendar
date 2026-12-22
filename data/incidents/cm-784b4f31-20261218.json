@@ -1,0 +1,63 @@
+{
+  "id": "cm-784b4f31-20261218",
+  "organization": {
+    "name": "ジモティー",
+    "sector": "企業・団体"
+  },
+  "title": "本人確認・検索条件保存機能への不正アクセスで9,351名のニックネームなどが漏えい",
+  "summary": "本人確認機能と検索条件保存機能が不正アクセスを受け、本人確認済みの会員であることとニックネーム、保存された検索条件が漏えいした。検索条件の一部は氏名や連絡先を含む。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9351,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "本人確認済みの会員"
+    },
+    {
+      "count": 2000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "保存された検索条件"
+    },
+    {
+      "count": 400,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "うち氏名・連絡先などを含むもの"
+    }
+  ],
+  "data_types": [
+    "ニックネーム",
+    "本人確認の有無",
+    "検索条件",
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jmty.co.jp/archives/27260/news_release/",
+      "type": "official",
+      "title": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

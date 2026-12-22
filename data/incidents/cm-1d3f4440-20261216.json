@@ -1,0 +1,46 @@
+{
+  "id": "cm-1d3f4440-20261216",
+  "organization": {
+    "name": "Rodina",
+    "sector": "企業・団体"
+  },
+  "title": "解約済みサービスを通じた「KARTE」への不正アクセスで従業員・退職者のアドレスなど延べ330件が漏えい",
+  "summary": "2025年1月に解約した「Teachme」の提供元が使う「KARTE」への不正アクセスで、従業員・退職者の社内メールアドレスなどが漏えいした。顧客の情報は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 330,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "従業員・退職者の情報（延べ）"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://rodina.co.jp/news/20261216/",
+      "type": "official",
+      "title": "Rodinaの公表資料",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

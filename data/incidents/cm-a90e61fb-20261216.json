@@ -1,0 +1,53 @@
+{
+  "id": "cm-a90e61fb-20261216",
+  "organization": {
+    "name": "LINEヤフー（LINEスキマニ）",
+    "sector": "企業・団体"
+  },
+  "title": "過去に使った「KARTE」への不正アクセスで働き手60,000件・求人企業4,191件の内部番号が漏えいした可能性",
+  "summary": "「LINEスキマニ」が過去に使っていた「KARTE」に残っていた、働き手と求人企業の担当者を識別する内部の番号と都道府県が漏えいした可能性がある。氏名・メールアドレス・電話番号は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイドへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 60000,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "働き手の情報"
+    },
+    {
+      "count": 4191,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "求人企業・店舗の情報"
+    }
+  ],
+  "data_types": [
+    "内部識別子",
+    "都道府県"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/021076/",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う「LINEスキマニ」ご利用情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

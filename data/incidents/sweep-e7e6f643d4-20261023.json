@@ -4,16 +4,16 @@
     "name": "フェスタリアホールディングス",
     "sector": "企業・団体"
   },
-  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
-  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象はメールアドレス・氏名・会員ID。オンラインショップのメールマガジン会員が対象で、流出の有無は確認中。",
+  "title": "「ブラストメール」への不正アクセスで会員IDとメールアドレス141,589件が漏えい",
+  "summary": "メールマガジンの配信に使う「ブラストメール」が不正アクセスを受け、オンラインショップ会員の会員IDとメールアドレス141,589件が漏えいした。氏名は含まれない。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-23",
   "publication_kind": "initial",
   "occurred_on": "2026-10-21",
   "detected_on": null,
-  "updated_on": "2026-10-23",
+  "updated_on": "2026-12-15",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,15 +22,14 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "count": 141589,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員IDとメールアドレス"
     }
   ],
   "data_types": [
     "メールアドレス",
-    "氏名",
     "会員ID"
   ],
   "related_vendor": "株式会社ラクスライトクラウド",
@@ -41,8 +40,21 @@
       "title": "【重要】メール配信サービス「ブラストメール」への不正アクセスに伴うお客様情報の流出の可能性について",
       "published_on": "2026-10-23",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://onlineshop.festaria.jp/news/202612151530",
+      "type": "official",
+      "title": "【重要】外部委託先メール配信サービス「ブラストメール」への不正アクセスに伴う会員IDおよびメールアドレスの流出について（最終報告）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "summary": "最終報告で、会員IDとメールアドレス141,589件の漏えいを公表。氏名は対象に含まれない。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
 }

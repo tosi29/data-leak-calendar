@@ -1,0 +1,49 @@
+{
+  "id": "cm-54cd5bc9-20261218",
+  "organization": {
+    "name": "杉並区（福祉サービス等8事業・Care-wing）",
+    "sector": "自治体"
+  },
+  "title": "介護ソフト「Care-wing」への不正アクセスで8事業の利用者251名の情報が漏えい",
+  "summary": "移動支援や訪問介護、育児支援ヘルパーなどを委託する法人が使うロジックの「Care-wing」が不正アクセスを受け、利用者の氏名・生年月日・住所などが漏えいした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ロジックへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 251,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "8事業の利用者（事業別人数の合計）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ロジック",
+  "sources": [
+    {
+      "url": "https://www.city.suginami.tokyo.jp/news/30871.html",
+      "type": "official",
+      "title": "区の委託等事業者が使用するシステムへの不正アクセスによる個人情報の漏えいについて（2026年12月18日）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

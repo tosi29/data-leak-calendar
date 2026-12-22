@@ -1,0 +1,63 @@
+{
+  "id": "cm-8ef80fba-20261221",
+  "organization": {
+    "name": "三井住友信託銀行（ライフガイド）",
+    "sector": "企業・団体"
+  },
+  "title": "年金・積立貯蓄の「ライフガイド」への不正アクセスで加入者約360万件の情報に漏えいの可能性",
+  "summary": "確定拠出年金と積立貯蓄の「ライフガイド」が不正アクセスを受け、加入者の氏名・生年月日・基礎年金番号などの一部が漏えいした可能性がある。積立貯蓄の申込者約17万件も対象で、850件はキャッシュカードの暗証番号を閲覧された可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3600000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "確定拠出年金の加入者等"
+    },
+    {
+      "count": 170000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "積立貯蓄の申込者"
+    },
+    {
+      "count": 850,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "キャッシュカードの暗証番号"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "基礎年金番号",
+    "口座番号",
+    "給付金額",
+    "暗証番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
+      "type": "official",
+      "title": "三井住友信託ライフガイド等への不正アクセスに伴う情報漏えいの可能性について",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

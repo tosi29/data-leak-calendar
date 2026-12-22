@@ -1,0 +1,50 @@
+{
+  "id": "cm-19a4c23c-20261221",
+  "organization": {
+    "name": "山梨県（重度心身障害者医療費後払いモデル事業）",
+    "sector": "自治体"
+  },
+  "title": "決済システムへの不正アクセスでモデル事業の参加者ら80名の情報に漏えいの可能性",
+  "summary": "モデル事業で使う後払いサービスの提供元CADAの決済システムが不正アクセスを受け、参加者73名と代理契約者7名の氏名・住所・医療機関への支払金額などが漏えいした可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "CADAへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 80,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "参加者73名と代理契約者7名"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "支払日",
+    "支払金額",
+    "医療機関名"
+  ],
+  "related_vendor": "CADA",
+  "sources": [
+    {
+      "url": "https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html",
+      "type": "official",
+      "title": "山梨県／重度心身障害者医療費後払いモデル事業の決済システムにおける情報漏洩の可能性について",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

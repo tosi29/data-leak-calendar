@@ -5,13 +5,13 @@
     "sector": "食品・飲料"
   },
   "title": "外部クラウドのファイル取得により従業員・応募者等の情報が漏えい",
-  "summary": "外部クラウドのファイル取得により従業員・応募者等の情報が漏えい。",
+  "summary": "利用する外部クラウドサービスが不正アクセスを受け、ダウンロードされたファイルに含まれるグループ・取引先の従業員、サントリーアカウントの利用者、採用の応募者などの氏名・メールアドレスなどが漏えいした。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-28",
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-18",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,46 +22,40 @@
   },
   "impact": [
     {
-      "count": 90000,
+      "count": 99213,
       "unit": "people",
-      "qualifier": "approximate",
+      "qualifier": "exact",
       "description": "グループ・パートナー企業等の従業員。氏名・メールアドレス。"
     },
     {
       "count": 7323,
       "unit": "people",
       "qualifier": "exact",
-      "description": "企業活動体験プログラム「マル・デ・シャイン」の2023年末時点登録者。メールアドレス。"
+      "description": "「マル・デ・シャイン」の2023年末時点の登録者。メールアドレス。"
     },
     {
       "count": 7173,
       "unit": "people",
       "qualifier": "exact",
-      "description": "2026年新卒採用ビジネス部門オープン選考応募者。氏名・メール・電話等。"
+      "description": "新卒採用の応募者"
     },
     {
-      "count": 1097,
+      "count": 1786,
       "unit": "people",
       "qualifier": "exact",
-      "description": "ビバレッジソリューションの社用携帯2台のグループ・取引先従業員等の連絡先。"
+      "description": "公表資料の別区分の対象者"
     },
     {
       "count": 324,
       "unit": "people",
       "qualifier": "exact",
-      "description": "モンテ物産・パートナー企業の従業員。氏名・メール・電話。"
+      "description": "モンテ物産・パートナー企業の従業員"
     },
     {
       "count": 96,
       "unit": "people",
       "qualifier": "exact",
-      "description": "井筒まい泉の宅配注文者・配送従業員。氏名・配送先位置情報。"
-    },
-    {
-      "count": 25,
-      "unit": "people",
-      "qualifier": "exact",
-      "description": "サントリーの取引先従業員。氏名・役職。"
+      "description": "井筒まい泉の宅配注文者・配送従業員"
     }
   ],
   "data_types": [
@@ -80,8 +74,21 @@
       "title": "外部クラウドのファイル取得により従業員・応募者等の情報が漏えい",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-02"
+    },
+    {
+      "url": "https://www.suntory.co.jp/note/detail/261218_008214.html",
+      "type": "official",
+      "title": "外部クラウドサービスへの不正アクセスによる個人情報漏えいに関する調査結果と今後の対応について（2026/12/18） お詫び サントリー",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "調査を終え、漏えいを確認した個人情報の内訳を公表。従業員などは約9万名から99,213名に増えた。",
+      "source_index": 1
+    }
+  ],
   "notes": "7区分の対象者に重複の可能性があるため合算しない。区分により項目が異なる。社用携帯2台は端末数であり人数ではない。10月28日に異常を検知・遮断、29日に漏えいファイル内の個人情報を確認。カード等の決済情報は含まれず、不正利用は未確認。"
 }

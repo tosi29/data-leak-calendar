@@ -1,0 +1,60 @@
+{
+  "id": "cm-dd27a95f-20261213",
+  "organization": {
+    "name": "八王子市（桑都ペイ）",
+    "sector": "自治体"
+  },
+  "title": "デジタル地域通貨の管理システムへの不正アクセスで加盟店3店舗の口座情報に漏えいの可能性",
+  "summary": "デジタル地域通貨「桑都ペイ」の受託事業者フェリカポケットマーケティングの管理システムが不正アクセスを受けた。加盟店3店舗の口座情報（うち1店舗はメールアドレスも）が閲覧された可能性がある。利用者情報は閲覧されていない。",
+  "published_on": "2026-12-13",
+  "first_published_on": "2026-12-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "フェリカポケットマーケティングへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "口座情報が閲覧された可能性のある加盟店"
+    }
+  ],
+  "data_types": [
+    "口座情報",
+    "メールアドレス"
+  ],
+  "related_vendor": "フェリカポケットマーケティング",
+  "sources": [
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/shisei/001/001/009/001/p033364_d/fil/081213s.pdf",
+      "type": "official",
+      "title": "情報が閲覧された可能性のある加盟店に対し、同社によりお詫びと注意喚起を対",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/shisei/001/001/009/001/p033364_d/fil/081215s.pdf",
+      "type": "official",
+      "title": "これまで本件については、桑都ペイ専用ホームページでお知らせするとともに、不正アクセスの状況",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "summary": "閲覧された可能性があるのは加盟店3店舗の情報で、利用者情報は閲覧されていないと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

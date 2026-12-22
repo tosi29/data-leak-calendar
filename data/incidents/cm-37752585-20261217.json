@@ -1,0 +1,59 @@
+{
+  "id": "cm-37752585-20261217",
+  "organization": {
+    "name": "藤田医科大学（入試管理システム・保護者ポータル等）",
+    "sector": "教育・研究"
+  },
+  "title": "入試・保護者ポータルなどへの不正アクセスで在学生・出願者など約2万件の情報に漏えいのおそれ",
+  "summary": "入試管理システム、保護者ポータル、聴講生用掲示板が脆弱性を突いた不正アクセスを受けた。在学生・卒業生・出願者・保護者・教職員の氏名・住所・持病などが閲覧・取得されたおそれがある。保護者ポータルのパスワードは平文で保存されていた。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 20000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "在学生・卒業生・出願者・保護者・教職員の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "健康情報",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html",
+      "type": "official",
+      "title": "不正アクセス被害による情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf",
+      "type": "official",
+      "title": "不正アクセス被害による情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

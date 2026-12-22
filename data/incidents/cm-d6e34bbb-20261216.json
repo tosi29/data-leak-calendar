@@ -1,0 +1,52 @@
+{
+  "id": "cm-d6e34bbb-20261216",
+  "organization": {
+    "name": "那須町（企業版ふるさと納税「river」）",
+    "sector": "自治体"
+  },
+  "title": "企業版ふるさと納税サイト「river」への不正アクセスで町への寄附に関する情報4件が漏えい",
+  "summary": "カルティブが運営する企業版ふるさと納税サイト「river」が不正アクセスを受け、町への寄附に関する情報の一部が漏えいした。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "カルティブへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "寄附実績情報"
+    },
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "寄附相談情報"
+    }
+  ],
+  "data_types": [
+    "寄附情報"
+  ],
+  "related_vendor": "カルティブ",
+  "sources": [
+    {
+      "url": "http://www.town.nasu.lg.jp/0258/info-0000004662-1.html",
+      "type": "official",
+      "title": "企業版ふるさと納税サイト「river」及び関連システムへの不正アクセスと注意喚起について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

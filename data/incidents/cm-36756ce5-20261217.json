@@ -1,0 +1,49 @@
+{
+  "id": "cm-36756ce5-20261217",
+  "organization": {
+    "name": "フリュー（FURYU HOBBY MALL）",
+    "sector": "企業・団体"
+  },
+  "title": "外部のレビュー・ポイントサービスへの不正アクセスで注文者約12万9千名の情報が流出",
+  "summary": "通販サイト「FURYU HOBBY MALL」のレビュー機能とポイントプログラムに使う外部サービスの提供元が不正アクセスを受け、氏名・メールアドレス・電話番号・注文情報が流出した。住所と支払い情報は含まれない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 129000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "注文した顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "注文情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.furyu.jp/news/2026/12/information/",
+      "type": "official",
+      "title": "当社ECサイト『FURYU HOBBY MALL』で利用する外部サービスへの不正アクセスによるお客様情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

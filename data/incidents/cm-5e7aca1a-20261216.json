@@ -1,0 +1,64 @@
+{
+  "id": "cm-5e7aca1a-20261216",
+  "organization": {
+    "name": "シロ（SHIROオンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "外部サービスの改ざんでオンラインストアに入力されたカード情報に漏えいの可能性",
+  "summary": "オンラインストアで使う外部サービス「EC RECOMMENDER」のプログラムが改ざんされた。12月15日から16日に入力されたカード番号・セキュリティコードなどと、注文編集画面で入力した届け先の氏名・住所が外部へ送信された可能性がある。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-15",
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "外部サービスのプログラムの改ざん。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "クレジットカード番号",
+    "有効期限",
+    "セキュリティコード",
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "エクスプロージョン",
+  "sources": [
+    {
+      "url": "https://hello.shiro-shiro.jp/news/2026/12/post-2.html",
+      "type": "official",
+      "title": "【第一報】外部サービスへの不正アクセスによる「SHIRO オンラインストア」での個人情報流出の可能性に関するお詫びとお知らせ【2026年12月16日（水）】",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://hello.shiro-shiro.jp/news/2026/12/post-3.html",
+      "type": "official",
+      "title": "【第二報】外部サービスへの不正アクセスによる「SHIRO オンラインストア」での 個人情報流出の可能性に関するお詫びとお知らせ【2026年12月21日（月）】",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "第二報で対象期間を確定し、届け先の情報にも流出の可能性があると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-71aba949-20261217",
+  "organization": {
+    "name": "オプロ（oproarts Drive）",
+    "sector": "企業・団体"
+  },
+  "title": "アララへの不正アクセスで顧客のメールアドレス20,180件が漏えい",
+  "summary": "「oproarts Drive」で、Fleekdrive経由のメール配信に使うアララの基盤が不正アクセスを受け、送信元・送信先のメールアドレスが漏えいした。12月17日に最終報を公表した。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "メール配信基盤へのSQLインジェクション攻撃。"
+  },
+  "impact": [
+    {
+      "count": 20180,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/18/000000_9",
+      "type": "news",
+      "title": "オプロ（oproarts Drive）の公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "初回の公表日は確認できていない。掲載日は最終報の日付。"
+}

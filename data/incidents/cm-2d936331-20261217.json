@@ -1,0 +1,50 @@
+{
+  "id": "cm-2d936331-20261217",
+  "organization": {
+    "name": "じゃんぱら（注文状況確認ページ）",
+    "sector": "企業・団体"
+  },
+  "title": "注文状況確認ページへの別の不正アクセスで納品書・見積書3,861伝票の情報に漏えいのおそれ",
+  "summary": "通販サイトの注文状況確認ページで、12月4日公表の事案とは別の不正アクセスが判明した。納品書兼領収書3,737伝票と見積書124伝票の氏名・商品・金額などが漏えいしたおそれがある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3861,
+      "unit": "documents",
+      "qualifier": "exact",
+      "description": "納品書・見積書の伝票"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "購入商品",
+    "購入金額",
+    "購入日",
+    "支払い方法"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/18/000000_19",
+      "type": "news",
+      "title": "じゃんぱら（注文状況確認ページ）の公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "別の事案は janpara-ec-20261204。"
+}

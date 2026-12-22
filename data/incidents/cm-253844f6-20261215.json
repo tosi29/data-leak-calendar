@@ -1,0 +1,46 @@
+{
+  "id": "cm-253844f6-20261215",
+  "organization": {
+    "name": "オービックビジネスコンサルタント（eventos）",
+    "sector": "企業・団体"
+  },
+  "title": "イベント管理サービス「eventos」への不正アクセスでイベント登録者最大10,515件の情報に漏えいの可能性",
+  "summary": "奉行関連イベントの登録に使うbravesoftの「eventos」が不正アクセスを受け、イベント登録者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "bravesoftへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10515,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "イベント登録者の情報"
+    }
+  ],
+  "data_types": [
+    "イベント登録者の個人情報"
+  ],
+  "related_vendor": "bravesoft",
+  "sources": [
+    {
+      "url": "https://corp.obc.co.jp/news/info261215",
+      "type": "official",
+      "title": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

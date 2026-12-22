@@ -1,0 +1,51 @@
+{
+  "id": "cm-5f429f95-20261215",
+  "organization": {
+    "name": "旭川市社会福祉協議会（訪問介護）",
+    "sector": "医療・福祉"
+  },
+  "title": "介護ソフト「Care-wing」への不正アクセスで訪問介護の利用者情報が漏えい",
+  "summary": "訪問介護の記録に使うロジックの「Care-wing」が11月30日に脆弱性を突いた不正アクセスを受け、利用者の氏名（カナ）・生年月日・電話番号などが漏えいした。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-30",
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Care-wing」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は示されていない"
+    }
+  ],
+  "data_types": [
+    "利用者ID",
+    "氏名",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "FAX番号"
+  ],
+  "related_vendor": "ロジック",
+  "sources": [
+    {
+      "url": "https://www.asahikawa-shakyo.or.jp/wp-content/uploads/2026/12/91f1ca1341f45258c9c6873b51d7d526.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

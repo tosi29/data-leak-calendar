@@ -1,0 +1,71 @@
+{
+  "id": "cm-009858ad-20261106",
+  "organization": {
+    "name": "ユニチカ（ユニWebシステム）",
+    "sector": "企業・団体"
+  },
+  "title": "資材購入の業務システムへの侵入で取引先担当者・従業員9名の情報が漏えい、最大7,123名におそれ",
+  "summary": "資材購入に使う「ユニWebシステム」が不正に侵入された。取引先担当者と従業員（退職者を含む）のうち9名の情報の漏えいが確認され、最大7,123名に漏えいのおそれがある。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいが確認された人数"
+    },
+    {
+      "count": 7123,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれがある人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "住所",
+    "所属",
+    "メールアドレス",
+    "電話番号",
+    "FAX番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.unitika.co.jp/news/company/post_317.html",
+      "type": "official",
+      "title": "ユニチカ（ユニWebシステム）の公表資料",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.unitika.co.jp/news/company/post_321.html",
+      "type": "official",
+      "title": "ユニチカ（ユニWebシステム）の公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "9名の漏えいを確認、最大7,123名に漏えいのおそれがあると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

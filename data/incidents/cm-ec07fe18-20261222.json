@@ -1,0 +1,55 @@
+{
+  "id": "cm-ec07fe18-20261222",
+  "organization": {
+    "name": "日本放送協会（NHK ONE）",
+    "sector": "国・公的機関"
+  },
+  "title": "「NHK ONE」のパスワードが不正に再設定され1,871件のアカウント情報が漏えい",
+  "summary": "「NHK ONE」のアカウント管理システムが不正アクセスを受け、1,937件のアカウントでパスワードが再設定された。うち1,871件でメールアドレスや電話番号、番組の視聴情報などの漏えいが確認された。受信料の契約情報への影響は確認されていない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-21",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1871,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "情報が漏えいしたアカウント"
+    },
+    {
+      "count": 1937,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "パスワードを再設定されたアカウント"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ログインID",
+    "電話番号",
+    "視聴履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf",
+      "type": "official",
+      "title": "NHK ONE アカウントシステムへの不正アクセスについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-24375b90-20261215",
+  "organization": {
+    "name": "ほてる小栁津",
+    "sector": "企業・団体"
+  },
+  "title": "予約管理システム「Check Inn」への不正アクセスで宿泊客の情報に漏えいの可能性",
+  "summary": "利用する予約管理システム「Check Inn」が不正アクセスを受け、宿泊客の個人情報が流出した可能性がある。カード番号は保存していない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Check Innへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "宿泊客の個人情報（項目未公表）"
+  ],
+  "related_vendor": "Check Inn",
+  "sources": [
+    {
+      "url": "https://hoteloyaizu.com/news/386/",
+      "type": "official",
+      "title": "【重要】個人情報流出の可能性に関するお詫びと不審なメッセージへのご注意",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-f86bd276-20261218",
+  "organization": {
+    "name": "明光キャリアパートナーズ（Japany）",
+    "sector": "企業・団体"
+  },
+  "title": "日本語学習ツール「Japany」への不正アクセスで登録者最大30,085名の情報に漏えいの可能性",
+  "summary": "日本語学習ツール「Japany」のWebサーバーが12月9日から10日頃に不正アクセスを受け、登録者の氏名・メールアドレス・ハッシュ化されたパスワードなどが漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "ソフトウェアの脆弱性を悪用した攻撃と推定されている。"
+  },
+  "impact": [
+    {
+      "count": 30085,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "登録者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261218599331.pdf",
+      "type": "official",
+      "title": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

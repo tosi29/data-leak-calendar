@@ -1,0 +1,51 @@
+{
+  "id": "cm-c5e72ce0-20261216",
+  "organization": {
+    "name": "水島ガス（プロパンガスWeb検針票）",
+    "sector": "企業・団体"
+  },
+  "title": "「EGG-NAVI」への不正アクセスでプロパンガス顧客1,968件の情報が漏えい",
+  "summary": "AQライフのWeb検針票サービス「EGG-NAVI」が不正アクセスを受け、プロパンガスの顧客情報が流出した。口座情報とカード情報は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「EGG-NAVI」のシステム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1968,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "プロパンガスの顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://www.mizushima-gas.co.jp/cgi-image/5931/5931_HKEBrmxNYyhXzfzjsaEvacGYctobuVpUKyCFJXViQwcpRExyNB.pdf",
+      "type": "official",
+      "title": "不正アクセスによるプロパンガスをご利用のお客さま情報の流出について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

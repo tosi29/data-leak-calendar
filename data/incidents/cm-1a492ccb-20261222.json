@@ -1,0 +1,47 @@
+{
+  "id": "cm-1a492ccb-20261222",
+  "organization": {
+    "name": "スターバックス コーヒー ジャパン（Discover Your Favorite）",
+    "sector": "企業・団体"
+  },
+  "title": "会員向けWebサービスへの不正アクセスで延べ約93万件の顧客データが読み取られた可能性",
+  "summary": "「My Starbucks」に関連する「Discover Your Favorite」が不正アクセスを受け、延べ約93万件のデータの読み取りが確認された。パスワード・メールアドレス・住所・決済情報は保管していない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 930000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "読み取られたデータ（延べ）"
+    }
+  ],
+  "data_types": [
+    "お客様識別コード",
+    "利用に関する情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.starbucks.co.jp/notice/20270101/",
+      "type": "official",
+      "title": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

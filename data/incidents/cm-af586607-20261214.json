@@ -1,0 +1,70 @@
+{
+  "id": "cm-af586607-20261214",
+  "organization": {
+    "name": "三井不動産リアルティ（三井のリハウス）",
+    "sector": "企業・団体"
+  },
+  "title": "不動産査定システムへの不正アクセスで査定依頼者の情報733件が流出",
+  "summary": "「三井のリハウス」の査定システムが不正アクセスを受け、保存していたファイルの一部が外部に取得された。査定を依頼した顧客の情報と、登記情報など査定の参考資料が含まれる。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 733,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "不動産査定を依頼した顧客の情報"
+    },
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "査定の参考資料（件数は調査中）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "査定情報",
+    "登記情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mf-realty.jp/news/2026/re_pdf/20261217_01.pdf",
+      "type": "official",
+      "title": "「三井のリハウス」不動産査定システムへの不正アクセスによる情報漏洩について",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf",
+      "type": "official",
+      "title": "「三井のリハウス」不動産査定システムへの不正アクセスによる情報漏洩について",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "「三井のリハウス」の査定システムが不正アクセスを受け、保存していたファイルの一部が外部に取得された。査定を依頼した顧客の情報と、登記情報など査定の参考資料が含まれる。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

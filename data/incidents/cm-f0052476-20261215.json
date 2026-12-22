@@ -1,0 +1,46 @@
+{
+  "id": "cm-f0052476-20261215",
+  "organization": {
+    "name": "FLINTERS",
+    "sector": "企業・団体"
+  },
+  "title": "取引先とのデータ授受システムの設定不備でLINEの利用者識別番号を含むファイルが閲覧できる状態に",
+  "summary": "取引先とデータを受け渡すシステムの設定不備により、LINE公式アカウントの運用に関する情報を含むファイルが、URLを知っていれば認証なしで取得できる状態だった。2024年10月28日以降の記録では不正なアクセスは確認されていない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "データ授受システムの設定不備。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "自社の発表では件数を示していない"
+    }
+  ],
+  "data_types": [
+    "LINEユーザーID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.flinters.co.jp/posts/0069",
+      "type": "official",
+      "title": "FLINTERSの公表資料",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次情報に基づく。"
+}

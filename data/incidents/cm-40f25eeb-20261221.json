@@ -1,0 +1,49 @@
+{
+  "id": "cm-40f25eeb-20261221",
+  "organization": {
+    "name": "東京商工リサーチ（企業情報検索サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "企業情報検索への不正アクセスで最大約434万社の代表者氏名などが閲覧された可能性",
+  "summary": "企業情報検索サービスの一部機能が12月10日から13日にかけて不正アクセスを受け、商号・業種・本社所在地（市区郡まで）・代表者氏名が閲覧された可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4340000,
+      "unit": "organizations",
+      "qualifier": "maximum_approximate",
+      "description": "閲覧された可能性のある企業"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "代表者氏名",
+    "業種",
+    "所在地"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tsr-net.co.jp/release/detail/1203671_1522.html",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

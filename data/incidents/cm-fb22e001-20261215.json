@@ -1,0 +1,55 @@
+{
+  "id": "cm-fb22e001-20261215",
+  "organization": {
+    "name": "住宅省エネ2024キャンペーン事務局（博報堂）",
+    "sector": "国・公的機関"
+  },
+  "title": "補助金事務局のシステムへの不正操作で登録事業者の担当者約34,400名の情報に漏えいの可能性",
+  "summary": "国の補助金事業の事務局システムが外部から不正に操作され、登録事業者の代表者・担当者の氏名・住所・連絡先が漏えいした可能性がある。消費者の情報の漏えいは確認されていない。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 34400,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "登録事業者の代表者・担当者"
+    },
+    {
+      "count": 24355,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "登録事業者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jutaku-shoene2024.mlit.go.jp/news/2026121501.html",
+      "type": "official",
+      "title": "【重要なお知らせ】「住宅省エネ2024キャンペーン」の事務局における登録事業者情報の漏洩の可能性について（12/15続報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

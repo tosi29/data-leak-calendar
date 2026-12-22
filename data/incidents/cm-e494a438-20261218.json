@@ -1,0 +1,51 @@
+{
+  "id": "cm-e494a438-20261218",
+  "organization": {
+    "name": "アイブリッジ（フルーツメール・12月の不正アクセス）",
+    "sector": "企業・団体"
+  },
+  "title": "「フルーツメール」への新たな不正アクセスで会員情報が閲覧・取得された可能性",
+  "summary": "「フルーツメール」が12月13日から14日にかけて不正アクセスを受け、会員のID・メールアドレス・氏名・パスワードなどが取得された可能性がある。12月3日公表の不正アクセスとは時期が異なる。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "被害範囲は調査中"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "メールアドレス",
+    "ニックネーム",
+    "氏名",
+    "郵便番号",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fruitmail.net/contact/",
+      "type": "official",
+      "title": "フルーツメールへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "12月3日公表の事案は ibridge-fruitmail-20261203。"
+}

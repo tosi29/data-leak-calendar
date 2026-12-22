@@ -1,0 +1,48 @@
+{
+  "id": "cm-75cd6f3d-20261216",
+  "organization": {
+    "name": "大阪府（スポーツツーリズム推進事業）",
+    "sector": "自治体"
+  },
+  "title": "デジタルスタンプラリーの当選者フォームの設定不備で8名の氏名・住所が他の回答者に閲覧可能に",
+  "summary": "委託事業者が行ったスタンプラリーで、当選者向け入力フォームの設定が無効になっていた。11月26日の約50分間、回答者の氏名・住所・アカウントIDを他の回答者が閲覧できた。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-26",
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "入力フォームの設定の誤り。"
+  },
+  "impact": [
+    {
+      "count": 8,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "閲覧できる状態だった当選者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "アカウントID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o070110/prs_51214.html",
+      "type": "official",
+      "title": "個人情報の漏えいについて／大阪府（おおさかふ）ホームページ [Osaka Prefectural Government]",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-9a81ed08-20261218",
+  "organization": {
+    "name": "津エアポートライン",
+    "sector": "企業・団体"
+  },
+  "title": "乗船券予約システムへの不正アクセスで予約者情報317,512件に漏えいのおそれ",
+  "summary": "乗船券の予約・発券システムを管理するメイテツコムのサーバーが不正アクセスを受けた可能性が高く、予約者の氏名・生年月日・連絡先が漏えいしたおそれがある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メイテツコムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 317512,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となる可能性があるデータ"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "メイテツコム",
+  "sources": [
+    {
+      "url": "https://tsu-airportline.co.jp/15737/",
+      "type": "official",
+      "title": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

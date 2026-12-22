@@ -1,0 +1,58 @@
+{
+  "id": "cm-d9eaeb7b-20261215",
+  "organization": {
+    "name": "ウチダ人材開発センタ（JEED委託の職業訓練）",
+    "sector": "企業・団体"
+  },
+  "title": "オンライン面談で同じ会議URLを使い受講申込者1,056名の表示名が他の申込者に閲覧可能に",
+  "summary": "高齢・障害・求職者雇用支援機構から受託した職業訓練で、複数の申込者に同じTeams会議のURLを使ったため、会議のチャット履歴から他の申込者の表示名を閲覧できた。過去2年度の事業でも同様のおそれがある。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "複数の申込者に同一の会議URLを使用した。"
+  },
+  "impact": [
+    {
+      "count": 1056,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "令和8年度訓練の申込者"
+    },
+    {
+      "count": 276,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "令和7年度訓練（漏えいのおそれ）"
+    },
+    {
+      "count": 306,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "令和6年度訓練（漏えいのおそれ）"
+    }
+  ],
+  "data_types": [
+    "氏名（会議の表示名）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jeed.go.jp/js/topics/f4p65v000000bmzu-att/f4p65v000000bn19.pdf",
+      "type": "official",
+      "title": "委託事業受託者による個人情報の漏えい及び漏えいのおそれについて",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

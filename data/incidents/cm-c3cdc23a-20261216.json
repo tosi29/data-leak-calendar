@@ -1,0 +1,49 @@
+{
+  "id": "cm-c3cdc23a-20261216",
+  "organization": {
+    "name": "イオンリテール（MySCUE情報サイト）",
+    "sector": "企業・団体"
+  },
+  "title": "「MySCUE情報サイト」への不正アクセスで203名の情報が漏えい",
+  "summary": "「MySCUE情報サイト」が不正アクセスを受け、退会者のID、エラーメール履歴のメールアドレス、法人・管理者アカウントの担当者名や暗号化パスワードなどが漏えいした。カード情報は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 203,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "情報が漏えいした人数"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "メールアドレス",
+    "氏名",
+    "暗号化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://mall.myscue.com/client_info/MYSCUE0907/infoimage/20261216R_myscue.pdf",
+      "type": "official",
+      "title": "ＭｙＳＣＵＥ情報サイトへの不正アクセスに伴う個人情報の漏えいについて",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

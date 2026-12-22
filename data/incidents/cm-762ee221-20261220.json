@@ -1,0 +1,62 @@
+{
+  "id": "cm-762ee221-20261220",
+  "organization": {
+    "name": "セカンドリテイリング（セカンドストリート）",
+    "sector": "企業・団体"
+  },
+  "title": "公式サイトへの不正アクセスで253名のログイン情報などが漏えい",
+  "summary": "「セカンドストリート」の公式サイトが不正アクセスを受け、12月18日夜から19日朝にログインした顧客の一部のID・パスワードやマイページの情報が漏えいした。「GEO ID」に関連するサービスも停止した。",
+  "published_on": "2026-12-20",
+  "first_published_on": "2026-12-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-18",
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 253,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "該当期間にログインした顧客"
+    }
+  ],
+  "data_types": [
+    "ログインID・パスワード",
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://2nd-rtl.com/news/82654/",
+      "type": "official",
+      "title": "【2026年12月19日発生】社内システムへの不正アクセスの発生について",
+      "published_on": "2026-12-20",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://2nd-rtl.com/news/82670/",
+      "type": "official",
+      "title": "【第2報】第三者による社内システムへの不正アクセスに伴うお客さま情報の漏洩に関するお詫びとお知らせ（2026年12月21日（月）12時00分更新）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "253名の情報の漏えいを公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

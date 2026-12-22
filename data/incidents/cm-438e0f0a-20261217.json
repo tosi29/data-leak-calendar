@@ -1,0 +1,49 @@
+{
+  "id": "cm-438e0f0a-20261217",
+  "organization": {
+    "name": "共立女子大学・短期大学（kyonet等）",
+    "sector": "教育・研究"
+  },
+  "title": "学内ポータルなどの教学システムへの不正アクセスで利用者の氏名などに漏えいの可能性",
+  "summary": "「kyonet」などの教学システムが不正アクセスを受け、ログに含まれる利用者ID・氏名・メールアドレスなどの一部が漏えいした可能性がある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は調査中"
+    }
+  ],
+  "data_types": [
+    "利用者ID",
+    "氏名",
+    "メールアドレス",
+    "IPアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kyoritsu-wu.ac.jp/emergency/detail.html?id=6511",
+      "type": "official",
+      "title": "学内ポータルサイト「kyonet」等への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

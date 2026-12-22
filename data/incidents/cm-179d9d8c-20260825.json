@@ -1,0 +1,77 @@
+{
+  "id": "cm-179d9d8c-20260825",
+  "organization": {
+    "name": "ナカトミ（ナカトミショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "直販サイトの決済画面改ざんで70名のカード情報、会員・受注情報に漏えいの可能性",
+  "summary": "直販サイト「ナカトミショップ」が不正アクセスを受け、決済画面に不正なスクリプトが設置された。6月17日から8月17日にカード決済をした70名のカード番号・有効期限・セキュリティコードのほか、会員情報4,051件と受注情報3,507件が漏えいした可能性がある。",
+  "published_on": "2026-08-25",
+  "first_published_on": "2026-08-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-17",
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "不正アクセスで決済画面に不正なスクリプトが設置された。"
+  },
+  "impact": [
+    {
+      "count": 70,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "カード情報が漏えいした可能性のある顧客"
+    },
+    {
+      "count": 4051,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員情報"
+    },
+    {
+      "count": 3507,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "受注情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "クレジットカード番号",
+    "有効期限",
+    "セキュリティコード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nakatomi-sangyo.com/info/20260826.pdf",
+      "type": "official",
+      "title": "不正アクセス発生に関わるお詫びとお知らせ",
+      "published_on": "2026-08-25",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.nakatomi-sangyo.com/info/20261214.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "調査結果を公表。カード情報70名、会員情報4,051件、受注情報3,507件に漏えいの可能性。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

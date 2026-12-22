@@ -1,0 +1,55 @@
+{
+  "id": "cm-4aad38e9-20261214",
+  "organization": {
+    "name": "新潮社（くじらバンチ）",
+    "sector": "企業・団体"
+  },
+  "title": "漫画アプリの広告配信に使う「AppDriver」から利用者187名のIDや広告利用履歴が漏えい",
+  "summary": "漫画アプリ「くじらバンチ」が広告配信に使う「AppDriver」で、外部から取得できる状態のデータが第三者に取得された。氏名・メールアドレス・パスワードは含まれない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "委託先が外部公開用サーバーにデータを保存していた。"
+  },
+  "impact": [
+    {
+      "count": 187,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象の利用者"
+    }
+  ],
+  "data_types": [
+    "ユーザーID",
+    "広告の利用履歴",
+    "IPアドレス"
+  ],
+  "related_vendor": "ADWAYS DEEE",
+  "sources": [
+    {
+      "url": "https://www.shinchosha.co.jp/news/article/3460/",
+      "type": "official",
+      "title": "外部サービスからのお客様情報の",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.shinchosha.co.jp/images_v2/news_details/3460/incident.pdf",
+      "type": "official",
+      "title": "外部サービスからのお客様情報の漏洩に関してのお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

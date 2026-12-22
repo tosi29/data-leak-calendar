@@ -4,16 +4,16 @@
     "name": "釧路市（ふるさと納税）",
     "sector": "自治体"
   },
-  "title": "ふるさと納税業務の受託業者サイバーレコードへの不正アクセスで寄附者情報への影響を調査",
-  "summary": "受託業者サイバーレコードの従業員のChatworkアカウントが不正アクセスを受け、チャットの内容と添付ファイルが第三者に閲覧できる状態になった。市の情報が含まれるかは調査中としている。",
+  "title": "ふるさと納税の受託業者のチャットへの不正アクセスで寄附者5,730人の情報が閲覧可能な状態に",
+  "summary": "ふるさと納税業務を受託するサイバーレコードの業務用チャットが不正アクセスを受け、寄附者の氏名や、一部の住所・電話番号・メールアドレス・生年月日が閲覧できる状態だった。",
   "published_on": "2026-12-04",
   "first_published_on": "2026-12-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-18",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "exposed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 5730,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "qualifier": "exact",
+      "description": "寄附者"
     }
   ],
   "data_types": [
@@ -45,8 +45,21 @@
       "title": "ふるさと納税における不正アクセスの可能性について（調査中）",
       "published_on": "2026-12-04",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.city.kushiro.lg.jp/machi/furusatok/1020091.html",
+      "type": "official",
+      "title": "ふるさと納税における不正アクセスについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "閲覧されたおそれのある寄附者を5,730人と公表。悪用は確認されていない。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
 }

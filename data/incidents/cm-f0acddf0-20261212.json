@@ -1,0 +1,51 @@
+{
+  "id": "cm-f0acddf0-20261212",
+  "organization": {
+    "name": "弘前大学生活協同組合",
+    "sector": "企業・団体"
+  },
+  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "Web検針票に使う「EGG-NAVI」が不正アクセスを受け、生協ガスの利用者の氏名・住所・連絡先・ログインIDとパスワードなどが漏えいしたおそれがある。",
+  "published_on": "2026-12-12",
+  "first_published_on": "2026-12-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「EGG-NAVI」のシステム基盤の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 794,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録データの件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://www.hirosaki.u-coop.or.jp/home/home/261212gas/",
+      "type": "official",
+      "title": "「EGG-NAVI」における不正アクセスによる個人情報漏えいのお知らせとお詫び（第一報） - 弘前大学生協",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

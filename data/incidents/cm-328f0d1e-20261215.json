@@ -1,0 +1,71 @@
+{
+  "id": "cm-328f0d1e-20261215",
+  "organization": {
+    "name": "コーセー（DECORTÉ Personal Beauty Concierge）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインカウンセリングへの不正アクセスで登録情報5,727件や肌解析画像が漏えい",
+  "summary": "オンラインカウンセリングサービスが不正アクセスを受け、登録情報と肌解析の画像・結果が漏えいした。漏えいしたメールアドレスを使ったパスワード再設定の手続きも行われた。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5752,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    },
+    {
+      "count": 5727,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録情報"
+    },
+    {
+      "count": 3644,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "肌解析画像"
+    },
+    {
+      "count": 3662,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "肌解析結果"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "肌解析画像",
+    "肌解析結果"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "type": "official",
+      "title": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

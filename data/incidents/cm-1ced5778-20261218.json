@@ -1,0 +1,47 @@
+{
+  "id": "cm-1ced5778-20261218",
+  "organization": {
+    "name": "厚生労働省（介護サービス情報公表システム）",
+    "sector": "国・公的機関"
+  },
+  "title": "介護サービス情報公表システムの脆弱性を突かれ、国保中央会のシステムに384のIDで不正アクセス",
+  "summary": "介護サービス情報公表システムに不正なプログラムが仕込まれ、これを介して国保中央会の電子請求受付システムに384のIDで不正アクセスがあった。介護報酬の振込口座の変更申請の形跡があり、申請は無効化した。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "介護サービス情報公表システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 384,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "不正アクセスを受けたID"
+    }
+  ],
+  "data_types": [
+    "介護サービス事業所の登録情報",
+    "口座情報"
+  ],
+  "related_vendor": "国民健康保険中央会",
+  "sources": [
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+      "type": "official",
+      "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

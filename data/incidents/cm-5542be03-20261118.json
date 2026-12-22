@@ -1,0 +1,49 @@
+{
+  "id": "cm-5542be03-20261118",
+  "organization": {
+    "name": "くらしラボ",
+    "sector": "企業・団体"
+  },
+  "title": "発送委託先のシステムへの不正アクセスで顧客の氏名・住所などに漏えいのおそれ",
+  "summary": "商品の発送を委託する事業者のシステム提供元が不正アクセスを受け、10月23日以前に商品を発送した顧客の氏名・住所・連絡先が漏えいしたおそれがある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "第一報では対象人数を示していない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kurashi-labo.jp/shop/information/261118_01",
+      "type": "official",
+      "title": "ニュース │ スマイル・ストア",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

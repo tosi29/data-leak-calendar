@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-16",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -39,8 +39,21 @@
       "title": "当社利用のメール配信システムへの不正アクセスによる、メールアドレス漏えいについて",
       "published_on": "2026-11-04",
       "checked_on": "2026-11-10"
+    },
+    {
+      "url": "https://www.ill.co.jp/info/261216/",
+      "type": "official",
+      "title": "【最終報告】当社利用のメール配信システムへの不正アクセスによる、メールアドレス漏えいについて",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "summary": "最終報告で、提供元のサーバーのSQLインジェクションの脆弱性が悪用されたと公表。会社名・担当者名・電話番号は漏えいしていない。",
+      "source_index": 1
+    }
+  ],
   "notes": "件名・本文・氏名は含まれない。当社システムの顧客情報・取引情報の漏えいは確認されていない。"
 }

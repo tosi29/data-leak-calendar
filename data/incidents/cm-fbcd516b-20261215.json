@@ -1,0 +1,51 @@
+{
+  "id": "cm-fbcd516b-20261215",
+  "organization": {
+    "name": "日本政策金融公庫（電子契約サービス等）",
+    "sector": "国・公的機関"
+  },
+  "title": "電子契約など複数システムの13アカウントに不正ログイン、融資情報が閲覧された可能性",
+  "summary": "電子契約サービスなど複数のシステムで、リスト型攻撃とみられる不正ログインが13件のアカウントにあった。契約番号・融資金額・代表者名などが閲覧された可能性がある。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "外部で入手したとみられるID・パスワードを使った不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 13,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "不正ログインされたアカウント"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "メールアドレス",
+    "融資情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jfc.go.jp/n/info/info_bn/news261215b.html",
+      "type": "official",
+      "title": "お客さま向けシステムにおける不正ログインの発生とパスワード変更のお願いについて",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

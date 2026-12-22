@@ -1,0 +1,56 @@
+{
+  "id": "cm-66326081-20261218",
+  "organization": {
+    "name": "ボーダレス・ジャパン（For Good）",
+    "sector": "企業・団体"
+  },
+  "title": "クラウドファンディング「For Good」への不正アクセスで支援者約60,000名の情報に漏えいのおそれ",
+  "summary": "「For Good」が脆弱性を突いた不正アクセスを受け、支援者の氏名・連絡先・住所などが取得された可能性が高い。会員46名のアカウントへの不正ログインも確認された。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サービスの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 60000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "支援者"
+    },
+    {
+      "count": 46,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "不正ログインされた会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.borderless-japan.com/press_release/95950/",
+      "type": "official",
+      "title": "【重要】For Goodへの不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

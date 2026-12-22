@@ -1,0 +1,57 @@
+{
+  "id": "cm-7ffaf9de-20261218",
+  "organization": {
+    "name": "パン・パシフィック・インターナショナルフィナンシャルサービス（majica）",
+    "sector": "企業・団体"
+  },
+  "title": "電子マネー「majica」のサーバーへの不正アクセスで問い合わせ記録748,515件などが漏えい",
+  "summary": "「majica」のサーバーが脆弱性を突かれて侵入され、問い合わせ記録やキャンペーン管理、取引先情報のデータベースが不正にアクセスされた。カード番号547件とパスポート番号169件も含まれる。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-16",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "脆弱性を悪用したサーバーへの侵入。"
+  },
+  "impact": [
+    {
+      "count": 748515,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "問い合わせ記録の対象者"
+    },
+    {
+      "count": 547,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "クレジットカード番号"
+    }
+  ],
+  "data_types": [
+    "問い合わせ内容",
+    "クレジットカード番号",
+    "パスポート番号",
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+      "type": "official",
+      "title": "majica 不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-cd63842d-20261208",
+  "organization": {
+    "name": "プレステージ・インターナショナル（アランマーレショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "発送委託先オープンロジへの不正アクセスで通販の届け先情報が持ち出し",
+  "summary": "「アランマーレショップ」の保管・出荷を委託するオープンロジが不正アクセスを受け、届け先の氏名・住所・連絡先と注文内容が持ち出された。カード番号は含まれない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "オープンロジへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は委託先が調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文情報"
+  ],
+  "related_vendor": "オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.aranmare.jp/online_shop_notice_20261208.pdf",
+      "type": "official",
+      "title": "商品のお届け先に関する情報が外部へ持ち出されたことが確認されました。",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,14 +4,14 @@
     "name": "エムスリー（Point Club）",
     "sector": "企業・団体"
   },
-  "title": "委託先クレアンスメアードのシステムへの不正アクセスでPoint Club利用者61,650名の個人情報の一部が漏えい",
-  "summary": "委託先のクレアンスメアードが運用するシステムへの第三者による不正アクセスの影響で、Point Clubの利用に際し登録した個人情報の一部が漏えいしたことを確認したとの報告を受けた。対象は61,650名（オーダー情報と会員情報のメールアドレスから重複を除いて算出）。m3.comのログインパスワード等は委託先に提供していない。",
+  "title": "委託先クレアンスメアードのシステムへの不正アクセスでPoint Club利用者62,509名の個人情報の一部が漏えい",
+  "summary": "委託先のクレアンスメアードが運用するシステムへの第三者による不正アクセスの影響で、Point Clubの利用に際し登録した個人情報の一部が漏えいしたことを確認したとの報告を受けた。対象は62,509名（オーダー情報と会員情報のメールアドレスから重複を除いて算出）。m3.comのログインパスワード等は委託先に提供していない。",
   "published_on": "2026-12-04",
   "first_published_on": "2026-12-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-18",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 61650,
+      "count": 62509,
       "unit": "people",
       "qualifier": "exact",
-      "description": "Point Club利用者（重複除く）。"
+      "description": "Point Club利用者（重複除く）"
     }
   ],
   "data_types": [],
@@ -37,8 +37,21 @@
       "title": "個人情報漏えいに関するお詫びとお知らせ",
       "published_on": "2026-12-04",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/1df793ec1f8da3b3fda761647628be79/20261204_Public_J.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "続報で、対象人数を62,509名に更新。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

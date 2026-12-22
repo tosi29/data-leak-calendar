@@ -1,0 +1,74 @@
+{
+  "id": "cm-105b2337-20261124",
+  "organization": {
+    "name": "ウィテラス",
+    "sector": "企業・団体"
+  },
+  "title": "社員のメールアカウントへの不正アクセスで受信メール内の氏名・連絡先に漏えいの可能性",
+  "summary": "社員1名のメールアカウントが、他サービスと同じパスワードを悪用されて不正アクセスを受けた。受信メールに含まれる234名と、連絡先不明の延べ1,588名の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "他サービスと同じパスワードの悪用によるメールアカウントへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 234,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "連絡先が判明した対象者"
+    },
+    {
+      "count": 1588,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "連絡先が不明な対象者（延べ）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.witellas.co.jp/news/%e5%bd%93%e7%a4%be%e3%83%a1%e3%83%bc%e3%83%ab%e3%82%a2%e3%82%ab%e3%82%a6%e3%83%b3%e3%83%88%e3%81%8b%e3%82%89%e3%81%ae%e4%b8%8d%e5%af%a9%e3%83%a1%e3%83%bc%e3%83%ab%e9%80%81%e4%bf%a1%e3%81%ab%e3%81%a4/",
+      "type": "official",
+      "title": "当社メールアカウントからの不審メール送信について - 株式会社ウィテラス",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.witellas.co.jp/news/%e5%bd%93%e7%a4%be%e3%83%a1%e3%83%bc%e3%83%ab%e3%82%a2%e3%82%ab%e3%82%a6%e3%83%b3%e3%83%88%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+      "type": "official",
+      "title": "当社メールアカウントへの不正アクセスについて（第2報） - 株式会社ウィテラス",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.witellas.co.jp/news/%E5%BD%93%E7%A4%BE%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-2/",
+      "type": "official",
+      "title": "当社メールアカウントへの不正アクセスについて（第3報・最終報） - 株式会社ウィテラス",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "最終報で対象者数を公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

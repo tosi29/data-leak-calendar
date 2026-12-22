@@ -1,0 +1,47 @@
+{
+  "id": "cm-b800e79f-20261218",
+  "organization": {
+    "name": "ファミリーマート（ファミマネットワークプリント）",
+    "sector": "企業・団体"
+  },
+  "title": "印刷アプリへの不正アクセスでアップロードされた印刷プレビュー画像など365,303件に漏えいの可能性",
+  "summary": "「ファミマネットワークプリント」のアプリが不正アクセスを受け、11月30日から12月16日にアップロードされた印刷番号とプレビュー画像が漏えいした可能性がある。氏名や決済情報は保持していない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "シャープマーケティングジャパンへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 365303,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "印刷情報"
+    }
+  ],
+  "data_types": [
+    "印刷番号",
+    "印刷内容のプレビュー画像"
+  ],
+  "related_vendor": "シャープマーケティングジャパン",
+  "sources": [
+    {
+      "url": "https://www.family.co.jp/info/info_20261218.html",
+      "type": "official",
+      "title": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

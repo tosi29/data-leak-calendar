@@ -1,0 +1,46 @@
+{
+  "id": "cm-daec9db4-20261218",
+  "organization": {
+    "name": "クロコス（HAN.d）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトの管理画面への不正ログインで注文時の入力情報に漏えいの可能性",
+  "summary": "通販サイト「HAN.d」のカートシステムの管理画面に不正ログインされ、サイトに不正なコードが埋め込まれた。注文手続きで入力された情報が漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "カートシステムの管理画面への不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象範囲は調査中"
+    }
+  ],
+  "data_types": [
+    "注文手続きの入力情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://hand-webshop.com/shop/information/20261218",
+      "type": "official",
+      "title": "当社システムへの不正ログインによる個人情報漏えいの可能性について（第一報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "cm-6cfb6d95-20261218",
+  "organization": {
+    "name": "中部電力パワーグリッド・中部精機",
+    "sector": "企業・団体"
+  },
+  "title": "部品調達先の大崎電気工業のランサムウェア被害で顧客情報86,565件に漏えいの可能性",
+  "summary": "計器の部品調達先である大崎電気工業のシステムがランサムウェア被害を受け、保管されていた顧客の名義・お客さま番号・計量値などが漏えいした可能性がある。具体的な漏えいの事実は確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "大崎電気工業への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 70259,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人の顧客情報"
+    },
+    {
+      "count": 16306,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "法人の顧客情報"
+    }
+  ],
+  "data_types": [
+    "契約名義",
+    "お客さま番号",
+    "契約種別",
+    "計量値",
+    "住所"
+  ],
+  "related_vendor": "大崎電気工業",
+  "sources": [
+    {
+      "url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+      "type": "official",
+      "title": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

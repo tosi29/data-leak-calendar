@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "サービスシステムへの不正アクセスで決済画面が改ざんされ、入力されたクレジットカード情報8,220件等が漏えいした可能性",
-  "summary": "サービスシステムへの不正アクセスで決済画面が改ざんされ、入力されたクレジットカード情報8,220件等が漏えいした可能性。",
+  "summary": "サービスシステムへの不正アクセスで決済画面が改ざんされ、クレジットカード情報8,220件と個人情報最大約291万件が漏えいした可能性がある。外部ECモールの店舗の注文者情報も対象に加わった。",
   "published_on": "2026-11-16",
   "first_published_on": "2026-11-16",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-12",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-14",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,13 +25,31 @@
       "count": 8220,
       "unit": "records",
       "qualifier": "exact",
-      "description": "クレジットカード情報（第2報）。"
+      "description": "クレジットカード情報（第2報）"
     },
     {
       "count": 2910000,
       "unit": "records",
       "qualifier": "maximum_approximate",
-      "description": "個人情報。メールアドレスの重複を除く（第3報）。"
+      "description": "個人情報。メールアドレスの重複を除く（第3報）"
+    },
+    {
+      "count": 228591,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "楽天市場の店舗の注文者（第4報）"
+    },
+    {
+      "count": 26442,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "Yahoo!ショッピングの店舗の注文者（第4報）"
+    },
+    {
+      "count": 4110,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "Amazonの店舗の注文者（第4報）"
     }
   ],
   "data_types": [
@@ -66,6 +84,13 @@
       "title": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（第3報）",
       "published_on": "2026-12-07",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.hankoya.org/contents/press/20261214.html",
+      "type": "official",
+      "title": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（第4報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -78,6 +103,11 @@
       "date": "2026-12-07",
       "summary": "第3報で、漏えいした可能性のある個人情報を最大約291万件（メールアドレスの重複を除く）、対象期間を2008年～2026年と公表。",
       "source_index": 2
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "第4報で、外部ECモールの店舗の注文者情報も漏えいの可能性があると公表。",
+      "source_index": 3
     }
   ],
   "notes": "GoQSystem経由の注文情報流出（ハンコヤドットコムのモール店舗）とは別の事案。"

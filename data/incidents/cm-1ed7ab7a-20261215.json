@@ -1,0 +1,62 @@
+{
+  "id": "cm-1ed7ab7a-20261215",
+  "organization": {
+    "name": "jinjer（ジンジャーサイン）",
+    "sector": "企業・団体"
+  },
+  "title": "電子契約サービスの認証の仕組みを悪用され41社81件の契約に関する159名の情報にアクセス",
+  "summary": "電子契約「ジンジャーサイン」で署名者が使う画面の認証の仕組みを悪用され、41社81件の契約に関する159名の情報にアクセスされた。5社6件は契約書の内容も表示された。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "署名者用画面の認証の仕組みを悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 159,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "アクセスされた署名者など"
+    },
+    {
+      "count": 31,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "閲覧が確認された人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "会社名",
+    "契約書の内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jinjer.co.jp/news/post-14956/",
+      "type": "official",
+      "title": "電子契約サービス「ジンジャーサイン」への不正アクセス等に関するお知らせとお詫び",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "summary": "アクセスされた契約と対象人数の調査状況を更新。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

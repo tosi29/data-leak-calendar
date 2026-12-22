@@ -1,0 +1,48 @@
+{
+  "id": "cm-df79a28f-20261221",
+  "organization": {
+    "name": "ハーマンズ（インターネットあきばお～）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトの領収書機能の脆弱性を突かれ494名の氏名・届け先住所などが漏えい",
+  "summary": "通販サイトの領収書機能の脆弱性を突かれ、510件の領収書データが取得された。氏名・届け先住所・購入商品が漏えいし、カード情報とパスワードは含まれない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "領収書機能の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 494,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "領収書データの対象者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "購入商品"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/22/000000_5",
+      "type": "news",
+      "title": "ハーマンズ（インターネットあきばお～）の公表資料",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

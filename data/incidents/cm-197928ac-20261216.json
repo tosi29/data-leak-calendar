@@ -1,0 +1,46 @@
+{
+  "id": "cm-197928ac-20261216",
+  "organization": {
+    "name": "公募ガイド社（Koubo・Kouboプランナー）",
+    "sector": "企業・団体"
+  },
+  "title": "会員管理システムへの不正アクセスで登録者のメールアドレス93,790件が漏えい",
+  "summary": "「Koubo」と「Kouboプランナー」で共通して使う会員管理システムが不正アクセスを受けた。パスワード・氏名・決済情報などが漏えいした形跡はない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 93790,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録者のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://koubo.jp/notification/1618",
+      "type": "official",
+      "title": "【重要】会員管理システムへの不正アクセスによるメールアドレスの漏洩について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

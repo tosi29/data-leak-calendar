@@ -1,0 +1,47 @@
+{
+  "id": "cm-cd2e5af5-20261207",
+  "organization": {
+    "name": "L.L.Bean（公式オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "レビューサービス「Bazaarvoice」への不正アクセスでメールアドレス126,224件が漏えい",
+  "summary": "公式オンラインストアで使うレビューサービス「Bazaarvoice」が不正アクセスを受け、メールアドレスとレビュー対象の商品コードが漏えいした。氏名・住所・カード情報は含まれない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Bazaarvoiceへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 126224,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "商品コード"
+  ],
+  "related_vendor": "Bazaarvoice",
+  "sources": [
+    {
+      "url": "https://www.llbean.co.jp/news/info-20261207.html",
+      "type": "official",
+      "title": "商品レビューサービス「Bazaarvoice」への不正アクセスに伴うお客様情報漏洩に関するお知らせとお詫び",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

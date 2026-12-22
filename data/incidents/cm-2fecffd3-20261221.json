@@ -1,0 +1,48 @@
+{
+  "id": "cm-2fecffd3-20261221",
+  "organization": {
+    "name": "アルファ（キャンペーンシステム）",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンシステムへの不正アクセスで電子マネーのコードが窃取、応募者のLINE IDにも流出のおそれ",
+  "summary": "キャンペーンシステムのサーバーが脆弱性を突いた不正アクセスを受け、当選者が未使用だった「QUOカードPay」のコードが窃取され、一部が不正使用された。応募者のLINE IDなどの流出のおそれも調査している。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サーバーの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は調査中"
+    }
+  ],
+  "data_types": [
+    "LINEユーザーID",
+    "QUOカードPayのコード",
+    "認証情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.popalpha.co.jp/news/post-5324/",
+      "type": "official",
+      "title": "【セキュリティ関連】不正アクセスに伴うサービス一時停止および情報流出に関するご報告（第一報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

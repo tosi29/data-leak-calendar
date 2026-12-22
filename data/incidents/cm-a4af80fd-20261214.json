@@ -1,0 +1,51 @@
+{
+  "id": "cm-a4af80fd-20261214",
+  "organization": {
+    "name": "ヒマラヤ（ヒマラヤアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "「ヒマラヤアプリ」への不正アクセスで会員1,542名の情報が漏えい",
+  "summary": "アイリッジに運営を委託する「ヒマラヤアプリ」で、12月4日から5日にかけてAPIを介した不正アクセスがあり、ポイントシステムの会員情報が取得された。カード情報とパスワードは含まれない。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-04",
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先が運営するアプリのAPIを介した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1542,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "情報を取得された会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "アイリッジ",
+  "sources": [
+    {
+      "url": "https://www.hmry.jp/news/news-5283/",
+      "type": "official",
+      "title": "「ヒマラヤアプリ」への不正アクセスに伴う個人情報流出について",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

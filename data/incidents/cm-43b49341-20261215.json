@@ -1,0 +1,54 @@
+{
+  "id": "cm-43b49341-20261215",
+  "organization": {
+    "name": "コムデザイン（CT-e1）",
+    "sector": "企業・団体"
+  },
+  "title": "コールセンターシステムの旧基盤への不正アクセスでSMS送信履歴や設定情報が取得される",
+  "summary": "「CT-e1」の旧基盤のサーバーが.NET Frameworkの脆弱性を悪用されて不正アクセスを受け、SMS送信履歴とサービス設定情報などが取得された。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": ".NET Frameworkの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "SMS送信履歴"
+    },
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サービス設定情報"
+    }
+  ],
+  "data_types": [
+    "SMS送信履歴",
+    "サービス設定情報",
+    "認証情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://comdesign.co.jp/news/20261215/",
+      "type": "official",
+      "title": "弊社サーバーへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

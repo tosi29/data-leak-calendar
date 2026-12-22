@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-17",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -38,7 +38,9 @@
     "氏名",
     "住所",
     "銀行口座情報",
-    "ハッシュ化されたパスワード"
+    "ハッシュ化されたパスワード",
+    "口座情報",
+    "支払情報"
   ],
   "related_vendor": null,
   "sources": [
@@ -48,8 +50,21 @@
       "title": "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
       "published_on": "2026-12-10",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.for-it.co.jp/pressroom/news/20261217/",
+      "type": "official",
+      "title": "【続報】不正アクセスによる個人情報等の漏洩に関する追加報告",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "続報で、パートナーの基本登録情報・口座情報・支払情報の一部などにダウンロードの形跡があったと公表。実際の件数は調査中。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

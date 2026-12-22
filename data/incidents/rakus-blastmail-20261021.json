@@ -5,27 +5,33 @@
     "sector": "企業・団体"
   },
   "title": "ブラストメールの契約者情報と一部配信先リストが流出",
-  "summary": "全契約者の販売管理情報と一部配信先情報の流出を確認。11月2日時点も契約者情報以外の漏えいが判明した345契約へ連絡済みで、調査とサービス停止が続く。",
+  "summary": "APIの脆弱性を突いてサーバーに侵入され、全33,382契約の担当者情報と、421契約の配信先リスト（重複を除くメールアドレス16,003,102件）などが持ち出された。",
   "published_on": "2026-10-23",
   "first_published_on": "2026-10-21",
   "publication_kind": "followup",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-11",
+  "updated_on": "2026-12-17",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
-    "detail": "API用サーバー2台でコマンドが実行され、販売管理システムとサービスのデータベースからデータが持ち出された。侵入経路は調査中。",
-    "certainty": "confirmed"
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "APIの脆弱性を悪用した不正アクセス。"
   },
   "impact": [
     {
-      "count": null,
+      "count": 16003102,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "全契約者の販売管理情報が流出。人数・情報レコードの総数は未公表。契約者情報以外の漏えいが確認された契約は345件で、全件へ個別連絡済み。"
+      "qualifier": "exact",
+      "description": "421契約の配信先メールアドレス（重複を除く）"
+    },
+    {
+      "count": 33382,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "担当者情報が流出した契約"
     }
   ],
   "data_types": [
@@ -108,6 +114,13 @@
       "title": "【第3報】当社子会社が提供する「ブラストメール」における不正アクセスによる情報漏えいおよびサービス再開について",
       "published_on": "2026-11-11",
       "checked_on": "2026-11-12"
+    },
+    {
+      "url": "https://blastmail.jp/pdf/blastmail_report_final_20261217.pdf",
+      "type": "official",
+      "title": "ラクスライトクラウド（ブラストメール）の公表資料",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -165,6 +178,11 @@
       "date": "2026-11-11",
       "summary": "第3報。新たに構築した環境でメール配信に必要な基本機能に限定してサービスを再開。",
       "source_index": 9
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "最終報で、全33,382契約の担当者情報と、421契約の配信先リスト（重複を除くメールアドレス16,003,102件）などの持ち出しを確認したと公表。APIの脆弱性が悪用された。",
+      "source_index": 10
     }
   ],
   "notes": "421件は契約数であり、人数や流出情報件数ではない（11月2日時点の345契約から更新）。API用サーバー2台への侵入から販売管理システムとサービスDBに接続し持ち出された。本体の再開目標は11月11日頃、OEM版は未定。"

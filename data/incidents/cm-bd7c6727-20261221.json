@@ -1,0 +1,49 @@
+{
+  "id": "cm-bd7c6727-20261221",
+  "organization": {
+    "name": "AOKI（公式オンラインショップの店舗用システム）",
+    "sector": "企業・団体"
+  },
+  "title": "店舗用アカウントへの不正ログインで店頭注文客の氏名・住所などが漏えい",
+  "summary": "公式オンラインショップの運用委託先のシステムで、12月5日から7日にかけて店舗用アカウントへの不正ログインがあり、店頭で注文した客の情報が漏えいした。社員らの氏名・メールアドレスも取得された。12月2日公表の事案とは別。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "店舗用アカウントへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "本文から総数を確認できていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261217598739.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "12月2日公表の事案は aoki-akuru-20261202。"
+}

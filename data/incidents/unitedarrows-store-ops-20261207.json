@@ -4,16 +4,16 @@
     "name": "ユナイテッドアローズ（オンラインストア管理の業務システム）",
     "sector": "企業・団体"
   },
-  "title": "オンラインストアの管理に使う業務システムへの不正アクセスで顧客情報が外部へ漏えいした可能性",
-  "summary": "オンラインストアの管理に利用している業務システムに外部からの不正アクセスがあったと、同システムを管理する外部企業から12月5日～6日に報告を受けた。顧客の情報が外部へ漏えいした可能性があり、対象範囲は調査中。利用可能な状態のクレジットカード情報やログインパスワードの漏えいは確認されていない。",
+  "title": "オンラインストアの管理システムへの不正アクセスで約542万人の顧客情報が持ち出し",
+  "summary": "オンラインストアの管理に使う業務システムへの不正アクセスで、約542万人の氏名・住所・生年月日・連絡先・ハッシュ化パスワード・購入履歴などが持ち出された。カード番号の一部と有効期限も対象だが、全桁とセキュリティコードは含まれない。",
   "published_on": "2026-12-07",
   "first_published_on": "2026-12-07",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-22",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,13 +22,20 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 5420000,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "qualifier": "approximate",
+      "description": "重複を除く人数"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "ハッシュ化されたパスワード",
+    "購入履歴",
+    "カード番号の一部"
+  ],
   "related_vendor": null,
   "sources": [
     {
@@ -37,8 +44,21 @@
       "title": "当社業務システムへの不正アクセスに関するお詫びとお知らせ",
       "published_on": "2026-12-07",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/22/000000_4",
+      "type": "news",
+      "title": "ユナイテッドアローズ（オンラインストア管理の業務システム）の公表資料",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "重複を除く約542万人の情報の持ち出しを確認したと公表。ハッシュ化パスワード、購入履歴、カード番号の一部と有効期限も対象。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

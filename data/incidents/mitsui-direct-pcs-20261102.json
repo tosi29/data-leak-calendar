@@ -4,16 +4,16 @@
     "name": "三井ダイレクト損害保険",
     "sector": "企業・団体"
   },
-  "title": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで顧客情報に漏えいのおそれ",
-  "summary": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで顧客情報に漏えいのおそれ。",
+  "title": "ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで顧客情報約5.6万件が漏えい",
+  "summary": "ロードサービス業務の委託先プレステージ・コアソリューションが不正アクセスを受け、自動車保険の顧客約4.5万件と、ロードサービス利用者・法人契約の顧客約1.1万件の情報が漏えいした。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-15",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "漏えいの有無・対象は調査中。"
+      "count": 45000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "自動車保険の顧客（11月9日公表）"
+    },
+    {
+      "count": 11000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "ロードサービス利用者と法人契約の顧客（12月15日公表）"
     }
   ],
   "data_types": [],
@@ -37,8 +43,33 @@
       "title": "業務委託先における不正アクセス被害に伴う情報漏えいのおそれについて",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.mitsui-direct.co.jp/information/20261109.html",
+      "type": "official",
+      "title": "三井ダイレクト損保",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.mitsui-direct.co.jp/information/20261215.html",
+      "type": "official",
+      "title": "三井ダイレクト損保",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-09",
+      "summary": "続報で、自動車保険の顧客約4.5万件の漏えいが判明したと公表。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "第三報で、ロードサービス利用者のカナ氏名などの計約1.1万件が新たに漏えいしたと公表。",
+      "source_index": 2
+    }
+  ],
   "notes": "11月4日に検知した自社Webサイトへの不正アクセス（約23.4万件）とは別の事案。"
 }

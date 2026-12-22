@@ -1,0 +1,52 @@
+{
+  "id": "cm-6d0546d4-20261216",
+  "organization": {
+    "name": "ウイングアーク1st（nest Portal）",
+    "sector": "企業・団体"
+  },
+  "title": "交流サイトの提供元コミューンへの不正アクセスで会員1,199名の情報が漏えい",
+  "summary": "ユーザー向け交流サイト「nest Portal」に使うサービスの提供元コミューンが不正アクセスを受け、会員のメールアドレスなどが漏えいした。退会後の情報も削除されずに残っていた。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-06",
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "コミューンへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1199,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員（退会済みを含む）"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "アカウント名",
+    "ユーザーID",
+    "会社名",
+    "役職",
+    "氏名",
+    "都道府県"
+  ],
+  "related_vendor": "コミューン",
+  "sources": [
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000389.000053341.html",
+      "type": "official",
+      "title": "当社ユーザー向け交流サイト「nest Portal」における個人情報漏えいに関する最終報告とサービス再開について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

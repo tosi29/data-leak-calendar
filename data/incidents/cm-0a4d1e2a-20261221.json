@@ -1,0 +1,51 @@
+{
+  "id": "cm-0a4d1e2a-20261221",
+  "organization": {
+    "name": "大丸鋲螺製作所（オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "認証設定が初期状態のままだった通販サイトへの不正アクセスで1,941人の情報が漏えい",
+  "summary": "オンラインショップの認証関連の設定が初期状態のままで不正アクセスを受け、会員・購入者・配送先・管理者の氏名・住所・注文履歴と暗号化されたパスワードなどが漏えいした。カード情報は保存していない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "認証関連の設定が初期状態のままだった。"
+  },
+  "impact": [
+    {
+      "count": 1941,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員・購入者・配送先登録者・管理者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文履歴",
+    "暗号化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/21/000000_12",
+      "type": "news",
+      "title": "大丸鋲螺製作所（オンラインショップ）の公表資料",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

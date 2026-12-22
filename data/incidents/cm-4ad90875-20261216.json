@@ -1,0 +1,48 @@
+{
+  "id": "cm-4ad90875-20261216",
+  "organization": {
+    "name": "フィナンシェ（推し活プラス）",
+    "sector": "企業・団体"
+  },
+  "title": "「推し活プラス」の管理画面への不正アクセスで会員3,723件の情報が流出",
+  "summary": "「推し活プラス」の管理画面が認証・権限制御の不備を突かれ、会員のメールアドレス・会員ID・表示名などが持ち出された。氏名・住所・決済情報は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "管理画面の認証・権限制御の不備。"
+  },
+  "impact": [
+    {
+      "count": 3723,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員の情報"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "会員ID",
+    "表示名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://moreta.jp/incidents/2026-12-16-financie/",
+      "type": "news",
+      "title": "フィナンシェ（推し活プラス）の公表資料",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,90 @@
+{
+  "id": "cm-a82021de-20261217",
+  "organization": {
+    "name": "ビザスク",
+    "sector": "企業・団体"
+  },
+  "title": "サービスへの不正アクセスで262名の流出を確認、約6,900名にも可能性",
+  "summary": "グループのサービスが不正アクセスを受けた。エキスパートと顧客企業の担当者262名の情報の流出が確認され、国内外の約6,900名にも流出の可能性が高い。役職員・退職者約2,200名の氏名も流出した。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-16",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 262,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "流出を確認した人数"
+    },
+    {
+      "count": 6900,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "流出の可能性が高い人数"
+    },
+    {
+      "count": 2200,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "氏名が流出した役職員・退職者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "経歴",
+    "勤務先",
+    "役職",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
+      "type": "official",
+      "title": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261217598881.pdf",
+      "type": "official",
+      "title": "当社グループサービスへの不正アクセスに関するお知らせ（第二報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261218599602.pdf",
+      "type": "official",
+      "title": "影響範囲（不正アクセスの対象外のシステム）について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://corp.visasq.co.jp/archives/20985",
+      "type": "official",
+      "title": "当社グループサービスへの不正アクセスに関するお知らせとお詫び（第二報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "第2報で、流出を確認した人数と可能性が高い人数を公表。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

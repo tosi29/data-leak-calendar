@@ -4,16 +4,16 @@
     "name": "南日本新聞社（みなみパス）",
     "sector": "企業・団体"
   },
-  "title": "メール配信サービス「ブラストメール」への不正アクセスで会員最大約66,500人の情報が漏えいした可能性",
-  "summary": "ラクスライトクラウドのメール配信サービス「ブラストメール」が不正アクセスを受け、会員サービス「みなみパス」の利用者最大約66,500人の氏名・メールアドレス・生年月日・居住市町村などが漏えいした可能性がある。12月11日の第4報で配信の一部再開を公表した。",
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで会員66,596件の情報が漏えい",
+  "summary": "ラクスライトクラウドの「ブラストメール」が不正アクセスを受け、会員サービス「みなみパス」の66,596件の氏名・メールアドレス・性別・生年月日・居住自治体などが漏えいした。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-21",
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-15",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 66500,
-      "unit": "people",
-      "qualifier": "maximum_approximate",
-      "description": "みなみパスの会員。"
+      "count": 66596,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「みなみパス」の会員"
     }
   ],
   "data_types": [
@@ -56,6 +56,13 @@
       "title": "【お詫びとご報告】外部委託先への不正アクセスによる当社会員情報流出について（第４報）",
       "published_on": "2026-12-11",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://373news.com/corporation/notice/press/id_6bc5b036-e82d-4901-9cf1-c6b6ef8ac399",
+      "type": "official",
+      "title": "【お詫びとご報告】外部委託先への不正アクセスによる当社会員情報流出について（第３報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -68,6 +75,11 @@
       "date": "2026-12-11",
       "summary": "第4報で、メール配信の一部再開と、11月4日に個人情報保護委員会へ報告したことを公表。",
       "source_index": 2
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "漏えいした会員情報を66,596件と公表。",
+      "source_index": 3
     }
   ],
   "notes": "提供元の公表と対象が重複する。"

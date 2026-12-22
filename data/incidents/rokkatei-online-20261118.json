@@ -4,16 +4,16 @@
     "name": "六花亭（六花亭オンラインショップ）",
     "sector": "企業・団体"
   },
-  "title": "オンラインショップの決済画面の改ざんでクレジットカード情報約8,000件が流出した可能性",
-  "summary": "オンラインショップの決済画面の改ざんでクレジットカード情報約8,000件が流出した可能性。",
+  "title": "オンラインショップの決済画面の改ざんでクレジットカード情報4,897件が流出",
+  "summary": "オンラインショップの決済画面が改ざんされ、10月23日から11月18日に入力されたクレジットカード情報4,897件が流出した。一部は氏名・住所なども含む。",
   "published_on": "2026-11-18",
   "first_published_on": "2026-11-18",
   "publication_kind": "initial",
   "occurred_on": "2026-10-21",
   "detected_on": "2026-11-18",
-  "updated_on": "2026-11-21",
+  "updated_on": "2026-12-16",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 8000,
+      "count": 4897,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "2026年10月21日21時から11月18日11時までに決済画面でカード情報を入力した顧客。"
+      "qualifier": "exact",
+      "description": "10月23日から11月18日に入力されたカード情報"
     }
   ],
   "data_types": [
@@ -54,6 +54,13 @@
       "title": "オンラインショップの個人情報流出に関するお知らせ（第二報）",
       "published_on": "2026-11-21",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.rokkatei.co.jp/news/info/20261216-26066/",
+      "type": "official",
+      "title": "【第三報】「六花亭オンラインショップ」への不正アクセスによる個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-23"
     }
   ],
   "updates": [
@@ -61,6 +68,11 @@
       "date": "2026-11-21",
       "summary": "第二報で、氏名・郵便番号・住所・電話番号・メールアドレスも流出した可能性があると公表。11月20日にカードの不正利用1件を確認した。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "第三報で、流出したクレジットカード情報を4,897件と確定。不正利用が疑われる事案は8件。",
+      "source_index": 2
     }
   ],
   "notes": ""

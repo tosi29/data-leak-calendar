@@ -1,0 +1,53 @@
+{
+  "id": "cm-e4dccb9d-20261221",
+  "organization": {
+    "name": "ベーシック（ferret One・連携用認証情報）",
+    "sector": "企業・団体"
+  },
+  "title": "「ferret One」の不備を突かれ106サイト分の認証情報が取得、顧客や見込み客の情報も読み出し",
+  "summary": "「ferret One」のシステムの不備を突かれ、顧客が登録した外部サービス連携用の認証情報が取得された。これを使って一部顧客の外部サービスと自社のSalesforceに侵入され、顧客・見込み客・従業員の個人情報を含む情報が読み出された。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「ferret One」のシステムの不備を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 106,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "認証情報を取得されたサイト"
+    },
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "個人情報の件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "外部サービスの認証情報",
+    "顧客・見込み客・従業員の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261221500200.pdf",
+      "type": "official",
+      "title": "個人情報の漏えいに関するお知らせ（第一報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "10月公表の事案は basic-ferret-one-20261027。"
+}

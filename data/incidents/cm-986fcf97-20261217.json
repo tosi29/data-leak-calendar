@@ -1,0 +1,53 @@
+{
+  "id": "cm-986fcf97-20261217",
+  "organization": {
+    "name": "東京音楽大学（演奏会チケット・teket）",
+    "sector": "教育・研究"
+  },
+  "title": "電子チケット「teket」への不正アクセスで演奏会の購入者・申込者3,983名の情報が流出",
+  "summary": "演奏会のチケット販売に使う「teket」が不正アクセスを受け、大学関係の16アカウントの購入者・申込者の氏名・メールアドレスなどが流出の対象になった。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "teketへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3983,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "購入者・申込者（単純合計）"
+    },
+    {
+      "count": 1045,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "藤田医科大学との共同アカウント"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "teket",
+  "sources": [
+    {
+      "url": "https://www.tokyo-ondai.ac.jp/information/56200.php",
+      "type": "official",
+      "title": "電子チケットサービス「teket」への不正アクセスによる個人情報流出について（追加のお知らせ）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
