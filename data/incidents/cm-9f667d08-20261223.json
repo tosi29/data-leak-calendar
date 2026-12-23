@@ -1,0 +1,50 @@
+{
+  "id": "cm-9f667d08-20261223",
+  "organization": {
+    "name": "オートバックスセブン（安心ピットカメラシステム）",
+    "sector": "企業・団体"
+  },
+  "title": "「安心ピットカメラシステム」への不正アクセスで会員20,953名の情報に漏えいの可能性",
+  "summary": "ピット作業を視聴できる「安心ピットカメラシステム」に侵入され、顧客管理システムと接続するAPIが不正に利用された。会員20,953名の氏名・電話番号・メールアドレス・会員番号などが取得された可能性がある。クレジットカード情報は含まれない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 20953,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "オートバックス会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "会員番号",
+    "登録店舗"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261223.html",
+      "type": "official",
+      "title": "「安心ピットカメラシステム」への不正アクセスによる<br/>個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

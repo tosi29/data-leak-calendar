@@ -1,0 +1,52 @@
+{
+  "id": "cm-e90431cf-20261222",
+  "organization": {
+    "name": "八王子市（学童保育所）",
+    "sector": "自治体"
+  },
+  "title": "「Gakken ID」への不正アクセスで学童保育所の保護者・職員最大1,130件の情報が漏えい",
+  "summary": "学童保育所の連絡アプリ「hugmo」のログインに使う「Gakken ID」が不正アクセスを受け、6か所の学童保育所の保護者と施設職員の氏名・住所・生年月日・連絡先など最大1,130件が漏えいした。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学研プロダクツサポート（Gakken ID）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1130,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "登録された保護者と施設職員"
+    }
+  ],
+  "data_types": [
+    "Gakken ID",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "学研プロダクツサポート（Gakken ID）",
+  "sources": [
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/tantoumadoguchi/027/007/p038709.html",
+      "type": "official",
+      "title": "学童保育所用連絡アプリ「hugmo」に関連する「Gakken ID」への不正アクセスに伴う個人情報の漏えいについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

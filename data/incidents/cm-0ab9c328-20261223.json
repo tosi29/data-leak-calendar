@@ -1,0 +1,48 @@
+{
+  "id": "cm-0ab9c328-20261223",
+  "organization": {
+    "name": "赤磐市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスでふるさと納税の返礼品の届け先など73件に漏えいの可能性",
+  "summary": "2026年6月21日から9月30日に佐川急便が発送したふるさと納税の返礼品73件について、寄付者と届け先の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 73,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "返礼品の発送に関わる情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/aa7b088041904707ae944ebc864c346e90714e1e",
+      "type": "news",
+      "title": "佐川急便のウェブサイトへの不正アクセス事案で ふるさと納税「返礼品」発送の個人情報漏えいの可能性 赤磐市（KSB瀬戸内海放送） - Yahoo!ニュース",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,14 +4,14 @@
     "name": "バリューゴルフ（1人予約ランド）",
     "sector": "企業・団体"
   },
-  "title": "1人予約ランドへの不正アクセスで利用者のログイン用メールアドレスが閲覧・取得の可能性",
-  "summary": "1人予約ランドへの不正アクセスで利用者のログイン用メールアドレスが閲覧・取得の可能性。",
+  "title": "1人予約ランドへの不正アクセスで会員のメールアドレス56,309件に漏えいのおそれ",
+  "summary": "「1人予約ランド」の会員登録機能の不備で会員362,917人のメールアドレスが閲覧できる状態だった。このうち56,309件で第三者による不正アクセスを確認し、漏えいのおそれがある。氏名やパスワードは含まれない。",
   "published_on": "2026-11-02",
   "first_published_on": "2026-11-02",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-01",
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-23",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 56309,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表。"
+      "qualifier": "exact",
+      "description": "不正アクセスが確認された会員のメールアドレス"
+    },
+    {
+      "count": 362917,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスが閲覧可能な状態だった会員"
     }
   ],
   "data_types": [
@@ -39,8 +45,21 @@
       "title": "当社サービスへの不正アクセスに関するお知らせ（第一報）",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261223501374.pdf",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスに関するお知らせ（第二報）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "漏えいのおそれがあるメールアドレスを56,309件と公表。閲覧可能な状態だった会員は362,917人。",
+      "source_index": 1
+    }
+  ],
   "notes": "メールアドレス以外の登録情報（氏名等）は含まれないと説明。"
 }

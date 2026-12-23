@@ -1,0 +1,50 @@
+{
+  "id": "cm-7af518a1-20261221",
+  "organization": {
+    "name": "東亜建設工業",
+    "sector": "企業・団体"
+  },
+  "title": "人事システムの委託先Works Human Intelligenceへの不正アクセスで従業員等の人事情報が漏えい",
+  "summary": "導入を検討中の人事システムの検証用に提供した、2025年5月時点のグループ全従業員等（役員・派遣社員を含む）の氏名・社員番号・所属・役職・労働組合の加入区分の全部または一部が漏えいした。人数は公表されていない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "クラウドストレージの従業員アカウントの不正利用。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "社員番号",
+    "所属",
+    "役職",
+    "労働組合の加入区分"
+  ],
+  "related_vendor": "Works Human Intelligence（サイダス）",
+  "sources": [
+    {
+      "url": "https://pdf.irpocket.com/C1885/xoA3/EAVq/IA39/BjpG.pdf",
+      "type": "official",
+      "title": "当社業務委託先への不正アクセスに伴う個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": "cm-022366e9-20261223",
+  "organization": {
+    "name": "日本サッカー協会（JFAメディアチャンネル等）",
+    "sector": "企業・団体"
+  },
+  "title": "複数サービスのサーバーへの不正アクセスで登録番号など214件が漏えい、約4,200名におそれ",
+  "summary": "脆弱性を突いた不正アクセスを12月9日に確認した。報道関係者用サイトの仮登録者10名のメールアドレスや、審判登録番号193件などの漏えいを確認。同サイトの利用者約4,200名のメールアドレスとハッシュ化パスワードにも漏えいのおそれがある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サーバーの脆弱性を利用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "JFAメディアチャンネルの仮登録者"
+    },
+    {
+      "count": 8,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "指導者向けEラーニングの登録番号・メールアドレス"
+    },
+    {
+      "count": 193,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "審判登録番号"
+    },
+    {
+      "count": 3,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "制作担当者用ツールのメールアドレス"
+    },
+    {
+      "count": 4200,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "JFAメディアチャンネルの利用者（漏えいのおそれ）"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ハッシュ化パスワード",
+    "指導者登録番号",
+    "審判登録番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jfa.jp/news/00037203/",
+      "type": "official",
+      "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm-a9f7a968-20261222",
+  "organization": {
+    "name": "糸魚川市（放課後児童クラブ）",
+    "sector": "自治体"
+  },
+  "title": "「Gakken ID」への不正アクセスで放課後児童クラブの連絡アプリ登録者647人の情報が漏えい",
+  "summary": "放課後児童クラブの連絡アプリに使う「Gakken ID」が不正アクセスを受け、登録者647人の氏名・住所・生年月日・連絡先などが漏えいした。児童の情報や連絡帳、口座情報の漏えいは確認されていない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学研プロダクツサポート（Gakken ID）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 647,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "連絡アプリの登録者"
+    }
+  ],
+  "data_types": [
+    "Gakken ID",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "学研プロダクツサポート（Gakken ID）",
+  "sources": [
+    {
+      "url": "https://www.city.itoigawa.lg.jp/site/kosodate/30326.html",
+      "type": "official",
+      "title": "「Gakken ID」への不正アクセスに伴う情報漏えいについて - いといがわ子育てナビ - 糸魚川市ホームページ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

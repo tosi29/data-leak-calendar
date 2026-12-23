@@ -1,0 +1,50 @@
+{
+  "id": "cm-3c0acc2a-20261223",
+  "organization": {
+    "name": "兵庫県立大学（先端医療工学研究所）",
+    "sector": "教育・研究"
+  },
+  "title": "研究所のWebサイトへの不正アクセスでメールのやり取りがあった2,508名の情報に漏えいのおそれ",
+  "summary": "改ざんを受けた先端医療工学研究所のWebサイトと同じサーバーにメールが保存されていた。令和4年以降にやり取りした2,508名の氏名・メールアドレス・所属・メール本文などに漏えいのおそれがある。持ち出しの形跡は確認されていない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": "2026-11-15",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "Webサイトの管理画面への不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 2508,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "研究所とメールのやり取りがあった人"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "メール本文",
+    "添付ファイル"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.u-hyogo.ac.jp/news/pressrelease/20261223press.html",
+      "type": "official",
+      "title": "先端医療工学研究所のWebサイトへの不正アクセスに伴う<br>個人情報漏えいの可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

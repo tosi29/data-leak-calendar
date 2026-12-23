@@ -1,0 +1,51 @@
+{
+  "id": "cm-712d24a7-20261222",
+  "organization": {
+    "name": "群馬県（介護分野技能実習生等日本語研修事業）",
+    "sector": "自治体"
+  },
+  "title": "日本語学習ツール「Japany」への不正アクセスで登録者最大101名の情報に漏えいの可能性",
+  "summary": "県の日本語研修事業で使う、明光キャリアパートナーズの「Japany」が不正アクセスを受けた。登録者最大101名の氏名・メールアドレス・学習履歴・所属・ハッシュ化されたパスワードなどに漏えいの可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "明光キャリアパートナーズ（Japany）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 101,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "「Japany」の登録者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "学習履歴",
+    "所属",
+    "ログインID",
+    "ハッシュ化パスワード"
+  ],
+  "related_vendor": "明光キャリアパートナーズ（Japany）",
+  "sources": [
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/787973.html",
+      "type": "official",
+      "title": "委託事業に係る不正アクセスの発生について（地域福祉課） - 報道提供資料 - 群馬県ホームページ(地域福祉課)",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

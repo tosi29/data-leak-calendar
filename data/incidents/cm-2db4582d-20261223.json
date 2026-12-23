@@ -1,0 +1,47 @@
+{
+  "id": "cm-2db4582d-20261223",
+  "organization": {
+    "name": "東海市（小中学校）",
+    "sector": "教育・研究"
+  },
+  "title": "学習用端末のアカウントへの不正アクセスで児童・生徒の氏名やパスワードなど約1,600件が漏えい",
+  "summary": "小中学校の学習用タブレットで使うマイクロソフトのアカウントが不正アクセスを受け、子どもの氏名やパスワードなど約1,600件が漏えいした。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1600,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "児童・生徒などの個人情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96264",
+      "type": "news",
+      "title": "東海市の小中学校 不正アクセスで1600件分の情報漏えい 愛知",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cm-9a6c3ccd-20261223",
+  "organization": {
+    "name": "いよてつ髙島屋（オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインストアへの不正アクセスで会員情報15,540件が漏えい",
+  "summary": "オンラインストアの管理画面と会員情報への不正アクセスが12月18日に判明し、仮登録や退会済みを含む会員15,540件の氏名・住所・連絡先・生年月日などが漏えいした。サイトを閉鎖した。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サイトの基盤ソフトウェアの設定に関わる不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15540,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "10月13日以前の会員登録情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "性別",
+    "生年月日",
+    "ローズカード番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.iyotetsu-takashimaya.co.jp/information/detail.php?code=A00000C9",
+      "type": "official",
+      "title": "重要なお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

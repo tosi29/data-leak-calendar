@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "ネット対局「幽玄の間」のサイトへの不正アクセスで会員のメールアドレス284件以上が流出",
-  "summary": "ネット対局「幽玄の間」のサイトが脆弱性を突いた不正アクセスを受け、メールアドレスの流出が確認された。管理者権限を奪われていた時間帯があり、登録会員全件の会員ID・パスワードなども流出したおそれがある。",
+  "summary": "ネット対局「幽玄の間」のサイトが脆弱性を突いた不正アクセスを受け、メールアドレスの流出が確認された。登録会員全件の会員ID・パスワードなども流出したおそれがある。「日本棋院マイページ」でも188アカウントへの不正ログインが判明し、96アカウントで会員情報が表示された。",
   "published_on": "2026-12-16",
   "first_published_on": "2026-12-16",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-22",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -32,6 +32,12 @@
       "unit": "people",
       "qualifier": "unknown",
       "description": "登録会員全件に流出のおそれ（会員数の記載なし）"
+    },
+    {
+      "count": 188,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "「日本棋院マイページ」で不正ログインを確認したアカウント"
     }
   ],
   "data_types": [
@@ -39,7 +45,10 @@
     "会員ID",
     "パスワード",
     "ハンドルネーム",
-    "対局成績"
+    "対局成績",
+    "性別",
+    "住所",
+    "電話番号"
   ],
   "related_vendor": null,
   "sources": [
@@ -49,8 +58,21 @@
       "title": "ネット対局「幽玄の間」への不正アクセスに関するお詫びとご報告【第一報】",
       "published_on": "2026-12-16",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.nihonkiin.or.jp/news/etc/post_1041.html",
+      "type": "official",
+      "title": "ネット対局「幽玄の間」への不正アクセスに関するお詫びとご報告【第二報】",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "「日本棋院マイページ」の188アカウントにも不正ログインがあり、うち96アカウントで会員情報が表示されたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

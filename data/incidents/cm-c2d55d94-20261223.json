@@ -1,0 +1,57 @@
+{
+  "id": "cm-c2d55d94-20261223",
+  "organization": {
+    "name": "京都信用金庫",
+    "sector": "企業・団体"
+  },
+  "title": "予約・オンライン相談に使う「LiveCall」への不正アクセスで顧客情報15,152件が漏えい",
+  "summary": "オンライン相談と来店予約に使うスピンシェルの「LiveCall」が12月16日に不正アクセスを受け、予約時などに入力された氏名・連絡先・口座番号などが漏えいした。オンライン相談1,434件、来店予約13,718件が対象。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "スピンシェル（LiveCall）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 13718,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "来店予約サービスの入力情報"
+    },
+    {
+      "count": 1434,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "オンライン相談サービスの入力情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "メールアドレス",
+    "取引店舗",
+    "口座番号"
+  ],
+  "related_vendor": "スピンシェル（LiveCall）",
+  "sources": [
+    {
+      "url": "https://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

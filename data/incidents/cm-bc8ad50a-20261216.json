@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "ポイントサービスのシステムへの不正アクセスで情報漏えいの有無を調査",
-  "summary": "ぽんたまATMとATMスタンプカードのシステムへの不正アクセスを12月15日に検知した。新規登録などを停止し、情報漏えいの有無と影響範囲を調査している。",
+  "summary": "ぽんたまATMとATMスタンプカードのWebサーバーへの不正アクセスを12月15日に検知した。情報へのアクセスや持ち出しの痕跡は確認されておらず、漏えいの有無と影響範囲の調査を続けている。",
   "published_on": "2026-12-16",
   "first_published_on": "2026-12-16",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-12-15",
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-23",
   "verification": "official",
   "leak_status": "investigating",
   "incident_type": "attack",
@@ -46,6 +46,13 @@
       "title": "不正アクセスに伴うサービスの一時停止について",
       "published_on": "2026-12-17",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.lawsonbank.jp/news/pdf/20261223_01_news.pdf",
+      "type": "official",
+      "title": "不正アクセスに伴うサービスの一時停止について（一部サービスの再開）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
   "updates": [
@@ -53,6 +60,11 @@
       "date": "2026-12-17",
       "summary": "停止しているサービスと調査状況を公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "これまでの調査で、サーバー内の情報へのアクセスや持ち出しを示す痕跡は確認されていないと公表。ポイント付与を再開し、調査を継続。",
+      "source_index": 2
     }
   ],
   "notes": ""

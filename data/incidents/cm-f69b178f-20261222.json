@@ -1,0 +1,64 @@
+{
+  "id": "cm-f69b178f-20261222",
+  "organization": {
+    "name": "山梨県建設技術センター",
+    "sector": "国・公的機関"
+  },
+  "title": "確認検査受付システムへの不正アクセスで建築確認申請書の記載事項約1万件などが漏えい",
+  "summary": "サーバーへの不正アクセスで、2018年2月以降の電子申請利用者473件の氏名・住所・連絡先と、建築確認申請書などの記載事項約10,000件（建築主・設計者などの氏名・住所・電話番号や建物の情報）が漏えいした。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 473,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "電子申請の利用者"
+    },
+    {
+      "count": 10000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "建築確認申請書などの記載事項"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "建物の地名地番"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf",
+      "type": "official",
+      "title": "確認検査受付システム登録情報の漏洩について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.yctc.or.jp/6364",
+      "type": "official",
+      "title": "不正アクセスによる登録情報漏洩に関するお詫びとご報告",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cm-2d73d298-20261221",
+  "organization": {
+    "name": "TalentX（MyTalent CRM）",
+    "sector": "企業・団体"
+  },
+  "title": "採用管理サービス「MyTalent CRM」への不正アクセスで応募者等の個人情報が流出",
+  "summary": "企業に提供する採用管理サービス「MyTalent CRM」への不正アクセスを12月20日に確認し、保存されていた応募者などの個人情報が流出した。対象の範囲は調査中。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-20",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象範囲は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "応募者情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://talentx.co.jp/news/info/n261221",
+      "type": "official",
+      "title": "「MyTalent CRM」への不正アクセスに関するお知らせとお詫び（第1報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://talentx.co.jp/news/info/n261222",
+      "type": "official",
+      "title": "「MyTalent CRM」への不正アクセスに関するお知らせとお詫び（第2報）",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "第2報で、応募者等の個人情報が外部に流出したことを確認したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

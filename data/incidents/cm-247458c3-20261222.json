@@ -1,0 +1,47 @@
+{
+  "id": "cm-247458c3-20261222",
+  "organization": {
+    "name": "ロフト（MoMA Design Storeオンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "ファイルサーバーへの不正アクセスで顧客21名の情報が外部へ転送された可能性",
+  "summary": "11月24日に痕跡を確認した不正アクセスの調査で、ファイルサーバーの情報が閲覧・複製され外部へ転送された可能性が高いと判明した。「MoMA Design Store」の発注書などに含まれる顧客21名の情報と取引先の企業情報が対象。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-24",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 21,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "発注書などに含まれる顧客"
+    }
+  ],
+  "data_types": [
+    "顧客情報",
+    "取引先の企業情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.loft.co.jp/news/detail.php?news_id=728745",
+      "type": "official",
+      "title": "ニュース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

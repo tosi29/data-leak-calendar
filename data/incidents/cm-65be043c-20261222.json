@@ -1,0 +1,53 @@
+{
+  "id": "cm-65be043c-20261222",
+  "organization": {
+    "name": "日本専門医機構",
+    "sector": "医療・福祉"
+  },
+  "title": "システム委託先へのサイバー攻撃で医師の氏名・医籍登録番号などが漏えい",
+  "summary": "システムの委託先がサイバー攻撃を受け、機構が保有する医師の個人情報の一部が漏えいした。氏名・生年月日・住所・連絡先・医籍登録番号・パスワードなどが含まれる可能性があり、対象者と範囲は確認中。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "システム委託先へのサイバー攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の医師数は確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "医籍登録番号",
+    "パスワード"
+  ],
+  "related_vendor": "システム委託先（名称は未公表）",
+  "sources": [
+    {
+      "url": "https://jmsb.or.jp/senkoi_news/71910/",
+      "type": "official",
+      "title": "〈NEW〉個人情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

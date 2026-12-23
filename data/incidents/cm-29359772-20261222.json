@@ -1,0 +1,50 @@
+{
+  "id": "cm-29359772-20261222",
+  "organization": {
+    "name": "JR九州（JRキューポアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "加盟店向け精算システムへの不正アクセスで利用者の取引データ約11,000件が流出",
+  "summary": "JRキューポアプリの加盟店向け精算システムが不正アクセスを受け、利用者の取引日時・店舗名・支払金額などの取引データ約11,000件が流出した。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 11000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "精算明細の取引データ"
+    }
+  ],
+  "data_types": [
+    "取引日時",
+    "店舗名",
+    "支払金額",
+    "決済手段",
+    "内部ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/22/20261222_jr_kyupo.pdf",
+      "type": "official",
+      "title": "精算明細データ漏えいについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

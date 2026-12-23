@@ -1,0 +1,52 @@
+{
+  "id": "cm-37d4a6be-20261222",
+  "organization": {
+    "name": "小樽市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税業務の受託業者サイバーレコードへの不正アクセスで寄附者1,580人の情報が閲覧可能に",
+  "summary": "ふるさと納税業務を委託するサイバーレコードのビジネスチャットがフィッシングで不正アクセスを受け、寄附者1,580人の氏名・住所・電話番号などが閲覧されたおそれがある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先従業員のアカウントへのフィッシングによる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1580,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "閲覧されたおそれのある寄附者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "郵便番号",
+    "住所",
+    "電話番号",
+    "寄附番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2026122100013",
+      "type": "official",
+      "title": "小樽市ふるさと納税推進業務委託事業者への不正アクセスについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-5e354f24-20261223",
+  "organization": {
+    "name": "新潟市急患診療センター",
+    "sector": "医療・福祉"
+  },
+  "title": "氏名が載った薬剤などを別の患者に誤って交付、個人情報の漏えい2件",
+  "summary": "調剤業務の誤りで個人情報の漏えいが2件発生した。10月中旬には、氏名が記載された薬剤を別の患者に誤って渡した。健康被害はなかった。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "薬剤や調剤シールの取り違え。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤交付などの件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "薬剤の情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.niigata-nippo.co.jp/articles/-/967183",
+      "type": "news",
+      "title": "自分の薬ではない…新潟市急患診療センターで薬剤誤交付など2件、個人情報漏えい 健康被害なし",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

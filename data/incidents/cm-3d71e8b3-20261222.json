@@ -1,0 +1,52 @@
+{
+  "id": "cm-3d71e8b3-20261222",
+  "organization": {
+    "name": "dinos（ディノスオンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで顧客3人の管理用コードが漏えい、61,276人におそれ",
+  "summary": "利用状況の分析などに使うプレイドの「KARTE」が11月13日に不正アクセスを受け、顧客ごとの管理用コードが3人分漏えいした。ほか61,276人にも漏えいのおそれがある。氏名・連絡先・カード情報は含まれない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレイド（KARTE）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認した顧客"
+    },
+    {
+      "count": 61276,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいのおそれのある顧客"
+    }
+  ],
+  "data_types": [
+    "管理用コード"
+  ],
+  "related_vendor": "プレイド（KARTE）",
+  "sources": [
+    {
+      "url": "https://dinos-corp.co.jp/whatsnew/2026/12/karte.html",
+      "type": "official",
+      "title": "当社が利用する外部サービス「KARTE」への不正アクセスによる情報漏えい等に関するお詫びとお知らせ ニュースリリース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

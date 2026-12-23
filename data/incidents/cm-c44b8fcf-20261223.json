@@ -1,0 +1,51 @@
+{
+  "id": "cm-c44b8fcf-20261223",
+  "organization": {
+    "name": "コアコンセプト・テクノロジー",
+    "sector": "企業・団体"
+  },
+  "title": "クラウド環境への不正アクセスで取引先の情報や役職員・担当者の個人情報が流出",
+  "summary": "過去に使った外部のIT管理サービスから認証情報が盗まれ、12月1日にクラウド環境へ侵入された。開発環境や社内の情報共有基盤、一部取引先の環境に広がり、メール・文書や役職員、取引先担当者の氏名・連絡先などが流出した。件数は調査中。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-01",
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "外部のIT管理サービスから取得された認証情報を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "範囲と件数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "連絡先",
+    "業務文書",
+    "ソースコード",
+    "認証情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261223501825.pdf",
+      "type": "official",
+      "title": "不正アクセスの発生および情報漏えいに関するお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

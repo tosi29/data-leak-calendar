@@ -4,14 +4,14 @@
     "name": "チューリッヒ保険会社",
     "sector": "企業・団体"
   },
-  "title": "旧ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで委託当時の顧客情報が漏えい",
-  "summary": "旧ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで委託当時の顧客情報が漏えい。",
+  "title": "旧ロードサービス委託先プレステージ・コアソリューションへの不正アクセスで顧客情報約24万1千件が漏えい",
+  "summary": "2026年1月末まで委託していたプレステージ・コアソリューションの業務システムが脆弱性を突いた不正アクセスを受け、ロードサービスを利用した顧客の氏名・住所・電話番号・口座情報など約24万1千件が漏えいした。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-22",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,13 +22,15 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "2026年1月31日までに委託したロードサービス案件の顧客。件数は委託先で調査中。"
+      "count": 241000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "2026年1月31日までに委託したロードサービス案件の顧客（重複を含む場合がある）"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "金融機関の口座情報"
+  ],
   "related_vendor": "プレステージ・コアソリューション",
   "sources": [
     {
@@ -37,8 +39,21 @@
       "title": "当社の委託先の業務システムに対する不正アクセスについて",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-09"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d98e2352cda1f15f5bace9c8351cff41f8dc9df1",
+      "type": "news",
+      "title": "チューリッヒ保険、委託先から約24万1千件が漏えい（重複あり） 脆弱性の悪用を確認（ビジネス＋IT） - Yahoo!ニュース",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "第二報で、漏えいした情報を約24万1千件（重複を含む場合がある）と公表。システムの脆弱性が悪用された。",
+      "source_index": 1
+    }
+  ],
   "notes": "漏えい項目は未公表。"
 }

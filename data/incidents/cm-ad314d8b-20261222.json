@@ -1,0 +1,48 @@
+{
+  "id": "cm-ad314d8b-20261222",
+  "organization": {
+    "name": "千葉県営水道（電子バーコード決済）",
+    "sector": "自治体"
+  },
+  "title": "決済サービスの委託先への不正アクセスで請求情報519件が漏えい",
+  "summary": "水道料金の電子バーコード決済を委託する電算システムが不正アクセスを受け、請求情報519件の氏名（カナ）・請求額・支払期限が漏えいした。住所・電話番号・口座情報は対象外。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電算システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 519,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "10月26日と12月8～11日の請求情報"
+    }
+  ],
+  "data_types": [
+    "氏名（カナ）",
+    "請求額",
+    "支払期限"
+  ],
+  "related_vendor": "電算システム",
+  "sources": [
+    {
+      "url": "https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/rouei1222.html",
+      "type": "official",
+      "title": "千葉県営水道が委託している電子バーコード決済サービスに対する不正アクセスによる個人情報等漏えいについて／千葉県",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

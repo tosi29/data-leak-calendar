@@ -1,0 +1,48 @@
+{
+  "id": "cm-2d829a13-20261222",
+  "organization": {
+    "name": "佐賀県（九州陶磁文化館の図録販売）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで図録の通信販売の届け先情報に漏えいの可能性",
+  "summary": "九州陶磁文化館の図録の通信販売で配送に使う佐川急便の「お荷物問い合わせサービス」が不正アクセスを受け、届け先の氏名・住所・電話番号に漏えいの可能性がある。範囲は佐川急便が調査中。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象範囲は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+      "type": "official",
+      "title": "佐賀県が事業で利用する一部サービスにおける不正アクセス等への対応 / 佐賀県",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

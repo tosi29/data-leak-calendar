@@ -1,0 +1,46 @@
+{
+  "id": "cm-7ff4dc91-20261218",
+  "organization": {
+    "name": "パレンテ（レンズアップル）",
+    "sector": "企業・団体"
+  },
+  "title": "レビューサービス「Yotpo」への不正アクセスで顧客のメールアドレス633,359件が漏えい",
+  "summary": "コンタクトレンズ通販「レンズアップル」がレビュー機能に使う「Yotpo」が不正アクセスを受け、顧客のメールアドレス633,359件が漏えいした。氏名・住所・カード情報は含まれない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Yotpoへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 633359,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "Yotpo",
+  "sources": [
+    {
+      "url": "https://www.lens-apple.jp/news/extra/newsid/434/",
+      "type": "official",
+      "title": "「Yotpo」への不正アクセスに伴う個人情報漏えいに関するお詫び【第一報】",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公表日は、対象者への連絡開始日（12月18日）による。"
+}

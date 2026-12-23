@@ -4,14 +4,14 @@
     "name": "NCS&A（スーパーホテル向け宿泊予約サービス）",
     "sector": "企業・団体"
   },
-  "title": "スーパーホテル向け宿泊予約サービスへの不正アクセスで会員55,079件の情報に漏えいの可能性",
-  "summary": "スーパーホテル向けの宿泊予約サービスが不正アクセスを受けた。予約者に不審なメールが届いており、情報漏えいの可能性が高いとしている。",
+  "title": "宿泊予約サービスへの不正アクセスでスーパーホテルの会員55,079件と第一ホテル東京の予約119件に漏えいの可能性",
+  "summary": "スーパーホテル向けの宿泊予約サービスが不正アクセスを受け、会員55,079件の情報に漏えいの可能性がある。阪急阪神ホテルズ向けのサービスでも12月18日に不正アクセスが判明し、第一ホテル東京の予約情報119件が対象となった。",
   "published_on": "2026-12-15",
   "first_published_on": "2026-12-15",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-23",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,7 +25,13 @@
       "count": 55079,
       "unit": "records",
       "qualifier": "exact",
-      "description": "対象の会員（調査継続中）"
+      "description": "スーパーホテルの対象会員（調査継続中）"
+    },
+    {
+      "count": 119,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "第一ホテル東京の予約情報"
     }
   ],
   "data_types": [
@@ -43,8 +49,21 @@
       "title": "宿泊予約サービスへの不正アクセスに関するお詫びとお知らせ",
       "published_on": "2026-12-15",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf",
+      "type": "official",
+      "title": "宿泊予約サービスへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "阪急阪神ホテルズ向けの宿泊予約サービスにも不正アクセスがあり、第一ホテル東京の予約情報119件に漏えいの可能性があると公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

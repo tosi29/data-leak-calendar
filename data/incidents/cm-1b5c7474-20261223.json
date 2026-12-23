@@ -1,0 +1,52 @@
+{
+  "id": "cm-1b5c7474-20261223",
+  "organization": {
+    "name": "東北電力フロンティア（myフロンティア）",
+    "sector": "企業・団体"
+  },
+  "title": "会員サイト「myフロンティア」への不正アクセスで最大337アカウントの情報に漏えいの可能性",
+  "summary": "会員サイト「myフロンティア」への不正アクセスを12月21日に確認し、最大337アカウントの氏名・住所・生年月日・連絡先などに漏えいの可能性がある。カード情報・口座番号・パスワードは含まれない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 337,
+      "unit": "accounts",
+      "qualifier": "maximum",
+      "description": "電気の契約者のアカウント"
+    }
+  ],
+  "data_types": [
+    "ログインID",
+    "氏名",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "住所",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249440_2558.html",
+      "type": "official",
+      "title": "不正アクセスによる東北電力フロンティアのお客さま情報の漏えいの可能性について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

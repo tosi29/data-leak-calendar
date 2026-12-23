@@ -1,0 +1,48 @@
+{
+  "id": "cm-b54bc006-20261223",
+  "organization": {
+    "name": "東北電力ネットワーク（漏電調査業務）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先の東北電気保安協会への不正アクセスで顧客情報最大600万件に漏えいの可能性",
+  "summary": "一般家庭の漏電調査を委託する東北電気保安協会のサーバーが不正アクセスを受け、提供した顧客の番号・氏名・住所最大600万件に漏えいの可能性がある。漏えいの有無と件数は調査中。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "東北電気保安協会への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6000000,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏電調査業務で提供した顧客情報"
+    }
+  ],
+  "data_types": [
+    "お客さま番号",
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": "東北電気保安協会",
+  "sources": [
+    {
+      "url": "https://nw.tohoku-epco.co.jp/news/pdf/__icsFiles/afieldfile/2026/12/23/261223001_1.pdf",
+      "type": "official",
+      "title": "東北電気保安協会における不正アクセスに伴うお客さま情報の漏えいの可能性について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

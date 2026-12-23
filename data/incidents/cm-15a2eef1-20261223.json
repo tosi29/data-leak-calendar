@@ -1,0 +1,71 @@
+{
+  "id": "cm-15a2eef1-20261223",
+  "organization": {
+    "name": "サントリーホールディングス（出荷管理システム等）",
+    "sector": "企業・団体"
+  },
+  "title": "出荷管理システムなどへの不正アクセスで乗務員約3,000名の情報が漏えい、従業員と家族約13万人にも可能性",
+  "summary": "12月10日に出荷管理システムを含むサーバーが不正アクセスを受け、輸送を担う物流企業の乗務員約3,000名の氏名・電話番号などが漏えいした。グループ37法人の従業員約31,000名と家族約102,000名、ダイナックの従業員約900名にも漏えいの可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "物流企業の乗務員（漏えいを確認）"
+    },
+    {
+      "count": 31000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "グループ国内37法人の従業員（漏えいの可能性）"
+    },
+    {
+      "count": 102000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "従業員の家族（漏えいの可能性）"
+    },
+    {
+      "count": 900,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "ダイナックの従業員（漏えいの可能性）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "電話番号",
+    "従業員コード",
+    "住所",
+    "生年月日",
+    "勤怠情報",
+    "給与振込口座"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sbbit.jp/article/cont1/189608",
+      "type": "news",
+      "title": "サントリーグループ、不正アクセスで13万人超の個人情報漏えいの恐れ 従業員と家族",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

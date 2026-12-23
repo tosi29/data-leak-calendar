@@ -1,0 +1,48 @@
+{
+  "id": "cm-017c78e6-20261223",
+  "organization": {
+    "name": "カバー（Notion AI）",
+    "sector": "企業・団体"
+  },
+  "title": "「Notion AI」の処理委託先への不正アクセスで関係者・取引先など延べ784件に漏えいの可能性",
+  "summary": "業務で使う「Notion AI」の処理を担うFireworks AIの環境が不正アクセスを受け、10月5日から24日に扱った関係者・取引先・顧客の情報延べ784件に漏えいの可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Fireworks AI（Notion AI）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 784,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "関係者・取引先・顧客の情報（延べ）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社情報"
+  ],
+  "related_vendor": "Fireworks AI（Notion AI）",
+  "sources": [
+    {
+      "url": "https://cover-corp.com/news/detail/c2026122301",
+      "type": "official",
+      "title": "当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

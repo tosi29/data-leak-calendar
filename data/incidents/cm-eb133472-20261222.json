@@ -1,0 +1,51 @@
+{
+  "id": "cm-eb133472-20261222",
+  "organization": {
+    "name": "新潟県（介護サービス事業者向け委託事業）",
+    "sector": "自治体"
+  },
+  "title": "介護労働安定センターが使う「リザエン」への不正アクセスで委託事業の申込者情報355件が漏えい",
+  "summary": "県が委託する介護労働安定センターが申込受付に使う「リザエン」が不正アクセスを受け、県の委託事業の申込者の氏名・連絡先・事業所名など355件が漏えいした。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護労働安定センター（リザエン）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 355,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "県の委託事業の申込情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "事業所名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "役職"
+  ],
+  "related_vendor": "介護労働安定センター（リザエン）",
+  "sources": [
+    {
+      "url": "https://www.pref.niigata.lg.jp/sec/kourei/kozinjohorouei1222.html",
+      "type": "official",
+      "title": "（公財）介護労働安定センターで発生した不正アクセスに伴う個人情報漏えいについて - 新潟県ホームページ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

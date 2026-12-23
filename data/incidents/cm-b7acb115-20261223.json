@@ -1,0 +1,55 @@
+{
+  "id": "cm-b7acb115-20261223",
+  "organization": {
+    "name": "北広島市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税業務の受託業者サイバーレコードへの不正アクセスで寄附者の情報が閲覧可能に",
+  "summary": "ふるさと納税業務を委託するサイバーレコードのチャットツールがフィッシングで不正アクセスを受け、寄附者の情報を含むファイルが閲覧できる状態だった。報道によると対象は200人以上。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-17",
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先従業員のアカウントへのフィッシングによる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 200,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "閲覧できる状態だった寄附者（200人以上・報道）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00161160.html",
+      "type": "official",
+      "title": "ふるさと納税関連業務委託事業者への不正アクセスについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.uhb.jp/news/single.html?id=64448",
+      "type": "news",
+      "title": "“ふるさと納税”の委託先が不正アクセスの北広島市―個人情報“漏洩”寄付者200人以上の氏名・住所・電話番号などが閲覧可能に…同じ業者を使う深川市・釧路市でも流出_北海道",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

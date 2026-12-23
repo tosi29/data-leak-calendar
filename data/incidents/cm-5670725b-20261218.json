@@ -1,0 +1,73 @@
+{
+  "id": "cm-5670725b-20261218",
+  "organization": {
+    "name": "富士フイルムビジネスイノベーション",
+    "sector": "企業・団体"
+  },
+  "title": "クラウドサービスの認証基盤への不正アクセスでメールアドレスや連携用の認証情報に流出の可能性",
+  "summary": "クラウドサービスの認証基盤が不正アクセスを受け、顧客のメールアドレス15件と、他社サービスとの連携に使う認証トークン15,761件などが流出した可能性がある。「DocuWorks」などの関連サービスを停止した。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客のメールアドレス"
+    },
+    {
+      "count": 15761,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "連携アプリの認証トークン"
+    },
+    {
+      "count": 684,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "連携アプリのクライアントシークレット"
+    },
+    {
+      "count": 354,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ID連携用の設定情報"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "認証トークン",
+    "クライアントシークレット",
+    "ID連携設定情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fujifilm.com/fb/ja/news/14942",
+      "type": "official",
+      "title": "不正アクセスによる情報流出の可能性に関するご報告とお詫び／一部サービスの復旧見込みに関するお知らせ（12月23日22時20分更新）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "流出した可能性のある情報の件数を、メールアドレス15件、認証トークン15,761件などと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

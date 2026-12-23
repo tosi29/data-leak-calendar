@@ -1,0 +1,51 @@
+{
+  "id": "cm-bf8bed33-20261223",
+  "organization": {
+    "name": "郡山市（公立保育所）",
+    "sector": "自治体"
+  },
+  "title": "個人情報が載った書類をお絵描き用紙に再利用し元園児1名と保護者のマイナンバーなどが漏えい",
+  "summary": "公立保育所で廃棄書類を園児のお絵描き用紙に再利用した際、過去に在籍した園児1名の現況届の写しが混入し、持ち帰った別の保護者に渡った。園児と保護者の氏名・住所・マイナンバー・勤務先などが載っていた。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "個人情報が載った書類の再利用用紙への混入。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "過去に在籍した園児（ほかに保護者）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "マイナンバー",
+    "電話番号",
+    "勤務先"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/bbdfd70eaea2fb566959942d6d8ff5e4abcee964",
+      "type": "news",
+      "title": "お絵描き用紙の裏面に他人の“マイナンバー”…郡山市の公立保育所で園児らのマイナンバーなど個人情報が漏えい 福島（福島中央テレビ） - Yahoo!ニュース",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

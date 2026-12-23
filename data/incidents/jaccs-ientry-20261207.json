@@ -4,14 +4,14 @@
     "name": "ジャックス",
     "sector": "企業・団体"
   },
-  "title": "申込フォーム「i-entry」への不正アクセスで最大48,521件の個人情報が持ち出し",
-  "summary": "委託先スカラコミュニケーションズの「i-entry」が不正アクセスを受け、教育・ブライダルローンの書類提出、法人カードの申込、一時増枠申請、キャンペーン応募などで取得した最大48,521件の個人情報が持ち出された。項目は調査中。",
+  "title": "申込フォーム「i-entry」への不正アクセスで個人情報32,622件が流出",
+  "summary": "委託先スカラコミュニケーションズの「i-entry」が不正アクセスを受け、ローンの書類提出や法人カードの申込、キャンペーン応募などで取得した個人情報32,622件が流出した。学生証や運転免許証、マイナンバーカードの画像も含まれる。",
   "published_on": "2026-12-07",
   "first_published_on": "2026-12-07",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-23",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,14 +22,37 @@
   },
   "impact": [
     {
-      "count": 48521,
+      "count": 32622,
       "unit": "records",
-      "qualifier": "maximum",
+      "qualifier": "exact",
       "description": "申込フォームで取得した個人情報。"
+    },
+    {
+      "count": 176,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "うち学生証の画像。"
+    },
+    {
+      "count": 8,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "うち運転免許証の画像。"
+    },
+    {
+      "count": 2,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "うちマイナンバーカード（表側）の画像。"
     }
   ],
   "data_types": [
-    "申込フォームの登録情報"
+    "申込フォームの登録情報",
+    "運転免許証画像",
+    "マイナンバーカード画像",
+    "学生証画像",
+    "年収",
+    "家族構成"
   ],
   "related_vendor": "株式会社スカラコミュニケーションズ",
   "sources": [
@@ -39,8 +62,28 @@
       "title": "業務委託先への不正アクセスに伴う個人情報の漏えいについて",
       "published_on": "2026-12-07",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://finance.biggo.jp/news/65ed2229-804b-4483-827f-55c9b4291ca4",
+      "type": "news",
+      "title": "ジャックス、委託先の不正アクセスで3万2622件流出 マイナカード画像も — BigGo ファイナンス",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96510",
+      "type": "news",
+      "title": "信販大手ジャックス 委託先に不正アクセスで情報漏えい",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "流出件数を32,622件と確定。運転免許証・マイナンバーカード・学生証の画像も含まれる。",
+      "source_index": 2
+    }
+  ],
   "notes": "提供元の事案（scala-i-entry-20261208）と対象が重複する。"
 }

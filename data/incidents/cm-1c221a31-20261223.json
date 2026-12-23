@@ -1,0 +1,47 @@
+{
+  "id": "cm-1c221a31-20261223",
+  "organization": {
+    "name": "東日本旅客鉄道（荷物輸送総合予約サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "「荷物輸送総合予約サービス」への不正アクセスで513人の氏名・メールアドレスが漏えい",
+  "summary": "12月18日と20日に「荷物輸送総合予約サービス」への不正アクセスを確認し、513人の氏名とメールアドレスの漏えいが判明した。JRE IDとクレジットカード情報の漏えいは確認されていない。予約サービスを停止している。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-18",
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 513,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認した利用者（12月23日時点）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jreast.co.jp/press/2026/20261223_ho02.pdf",
+      "type": "official",
+      "title": "お客さま情報の漏えいについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

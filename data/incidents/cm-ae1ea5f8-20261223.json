@@ -1,0 +1,53 @@
+{
+  "id": "cm-ae1ea5f8-20261223",
+  "organization": {
+    "name": "日本KFCホールディングス（KFCアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "外部のデータ分析サービスへの不正アクセスでアプリ会員最大約1,745万人の情報に流出の可能性",
+  "summary": "クラウド型データ分析サービスが12月18日に不正アクセスを受け、KFCアプリ会員の氏名・電話番号・生年月日、プリペイドカードの番号と暗証番号などが流出した可能性がある。最大約1,745万人は調査対象の規模で、流出人数は未確定。従業員情報も調査中。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-18",
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クラウド型データ分析サービス（名称は未公表）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17450000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "調査対象となるアプリ会員"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "氏名",
+    "電話番号",
+    "生年月日",
+    "メールアドレス",
+    "プリペイドカード番号",
+    "暗証番号",
+    "外部サービスの会員ID"
+  ],
+  "related_vendor": "クラウド型データ分析サービス（名称は未公表）",
+  "sources": [
+    {
+      "url": "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP",
+      "type": "official",
+      "title": "お知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

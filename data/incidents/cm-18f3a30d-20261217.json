@@ -4,16 +4,16 @@
     "name": "コナミデジタルエンタテインメント（コナミスタイル）",
     "sector": "企業・団体"
   },
-  "title": "通販「コナミスタイル」への不正アクセスで最大約224万件の登録情報に漏えいの可能性",
-  "summary": "通販サイト「コナミスタイル」が12月16日に不正アクセスを受けた。2003年7月以降の登録者の氏名・住所・購入履歴などと配送情報が漏えいした可能性がある。",
+  "title": "通販「コナミスタイル」への不正アクセスで登録情報2,557件と配送情報延べ9,784件が流出",
+  "summary": "通販サイト「コナミスタイル」が12月16日に不正アクセスを受け、登録情報2,557件と配送情報延べ9,784件が流出した。氏名・住所・購入履歴・性別・支払い方法などが含まれ、クレジットカード情報の流出はない。",
   "published_on": "2026-12-17",
   "first_published_on": "2026-12-17",
   "publication_kind": "initial",
   "occurred_on": "2026-12-16",
   "detected_on": null,
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,16 +22,16 @@
   },
   "impact": [
     {
-      "count": 2240000,
+      "count": 2557,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "登録者の情報"
+      "qualifier": "exact",
+      "description": "流出を確認した登録者の情報"
     },
     {
-      "count": 6000000,
+      "count": 9784,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "配送情報（延べ・重複を含む）"
+      "qualifier": "exact",
+      "description": "流出を確認した配送情報（延べ）"
     }
   ],
   "data_types": [
@@ -41,7 +41,9 @@
     "住所",
     "メールアドレス",
     "購入履歴",
-    "ログインID"
+    "ログインID",
+    "性別",
+    "支払い方法"
   ],
   "related_vendor": null,
   "sources": [
@@ -58,8 +60,21 @@
       "title": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ",
       "published_on": "2026-12-17",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/05226431da5d32637d4d1e541a2d0a96830e4f7c",
+      "type": "news",
+      "title": "「コナミスタイル」で顧客の登録情報2557件、配送情報延べ9784件が流出（CNET Japan） - Yahoo!ニュース",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "続報で、流出を登録情報2,557件と配送情報延べ9,784件と確認。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

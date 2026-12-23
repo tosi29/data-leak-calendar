@@ -9,7 +9,7 @@
   "published_on": "2026-09-28",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-12-22",
   "first_published_on": "2026-09-28",
   "publication_kind": "initial",
   "verification": "official",
@@ -43,10 +43,23 @@
       "title": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について｜大東ガスコーポレート",
       "published_on": "2026-09-28",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.daitogas.co.jp/info/248",
+      "type": "official",
+      "title": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
     }
   ],
   "notes": "",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "第三報で、両毛システムズへの侵入に外部接続用アカウントが悪用され、ランサムウェアが実行されたとする調査結果と再発防止策を公表。対象の約124,000件は変わらない。",
+      "source_index": 1
+    }
+  ],
   "incident_type": "attack",
   "vendors": [
     {
@@ -63,6 +76,10 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
         "status": "reviewed"
       }
     ]

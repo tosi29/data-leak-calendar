@@ -1,0 +1,55 @@
+{
+  "id": "cm-3d857aef-20261223",
+  "organization": {
+    "name": "京都市（京都ポイント）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで「京都ポイント」商品券の申請者約11,200人の情報に漏えいの可能性",
+  "summary": "物価高対策の「京都ポイント」で、8～9月に商品券の現物支給を申請した市民約11,200人の氏名・住所・電話番号に漏えいの可能性がある。発送を担った佐川急便のシステムが不正アクセスを受けた。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 11200,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "商品券の現物支給の申請者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.kyoto-np.co.jp/articles/-/1849821",
+      "type": "news",
+      "title": "京都ポイント、1万1200人の個人情報漏えいの可能性 不審電話に注意呼びかけ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.beloud.com/news/153888400",
+      "type": "news",
+      "title": "京都市のポイント事業 現物支給の市民の情報、漏洩の恐れ 1万件超, 京都府, 京都市 Beloud",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

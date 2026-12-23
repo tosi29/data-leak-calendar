@@ -1,0 +1,46 @@
+{
+  "id": "cm-9f6e0418-20261223",
+  "organization": {
+    "name": "Shiftall",
+    "sector": "企業・団体"
+  },
+  "title": "過去の配送委託先オープンロジへの不正アクセスで届け先住所2件が漏えい",
+  "summary": "2024年4月まで配送を委託していたオープンロジが不正アクセスを受け、2023年4月に出荷を依頼した注文2件の届け先住所が漏えいした。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "オープンロジへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "出荷データの届け先住所"
+    }
+  ],
+  "data_types": [
+    "住所"
+  ],
+  "related_vendor": "オープンロジ",
+  "sources": [
+    {
+      "url": "https://ja.shiftall.net/news/20261223-1",
+      "type": "official",
+      "title": "過去の配送委託先への不正アクセスによるお客様の個人情報漏えいに関するお詫びとお知らせ - 株式会社Shiftall",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
