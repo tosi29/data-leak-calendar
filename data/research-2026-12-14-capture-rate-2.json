@@ -2015,10 +2015,6 @@
   ],
   "excluded": [
     {
-      "organization": "ふるさとチョイス、さとふる、食べチョクへの不正アクセスを受けた12件：昭和村、羽後町、掛川市、笠岡市、根室市、豊前市（2件）、益城町、南丹市、桑折町、上尾市、早川町",
-      "reason": "その自治体の対象者や件数が示されていない、注意喚起の告知のため。測定では漏れに数えた。"
-    },
-    {
       "organization": "土浦市、木曽岬町、御船町（ふるさとチョイス）",
       "reason": "サービス停止の告知だけで、流出に触れていないため。"
     },
@@ -2035,8 +2031,9 @@
       "reason": "2025年以前の事案、または2025年以前に公表された告知のため。"
     },
     {
-      "organization": "加須市（はいチーズ！フォト）、帝京平成大学（加賀ソルネット）",
-      "reason": "自組織の対象者や件数が示されていない、または本文を確認できないため。"
+      "organization": "帝京平成大学（加賀ソルネット）",
+      "reason": "自組織の対象者や件数が示されていない、または本文を確認できないため。",
+      "note": "加須市（はいチーズ！フォト）は2026-12-15の測定（data/research-2026-12-15-capture-rate-jan-sep.json）で掲載した。"
     }
   ],
   "method": [
@@ -2053,5 +2050,97 @@
     "漏れが見つかった組織の割合は、10月より前の告知を系統的に調べていないため、年間を通した割合より低い可能性がある。"
   ],
   "report": "docs/research-2026-12-14-capture-rate-2.md",
-  "audit": "data/research-2026-12-14-capture-rate-2.json"
+  "audit": "data/research-2026-12-14-capture-rate-2.json",
+  "added_later": {
+    "checked_on": "2026-12-23",
+    "reason": "掲載方針の見直し（自組織の利用者が対象となり得ると公表した委託先事故の告知は、件数が示されていなくても掲載する）を受けて、除外していたふるさと納税サイトの告知12件を見つけ直して掲載した。",
+    "incident_ids": [
+      "cm-e9f81872-20261021",
+      "cm-0991fdeb-20261021",
+      "cm-7dc37849-20261021",
+      "cm-a6ec9c4c-20261022",
+      "cm-7ad3435e-20261022",
+      "cm-93c2fa31-20261022",
+      "cm-c2846c1a-20261027",
+      "cm-c266b962-20261028",
+      "cm-c62d4208-20261029",
+      "cm-df0dbe25-20261110",
+      "cm-d5213ebc-20261126",
+      "cm-4c874820-20261203"
+    ],
+    "notices": [
+      {
+        "organization": "上尾市（ふるさとチョイス）",
+        "url": "https://www.city.ageo.lg.jp/page/432860.html",
+        "published_on": "2026-10-21",
+        "incident_id": "cm-e9f81872-20261021"
+      },
+      {
+        "organization": "桑折町（ふるさとチョイス）",
+        "url": "https://www.town.koori.fukushima.jp/site/furusato/8128.html",
+        "published_on": "2026-10-21",
+        "incident_id": "cm-0991fdeb-20261021"
+      },
+      {
+        "organization": "豊前市（ふるさとチョイス）",
+        "url": "https://www.city.buzen.lg.jp/furusato/huseiakusesu2.html",
+        "published_on": "2026-10-21",
+        "incident_id": "cm-7dc37849-20261021"
+      },
+      {
+        "organization": "掛川市（ふるさとチョイス）",
+        "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1200828.html",
+        "published_on": "2026-10-22",
+        "incident_id": "cm-a6ec9c4c-20261022"
+      },
+      {
+        "organization": "早川町（ふるさとチョイス）",
+        "url": "https://www.town.hayakawa.yamanashi.jp/town/furusato-tax/index.html",
+        "published_on": "2026-10-22",
+        "incident_id": "cm-7ad3435e-20261022"
+      },
+      {
+        "organization": "昭和村（福島県・ふるさとチョイス）",
+        "url": "https://www.vill.showa.fukushima.jp/news/7820/",
+        "published_on": "2026-10-22",
+        "incident_id": "cm-93c2fa31-20261022"
+      },
+      {
+        "organization": "羽後町（ふるさとチョイス）",
+        "url": "https://www.town.ugo.lg.jp/business/detail.html?id=3431&category_id=40",
+        "published_on": "2026-10-27",
+        "incident_id": "cm-c2846c1a-20261027"
+      },
+      {
+        "organization": "豊前市（さとふる）",
+        "url": "https://www.city.buzen.lg.jp/furusato/huseiakusesu3.html",
+        "published_on": "2026-10-28",
+        "incident_id": "cm-c266b962-20261028"
+      },
+      {
+        "organization": "益城町（さとふる）",
+        "url": "https://www.town.mashiki.lg.jp/kiji0038260/index.html",
+        "published_on": "2026-10-29",
+        "incident_id": "cm-c62d4208-20261029"
+      },
+      {
+        "organization": "根室市（ふるさとチョイス）",
+        "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/sougouseisakubu/shousikataisaku/16/15490.html",
+        "published_on": "2026-11-10",
+        "incident_id": "cm-df0dbe25-20261110"
+      },
+      {
+        "organization": "笠岡市（ふるさとチョイス）",
+        "url": "https://www.city.kasaoka.okayama.jp/site/furusato/77962.html",
+        "published_on": "2026-11-26",
+        "incident_id": "cm-d5213ebc-20261126"
+      },
+      {
+        "organization": "南丹市（食べチョク）",
+        "url": "https://www.city.nantan.kyoto.jp/www/town/130/001/000/index_1022222.html",
+        "published_on": "2026-12-03",
+        "incident_id": "cm-4c874820-20261203"
+      }
+    ]
+  }
 }

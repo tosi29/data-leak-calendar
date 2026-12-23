@@ -1,0 +1,56 @@
+{
+  "id": "cm-4c874820-20261203",
+  "organization": {
+    "name": "南丹市（食べチョク）",
+    "sector": "自治体"
+  },
+  "title": "「食べチョク」への不正アクセスで市への寄附の申込み29件の情報に漏えいのおそれ",
+  "summary": "2026年3月まで市が寄附受付に使っていたふるさと納税サイト「食べチョク」（ビビッドガーデン）が不正アクセスを受け、寄附者の情報などが流出した。市への寄附の申込み29件が対象で、市の担当者のアカウント情報も含まれる。",
+  "published_on": "2026-12-03",
+  "first_published_on": null,
+  "publication_kind": "unknown",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税サイト「食べチョク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 29,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "市への寄附の申込み。同じ人による複数の申込みを含み、人数は調査中。"
+    }
+  ],
+  "data_types": [
+    "寄附者の氏名",
+    "ふりがな",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "性別",
+    "生年月日",
+    "ワンストップ特例の申請希望の有無",
+    "返礼品の届け先・依頼主の氏名・住所・電話番号",
+    "寄附の申込み内容",
+    "市の担当者のアカウント情報"
+  ],
+  "related_vendor": "株式会社ビビッドガーデン",
+  "sources": [
+    {
+      "url": "https://www.city.nantan.kyoto.jp/www/town/130/001/000/index_1022222.html",
+      "type": "official",
+      "title": "ふるさと納税ポータルサイト「食べチョク」における個人情報流出に関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案と対象が重複する。掲載日はページの更新日で、当初の公表日は確認できていない。"
+}
