@@ -4,8 +4,8 @@
     "name": "内閣府（沖縄政策担当・OKINAWA41）",
     "sector": "国・公的機関"
   },
-  "title": "委託事業「OKINAWA41」で使用するレンタルサーバーへの不正アクセスで個人情報が漏えいしたおそれ",
-  "summary": "委託事業「OKINAWA41」で使用するレンタルサーバーへの不正アクセスで個人情報が漏えいしたおそれ。",
+  "title": "委託事業「OKINAWA41」のサーバーへの不正アクセスでコンテスト応募者5,973人の情報に漏えいのおそれ",
+  "summary": "沖縄の広報事業「OKINAWA41」で使うレンタルサーバーが8月にマルウェアによる不正アクセスを受けた。フォトコンテストとかりゆしウェアデザインコンテストの応募者の電話番号・メールアドレスなどに漏えいのおそれがある。報道によると対象は5,973人。",
   "published_on": "2026-11-13",
   "first_published_on": "2026-11-13",
   "publication_kind": "initial",
@@ -17,19 +17,21 @@
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
-    "certainty": "unknown",
-    "detail": "委託先JTBの再委託先ベートーベンが広報事業「OKINAWA41」で使用していたレンタルサーバー（さくらインターネット運営）への不正アクセス（2026年8月）。"
+    "certainty": "confirmed",
+    "detail": "委託先JTBの再委託先ベートーベンが使用していたレンタルサーバーへの、マルウェアによる不正アクセス。"
   },
   "impact": [
     {
-      "count": null,
+      "count": 5973,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "サーバーに保存されていた個人情報。件数は公式ページに未記載。"
+      "qualifier": "exact",
+      "description": "2つのコンテストの応募者。人数は報道による。"
     }
   ],
   "data_types": [
-    "個人情報"
+    "電話番号",
+    "メールアドレス",
+    "顔画像を含む投稿画像"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,6 +41,20 @@
       "title": "内閣府委託事業「OKINAWA41」で使用するレンタルサーバーに対する不正アクセスによる個人情報の漏えいのおそれについて",
       "published_on": "2026-11-13",
       "checked_on": "2026-11-16"
+    },
+    {
+      "url": "https://www8.cao.go.jp/okinawa/rireki/20261113okinawa41.pdf",
+      "type": "official",
+      "title": "内閣府委託事業「OKINAWA41」で使用するレンタルサーバーに対する不正アクセスによる個人情報の漏えいのおそれについて（PDF）",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/ee0563c4904f7cd28cc7b163dd2bee4c1cef03d1",
+      "type": "news",
+      "title": "内閣府、個人情報漏えいか 沖縄広報事業、約6千人（共同通信）",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
     }
   ],
   "updates": [],

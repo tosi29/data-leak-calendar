@@ -1,0 +1,53 @@
+{
+  "id": "cm-93ce2cc8-20261222",
+  "organization": {
+    "name": "高知県（日本語学習支援事業）",
+    "sector": "自治体"
+  },
+  "title": "日本語学習ツール「Japany」への不正アクセスで受講者234人の情報に漏えいの可能性",
+  "summary": "県が在住外国人向けに提供した、明光キャリアパートナーズの「Japany」が12月9日から10日頃に不正アクセスを受けた。県の事業の受講者234人の氏名・メールアドレス・学習履歴・所属・ハッシュ化されたパスワードなどに漏えいの可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "明光キャリアパートナーズ（Japany）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 234,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "県の事業の受講者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "学習計画",
+    "学習の進捗・履歴",
+    "所属情報",
+    "利用者区分",
+    "ログインID",
+    "ハッシュ化パスワード"
+  ],
+  "related_vendor": "明光キャリアパートナーズ（Japany）",
+  "sources": [
+    {
+      "url": "https://www.pref.kochi.lg.jp/press1/2026122200072/",
+      "type": "official",
+      "title": "委託事業における個人情報漏えいの可能性について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

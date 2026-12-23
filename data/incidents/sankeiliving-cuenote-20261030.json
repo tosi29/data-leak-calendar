@@ -4,16 +4,16 @@
     "name": "サンケイリビング新聞社",
     "sector": "企業・団体"
   },
-  "title": "Cuenoteの配信先情報に漏えいのおそれ",
-  "summary": "Cuenoteの配信先情報に漏えいのおそれ。",
+  "title": "メール配信「Cuenote FC」への不正アクセスで配信先情報延べ4,812件が漏えい",
+  "summary": "メール配信を委託するユミルリンクの「Cuenote FC」が不正アクセスを受け、アドレス帳4冊分、延べ4,812件のメールアドレス・氏名・IDが持ち出された。",
   "published_on": "2026-10-30",
   "first_published_on": "2026-10-30",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -37,7 +37,6 @@
   "data_types": [
     "氏名",
     "メールアドレス",
-    "その他の配信先情報（調査中）",
     "ID"
   ],
   "related_vendor": "ユミルリンク株式会社",
@@ -55,6 +54,13 @@
       "title": "業務委託先への不正アクセスによる当社お客様情報の漏えいに関するお知らせとお詫び（第二報）",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.sankeiliving.co.jp/news/20261207190716.html",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによる当社お客様情報の漏えいに関するお知らせとお詫び（第三報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-24"
     }
   ],
   "updates": [
@@ -62,6 +68,11 @@
       "date": "2026-11-02",
       "summary": "第二報。Cuenote FCのアドレス帳4冊分が外部に持ち出された可能性。延べ4,812件（メールアドレスのユニーク数4,725件）、メールアドレス・氏名・ID。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "第三報で、アドレス帳4冊分、延べ4,812件の持ち出しを確認したと公表。対象者への個別連絡を開始。",
+      "source_index": 2
     }
   ],
   "notes": "20日には対象外と報告されたが26日に対象の可能性が判明。21日公表の自社サーバー侵害とは経路が異なり、関係は調査中。"

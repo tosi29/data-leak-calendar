@@ -4,38 +4,45 @@
     "name": "サンケイリビング新聞社",
     "sector": "企業・団体"
   },
-  "title": "自社サーバーへの不正アクセスでWeb会員等の個人情報最大約172万件に漏えいの可能性",
-  "summary": "自社サーバーへの不正アクセスでWeb会員等の個人情報最大約172万件に漏えいの可能性。",
+  "title": "自社サーバーへの不正アクセスで会員データベースの個人情報1,352,663件が漏えい",
+  "summary": "Webサイトのシステムにログインするための情報が外部から取得できる状態になっており、悪用されてサーバーに侵入された。会員データベースの氏名・住所・電話番号・勤務先・子どもの生年月日など1,352,663件が漏えいした。",
   "published_on": "2026-10-21",
   "first_published_on": "2026-10-21",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-16",
-  "updated_on": "2026-11-09",
+  "updated_on": "2026-12-22",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
-    "certainty": "unknown",
-    "detail": "運営するWebサイトへの第三者による不正アクセス。10月16日に確認。"
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "外部から取得できる状態だったWebサイトのシステムのログイン情報を悪用した侵入。10月16日に確認。"
   },
   "impact": [
     {
-      "count": 1720000,
+      "count": 1352663,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "リビングWeb・シティリビングWeb・まちっと等のWeb会員（退会者を含む）やアンケートシステム利用者等。重複を含み人数ではない。"
+      "qualifier": "exact",
+      "description": "会員データベースの登録情報。同じ人の重複登録と従業員の情報を含み、人数ではない。"
     }
   ],
   "data_types": [
     "氏名",
     "住所",
     "電話番号",
+    "メールアドレス",
     "生年月日",
     "性別",
-    "メールアドレス",
-    "ハッシュ化されたパスワード"
+    "婚姻状況",
+    "働き方",
+    "子どもの有無",
+    "子どもの生年月日",
+    "勤務先",
+    "ユーザーID",
+    "アカウント",
+    "ブログURL"
   ],
   "related_vendor": null,
   "sources": [
@@ -52,6 +59,13 @@
       "title": "当社サーバーへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第二報）",
       "published_on": "2026-11-09",
       "checked_on": "2026-11-10"
+    },
+    {
+      "url": "https://www.sankeiliving.co.jp/news/20261222095336.html",
+      "type": "official",
+      "title": "当社サーバーへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第三報）",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
     }
   ],
   "updates": [
@@ -59,6 +73,11 @@
       "date": "2026-11-09",
       "summary": "第二報。外部へ漏えいした可能性のある個人情報は最大約172万件（重複・退会者を含む）。業務委託元の団体・企業の事業に関する個人情報も含む。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "第三報で、会員データベースから1,352,663件（重複を含む）が漏えいしたと公表。会員データベースにパスワードは含まれていない。",
+      "source_index": 2
     }
   ],
   "notes": "受託事業の委託元（自治体等）の公表は別記録。Cuenote FC経由の配信先事案（10月30日公表）とは別。カード情報は預かっていない。"

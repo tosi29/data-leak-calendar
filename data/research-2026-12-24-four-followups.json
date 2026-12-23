@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-12-24",
+  "checked_at": "2026-12-24T02:19:11+09:00",
+  "stats": {
+    "baseline_incidents": 6730,
+    "added_incidents": 1,
+    "total_incidents": 6731,
+    "updated_incidents": 3,
+    "baseline_candidates": 127,
+    "resolved_candidates": 1,
+    "excluded_candidates": 1,
+    "pending_candidates": 125
+  },
+  "added_incident_ids": [
+    "cm-93ce2cc8-20261222"
+  ],
+  "updated_incident_ids": [
+    "sankeiliving-server-20261021",
+    "sankeiliving-cuenote-20261030",
+    "cao-okinawa41-20261113"
+  ],
+  "resolved_candidate_ids": [
+    "dec23-886c977f-review"
+  ],
+  "excluded_candidates": [
+    {
+      "candidate": {
+        "id": "nov26b-0e27346ac5-review",
+        "organization": "クオリティソフト",
+        "reported_on": "2026-10-20",
+        "verification": "pending",
+        "reference_url": "https://www.qualitysoft.com/product/update/20261104-6148/",
+        "reviewed_on": "2026-11-29",
+        "checked_urls": [
+          "https://www.qualitysoft.com/product/update/20261104-6148/"
+        ],
+        "note": "2026年11月26日調査：「ISM CloudOne」の脆弱性を悪用した特定顧客への不正アクセスを公表したが、個人情報への影響が記載されていないため保留。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
+      },
+      "reviewed_on": "2026-12-24",
+      "reason": "12月4日の最終報告で、不正アクセスは特定顧客1社の管理端末1台とされ、全顧客データの流出の痕跡は確認されていない。端末内の個人情報への影響は記載がない。",
+      "url": "https://www.qualitysoft.com/product/wqsprdp/wp-content/uploads/2026/12/%E3%80%90%E6%9C%80%E7%B5%82%E5%A0%B1%E5%91%8A%E3%80%91ISM-CloudOne%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%8D%E5%AF%A9%E3%81%AA%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E8%AA%BF%E6%9F%BB%E7%B5%90%E6%9E%9C%E3%81%8A%E3%82%88%E3%81%B3%E5%86%8D%E7%99%BA%E9%98%B2%E6%AD%A2%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E5%A0%B1%E5%91%8A.pdf"
+    }
+  ],
+  "method": [
+    "クオリティソフト、サンケイリビング新聞社、OKINAWA41、高知県の4件について、公式サイトの一覧から公表資料を探し、本文を確認した。"
+  ],
+  "limitations": [
+    "OKINAWA41の5,973人は共同通信の報道による。内閣府の公表資料に人数の記載はない。",
+    "クオリティソフトは個人情報保護委員会へ報告しているが、個人情報の漏えいがあったかは公表資料から判断できない。"
+  ],
+  "report": "docs/research-2026-12-24-four-followups.md",
+  "audit": "data/research-2026-12-24-four-followups.json"
+}
