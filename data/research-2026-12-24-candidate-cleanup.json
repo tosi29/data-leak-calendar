@@ -1,0 +1,111 @@
+{
+  "checked_on": "2026-12-24",
+  "checked_at": "2026-12-24T01:41:46+09:00",
+  "stats": {
+    "baseline_incidents": 6729,
+    "added_incidents": 1,
+    "total_incidents": 6730,
+    "baseline_candidates": 142,
+    "resolved_candidates": 11,
+    "excluded_candidates": 4,
+    "pending_candidates": 127
+  },
+  "added_incident_ids": [
+    "cm-c70a2bda-20260204"
+  ],
+  "resolved_candidate_ids": [
+    "may-review-32651e5fa847",
+    "may-review-c8bd7720149b",
+    "nov20-hi-smarriage-review",
+    "dec04-neos-officebot-review",
+    "dec11-kama-cyberrecords-review",
+    "dec13-mbox-goq-review",
+    "dec13-kaizu-knt-review",
+    "dec13r-pfn-review",
+    "dec23-2104e85e-review",
+    "apr-review-98cb2d5f1d96",
+    "q1-deep-1e79daf4b77a"
+  ],
+  "excluded_candidates": [
+    {
+      "candidate": {
+        "id": "week-nov1-dearcare",
+        "organization": "ディアケア",
+        "reported_on": "2026-10-26",
+        "verification": "pending",
+        "reference_url": "https://dearcare.almediaweb.jp/maintenance/maintenance.html",
+        "note": "2026年11月1日再調査：10月28日の第2報を確認。コード改ざん等を調査しており、自然人の対象・項目と漏えい範囲が未確定。 2026年11月9日再調査：第三報で調査が終了し、個人情報の外部流出は確認されなかったと公表。掲載しない判断。 2026年11月13日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。",
+        "reviewed_on": "2026-11-29",
+        "checked_urls": [
+          "https://dearcare.almediaweb.jp/maintenance/maintenance.html"
+        ]
+      },
+      "reviewed_on": "2026-12-24",
+      "reason": "第三報で個人情報の外部流出は確認されなかったと公表。",
+      "url": "https://dearcare.almediaweb.jp/maintenance/maintenance.html"
+    },
+    {
+      "candidate": {
+        "id": "nov02-tvtokyo-mart-review",
+        "organization": "テレビ東京ダイレクト（テレ東マート）",
+        "reported_on": "2026-11-02",
+        "verification": "pending",
+        "reference_url": "https://www.tv-tokyo.co.jp/kaisha/pdf/20261102.pdf",
+        "reviewed_on": "2026-11-29",
+        "checked_urls": [
+          "https://www.tv-tokyo.co.jp/kaisha/pdf/20261102.pdf",
+          "https://tx-direct.co.jp/pdf/20261102.pdf",
+          "https://www.tv-tokyo.co.jp/kaisha/pdf/20261106.pdf"
+        ],
+        "note": "2026年11月2日調査：公式PDFで不正アクセスと11月2日3時53分のサイト緊急停止を確認。個人情報・カード情報の漏えいは現時点で未確認、影響範囲は調査中。自然人の対象・項目が具体化するまで保留。 2026年11月8日再調査：11月6日の第2報で委託先の調査が完了し、個人情報・カード情報の外部漏えいと不正ログインは確認されなかったと公表。漏えい対象が具体化しないため掲載しない判断を継続。 2026年11月13日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
+      },
+      "reviewed_on": "2026-12-24",
+      "reason": "第2報で個人情報・カード情報の外部漏えいは確認されなかったと公表。",
+      "url": "https://www.tv-tokyo.co.jp/kaisha/pdf/20261106.pdf"
+    },
+    {
+      "candidate": {
+        "id": "nov04-intage-survey-review",
+        "organization": "インテージ（アンケートシステム）",
+        "reported_on": "2026-11-04",
+        "verification": "pending",
+        "reference_url": "https://www.intage.co.jp/news/8967/",
+        "reviewed_on": "2026-11-29",
+        "checked_urls": [
+          "https://www.intage.co.jp/news/8967/",
+          "https://www.intage.co.jp/news/9006/"
+        ],
+        "note": "2026年11月8日調査：アンケートシステムへの不正アクセスとシステム停止を公式に確認。現時点で個人情報・回答データの漏洩は未確認で、影響範囲を調査中。個人情報への影響が具体化するまで保留。 2026年11月9日再調査：11月6日の第2報で、モニター・回答者の個人情報漏えいは発生しておらず、閲覧されたのは調査票のプレビュー画面のみと公表。漏えい対象がないため掲載しない判断。 2026年11月13日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
+      },
+      "reviewed_on": "2026-12-24",
+      "reason": "第2報で個人情報の漏えいは発生していないと公表。",
+      "url": "https://www.intage.co.jp/news/9006/"
+    },
+    {
+      "candidate": {
+        "id": "nov26-daiei-blastmail-review",
+        "organization": "大栄環境（ブラストメール）",
+        "reported_on": "2026-10-22",
+        "verification": "pending",
+        "reference_url": "https://www.dinsgr.co.jp/news/news_no800/index",
+        "reviewed_on": "2026-11-29",
+        "checked_urls": [
+          "https://www.dinsgr.co.jp/news/news_no800/index"
+        ],
+        "note": "2026年11月26日調査：ブラストメールへの不正アクセスに関し、メールマガジン配信先リストの漏えい有無を委託先と調査中と公表。漏えいの有無が未確定のため保留。 2026年11月29日再調査：参照先の再取得と公表索引の照合で、公表日・対象を確定する新しい本文は確認できず継続。"
+      },
+      "reviewed_on": "2026-12-24",
+      "reason": "11月20日の続報で、配信先リストの外部流出を示す痕跡や事実は確認されなかったと公表。",
+      "url": "https://www.dinsgr.co.jp/news/news_no800/index"
+    }
+  ],
+  "method": [
+    "確認待ち全件を掲載済みデータと組織名・出典URLで照合し、参照先を再取得した。"
+  ],
+  "limitations": [
+    "エフワンの第2報と最終報は公式PDFが削除されており、件数と項目は二次情報による。最終報の本文は確認できていない。",
+    "残る確認待ちは参照先を再取得したが、続報の個別検索は一部にとどまる。"
+  ],
+  "report": "docs/research-2026-12-24-candidate-cleanup.md",
+  "audit": "data/research-2026-12-24-candidate-cleanup.json"
+}
