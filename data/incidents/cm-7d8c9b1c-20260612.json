@@ -1,0 +1,49 @@
+{
+  "id": "cm-7d8c9b1c-20260612",
+  "organization": {
+    "name": "鎌倉市（市立小中学校3校）",
+    "sector": "自治体"
+  },
+  "title": "写真販売サービス「はいチーズ！フォト」への不正アクセスで購入者の情報に漏えいのおそれ",
+  "summary": "深沢小学校・大船小学校・玉縄中学校の写真販売に使う「はいチーズ！フォト」で、購入者の情報が漏えいした可能性がある。",
+  "published_on": "2026-06-12",
+  "first_published_on": "2026-06-12",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-04",
+  "detected_on": null,
+  "updated_on": "2026-06-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「はいチーズ！フォト」への外部からの不正アクセス（2026年6月4日18時頃から5日9時頃）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "写真の購入者と送付先（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "団体名（園名・学校名など）"
+  ],
+  "related_vendor": "千株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/20260612.html",
+      "type": "official",
+      "title": "鎌倉市／市立学校における行事写真販売委託先の不正アクセスによる個人情報漏洩の可能性について",
+      "published_on": "2026-06-12",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元の千の公表と対象が重複する。"
+}

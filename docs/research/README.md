@@ -1,5 +1,7 @@
 # 調査記録
 
+- [2026年4〜11月の掲載漏れの洗い直し（12月24日）](../research-2026-12-24-april-november-recheck.md)
+
 - [12月分を中心とする漏れの再点検：漏れ30件・前回更新後の公表22件・確認待ち12件](../research-2026-12-24-december-recheck.md)
 
 - [未確認だった続報4件の調査：新規1件・更新3件](../research-2026-12-24-four-followups.md)

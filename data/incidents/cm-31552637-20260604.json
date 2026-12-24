@@ -1,0 +1,54 @@
+{
+  "id": "cm-31552637-20260604",
+  "organization": {
+    "name": "オムニバス・ジャパン",
+    "sector": "企業・団体"
+  },
+  "title": "ランサムウェア攻撃で映像制作の関係者・従業員の情報に流出の可能性",
+  "summary": "2025年12月9日に確認したランサムウェア攻撃の調査を終え、サーバー1台に保存していた映像制作の関係者・スタッフ・従業員の個人情報が流出した可能性があると公表した。侵入経路は特定できなかった。",
+  "published_on": "2026-06-04",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2025-12-09",
+  "updated_on": "2026-06-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "映像制作の関係者・スタッフ・従業員（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "関係者・従業員の個人情報",
+    "給与データ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.niban.co.jp/topics/20260604_report/",
+      "type": "official",
+      "title": "【重要なお知らせ】ランサムウェアによる不正アクセスに関するご報告",
+      "published_on": "2026-06-04",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/omnibus-japan-cyberattack-final-report-personal-info/",
+      "type": "reference",
+      "title": "オムニバス・ジャパンのランサムウェア 被害 調査完了-関係者と従業員の個人情報流出の恐れ|セキュリティニュースのセキュリティ対策Lab",
+      "published_on": "2026-06-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。初報は2025年12月（二次情報では17日）で収集期間の前のため、個人情報への影響を示した第六報の日付で載せる。"
+}

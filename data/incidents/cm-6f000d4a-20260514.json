@@ -1,0 +1,51 @@
+{
+  "id": "cm-6f000d4a-20260514",
+  "organization": {
+    "name": "ネクステップ",
+    "sector": "企業・団体"
+  },
+  "title": "「いえらぶCLOUD」への不正アクセスで物件探しの顧客情報に流出の可能性",
+  "summary": "不動産業務システム「いえらぶCLOUD」が不正アクセスを受け、登録していた顧客の情報が流出した可能性がある。",
+  "published_on": "2026-05-14",
+  "first_published_on": "2026-05-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-05",
+  "detected_on": null,
+  "updated_on": "2026-05-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "物件探しの顧客（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "希望条件",
+    "やり取りの履歴"
+  ],
+  "related_vendor": "いえらぶGROUP",
+  "sources": [
+    {
+      "url": "https://corp.next-step.co.jp/archives/news/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A",
+      "type": "official",
+      "title": "個人情報の流出に関するお詫びとご報告 - 株式会社ネクステップ",
+      "published_on": "2026-05-14",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元いえらぶGROUPの公表と対象が重複する。"
+}

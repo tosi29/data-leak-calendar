@@ -1,0 +1,49 @@
+{
+  "id": "cm-166aaa63-20260826",
+  "organization": {
+    "name": "長崎労災病院",
+    "sector": "医療・福祉"
+  },
+  "title": "会計窓口で処方箋を別の患者に誤って交付",
+  "summary": "7月31日、会計窓口で患者1名の処方箋を別の患者に渡した。領収書と処方箋を組み合わせる際に氏名を見誤り、氏名の確認も行わなかった。",
+  "published_on": "2026-08-26",
+  "first_published_on": "2026-08-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-07-31",
+  "detected_on": null,
+  "updated_on": "2026-08-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "氏名の見誤りと確認漏れ。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "処方箋の患者"
+    }
+  ],
+  "data_types": [
+    "患者番号",
+    "氏名",
+    "保険情報",
+    "処方内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://nagasakih.johas.go.jp/img/pdf/privacy_breach_apology_report260826.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとご報告 この度、当院におきまして、下記の個人情報漏えいが発生しました。",
+      "published_on": "2026-08-26",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

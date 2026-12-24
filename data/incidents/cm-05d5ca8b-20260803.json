@@ -1,0 +1,46 @@
+{
+  "id": "cm-05d5ca8b-20260803",
+  "organization": {
+    "name": "鈴蘭 ECサイト（ショップサーブ）",
+    "sector": "企業・団体"
+  },
+  "title": "ネットショップの構築に使うEストアー「ショップサーブ」への不正アクセスで購入者の情報が漏えい",
+  "summary": "ECサイトで使う「ショップサーブ」への不正アクセスと顧客情報の漏えいについて知らせた。",
+  "published_on": "2026-08-03",
+  "first_published_on": "2026-08-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-21",
+  "detected_on": null,
+  "updated_on": "2026-08-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「ショップサーブ」の脆弱性を悪用した不正アクセス（2026年5月21日から8月1日）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "オンラインショップの購入者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "購入者の情報"
+  ],
+  "related_vendor": "株式会社Eストアー",
+  "sources": [
+    {
+      "url": "https://www.suzuran-corp.co.jp/E-Store20260803_01.pdf",
+      "type": "official",
+      "title": "【重要】弊社EC サイトで利用する「ショップサーブ」への 不正アクセスおよびお客様情報漏えいに関するお知らせ",
+      "published_on": "2026-08-03",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元の事案（estore-20260801）と対象が重複する。公表日は公式PDFのファイル名の日付による。"
+}

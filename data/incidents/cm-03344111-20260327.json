@@ -1,0 +1,60 @@
+{
+  "id": "cm-03344111-20260327",
+  "organization": {
+    "name": "ホソカワミクロン",
+    "sector": "企業・団体"
+  },
+  "title": "クラウドストレージへの不正侵入で顧客・従業員など1,728件の情報が流出",
+  "summary": "補助的に使うクラウドストレージの1アカウントが不正にログインされ、顧客・取引先257件、従業員（退職者を含む）1,470件、従業員の家族1件の個人データが流出した。",
+  "published_on": "2026-03-27",
+  "first_published_on": "2026-02-03",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2026-02-02",
+  "updated_on": "2026-03-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "漏えいまたは推測されたIDとパスワードで不正にログインされたと考えられる。"
+  },
+  "impact": [
+    {
+      "count": 257,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客・取引先の関係者"
+    },
+    {
+      "count": 1470,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "従業員（退職者を含む）"
+    },
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "従業員の家族（マイナンバーを含む）"
+    }
+  ],
+  "data_types": [
+    "顧客・取引先の個人データ",
+    "従業員の個人データ",
+    "マイナンバー（1件）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.hosokawamicron.co.jp/jp/news/2026/0327.html",
+      "type": "official",
+      "title": "【重要なお知らせ】当社がサイバー攻撃を受けた可能性のある事象について（最終報）",
+      "published_on": "2026-03-27",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。2月3日に初報。初報の本文は確認できず、個人情報の流出を確認できた最終報の日付で載せる。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-7aa9f26c-20260611",
+  "organization": {
+    "name": "八王子市（公立保育所・市立小中学校）",
+    "sector": "自治体"
+  },
+  "title": "写真販売サービス「はいチーズ！フォト」への不正アクセスで購入者の情報に漏えいのおそれ",
+  "summary": "公立保育所と一部の市立小・中学校が使う「はいチーズ！フォト」で、購入者と送付先の情報に漏えいの可能性があると事業者から報告を受けた。",
+  "published_on": "2026-06-11",
+  "first_published_on": "2026-06-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-04",
+  "detected_on": null,
+  "updated_on": "2026-06-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「はいチーズ！フォト」への外部からの不正アクセス（2026年6月4日18時頃から5日9時頃）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "写真の購入者と送付先（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "団体名（園名・学校名など）"
+  ],
+  "related_vendor": "千株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.hachioji.tokyo.jp/kurashi/kosodate/015/001/p037564.html",
+      "type": "official",
+      "title": "インターネット写真販売サービス「はいチーズ！フォト」の情報漏えいについて｜八王子市公式ホームページ",
+      "published_on": "2026-06-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元の千の公表と対象が重複する。公表日は市のニュースリリース一覧の日付。"
+}

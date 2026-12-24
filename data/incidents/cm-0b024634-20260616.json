@@ -1,0 +1,55 @@
+{
+  "id": "cm-0b024634-20260616",
+  "organization": {
+    "name": "中野区（区立学校・幼稚園・保育園）",
+    "sector": "自治体"
+  },
+  "title": "写真販売サービス「はいチーズ！フォト」への不正アクセスで購入者の情報に漏えいのおそれ",
+  "summary": "区立小・中学校6校、幼稚園1園、保育園10園が使う「はいチーズ！フォト」で、購入者と送付先の情報が漏えいした可能性がある。",
+  "published_on": "2026-06-16",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": "2026-06-04",
+  "detected_on": null,
+  "updated_on": "2026-06-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「はいチーズ！フォト」への外部からの不正アクセス（2026年6月4日18時頃から5日9時頃）。"
+  },
+  "impact": [
+    {
+      "count": 17,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "対象の小・中学校、幼稚園、保育園"
+    },
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "写真の購入者と送付先（人数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "団体名（園名・学校名など）"
+  ],
+  "related_vendor": "千株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/oshirase/kuritsu.html",
+      "type": "official",
+      "title": "区立学校・幼稚園・保育園の写真販売サービス会社への不正アクセス事故について",
+      "published_on": "2026-06-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元の千の公表と対象が重複する。6月16日はページの更新日で、初めて公表した日は確認できていない。"
+}

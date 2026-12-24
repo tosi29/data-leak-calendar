@@ -1,0 +1,49 @@
+{
+  "id": "cm-12fa8f94-20260630",
+  "organization": {
+    "name": "守谷市",
+    "sector": "自治体"
+  },
+  "title": "写真販売サービス「はいチーズ！フォト」への不正アクセスで購入者の情報に漏えいのおそれ",
+  "summary": "市内で使う「はいチーズ！フォト」の利用者情報の一部が漏えいしたと公表した。6月30日時点で二次被害は確認されていない。",
+  "published_on": "2026-06-30",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": "2026-06-04",
+  "detected_on": null,
+  "updated_on": "2026-06-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「はいチーズ！フォト」への外部からの不正アクセス（2026年6月4日18時頃から5日9時頃）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "写真の購入者と送付先（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "団体名（園名・学校名など）"
+  ],
+  "related_vendor": "千株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.moriya.ibaraki.jp/shisei/mayor/1005615/1011924/1012298.html",
+      "type": "official",
+      "title": "写真販売サービス「はいチーズ！フォト」利用者情報の一部漏えいに関するご報告｜守谷市公式サイト｜Moriya City",
+      "published_on": "2026-06-30",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元の千の公表と対象が重複する。6月30日はページの更新日で、初めて公表した日は確認できていない。"
+}

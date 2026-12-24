@@ -11,25 +11,26 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-26",
+  "updated_on": "2026-12-24",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
-    "detail": "第三者による不正アクセス。具体的な侵入手口は未特定。",
-    "certainty": "unknown"
+    "category": "credentials",
+    "detail": "盗まれた認証情報によるなりすましと、システムの認可制御の脆弱性。",
+    "certainty": "confirmed"
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象規模は未公表。"
+      "count": 26,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "承継した物件に関わる対象者（承継元の89名分の内数）"
     }
   ],
   "data_types": [
-    "賃貸管理業務の顧客情報（対象・項目は調査中）"
+    "氏名",
+    "電話番号"
   ],
   "related_vendor": "いえらぶGROUP",
   "sources": [
@@ -39,9 +40,22 @@
       "type": "official",
       "published_on": "2026-04-13",
       "checked_on": "2026-10-26"
+    },
+    {
+      "url": "https://teikokufudosan.jp/news/2819/",
+      "type": "official",
+      "title": "当社が利用するクラウドサービスにおける不正アクセスに関するお知らせ（第二報）",
+      "published_on": "2026-05-12",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-05-12",
+      "summary": "帝国不動産（5月1日に社名変更）として第二報を公表。承継後に管理したデータの流出は確認されていない。承継元エー・ディー・ワークスの89名分の氏名・電話番号に流出の可能性があり、承継した物件に関わる26名分を含む。",
+      "source_index": 1
+    }
+  ],
   "notes": "ADワークスから承継した業務に関する公表。別組織の記録とは対象が重複する可能性がある。",
   "vendors": [
     {

@@ -1,0 +1,47 @@
+{
+  "id": "cm-3fd93576-20260724",
+  "organization": {
+    "name": "大川精螺工業",
+    "sector": "企業・団体"
+  },
+  "title": "ランサムウェア攻撃で採用応募者・従業員・退職者などの情報に漏えいの可能性",
+  "summary": "5月17日にサーバーへの不正アクセスの痕跡を確認した。VPNから侵入され、管理者アカウントが不正に使われた。採用応募者・従業員・退職者などの個人情報の一部が漏えいした可能性がある。",
+  "published_on": "2026-07-24",
+  "first_published_on": "2026-05-21",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2026-05-17",
+  "updated_on": "2026-07-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "VPNから侵入され、管理者アカウントを不正に使われた。認証情報を得た手口は特定されていない。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "採用応募者・従業員・退職者など（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "採用応募者の個人情報",
+    "従業員・退職者の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.okawaseira.co.jp/news/post-317/",
+      "type": "official",
+      "title": "不正アクセス（ランサムウェアによる攻撃）に関するお知らせとお詫び（第2報）｜お知らせ｜大川精螺工業株式会社",
+      "published_on": "2026-07-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。5月21日の第1報は本文を確認できず、個人情報への影響を確認できた第2報の日付で載せる。"
+}

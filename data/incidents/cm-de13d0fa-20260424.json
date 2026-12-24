@@ -1,0 +1,70 @@
+{
+  "id": "cm-de13d0fa-20260424",
+  "organization": {
+    "name": "FJネクストホールディングス",
+    "sector": "企業・団体"
+  },
+  "title": "「いえらぶCLOUD」への不正アクセスで部屋探しの顧客情報が流出",
+  "summary": "グループ会社が賃貸仲介で使う「いえらぶCLOUD」が不正アクセスを受けた。4月24日に流出の可能性を公表し、5月1日に顧客情報の一部の流出を確認したと公表した。",
+  "published_on": "2026-04-24",
+  "first_published_on": "2026-04-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-05",
+  "detected_on": null,
+  "updated_on": "2026-05-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "部屋探しの顧客（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "家族構成",
+    "性別",
+    "年齢",
+    "生年月日",
+    "職業",
+    "年収",
+    "希望条件",
+    "やり取りの履歴"
+  ],
+  "related_vendor": "いえらぶGROUP",
+  "sources": [
+    {
+      "url": "https://www.fjnext-hd.co.jp/news/notice/info/4639.html",
+      "type": "official",
+      "title": "弊社グループ会社が利用する外部クラウドサービスへの不正アクセスについて｜お知らせ｜PR・お知らせ｜ニュースリリース｜ガーラマンションシリーズのFJネクストホールディングス｜新築分譲マンション、マンション投資・経営",
+      "published_on": "2026-04-24",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.fjnext-hd.co.jp/news/notice/info/4642.html",
+      "type": "official",
+      "title": "弊社グループ会社が利用する外部クラウドサービスへの不正アクセスについて（続報）｜お知らせ｜PR・お知らせ｜ニュースリリース｜ガーラマンションシリーズのFJネクストホールディングス｜新築分譲マンション、マンション投資・経営",
+      "published_on": "2026-05-01",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-05-01",
+      "summary": "提供元の4月30日付の報告書を受け、顧客情報の一部の流出を確認したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": "検索経由で本文を確認。提供元いえらぶGROUPの公表と対象が重複する。"
+}

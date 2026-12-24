@@ -1,0 +1,46 @@
+{
+  "id": "cm-ca4cb65d-20260515",
+  "organization": {
+    "name": "東北学院大学",
+    "sector": "教育・研究"
+  },
+  "title": "公開講座の案内メールで登録者628名のアドレスが見える状態に",
+  "summary": "5月8日に送った公開講座の案内メールで、宛先欄（To）に登録者628名のメールアドレスを入れて送信した。",
+  "published_on": "2026-05-15",
+  "first_published_on": "2026-05-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-08",
+  "detected_on": null,
+  "updated_on": "2026-05-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先欄（To）に全員のアドレスを入れて送信した。"
+  },
+  "impact": [
+    {
+      "count": 628,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "公開講座の案内の登録者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tohoku-gakuin.ac.jp/info/top/260515-1.html",
+      "type": "official",
+      "title": "メールの誤送信による個人情報の漏えいについて（お詫びとご報告）",
+      "published_on": "2026-05-15",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

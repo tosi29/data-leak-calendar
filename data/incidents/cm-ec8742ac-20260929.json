@@ -1,0 +1,64 @@
+{
+  "id": "cm-ec8742ac-20260929",
+  "organization": {
+    "name": "東京ガス山梨（両毛システムズ事案）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先の両毛システムズへの不正アクセスで約3,800件の顧客情報に漏えいの可能性",
+  "summary": "委託先の両毛システムズの社内ネットワークが不正アクセスを受け、顧客情報の一部が漏えいした可能性がある。10月16日の第二報で約770件を追加し、合計は約3,800件となった。",
+  "published_on": "2026-09-29",
+  "first_published_on": "2026-09-29",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3800,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "漏えいの可能性がある顧客情報（第二報時点の合計）"
+    },
+    {
+      "count": 770,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "第二報で追加した分（合計の内数）"
+    }
+  ],
+  "data_types": [
+    "料金番号",
+    "お客さま番号",
+    "住所",
+    "氏名",
+    "電話番号",
+    "メータ情報",
+    "口座情報（2件）"
+  ],
+  "related_vendor": "両毛システムズ",
+  "sources": [
+    {
+      "url": "https://www.tgyn.co.jp/topics/2026/post_95.html",
+      "type": "official",
+      "title": "（第二報）業務委託先企業への「不正アクセスによるお客さま情報漏洩の可能性」についてのお詫びとお知らせ｜お知らせ｜東京ガス山梨",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-10-16",
+      "summary": "約770件を追加し、合計が約3,800件になったと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": "検索経由で本文を確認。9月29日の第一報は本文を確認できず、公表日は第二報の記載による。提供元の両毛システムズの公表と対象が重複する。"
+}

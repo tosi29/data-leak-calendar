@@ -1,0 +1,49 @@
+{
+  "id": "cm-73d0477c-20260401",
+  "organization": {
+    "name": "ふるさと回帰・移住交流推進機構（JOIN-FURUSATO）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先マイナビのクラウドへの不正アクセスでJOINフェア出展者の情報に流出の可能性",
+  "summary": "委託先マイナビが使うクラウドサービスが不正アクセスを受け、2024年度のJOINフェアに出展した64団体の担当者情報が流出した可能性がある。",
+  "published_on": "2026-04-01",
+  "first_published_on": "2026-04-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-04-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 64,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "2024年度JOINフェアの出展団体"
+    }
+  ],
+  "data_types": [
+    "団体名",
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "マイナビ",
+  "sources": [
+    {
+      "url": "https://www.iju-join.jp/news/11545.html",
+      "type": "official",
+      "title": "【重要】JOINフェア出展者情報の流出の可能性について|ニッポン移住・交流ナビ JOIN",
+      "published_on": "2026-04-01",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。マイナビ本体の公表と対象が重複する。"
+}

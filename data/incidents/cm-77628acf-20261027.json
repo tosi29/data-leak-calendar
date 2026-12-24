@@ -1,0 +1,46 @@
+{
+  "id": "cm-77628acf-20261027",
+  "organization": {
+    "name": "ペリカン石鹸（ショップサーブ）",
+    "sector": "企業・団体"
+  },
+  "title": "ネットショップの構築に使うEストアー「ショップサーブ」への不正アクセスで購入者の情報が漏えい",
+  "summary": "過去にオンラインショップの構築に使った「ショップサーブ」への不正アクセスで、利用者の情報の一部が外部に漏えいした。提供元にデータの完全な削除を求めている。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-21",
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「ショップサーブ」の脆弱性を悪用した不正アクセス（2026年5月21日から8月1日）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "オンラインショップの購入者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "購入者の情報の一部"
+  ],
+  "related_vendor": "株式会社Eストアー",
+  "sources": [
+    {
+      "url": "https://www.pelicansoap.co.jp/topics/839",
+      "type": "official",
+      "title": "Eストアー『ショップサーブ』への不正アクセスによる個人情報漏えいに関するお詫びとお願い（トピックス）",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。提供元の事案（estore-20260801）と対象が重複する。"
+}
