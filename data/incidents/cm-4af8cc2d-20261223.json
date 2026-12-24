@@ -1,0 +1,53 @@
+{
+  "id": "cm-4af8cc2d-20261223",
+  "organization": {
+    "name": "厚生労働省（キャリア形成・リスキリング推進事業）",
+    "sector": "国・公的機関"
+  },
+  "title": "メール送信ツールへの不正アクセスでジョブ・カードなど285名分に漏えいのおそれ",
+  "summary": "パソナに委託する事業で使うデジタルアーツのメール送信ツールが不正アクセスを受け、キャリアコンサルティングで扱ったジョブ・カードなど285名分に漏えいのおそれがある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 285,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ジョブ・カードなどの対象者"
+    }
+  ],
+  "data_types": [
+    "ジョブ・カードの記載事項"
+  ],
+  "related_vendor": "パソナ／デジタルアーツ",
+  "sources": [
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78189.html",
+      "type": "official",
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて｜厚生労働省",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://carigaku.mhlw.go.jp/255749",
+      "type": "official",
+      "title": "メール送信ツールにおける不正アクセスによる個人情報の漏えいのおそれについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

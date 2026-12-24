@@ -1,0 +1,51 @@
+{
+  "id": "cm-18de5c8a-20261221",
+  "organization": {
+    "name": "高松市（介護事業者向け研修会）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで研修の申込情報最大113件に漏えいのおそれ",
+  "summary": "市が介護労働安定センター香川支部に委託した10月の研修会の申込システムが不正アクセスを受け、介護サービス事業所の申込者の氏名・役職・連絡先などに漏えいのおそれがある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 113,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "研修会の申込情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "役職・職種",
+    "法人名・事業所名",
+    "メールアドレス",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": "介護労働安定センター／鈴与シンワート（リザエン）",
+  "sources": [
+    {
+      "url": "https://news.ksb.co.jp/article/17150076",
+      "type": "news",
+      "title": "高松市主催の研修会の申し込みシステムに不正アクセス 個人情報が漏えいか",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "市の公表文は未確認で、報道に基づく。"
+}

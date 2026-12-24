@@ -1,0 +1,49 @@
+{
+  "id": "cm-6379874f-20261218",
+  "organization": {
+    "name": "香川県（介護職員向けセミナー）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスでセミナーの申込情報最大123件に漏えいの可能性",
+  "summary": "県が実施する介護職員向けセミナー・研修の申込システムが不正アクセスを受け、申込者の氏名・住所・事業所名・役職などに漏えいの可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 123,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "申込情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "事業所名",
+    "役職・職種"
+  ],
+  "related_vendor": "介護労働安定センター／鈴与シンワート（リザエン）",
+  "sources": [
+    {
+      "url": "https://news.ksb.co.jp/article/17144412",
+      "type": "news",
+      "title": "香川県実施のセミナー 申し込みのシステムに不正アクセス 個人情報が漏えいか",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "県の公表文は未確認で、報道に基づく。"
+}

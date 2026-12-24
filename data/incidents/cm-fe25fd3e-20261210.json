@@ -1,0 +1,52 @@
+{
+  "id": "cm-fe25fd3e-20261210",
+  "organization": {
+    "name": "富士屋ホテルズ＆リゾーツ",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "富士屋ホテル、湯本富士屋ホテル、箱根ホテル、富士ビューホテルなど7施設のフォームに使うシステムが不正アクセスを受け、利用者の情報に漏えいの可能性がある。通常の宿泊予約とカード情報への影響はない。",
+  "published_on": "2026-12-10",
+  "first_published_on": "2026-12-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "フォームの利用者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "利用日時",
+    "部屋番号",
+    "フォームの回答内容"
+  ],
+  "related_vendor": "アクティバリューズ（talkappi）",
+  "sources": [
+    {
+      "url": "https://www.fujiyahotel.co.jp/news/2026/20261210.html",
+      "type": "official",
+      "title": "システム運営会社への不正アクセスについて",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。公表日はURLの日付による。"
+}

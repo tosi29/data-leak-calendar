@@ -1,0 +1,47 @@
+{
+  "id": "cm-11d186b2-20261223",
+  "organization": {
+    "name": "じゃんぱら（委託先の開発環境）",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託先を経由した不正アクセスで顧客と従業員の情報780,673件が漏えい",
+  "summary": "業務委託先の開発環境が12月11日に侵入を受け、同14日に発覚した。顧客と従業員の個人情報計780,673件が外部に漏えいした。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-11",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 780673,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客と従業員の個人情報"
+    }
+  ],
+  "data_types": [
+    "顧客情報",
+    "従業員情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html",
+      "type": "news",
+      "title": "じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで - AKIBA PC Hotline!",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公式の公表文は未確認で、報道に基づく。12月4日・17日公表の2件とは別件。"
+}

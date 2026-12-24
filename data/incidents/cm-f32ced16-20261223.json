@@ -1,0 +1,60 @@
+{
+  "id": "cm-f32ced16-20261223",
+  "organization": {
+    "name": "北島町（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで返礼品の送り状の情報164件に流出の可能性",
+  "summary": "配送を委託する佐川急便の「お荷物問い合わせサービス」が不正アクセスを受け、6月21日から9月30日までの返礼品の送り状に含まれる氏名・住所・電話番号に流出の可能性がある。カード情報やパスワードは対象外。実際の流出は確認されていない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-30",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 164,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象の送付件数"
+    },
+    {
+      "count": 155,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "配送先"
+    },
+    {
+      "count": 13,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "依頼主"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.town.kitajima.lg.jp/docs/6668010.html",
+      "type": "official",
+      "title": "佐川急便株式会社への不正アクセスによる個人情報流出の可能性に伴う注意喚起 - 北島町",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

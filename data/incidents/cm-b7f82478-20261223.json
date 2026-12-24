@@ -1,0 +1,49 @@
+{
+  "id": "cm-b7f82478-20261223",
+  "organization": {
+    "name": "バンダイナムコエンターテインメント（ミリシタ）",
+    "sector": "企業・団体"
+  },
+  "title": "「ミリシタ」の開発環境への不正アクセスで最大約50万アカウントの購入履歴などに漏えいの可能性",
+  "summary": "「アイドルマスター ミリオンライブ！シアターデイズ」の開発環境が不正アクセスを受け、購入履歴・IPアドレス・端末の識別情報などに漏えいの可能性がある。氏名・住所・パスワード・カード番号は対象外。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 500000,
+      "unit": "accounts",
+      "qualifier": "maximum_approximate",
+      "description": "影響を受けたアカウント"
+    }
+  ],
+  "data_types": [
+    "購入履歴",
+    "IPアドレス",
+    "端末識別情報",
+    "アカウント識別番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
+      "type": "news",
+      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など - ITmedia NEWS",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公式の公表文は未確認で、報道に基づく。"
+}

@@ -4,14 +4,14 @@
     "name": "東日本旅客鉄道（えきねっと）",
     "sector": "企業・団体"
   },
-  "title": "「えきねっと」への不正アクセスで13,336人分のJRE IDが漏えい",
+  "title": "「えきねっと」への不正アクセスでJRE ID 13,336人分と追加の2,022人分が漏えい",
   "summary": "「えきねっと」への不正なアクセスで、JRE ID（メールアドレスまたは利用者が設定した文字列）が漏えいした。氏名・住所・カード情報・パスワードの漏えいは確認されていない。",
   "published_on": "2026-12-18",
   "first_published_on": "2026-12-18",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-23",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -26,6 +26,12 @@
       "unit": "people",
       "qualifier": "exact",
       "description": "JRE IDが漏えいした利用者"
+    },
+    {
+      "count": 2022,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "12月23日に追加で公表した利用者（重複の有無は公表なし）"
     }
   ],
   "data_types": [
@@ -47,8 +53,21 @@
       "title": "「JRE ID 漏えい」その後について（JRE ID によるログイン再開）",
       "published_on": "2026-12-18",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
+      "type": "official",
+      "title": "JRE ID漏えいの発生について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "18日の公表とは異なる手法の攻撃で、新たに2,022人分のJRE IDが漏えいしたと公表。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

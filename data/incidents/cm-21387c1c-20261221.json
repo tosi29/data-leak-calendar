@@ -1,0 +1,52 @@
+{
+  "id": "cm-21387c1c-20261221",
+  "organization": {
+    "name": "高松市（放課後児童クラブ）",
+    "sector": "自治体"
+  },
+  "title": "「Gakken ID」への不正アクセスで放課後児童クラブの保護者の情報に漏えいの可能性",
+  "summary": "放課後児童クラブの連絡アプリのログインに使う「Gakken ID」が不正アクセスを受け、登録者の氏名・住所・連絡先などに漏えいの可能性がある。アプリ内の児童の情報や連絡帳などの漏えいは確認されていない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "Gakken IDを利用する保護者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "Gakken ID",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "学研プロダクツサポート（Gakken ID）",
+  "sources": [
+    {
+      "url": "https://news.ksb.co.jp/article/17150205",
+      "type": "news",
+      "title": "高松市の放課後児童クラブ利用者の個人情報が漏えいか 「Gakken ID」への不正アクセスで",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "市の公表文は未確認で、報道に基づく。"
+}

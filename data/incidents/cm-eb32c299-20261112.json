@@ -1,0 +1,50 @@
+{
+  "id": "cm-eb32c299-20261112",
+  "organization": {
+    "name": "松田母子クリニック",
+    "sector": "医療・福祉"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで利用者の情報が漏えい",
+  "summary": "予約システム「アットリンク」が不正アクセスを受け、登録した利用者の個人情報が漏えいしたと運営会社から報告を受けた。診療内容は含まれない。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "アットリンクの利用者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "誕生月日",
+    "アプリ・WEB予約のログインID",
+    "アプリ・WEB予約のパスワード"
+  ],
+  "related_vendor": "メドレー（アットリンク）",
+  "sources": [
+    {
+      "url": "https://www.matsuda-pc.jp/info/%E3%82%A2%E3%83%83%E3%83%88%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F/",
+      "type": "official",
+      "title": "アットリンクへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。公表日はサイトの一覧の表示による。本文の日付は12月2日。"
+}

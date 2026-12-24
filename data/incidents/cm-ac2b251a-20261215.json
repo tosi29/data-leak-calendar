@@ -1,0 +1,48 @@
+{
+  "id": "cm-ac2b251a-20261215",
+  "organization": {
+    "name": "プチバトージャパン",
+    "sector": "企業・団体"
+  },
+  "title": "レビューサービス「Yotpo」への不正アクセスで顧客情報211,897件に漏えいの可能性",
+  "summary": "通販サイトで使うYotpoのシステムが不正アクセスを受け、顧客のメールアドレス・氏名・電話番号に漏えいの可能性がある。決済情報やパスワードは含まれず、対象者には12月15日以降に個別に連絡した。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 211897,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいの可能性がある顧客情報"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": "Yotpo",
+  "sources": [
+    {
+      "url": "https://www.petit-bateau.co.jp/pages/info20261213",
+      "type": "official",
+      "title": "「Yotpo」への不正アクセスに伴う情報漏えいに関するお知らせ｜子ども服・キッズ服の通販",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cm-e521b2e7-20261222",
+  "organization": {
+    "name": "日本トレカセンター",
+    "sector": "企業・団体"
+  },
+  "title": "オリパサービスへの不正アクセスで会員情報1,638件に閲覧の可能性",
+  "summary": "オンラインオリパのサービスが不正アクセスを受け、会員情報1,638件が閲覧された可能性がある。うち10件で会員情報の書き換えを確認した。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1638,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧された可能性がある会員情報"
+    },
+    {
+      "count": 10,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "書き換えを確認した会員情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "コイン残高",
+    "外部サービスの連携ID",
+    "発送履歴",
+    "課金履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/japan-toreca-data-breach-1638-20261222/",
+      "type": "reference",
+      "title": "日本トレカセンター、不正アクセスで個人情報漏洩を確認 個人情報1,638件に閲覧の恐れ、10件で会員情報改ざん|情報漏洩のニュース-セキュリティ対策Lab",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公式の公表文は未確認で、二次情報に基づく。"
+}

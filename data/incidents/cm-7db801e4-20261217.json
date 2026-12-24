@@ -1,0 +1,50 @@
+{
+  "id": "cm-7db801e4-20261217",
+  "organization": {
+    "name": "フレステップ",
+    "sector": "企業・団体"
+  },
+  "title": "介護ソフト「Care-wing」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "介護記録に使うロジックの「Care-wing」が不正アクセスを受け、登録した利用者の個人情報の一部が漏えいした可能性がある。病歴や要介護度、介護記録の漏えいは確認されていない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-30",
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "Care-wingに登録した利用者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ロジック（Care-wing）",
+  "sources": [
+    {
+      "url": "https://furestep.com/important-news/privacy-notice-20261217/",
+      "type": "official",
+      "title": "介護記録システムに関する個人情報漏えいのお詫びとお知らせ - 「介護・福祉関連事業」東大阪市の株式会社フレステップ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

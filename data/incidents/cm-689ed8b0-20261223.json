@@ -1,0 +1,53 @@
+{
+  "id": "cm-689ed8b0-20261223",
+  "organization": {
+    "name": "群馬県教育委員会（桐生工業高校）",
+    "sector": "自治体"
+  },
+  "title": "グループチャットの設定で生徒と保護者の氏名・電話番号が外部から閲覧可能に",
+  "summary": "桐生工業高校の教員が修学旅行の引率用に作ったグループチャットで、2年生145人と保護者410人の氏名と電話番号が外部から閲覧できる状態になった。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-02",
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "suspected",
+    "detail": "修学旅行の引率用グループチャットの公開範囲の設定。"
+  },
+  "impact": [
+    {
+      "count": 145,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "2年生の生徒"
+    },
+    {
+      "count": 410,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "保護者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fmgunma.com/fmgnews/?p=13080",
+      "type": "news",
+      "title": "FM GUNMA NEWS県立高校で個人情報漏洩相次ぐ 複数人によるチェック徹底などで再発防止へ 県教委",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "県教育委員会の公表文は未確認で、報道に基づく。"
+}

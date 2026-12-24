@@ -1,0 +1,50 @@
+{
+  "id": "cm-911fa90c-20261218",
+  "organization": {
+    "name": "国立市社会福祉協議会",
+    "sector": "企業・団体"
+  },
+  "title": "介護ソフト「Care-wing」への不正アクセスで利用者の情報が一部漏えい",
+  "summary": "介護記録に使うロジックの「Care-wing」が不正アクセスを受け、登録した利用者の個人情報の一部が漏えいした。病歴や要介護度、介護記録の漏えいは確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-30",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "Care-wingに登録した利用者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ロジック（Care-wing）",
+  "sources": [
+    {
+      "url": "https://www.kunitachi-csw.tokyo/2026/12/7848/",
+      "type": "official",
+      "title": "【お詫びとお知らせ】本会ヘルパーステーションが利用する介護ソフトにおける個人情報漏えいについて ｜ 国立市社会福祉協議会",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

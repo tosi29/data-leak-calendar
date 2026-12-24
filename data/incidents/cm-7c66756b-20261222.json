@@ -1,0 +1,54 @@
+{
+  "id": "cm-7c66756b-20261222",
+  "organization": {
+    "name": "母子衛生研究会",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで副読本・配布教材の送り状の情報最大898件に流出の可能性",
+  "summary": "配送を委託する佐川急便の「お荷物問い合わせサービス」が不正アクセスを受け、6月21日から9月30日までの副読本・配布教材の送り状に含まれる氏名・住所・電話番号に流出の可能性がある。カード情報やパスワードは対象外。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-30",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 898,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "対象の区分の一方"
+    },
+    {
+      "count": 150,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "対象のもう一方の区分"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.mcfh.or.jp/assets/pdf/aboutus/pdf/20261223_Sagawa_SecurityNotice.pdf",
+      "type": "official",
+      "title": "母子健康手帳副読本プレゼント・こんにちは赤ちゃん事業配布教材 における佐川急便による個人情報漏洩可能性のお知らせ 2026年12月22日",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。公表文は副読本プレゼントと配布教材の2区分で件数を示す。どちらの区分の件数かは確認できていない。"
+}

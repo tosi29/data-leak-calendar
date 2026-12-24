@@ -1,0 +1,63 @@
+{
+  "id": "cm-620002fb-20261223",
+  "organization": {
+    "name": "アクセア（WEB入稿システム）",
+    "sector": "企業・団体"
+  },
+  "title": "「WEB入稿システム」への不正アクセスで顧客198人と従業員等の情報に漏えいのおそれ",
+  "summary": "印刷の入稿システムへの不正アクセスを12月17日に検知した。顧客198人の氏名・住所・請求先などと、従業員等のログインIDとハッシュ化されたパスワードに漏えいのおそれがある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 198,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客"
+    },
+    {
+      "count": 782,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "従業員等（二次情報による）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "請求先",
+    "ログインID",
+    "ハッシュ化されたパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.accea.co.jp/news/14582",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ｜オンデマンド印刷のアクセア",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/accea-web-upload-data-breach-risk-202612/",
+      "type": "reference",
+      "title": "印刷サービスのアクセア WEB入稿システムにサイバー攻撃、顧客と従業員の個人情報漏洩の恐れ ハッシュ化パスワードも対象|情報漏洩のニュース-セキュリティ対策Lab",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

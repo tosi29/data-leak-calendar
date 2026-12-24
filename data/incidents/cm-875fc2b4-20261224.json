@@ -1,0 +1,46 @@
+{
+  "id": "cm-875fc2b4-20261224",
+  "organization": {
+    "name": "JKA（KEIRIN.JP・競輪公式投票CTC）",
+    "sector": "企業・団体"
+  },
+  "title": "競輪の車両情報システムへの不正アクセスで投票会員の情報に漏えいの可能性",
+  "summary": "競輪の基幹となる車両情報システムの一部サーバーが不正アクセスを受け、「競輪公式投票CTC」の会員の顧客情報に漏えいの可能性がある。24日の全開催を中止し、KEIRIN.JPも停止した。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "競輪公式投票CTCの会員（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.techno-edge.net/article/2026/12/24/6138.html",
+      "type": "news",
+      "title": "競輪、不正アクセスで12月24日の全8開催を中止、公式サイト「KEIRIN.JP」も停止 投票会員の顧客情報が漏えいの可能性",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公式の公表文は未確認で、報道に基づく。範囲は調査中。"
+}

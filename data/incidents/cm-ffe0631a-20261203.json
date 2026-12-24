@@ -1,0 +1,46 @@
+{
+  "id": "cm-ffe0631a-20261203",
+  "organization": {
+    "name": "北海道消化器科病院",
+    "sector": "医療・福祉"
+  },
+  "title": "予約受付に使う「Hospital Manager」への不正アクセスでWeb予約した患者の情報が一部漏えい",
+  "summary": "Web予約システム「Hospital Manager」が不正アクセスを受け、7月21日以降にWeb予約を利用した患者の情報に漏えいがあったと運営会社から報告を受けた。電子カルテなど院内のシステムは対象外。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "2026年7月21日以降のWeb予約の利用者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "予約情報"
+  ],
+  "related_vendor": "メディカルノート（Hospital Manager）",
+  "sources": [
+    {
+      "url": "https://www.hgh.or.jp/news/patients/web%E4%BA%88%E7%B4%84%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Chospital-manager%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/",
+      "type": "official",
+      "title": "Web予約システム「Hospital Manager」への不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

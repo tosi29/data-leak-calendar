@@ -1,0 +1,112 @@
+{
+  "checked_on": "2026-12-24",
+  "checked_at": "2026-12-24T12:58:53+09:00",
+  "coverage_start": "2026-10-21",
+  "coverage_end": "2026-12-24",
+  "stats": {
+    "baseline_incidents": 6731,
+    "added_incidents": 52,
+    "total_incidents": 6783,
+    "updated_incidents": 1,
+    "baseline_candidates": 125,
+    "new_candidates": 12,
+    "resolved_candidates": 2,
+    "pending_candidates": 135
+  },
+  "added_incident_ids": [
+    "cm-31dddab5-20261102",
+    "cm-4db266a9-20261116",
+    "cm-7f31283a-20261114",
+    "cm-f48cd276-20261117",
+    "cm-afcaee56-20261203",
+    "cm-ffe0631a-20261203",
+    "cm-02be8cf0-20261204",
+    "cm-b3530895-20261208",
+    "cm-d6976a3f-20261208",
+    "cm-cb6384b1-20261211",
+    "cm-a2a6045e-20261211",
+    "cm-7db801e4-20261217",
+    "cm-17032380-20261218",
+    "cm-911fa90c-20261218",
+    "cm-087a3f84-20261210",
+    "cm-1b3cb00c-20261221",
+    "cm-ac2b251a-20261215",
+    "cm-d93f993c-20261219",
+    "cm-21387c1c-20261221",
+    "cm-7dbd47f1-20261217",
+    "cm-18de5c8a-20261221",
+    "cm-6379874f-20261218",
+    "cm-4233bde0-20261221",
+    "cm-fe25fd3e-20261210",
+    "cm-66b86a63-20261222",
+    "cm-7c66756b-20261222",
+    "cm-2d7cabfe-20261026",
+    "cm-2c77a18a-20261021",
+    "cm-0fd6a8e0-20261023",
+    "cm-eb32c299-20261112",
+    "cm-f32ced16-20261223",
+    "cm-b8a2676c-20261224",
+    "cm-7a30f5f3-20261223",
+    "cm-a5815763-20261223",
+    "cm-9ea1c504-20261223",
+    "cm-356b460c-20261223",
+    "cm-c8366b21-20261223",
+    "cm-db5cd7b4-20261224",
+    "cm-f5092a4f-20261223",
+    "cm-231ef705-20261223",
+    "cm-5a8c5274-20261223",
+    "cm-84289466-20261223",
+    "cm-11d186b2-20261223",
+    "cm-875fc2b4-20261224",
+    "cm-664d9d1b-20261223",
+    "cm-b7f82478-20261223",
+    "cm-65b78028-20261223",
+    "cm-689ed8b0-20261223",
+    "cm-b7d71adb-20261223",
+    "cm-4af8cc2d-20261223",
+    "cm-e521b2e7-20261222",
+    "cm-620002fb-20261223"
+  ],
+  "updated_incident_ids": [
+    "cm-bfa622f5-20261218"
+  ],
+  "new_candidate_ids": [
+    "dec24b-8b9c7abc-review",
+    "dec24b-59b2baf1-review",
+    "dec24b-2dc7799c-review",
+    "dec24b-2cfd53bd-review",
+    "dec24b-ef037d46-review",
+    "dec24b-58e7a33c-review",
+    "dec24b-bafa5fab-review",
+    "dec24b-0e84b727-review",
+    "dec24b-0cb1f3a8-review",
+    "dec24b-a76f85fc-review",
+    "dec24b-85b5a064-review",
+    "dec24b-1ea60a11-review"
+  ],
+  "resolved_candidate_ids": [
+    "dec24-77d9caa6-review",
+    "dec24-3310c312-review"
+  ],
+  "excluded": [
+    {
+      "organization": "日本数学検定協会",
+      "reason": "個人情報を読み取った形跡はないと公表",
+      "url": "https://www.su-gaku.net/"
+    },
+    {
+      "organization": "東大和市（i-FILTER@Cloud）",
+      "reason": "個人を特定できる情報は含まれないと公表",
+      "url": "https://www.city.higashiyamato.lg.jp/"
+    }
+  ],
+  "method": [
+    "委託先・提供元の事故（Care-wing、佐川急便、Hospital Manager、Confit、Gakken ID、リザエン、talkappi、teket、Yotpo、アットリンク）から、影響を公表した利用組織を検索で逆引きした。",
+    "掲載済みの組織名・タイトル・出典URLと照合し、掲載のないものだけを追加した。"
+  ],
+  "limitations": [
+    "出典の本文は検索経由で確認し、ページへの直接の接続はしていない。",
+    "影響を受けた組織が多い提供元では、件数のない小規模な告知が残る。アットリンクは浅草橋レディースクリニック、岡村産科婦人科、むらたレディースクリニック、ヒルズレディースクリニックなどの告知を見つけたが、公表日を確認しておらず未掲載。"
+  ],
+  "report": "docs/research-2026-12-24-december-recheck.md"
+}

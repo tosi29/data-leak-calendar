@@ -1,0 +1,46 @@
+{
+  "id": "cm-31dddab5-20261102",
+  "organization": {
+    "name": "ジャパンデンタル",
+    "sector": "企業・団体"
+  },
+  "title": "他の顧客の情報を含むファイルを誤って添付してメールを送信",
+  "summary": "一部の顧客へのメールに、他の顧客の情報を含むファイルを誤って添付して送信した。10月26日の送信を同29日に確認した。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-26",
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールへのファイルの誤添付。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "誤添付したファイルに含まれる顧客（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.japandental.co.jp/info/2964",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

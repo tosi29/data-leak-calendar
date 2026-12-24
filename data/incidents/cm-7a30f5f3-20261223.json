@@ -1,0 +1,48 @@
+{
+  "id": "cm-7a30f5f3-20261223",
+  "organization": {
+    "name": "宮崎県（100歳の贈呈品）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで百歳の高齢者への贈呈品の送り状の情報最大175件に流出の可能性",
+  "summary": "配送を委託する佐川急便の「お荷物問い合わせサービス」が不正アクセスを受け、6月21日から9月30日までの百歳の高齢者への贈呈品の送り状に含まれる氏名・住所・電話番号に流出の可能性がある。カード情報やパスワードは対象外。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-30",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 175,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "県から贈呈品を配布した高齢者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.pref.miyazaki.lg.jp/choju/press/2026/12/20261223084711.html",
+      "type": "official",
+      "title": "宮崎県：「人生100年みやざきを支える元気なシニア応援事業」における個人情報の漏えいの可能性に係るお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。"
+}

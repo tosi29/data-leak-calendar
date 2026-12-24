@@ -1,0 +1,46 @@
+{
+  "id": "cm-f48cd276-20261117",
+  "organization": {
+    "name": "ワールドフィット（フランチャイズ店舗）",
+    "sector": "企業・団体"
+  },
+  "title": "顧客461件のメールアドレスを宛先欄に入れて誤送信",
+  "summary": "フランチャイズ店舗の顧客へのメールを、BCCではなくTOに宛先を入れて送信し、受信者同士でアドレスが見える状態になった。受信者の指摘で翌日に判明した。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-14",
+  "detected_on": "2026-11-15",
+  "updated_on": "2026-11-17",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCに入れる宛先をTOに入れてメールを送信。"
+  },
+  "impact": [
+    {
+      "count": 461,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいしたメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.orangesoft.co.jp/blog/know-how/world-fit-customer-email-bcc-mistake/",
+      "type": "reference",
+      "title": "ワールドフィットでメール誤送信 顧客461件のアドレスが漏えい、BCCではなくTOで配信",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公式の公表文は未確認で、二次情報に基づく。5月に公表された別の誤送信（worldfit-mail-20260608）とは別件。"
+}

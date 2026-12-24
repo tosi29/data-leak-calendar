@@ -1,0 +1,48 @@
+{
+  "id": "cm-2c77a18a-20261021",
+  "organization": {
+    "name": "大潟村（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで返礼品の送り状の情報に流出の可能性",
+  "summary": "配送を委託する佐川急便の「お荷物問い合わせサービス」が不正アクセスを受け、6月21日から9月30日までの返礼品の送り状に含まれる氏名・住所・電話番号に流出の可能性がある。カード情報やパスワードは対象外。",
+  "published_on": "2026-10-21",
+  "first_published_on": "2026-10-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-30",
+  "updated_on": "2026-10-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "寄附者（件数は公表なし）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.vill.ogata.akita.jp/news/p20261021165230",
+      "type": "official",
+      "title": "佐川急便株式会社への不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "検索経由で本文を確認。公表日はURLの日付による。"
+}
