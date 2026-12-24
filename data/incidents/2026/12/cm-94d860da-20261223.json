@@ -1,0 +1,48 @@
+{
+  "id": "cm-94d860da-20261223",
+  "organization": {
+    "name": "GMOインターネット（お名前.com）",
+    "sector": "企業・団体"
+  },
+  "title": "レンタルサーバーとメールサービスへの不正アクセスで管理用の認証情報に漏えいのおそれ",
+  "summary": "「共用サーバーSDプラン」と「お名前メール」が不正アクセスを受け、一部顧客の管理者・FTP・メールの各アカウント情報が取得されたおそれがある。会員登録情報への影響はないとしている。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "共用サーバーとメールサービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "accounts",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "管理者アカウント",
+    "FTPアカウント",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://internet.gmo/info/news/9/",
+      "type": "official",
+      "title": "【重要】お名前.com レンタルサーバー「共用サーバーSDプラン」および「お名前メール」における第三者による不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

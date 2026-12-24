@@ -1,0 +1,47 @@
+{
+  "id": "cm-e2c1cd8b-20261216",
+  "organization": {
+    "name": "伊藤忠テクノソリューションズ（StageCrew）",
+    "sector": "企業・団体"
+  },
+  "title": "運用管理サービス「StageCrew」への不正アクセスで認証情報が漏えい、顧客情報にも可能性",
+  "summary": "サービスが保持する認証情報の一部が漏えいした。過去の利用者や試用者を含む顧客の情報も漏えいした可能性がある。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「StageCrew」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "認証情報",
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ctc-g.co.jp/news/release/20261216-02206.html",
+      "type": "official",
+      "title": "当社クラウドサービス「StageCrew」への不正アクセスによる情報漏洩について（2026年12月16日）",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

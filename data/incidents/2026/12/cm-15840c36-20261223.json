@@ -1,0 +1,47 @@
+{
+  "id": "cm-15840c36-20261223",
+  "organization": {
+    "name": "P&Gジャパン（パンパース）",
+    "sector": "企業・団体"
+  },
+  "title": "分析サービス「Mixpanel」への攻撃でパンパース利用者15名の情報が漏えい",
+  "summary": "外部の分析サービスへの攻撃で、子どもの氏名を含む利用者情報が対象になった。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "外部の分析サービスへの攻撃。"
+  },
+  "impact": [
+    {
+      "count": 15,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "子どもの氏名"
+  ],
+  "related_vendor": "Mixpanel",
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/pg-pampers-mixpanel-data-breach-15-20261223/",
+      "type": "news",
+      "title": "P&G「パンパース」で15名の個人情報が漏洩対象に Mixpanelへのサイバー攻撃で子どもの氏名も対象",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

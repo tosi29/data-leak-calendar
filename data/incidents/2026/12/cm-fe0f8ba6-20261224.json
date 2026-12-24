@@ -1,0 +1,55 @@
+{
+  "id": "cm-fe0f8ba6-20261224",
+  "organization": {
+    "name": "NHK（日本賞映像祭2026）",
+    "sector": "国・公的機関"
+  },
+  "title": "参加登録システムへの不正アクセスで535件の個人情報が漏えい",
+  "summary": "委託先のイベント参加登録システムが不正アクセスを受け、登録情報が漏えいした。盗まれたアドレスのうち職員165件に不審なメールが届いた。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-21",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先の参加登録・メール配信システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 276,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "一般の登録者"
+    },
+    {
+      "count": 259,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "NHK関係者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属先",
+    "参加希望日程"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261224_2.pdf",
+      "type": "official",
+      "title": "「日本賞映像祭2026」の参加登録システムへの不正アクセスについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

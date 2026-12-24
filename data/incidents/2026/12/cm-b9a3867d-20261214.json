@@ -1,0 +1,52 @@
+{
+  "id": "cm-b9a3867d-20261214",
+  "organization": {
+    "name": "武蔵野市（産前・産後支援ヘルパー）",
+    "sector": "自治体"
+  },
+  "title": "委託先のシステムへの不正アクセスで産前・産後支援ヘルパーの利用者の情報が漏えい",
+  "summary": "産前・産後支援ヘルパーの委託先が使う基幹システムが第三者の不正アクセスを受け、登録されている利用者の情報の一部が漏えいした。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先ベアーズの基幹システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "口座情報",
+    "鍵管理情報"
+  ],
+  "related_vendor": "株式会社ベアーズ",
+  "sources": [
+    {
+      "url": "https://www.city.musashino.lg.jp/shussan_kodomo_kyoiku/kodomo_kosodate/kosodateshien/kodomokatei/1055443/index.html",
+      "type": "official",
+      "title": "産前・産後支援ヘルパー委託事業者の基幹システムへの不正アクセスに伴う氏名・住所等の漏えいについて",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

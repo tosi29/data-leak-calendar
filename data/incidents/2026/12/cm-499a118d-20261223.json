@@ -1,0 +1,49 @@
+{
+  "id": "cm-499a118d-20261223",
+  "organization": {
+    "name": "筑後市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税の受託業者の業務用チャットへの不正アクセスで寄附者など19,103人の情報が閲覧可能に",
+  "summary": "ふるさと納税業務の受託業者の業務用チャットが不正アクセスを受け、チャット内の寄附者や返礼品の届け先の情報を第三者が閲覧できる状態になった。悪用は確認されていない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税の受託業者がフィッシングで認証情報を取られ、業務用チャットに不正アクセスされた。"
+  },
+  "impact": [
+    {
+      "count": 19103,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "寄附者と返礼品の受取人"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.city.chikugo.lg.jp/shisei/_30740/_30714/_1587/_32225.html",
+      "type": "official",
+      "title": "【お詫びと注意喚起】ふるさと納税における不正アクセスについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

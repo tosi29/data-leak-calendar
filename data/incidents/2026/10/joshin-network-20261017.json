@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-16",
-  "updated_on": "2026-10-26",
+  "updated_on": "2026-12-24",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,22 +22,10 @@
   },
   "impact": [
     {
-      "count": 6000000,
+      "count": 388005,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "会員情報データベース。流出確定件数ではない。"
-    },
-    {
-      "count": 230000,
-      "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "ジョーシンのサブスク。会員情報等と重複し得る。"
-    },
-    {
-      "count": 800,
-      "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "リフォーム写真アップロードシステム。画像・口座情報等を含む。"
+      "qualifier": "exact",
+      "description": "漏えいした個人情報（延べ）"
     }
   ],
   "data_types": [
@@ -69,6 +57,13 @@
       "title": "不正アクセスによるシステム障害発生のお詫びとお知らせ（第2報）",
       "published_on": "2026-10-26",
       "checked_on": "2026-10-26"
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOUF246ME0U6A221C2000000/",
+      "type": "news",
+      "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
     }
   ],
   "updates": [
@@ -76,6 +71,11 @@
       "date": "2026-10-26",
       "summary": "3システムの対象情報と最大規模を公表。漏えいの有無・範囲は調査中。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "最終調査の結果として、個人情報の漏えいは延べ約38万8,000件（388,005件）と公表。",
+      "source_index": 2
     }
   ],
   "notes": "3システム間で対象者が重複する可能性があり、件数は実人数ではない。リフォーム関連の内訳は免許証画像2件、マイナンバーカード1件、口座番号5件で、最大約800件の内数。クレジットカード情報は非保持。"

@@ -1,0 +1,49 @@
+{
+  "id": "cm-ec0143c2-20261224",
+  "organization": {
+    "name": "長野県（介護職員向け研修）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の委託研修の申込者642件の情報が漏えい",
+  "summary": "県の委託研修を委託する介護労働安定センターの予約システム「リザエン」が2026年12月13日未明から不正アクセスを受けた。申込時に登録された情報の漏えいを確認した。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護労働安定センターが使う予約システム「リザエン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 642,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "申込フォームの入力情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "所属"
+  ],
+  "related_vendor": "介護労働安定センター／鈴与シンワート（リザエン）",
+  "sources": [
+    {
+      "url": "https://www.pref.nagano.lg.jp/shogai-shien/happyou/press20261224.html",
+      "type": "official",
+      "title": "公益財団法人 介護労働安定センターで発生した不正なアクセスに伴う個人情報漏えいについて（企画振興部DX推進課デジタルインフラ整備室）／（健康福祉部介護支援課・障がい者支援課）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

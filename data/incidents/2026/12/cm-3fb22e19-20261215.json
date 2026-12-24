@@ -1,0 +1,63 @@
+{
+  "id": "cm-3fb22e19-20261215",
+  "organization": {
+    "name": "近畿大学（ニュース時事能力検定）",
+    "sector": "教育・研究"
+  },
+  "title": "検定の運営システムへの不正アクセスで学生・生徒ら6,092名の情報が漏えい",
+  "summary": "ニュース時事能力検定の運営システムが不正アクセスを受け、2017年度以降に大学や附属高校を通じて申し込んだ人の情報が漏えいした。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "検定の運営システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5106,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "大学を介した申込者"
+    },
+    {
+      "count": 560,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "附属高等学校"
+    },
+    {
+      "count": 426,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "附属新宮高等学校"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "日本ニュース時事能力検定協会",
+  "sources": [
+    {
+      "url": "https://www.kindai.ac.jp/news-pr/important/2026/12/052641.html",
+      "type": "official",
+      "title": "ニュース時事能力検定試験の運営システムへの不正アクセスによる学生、生徒等の個人情報漏洩について",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

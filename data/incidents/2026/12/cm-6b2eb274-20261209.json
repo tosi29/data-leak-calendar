@@ -1,0 +1,50 @@
+{
+  "id": "cm-6b2eb274-20261209",
+  "organization": {
+    "name": "世田谷区社会福祉事業団",
+    "sector": "医療・福祉"
+  },
+  "title": "「Care-wing」への不正アクセスで訪問介護の利用者情報への影響を調査",
+  "summary": "2つの訪問介護事業所が使う「Care-wing」が不正アクセスを受けた。提供元は一部利用者の情報漏えいを確認しており、事業団の利用者が対象に含まれるかを確認している。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護事業所向けシステム「Care-wing」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の有無を確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "電話番号",
+    "住所"
+  ],
+  "related_vendor": "株式会社ロジック（Care-wing）",
+  "sources": [
+    {
+      "url": "https://www.setagayaj.or.jp/news/1964/",
+      "type": "official",
+      "title": "業務システム（介護事業所向けシステム「Care-wing」）への不正アクセスに関するご報告とお詫び",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

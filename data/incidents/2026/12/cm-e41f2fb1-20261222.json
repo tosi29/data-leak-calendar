@@ -1,0 +1,48 @@
+{
+  "id": "cm-e41f2fb1-20261222",
+  "organization": {
+    "name": "阪急阪神ホテルズ（第一ホテル東京）",
+    "sector": "企業・団体"
+  },
+  "title": "予約システムへの不正アクセスで第一ホテル東京の予約119件に漏えいの可能性",
+  "summary": "NCS&Aの予約システムが不正アクセスを受け、2025年1月の宿泊予約の一部が漏えいした可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NCS&Aの予約システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 119,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2025年1月宿泊分の予約情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "予約情報"
+  ],
+  "related_vendor": "NCS&A",
+  "sources": [
+    {
+      "url": "https://www.hankyu-hotel.com/topics/2026/20261222",
+      "type": "official",
+      "title": "【お詫びとお知らせ】不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

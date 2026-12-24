@@ -1,0 +1,47 @@
+{
+  "id": "cm-9e9064b2-20261221",
+  "organization": {
+    "name": "サイボウズ（パートナー向けポータル）",
+    "sector": "企業・団体"
+  },
+  "title": "「ChatPlus」への不正アクセスでパートナー企業の担当者情報11,518件に漏えいの可能性",
+  "summary": "オフィシャルパートナー向けポータルのチャットが不正アクセスを受け、閲覧者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ChatPlus」のサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 11518,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "オフィシャルパートナーの担当者情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名"
+  ],
+  "related_vendor": "チャットプラス",
+  "sources": [
+    {
+      "url": "https://topics.cybozu.co.jp/news/2026/12/21-19617.html",
+      "type": "official",
+      "title": "チャットプラス株式会社「 ChatPlus 」への不正アクセスに伴う、当社オフィシャルパートナーの個人情報漏えいの可能性について",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

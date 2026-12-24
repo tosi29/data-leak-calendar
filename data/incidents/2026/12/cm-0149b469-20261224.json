@@ -1,0 +1,48 @@
+{
+  "id": "cm-0149b469-20261224",
+  "organization": {
+    "name": "坂井市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスでふるさと納税の返礼品の届け先などの情報に漏えいの可能性",
+  "summary": "佐川急便への不正アクセスで、2026年6月21日から9月30日に配送したふるさと納税の返礼品の送り状データが流出対象に含まれる可能性があると連絡を受けた。流出の確定件数ではない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.fukui-sakai.lg.jp/kikakuseisaku/r8sagawakyubin.html",
+      "type": "official",
+      "title": "【坂井市ふるさと納税】佐川急便株式会社への不正アクセスに伴う個人情報の漏えいのおそれについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

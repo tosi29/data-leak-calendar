@@ -1,0 +1,48 @@
+{
+  "id": "cm-2fed712e-20261221",
+  "organization": {
+    "name": "奈良県（NPO法人設立申請）",
+    "sector": "自治体"
+  },
+  "title": "NPO法人の設立申請に関するメールを別団体に誤送信し11名分の情報が漏えい",
+  "summary": "申請書類を専用端末に転送する際に宛先を誤り、役員や社員就任予定者11名分の情報を別のNPO法人の担当者に送った。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールの宛先誤り。"
+  },
+  "impact": [
+    {
+      "count": 11,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "役員・社員就任予定者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号（1名）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.nara.lg.jp/n038/p147099.html",
+      "type": "official",
+      "title": "NPO法人設立認証申請に係る個人情報の漏えいについて",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

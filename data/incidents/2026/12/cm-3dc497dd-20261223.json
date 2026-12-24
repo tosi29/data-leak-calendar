@@ -1,0 +1,53 @@
+{
+  "id": "cm-3dc497dd-20261223",
+  "organization": {
+    "name": "愛知学院大学（証明書発行サービス）",
+    "sector": "教育・研究"
+  },
+  "title": "NTT西日本の証明書発行サービスへの不正アクセスで一部の証明書が漏えい",
+  "summary": "利用するNTT西日本の証明書発行サービスが不正アクセスを受け、サービスを通じて発行した証明書のPDFの一部が漏えいした。提供元は9大学・約12万人が対象と公表している。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "NTT西日本の証明書発行サービスのシステムの脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "大学別の人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "証明書の記載情報"
+  ],
+  "related_vendor": "NTT西日本",
+  "sources": [
+    {
+      "url": "https://www.agu.ac.jp/news/file/20261224（第５報）.pdf",
+      "type": "official",
+      "title": "お知らせ 証明書発行サービスにおける情報漏えいについて（第５報）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.agu.ac.jp/news/file/20261217%EF%BC%88%E7%AC%AC%EF%BC%93%E5%A0%B1%EF%BC%89%EF%BC%92.pdf",
+      "type": "official",
+      "title": "証明書発行サービスにおける情報漏えいの可能性について（第3報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

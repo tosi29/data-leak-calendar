@@ -1,0 +1,46 @@
+{
+  "id": "cm-040f60b8-20261203",
+  "organization": {
+    "name": "北海道情報大学（安否確認システムANPIC）",
+    "sector": "教育・研究"
+  },
+  "title": "安否確認システムのメール配信に使うアララへの不正アクセスでメールアドレス1,802件が漏えい",
+  "summary": "「ANPIC」が使うメール配信サービスが不正アクセスを受け、7月から10月に配信したメールの宛先が漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1802,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アバンセシステム（ANPIC）／アララ",
+  "sources": [
+    {
+      "url": "https://www.do-johodai.ac.jp/topics/9701055/",
+      "type": "official",
+      "title": "安否確認システム「ANPIC」におけるメールアドレスの漏えいについて2026.12.03重要なお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

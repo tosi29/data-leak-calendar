@@ -4,16 +4,16 @@
     "name": "下関市上下水道局（電子バーコード決済）",
     "sector": "自治体"
   },
-  "title": "電算システムへの不正アクセスで水道料金の支払い者27件の氏名などに漏えいの可能性",
+  "title": "電算システムへの不正アクセスで水道料金の支払い者3件の氏名などが漏えい",
   "summary": "水道料金などの支払いに使う電算システムの電子バーコード決済サービスが不正アクセスを受け、支払い者の氏名と決済金額が漏えいした可能性がある。",
   "published_on": "2026-12-16",
   "first_published_on": "2026-12-16",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-21",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 27,
+      "count": 3,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "対象の推定件数"
+      "qualifier": "exact",
+      "description": "漏えいが確認された利用者"
     }
   ],
   "data_types": [
@@ -40,8 +40,21 @@
       "title": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について - 下関市",
       "published_on": "2026-12-16",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html",
+      "type": "official",
+      "title": "電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "調査の結果、漏えいは3件で、項目は氏名と決済金額と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

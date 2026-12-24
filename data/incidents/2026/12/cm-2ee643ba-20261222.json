@@ -1,0 +1,46 @@
+{
+  "id": "cm-2ee643ba-20261222",
+  "organization": {
+    "name": "守口市",
+    "sector": "自治体"
+  },
+  "title": "市内10事業所へのメールに児童1名の情報を含む文書を誤って添付",
+  "summary": "市内の10事業所にメールを送る際、児童1名の氏名などが記載された文書を誤って添付した。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-15",
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールの添付ファイルの誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "児童"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kikakuzaiseibu/miryokusouzouhasshin/houdouhappyou/21936.html",
+      "type": "official",
+      "title": "【令和8年12月22日】個人情報を含む文書の誤送付について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

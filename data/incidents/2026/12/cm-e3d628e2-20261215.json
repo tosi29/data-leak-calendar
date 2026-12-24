@@ -4,14 +4,14 @@
     "name": "三菱自動車ファイナンス（チャットサービス）",
     "sector": "企業・団体"
   },
-  "title": "「ChatPlus」への不正アクセスでチャットに入力された情報や免許証画像など最大27,082件に漏えいの可能性",
+  "title": "「ChatPlus」への不正アクセスでチャットに情報を入力した13,386名の情報に漏えいの可能性",
   "summary": "問い合わせ対応に使う「ChatPlus」の提供元が不正アクセスを受け、チャットに入力された氏名・住所などや運転免許証の画像が漏えいした可能性がある。",
   "published_on": "2026-12-15",
   "first_published_on": "2026-12-15",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 27082,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "チャットの入力情報・画像"
+      "count": 13386,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "チャットに情報を入力した顧客"
     }
   ],
   "data_types": [
@@ -43,8 +43,21 @@
       "title": "個人情報漏えいの可能性についてのお知らせ",
       "published_on": "2026-12-15",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.mmc-dia-finance.com/news/pdf/news_261224.pdf",
+      "type": "official",
+      "title": "チャットサービスへの不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "対象の表記を件数から人数に改め、13,386名と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

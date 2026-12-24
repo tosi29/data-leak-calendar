@@ -1,0 +1,59 @@
+{
+  "id": "cm-b5ff6c12-20261224",
+  "organization": {
+    "name": "埼玉県立大宮中央高等学校（通信制）",
+    "sector": "教育・研究"
+  },
+  "title": "校務支援システム「SchoolDB」への不正アクセスで生徒35,635名の情報に漏えいの可能性",
+  "summary": "校務支援システム「SchoolDB」が不正アクセスを受け、令和元年度以降の生徒と教職員の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "校務支援システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 35635,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "令和元年度以降に在籍した生徒"
+    },
+    {
+      "count": 122,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "教職員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "履修・成績",
+    "保護者情報",
+    "ログインID・パスワード（教職員）"
+  ],
+  "related_vendor": "ネクスト・ブレイン（SchoolDB）",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/f2208/news/page/news2026122401.html",
+      "type": "official",
+      "title": "学籍情報等を管理する校務支援システムに係る個人情報漏えいの可能性について",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

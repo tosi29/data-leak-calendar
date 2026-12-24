@@ -1,0 +1,57 @@
+{
+  "id": "cm-e643af13-20261222",
+  "organization": {
+    "name": "アルム（ARUM Factory365）",
+    "sector": "企業・団体"
+  },
+  "title": "「ARUM Factory365」への不正アクセスで顧客247件の情報が漏えい",
+  "summary": "退会者を含む登録情報が漏えいした。59件はカードのブランドと下4桁を含む。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ARUM Factory365」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 247,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客"
+    },
+    {
+      "count": 59,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うちカード情報の一部を含む顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "カードの下4桁",
+    "請求情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf",
+      "type": "official",
+      "title": "【重要】お客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

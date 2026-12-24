@@ -1,0 +1,51 @@
+{
+  "id": "cm-1cce92f8-20261222",
+  "organization": {
+    "name": "ハッピーライフクリエイターズ（HLC Store）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトへの不正アクセスで顧客・取引先124件の情報に漏えいの可能性",
+  "summary": "記録が残っておらず持ち出しは確認できないが、漏えいしたものとして対応している。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-04",
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "通販サイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 124,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客と法人の取引先"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文内容",
+    "変換済みパスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.happylifecreators.com/news/20261222/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

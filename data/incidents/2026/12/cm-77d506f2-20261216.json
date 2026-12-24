@@ -1,0 +1,54 @@
+{
+  "id": "cm-77d506f2-20261216",
+  "organization": {
+    "name": "熊本大学病院（院内保育所）",
+    "sector": "医療・福祉"
+  },
+  "title": "「ルクミー」の提供元が使う「KARTE」への不正アクセスで院内保育所の保護者など94名の情報が漏えい",
+  "summary": "院内保育所で使う保育システム「ルクミー」の提供元ユニファが、分析用に使う「KARTE」への不正アクセスで保護者のメールアドレスなどが漏えいした。写真や保育記録は含まれない。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "保育システム「ルクミー」の提供元ユニファが使う「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 94,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "保護者"
+    },
+    {
+      "count": 77,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "児童"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "子どもの生年月日",
+    "保護者の姓（2名）"
+  ],
+  "related_vendor": "ユニファ（ルクミー）／プレイド（KARTE）",
+  "sources": [
+    {
+      "url": "https://www.kuh.kumamoto-u.ac.jp/etc/topics/20261216/",
+      "type": "official",
+      "title": "熊本大学病院院内保育所に係る委託先事業者の利用する外部サービスでの不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

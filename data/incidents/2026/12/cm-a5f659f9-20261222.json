@@ -1,0 +1,47 @@
+{
+  "id": "cm-a5f659f9-20261222",
+  "organization": {
+    "name": "モトヤエデュケイツ（自動車学校サイト）",
+    "sector": "企業・団体"
+  },
+  "title": "自動車学校サイトのフォーム送信者の情報に流出のおそれ",
+  "summary": "運営するサイトのフォームから2026年10月29日までに送られた入校申込みなどの情報が流出したおそれがある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "運営サイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "フォームの入力情報",
+    "本人確認書類"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://motoya-educates.co.jp/notice2026/",
+      "type": "official",
+      "title": "個人情報漏えいのおそれについてのお知らせとお詫び",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

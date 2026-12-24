@@ -4,16 +4,16 @@
     "name": "名古屋大学（証明書発行サービス）",
     "sector": "教育・研究"
   },
-  "title": "NTT西日本の証明書発行サービスへの不正アクセスで証明書発行の情報に漏えいの可能性",
+  "title": "NTT西日本の証明書発行サービスへの不正アクセスで一部の証明書が漏えい",
   "summary": "利用するNTT西日本の証明書発行サービスが第三者の不正アクセスを受け、大学の情報が外部に漏えいした可能性があると連絡を受けた。範囲は同社が調査している。",
   "published_on": "2026-12-11",
   "first_published_on": "2026-12-11",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -39,8 +39,21 @@
       "title": "証明書発行サービスにおける情報漏えいの可能性について",
       "published_on": "2026-12-11",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.ntt-west.co.jp/newscms/news/15636/3_20261223.pdf",
+      "type": "official",
+      "title": "【第三報】「証明書発行サービス」への不正アクセスについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "NTT西日本が第三報で、証明書の漏えいを確認した9大学の一つとして公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "cm-15386a12-20261224",
+  "organization": {
+    "name": "金沢工業大学（証明書発行サービス）",
+    "sector": "教育・研究"
+  },
+  "title": "NTT西日本の証明書発行サービスへの不正アクセスで24名の証明書が漏えい",
+  "summary": "利用するNTT西日本の証明書発行サービスが不正アクセスを受け、サービスを通じて発行した証明書のPDFの一部が漏えいした。提供元は9大学・約12万人が対象と公表している。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "NTT西日本の証明書発行サービスのシステムの脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 24,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいの対象者"
+    }
+  ],
+  "data_types": [
+    "証明書の記載情報"
+  ],
+  "related_vendor": "NTT西日本",
+  "sources": [
+    {
+      "url": "https://www.kanazawa-it.ac.jp/kitnews/2026/1223_oshirase.html",
+      "type": "official",
+      "title": "--> 証明書発行サービスへの不正アクセスに関するお知らせ（第二報）（2026年12月24日）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

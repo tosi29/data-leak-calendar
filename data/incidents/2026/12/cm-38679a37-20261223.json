@@ -1,0 +1,50 @@
+{
+  "id": "cm-38679a37-20261223",
+  "organization": {
+    "name": "小平市（家事育児サポーター派遣事業等）",
+    "sector": "自治体"
+  },
+  "title": "委託先のシステムへの不正アクセスで家事育児サポーター派遣事業などの利用者の情報が漏えい",
+  "summary": "家事育児サポーター派遣事業などの委託先が使う「Care-wing」が第三者の不正アクセスを受け、登録されている利用者の情報の一部が漏えいした。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護事業所向けシステム「Care-wing」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "性別",
+    "生年月日",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社ロジック（Care-wing）",
+  "sources": [
+    {
+      "url": "https://www.city.kodaira.tokyo.jp/kurashi/131/131759.html",
+      "type": "official",
+      "title": "家事育児サポーター派遣事業等における個人情報の流出について（2026年12月23日）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

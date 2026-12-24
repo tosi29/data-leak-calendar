@@ -1,0 +1,50 @@
+{
+  "id": "cm-1d8adff6-20261223",
+  "organization": {
+    "name": "墨田区教育委員会（学校モール）",
+    "sector": "自治体"
+  },
+  "title": "学校徴収金システムが使う決済サービスへの不正アクセスで保護者6名の情報が漏えい",
+  "summary": "区立小中学校の学校徴収金システム「学校モール」が使う外部の決済サービスが不正アクセスを受け、保護者6名の氏名や決済用URLなどが漏えいした。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学校モールの事業者が使う外部サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "保護者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "注文番号",
+    "決済金額",
+    "決済用URL"
+  ],
+  "related_vendor": "関通ホールディングス（学校モール）",
+  "sources": [
+    {
+      "url": "https://www.city.sumida.lg.jp/kosodate_kyouiku/kyouiku/school/oshirase/261223.html",
+      "type": "official",
+      "title": "学校徴収金システム「学校モール」における個人情報の漏洩について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

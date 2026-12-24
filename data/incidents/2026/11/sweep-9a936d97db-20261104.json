@@ -4,16 +4,16 @@
     "name": "熊谷市",
     "sector": "自治体"
   },
-  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性",
+  "title": "マイナンバーカード交付予約の通知メールに使うアララへの不正アクセスでメールアドレス2,319件が漏えい",
   "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 2319,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "メールアドレス"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "熊谷市マイナンバーカード交付予約・管理システムが使用するメール送信サービス事業者における個人情報の漏えいの可能性について：熊谷市ホームページ",
       "published_on": "2026-11-04",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html",
+      "type": "official",
+      "title": "マイナンバーカード交付予約・管理システムにおけるメールアドレスの漏えいについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "メールアドレス2,319件の漏えいが確認されたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

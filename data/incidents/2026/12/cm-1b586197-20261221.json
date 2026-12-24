@@ -1,0 +1,53 @@
+{
+  "id": "cm-1b586197-20261221",
+  "organization": {
+    "name": "フューチャーイン（KeepMIRAI）",
+    "sector": "企業・団体"
+  },
+  "title": "生成AIサービス「KeepMIRAI」への不正アクセスで添付ファイル401件が流出",
+  "summary": "チャットに添付されたファイルのうち1,000件の名前が取得され、401件がダウンロードされた。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「KeepMIRAI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 401,
+      "unit": "documents",
+      "qualifier": "exact",
+      "description": "ダウンロードされたファイル"
+    },
+    {
+      "count": 1000,
+      "unit": "documents",
+      "qualifier": "exact",
+      "description": "ファイル名を取得されたファイル"
+    }
+  ],
+  "data_types": [
+    "添付ファイルの内容",
+    "ファイル名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.futureinn.co.jp/news/1002014.html",
+      "type": "official",
+      "title": "生成AIサービス「KeepMIRAI」への不正アクセスによるお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-73484dc9-20261218",
+  "organization": {
+    "name": "立川市（粗大ごみ収集受付システム）",
+    "sector": "自治体"
+  },
+  "title": "粗大ごみ収集受付システムのサーバーへの不正アクセスで漏えいの有無を調査",
+  "summary": "粗大ごみ収集受付システムのサーバーが不正アクセスを受けた。個人情報への影響を調査している。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "受付システムのサーバーで、Microsoft製品（IIS）の脆弱性を悪用したとみられる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "影響範囲を調査中"
+    }
+  ],
+  "data_types": [
+    "粗大ごみの受付情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.tachikawa.lg.jp/kurashi/gomi/1028923.html",
+      "type": "official",
+      "title": "【重要】粗大ごみ収集受付システムサーバへの不正アクセスについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

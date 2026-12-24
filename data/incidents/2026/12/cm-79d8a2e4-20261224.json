@@ -1,0 +1,51 @@
+{
+  "id": "cm-79d8a2e4-20261224",
+  "organization": {
+    "name": "日本獣医生命科学大学（入学前教育）",
+    "sector": "教育・研究"
+  },
+  "title": "入学前教育の委託先が使う「ChatPlus」への不正アクセスで受講生の情報に漏えいの可能性",
+  "summary": "入学前教育を委託するナガセの問い合わせ用チャットボットが不正アクセスを受け、受講生が入力した情報が漏えいした可能性がある。漏えいの有無と範囲は調査が続いている。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先ナガセが問い合わせ対応に使う「ChatPlus」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "大学別の人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "在籍高校名",
+    "進学先",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "ナガセ／チャットプラス",
+  "sources": [
+    {
+      "url": "https://www.nvlu.ac.jp/news/20261224-02.html/",
+      "type": "official",
+      "title": "業務委託先が提供するチャットサービスへの不正アクセス及び個人情報漏えいの可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

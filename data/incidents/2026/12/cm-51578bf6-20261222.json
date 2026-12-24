@@ -1,0 +1,46 @@
+{
+  "id": "cm-51578bf6-20261222",
+  "organization": {
+    "name": "東北公益文科大学",
+    "sector": "教育・研究"
+  },
+  "title": "教員の外部メールアカウントへの不正アクセスで大学の送受信メールが流出した可能性",
+  "summary": "教員が個人で取得した外部のメールアカウントが不正アクセスを受け、過去に大学のアカウントで送受信したメール4,178通の情報が流出した可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "教員個人の外部メールアカウントへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4178,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールの通数"
+    }
+  ],
+  "data_types": [
+    "メールの内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.koeki-u.ac.jp/site/about-us/20261222-apology-notice.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

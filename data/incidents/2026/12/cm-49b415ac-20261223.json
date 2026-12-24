@@ -1,0 +1,47 @@
+{
+  "id": "cm-49b415ac-20261223",
+  "organization": {
+    "name": "高萩市（たかはぎ認定こども園）",
+    "sector": "自治体"
+  },
+  "title": "「ルクミー」の提供元が使う「KARTE」への不正アクセスで認定こども園の保護者など186件の情報が漏えい",
+  "summary": "認定こども園で使う保育システム「ルクミー」の提供元ユニファが、分析用に使う「KARTE」への不正アクセスで保護者のメールアドレスなどが漏えいした。写真や保育記録は含まれない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "保育システム「ルクミー」の提供元ユニファが使う「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 186,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "保護者のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "子どもの生年月日"
+  ],
+  "related_vendor": "ユニファ（ルクミー）／プレイド（KARTE）",
+  "sources": [
+    {
+      "url": "https://www.city.takahagi.ibaraki.jp/kurashi/kosodate_ninshin/shussan_kosodate/page008517.html",
+      "type": "official",
+      "title": "保育管理システム「ルクミー」における個人情報の漏えい",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

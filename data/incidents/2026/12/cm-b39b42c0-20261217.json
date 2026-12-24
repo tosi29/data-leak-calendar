@@ -1,0 +1,51 @@
+{
+  "id": "cm-b39b42c0-20261217",
+  "organization": {
+    "name": "時津町（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税の受託業者の業務用チャットへの不正アクセスで寄附者など48,838人の情報が閲覧可能に",
+  "summary": "ふるさと納税業務の受託業者の業務用チャットが不正アクセスを受け、チャット内の寄附者や返礼品の届け先の情報を第三者が閲覧できる状態になった。悪用は確認されていない。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税の受託業者がフィッシングで認証情報を取られ、業務用チャットに不正アクセスされた。"
+  },
+  "impact": [
+    {
+      "count": 48838,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "返礼品の届け先を含む"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "郵便番号",
+    "住所",
+    "電話番号",
+    "寄附番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://www.town.togitsu.nagasaki.jp/jyuyo/10107.html",
+      "type": "official",
+      "title": "ふるさと納税業務委託先におけるビジネスチャットツール「Chatwork」アカウントへの不正アクセスについて",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

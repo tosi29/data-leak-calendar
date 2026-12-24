@@ -1,0 +1,59 @@
+{
+  "id": "cm-80252323-20261221",
+  "organization": {
+    "name": "プレマ（びんちょうたんコム）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトへの不正アクセスでカード決済関連約7,790件などの情報に漏えいのおそれ",
+  "summary": "カード決済に関する注文、注文情報、誕生日メールの配信情報が漏えいしたおそれがある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "通販サイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7790,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "カード決済に関する注文（延べ）"
+    },
+    {
+      "count": 4250,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "注文情報"
+    },
+    {
+      "count": 1700,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "誕生日メールの配信情報"
+    }
+  ],
+  "data_types": [
+    "注文情報",
+    "カード決済関連情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/prema-binchoutan-com-data-breach-card-payment-7790-20261221/",
+      "type": "news",
+      "title": "プレマの通販サイト「びんちょうたんコム」に不正アクセス、カード決済関連約7,790件など個人情報漏洩の恐れ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

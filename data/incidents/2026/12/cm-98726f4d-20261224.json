@@ -1,0 +1,51 @@
+{
+  "id": "cm-98726f4d-20261224",
+  "organization": {
+    "name": "静岡市（不燃・粗大ごみ受付システム）",
+    "sector": "自治体"
+  },
+  "title": "不燃・粗大ごみの受付システムへの不正アクセスで960人の情報が漏えい",
+  "summary": "受付システムが不正アクセスを受け、利用者や市職員の情報が漏えいした。インターネット受付を止めた。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-24",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受付システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 960,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "利用者と市職員など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ログインID",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCC244KH0U6A221C2000000/",
+      "type": "news",
+      "title": "静岡市、960人の個人情報漏洩 不燃・粗大ゴミの受付システムで",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

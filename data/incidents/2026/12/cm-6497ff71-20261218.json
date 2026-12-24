@@ -1,0 +1,48 @@
+{
+  "id": "cm-6497ff71-20261218",
+  "organization": {
+    "name": "浜田地区広域行政組合（介護の入門的研修等）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで介護の入門的研修などの申込者17人の情報が漏えい",
+  "summary": "介護の入門的研修などを委託する介護労働安定センターの予約システム「リザエン」が2026年12月13日未明から不正アクセスを受けた。申込時に登録された情報の漏えいを確認した。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護労働安定センターが使う予約システム「リザエン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "研修の申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "連絡先"
+  ],
+  "related_vendor": "介護労働安定センター／鈴与シンワート（リザエン）",
+  "sources": [
+    {
+      "url": "https://www.city.hamada.shimane.jp/www/contents/1797579034362/index.html",
+      "type": "official",
+      "title": "【注意喚起】浜田地区広域行政組合が開催した介護の入門的研修・生活支援担い手研修参加者の個人情報の流出について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

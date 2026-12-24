@@ -1,0 +1,51 @@
+{
+  "id": "cm-c812c185-20261224",
+  "organization": {
+    "name": "西宮市（留守家庭児童育成センター）",
+    "sector": "自治体"
+  },
+  "title": "「Gakken ID」への不正アクセスで留守家庭児童育成センター2か所の保護者などの情報の漏えいの有無を確認",
+  "summary": "留守家庭児童育成センター2か所の連絡アプリのログインに使う「Gakken ID」が不正アクセスを受け、登録情報の一部が漏えいしたと提供元が公表した。市の利用者が含まれるかは指定管理者を通じて確認中。児童の情報や口座情報の漏えいは確認されていない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学研グループの共通会員IDサービス「Gakken ID」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "学研プロダクツサポート／Gakken SEED",
+  "sources": [
+    {
+      "url": "https://www.nishi.or.jp/shisei/koho/kishahappyoshiryo/2026/202612/R081200_ikusei.html",
+      "type": "official",
+      "title": "留守家庭児童育成センターの指定管理者が利用するICTサービスに関連するIDへの不正アクセスについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

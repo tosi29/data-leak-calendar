@@ -1,0 +1,51 @@
+{
+  "id": "cm-b562575d-20261218",
+  "organization": {
+    "name": "鎌倉市（放課後かまくらっ子）",
+    "sector": "自治体"
+  },
+  "title": "「Gakken ID」への不正アクセスで放課後かまくらっ子5施設の保護者などの情報が漏えい",
+  "summary": "放課後かまくらっ子5施設の連絡アプリのログインに使う「Gakken ID」が不正アクセスを受け、登録情報の一部が漏えいしたと提供元が公表した。児童の情報や口座情報の漏えいは確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学研グループの共通会員IDサービス「Gakken ID」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "学研プロダクツサポート／Gakken SEED",
+  "sources": [
+    {
+      "url": "https://shonanjin.com/news/kamakura-gakken-id-data-leak/",
+      "type": "news",
+      "title": "【鎌倉市】放課後かまくらっ子で利用するGakken IDの個人情報漏えいを公表",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

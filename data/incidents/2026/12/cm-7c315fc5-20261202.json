@@ -1,0 +1,47 @@
+{
+  "id": "cm-7c315fc5-20261202",
+  "organization": {
+    "name": "佐賀県（県税事務所）",
+    "sector": "自治体"
+  },
+  "title": "問い合わせへの回答メールを別人に誤送信",
+  "summary": "個人の氏名とメールアドレスを記載した回答メールを別の人に送った。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールの宛先誤り。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.saga-s.co.jp/articles/-/1842332",
+      "type": "news",
+      "title": "佐賀県税事務所が問い合わせへの回答メールを誤送信 個人の名前とメールアドレス記載、別人に送付",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

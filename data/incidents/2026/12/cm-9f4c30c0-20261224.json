@@ -1,0 +1,54 @@
+{
+  "id": "cm-9f4c30c0-20261224",
+  "organization": {
+    "name": "パンジョ（パンジョポイント）",
+    "sector": "企業・団体"
+  },
+  "title": "ポイントシステムへの不正アクセスで会員約8万4千人の情報に漏えいのおそれ",
+  "summary": "委託先の別のWebサービスのサーバーを経由して、会員情報のデータベースに不正に接続された。持ち出しは確認されていない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": "2026-12-16",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先サーバーを経由した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 84000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "会員と2026年9月以降の退会者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "会員番号",
+    "ログインパスワード",
+    "ポイント残高"
+  ],
+  "related_vendor": "日本リテイルシステム",
+  "sources": [
+    {
+      "url": "https://www.panjo.co.jp/pdf/oshirase.pdf",
+      "type": "official",
+      "title": "パンジョポイントのシステムに対する不正アクセスに関するお詫び",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

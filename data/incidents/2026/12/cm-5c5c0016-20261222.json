@@ -1,0 +1,46 @@
+{
+  "id": "cm-5c5c0016-20261222",
+  "organization": {
+    "name": "マックス（求人サイトYattane!）",
+    "sector": "企業・団体"
+  },
+  "title": "求人サイトの会員情報21,714件に漏えいのおそれ",
+  "summary": "不正アクセスで会員情報が漏えいしたおそれがある。退会や削除依頼の後も残っていた情報を含む。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 21714,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員情報"
+    }
+  ],
+  "data_types": [
+    "会員情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/yattane-macs-realiz-data-breach-21714-202612/",
+      "type": "news",
+      "title": "求人サイト「Yattane!（ヤッタネ！）」、2万1,714件の個人情報漏洩の恐れ 退会や削除依頼後も会員情報が残存",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

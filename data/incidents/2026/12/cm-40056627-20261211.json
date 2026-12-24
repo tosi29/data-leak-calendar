@@ -1,0 +1,56 @@
+{
+  "id": "cm-40056627-20261211",
+  "organization": {
+    "name": "京都医療センター",
+    "sector": "医療・福祉"
+  },
+  "title": "DMAT隊員453名の情報を含むメールを誤送信",
+  "summary": "DMAT隊員の一覧と、京都府内の関係者のメールアドレスを含むメールを誤って送信した。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "転送先のメールアドレスのドメインの入力誤り。"
+  },
+  "impact": [
+    {
+      "count": 453,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "DMAT隊員"
+    },
+    {
+      "count": 26,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "府内関係者のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属施設",
+    "職種",
+    "隊員証番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kyoto.hosp.go.jp/html/topics/important/261208.pdf",
+      "type": "official",
+      "title": "個人情報を含む電子メールの誤送信について（お詫び）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

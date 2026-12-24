@@ -1,0 +1,49 @@
+{
+  "id": "cm-99fdb048-20261223",
+  "organization": {
+    "name": "葛飾区（巡回入浴サービス）",
+    "sector": "自治体"
+  },
+  "title": "委託先のシステムへの不正アクセスで巡回入浴サービスの利用者44人の情報が漏えい",
+  "summary": "巡回入浴サービスの委託先が使う「Care-wing」が第三者の不正アクセスを受け、登録されている利用者の情報の一部が漏えいした。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-30",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護事業所向けシステム「Care-wing」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 44,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "事業の利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所"
+  ],
+  "related_vendor": "株式会社ロジック（Care-wing）／株式会社愛和",
+  "sources": [
+    {
+      "url": "https://www.city.katsushika.lg.jp/kenkou/1000053/1002246/1040244/1044510.html",
+      "type": "official",
+      "title": "委託事業者が利用するシステムへの不正アクセスによる個人情報の漏えいについて（巡回入浴サービス）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

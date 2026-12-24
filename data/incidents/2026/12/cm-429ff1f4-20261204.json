@@ -1,0 +1,46 @@
+{
+  "id": "cm-429ff1f4-20261204",
+  "organization": {
+    "name": "菰野町（マイナンバーカード交付予約）",
+    "sector": "自治体"
+  },
+  "title": "マイナンバーカード交付予約の通知メールに使うアララへの不正アクセスでメールアドレス402件が漏えい",
+  "summary": "マイナンバーカード交付予約・管理システムの通知メール配信に使う「アララメッセージ」が不正アクセスを受け、予約者のメールアドレスが漏えいした。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "TKCの予約システムがメール送信に使う「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 402,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC／アララ",
+  "sources": [
+    {
+      "url": "https://www2.town.komono.mie.jp/site/mynumbercard/11905.html",
+      "type": "official",
+      "title": "「マイナンバーカード交付予約・管理システム」が使用するメール配信サービス事業者に対する不正アクセスによるメールアドレス漏えいについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

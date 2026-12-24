@@ -1,0 +1,56 @@
+{
+  "id": "cm-1048a5a6-20261223",
+  "organization": {
+    "name": "エスプールグローカル（神戸市大型ごみ受付）",
+    "sector": "企業・団体"
+  },
+  "title": "神戸市の大型ごみ受付システムへの不正アクセスで申込者の情報に漏えいのおそれ",
+  "summary": "システム委託先が不正アクセスを受け、大型ごみの受付情報が漏えいしたおそれがある。市はインターネット受付を止めた。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "システム委託先への第三者による不正アクセス。脆弱性の悪用とみられる。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数と期間を調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "収集の受付情報"
+  ],
+  "related_vendor": "エスプールグローカルのシステム委託先",
+  "sources": [
+    {
+      "url": "https://ssl4.eir-parts.net/doc/2471/tdnet/2933129/00.pdf",
+      "type": "official",
+      "title": "当社連結子会社における不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/index.html",
+      "type": "official",
+      "title": "大型ごみの申し込み",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cm-7127de2b-20261202",
+  "organization": {
+    "name": "イタンジ",
+    "sector": "企業・団体"
+  },
+  "title": "不動産向けサービスへの不正ログインで入居申込者ら最大700名の情報に漏えいのおそれ",
+  "summary": "不正ログインで、入居申込者や同居人、不動産会社の従業員の情報が閲覧・取得されたおそれがある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "第三者によるIDとパスワードを使った不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 479,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "入居申込者・入居者など（135名分は本人確認書類等の画像を含む）"
+    },
+    {
+      "count": 221,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "不動産会社の従業員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "勤務先",
+    "年収",
+    "銀行口座",
+    "本人確認書類"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.itandi.co.jp/news_posts/261202",
+      "type": "official",
+      "title": "弊社サービスへの不正ログインによる個人情報の漏えいのおそれに関するお詫びとご報告 ｜ニュース",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

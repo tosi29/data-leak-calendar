@@ -1,0 +1,58 @@
+{
+  "id": "cm-a3a0d97d-20261224",
+  "organization": {
+    "name": "大丸松坂屋百貨店（大丸松坂屋ID・コネスリーニュ）",
+    "sector": "企業・団体"
+  },
+  "title": "会員IDへの不正ログイン199件と、コネスリーニュの最大571,999件に閲覧された可能性",
+  "summary": "会員IDへの不正アクセスで199件の登録情報が、「コネスリーニュ」への不正アクセスで最大571,999件のアドレスや番号が閲覧された可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "会員IDとコネスリーニュへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 199,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "不正アクセスを受けた会員ID"
+    },
+    {
+      "count": 571999,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "コネスリーニュの会員情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文履歴",
+    "ポイントカード番号",
+    "カード番号の一部"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://dmdepart.jp/news/292.html",
+      "type": "official",
+      "title": "【重要】大丸松坂屋IDへの不正アクセスに関するお詫びとサービス再開のお知らせ＜2026年12月24日修正＞",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "初回の公表日は確認できていない。"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-95743a44-20261218",
+  "organization": {
+    "name": "潮来市（放課後学童クラブ）",
+    "sector": "自治体"
+  },
+  "title": "「Gakken ID」への不正アクセスで放課後学童クラブの保護者などの情報に漏えいの可能性",
+  "summary": "放課後学童クラブの連絡アプリのログインに使う「Gakken ID」が不正アクセスを受け、登録情報の一部が漏えいしたと提供元が公表した。児童の情報や口座情報の漏えいは確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学研グループの共通会員IDサービス「Gakken ID」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "学研プロダクツサポート／Gakken SEED",
+  "sources": [
+    {
+      "url": "https://www.city.itako.lg.jp/ko-kyo/ko-kyo-info/page009292.html",
+      "type": "official",
+      "title": "放課後学童クラブ用連絡アプリ（hugnote）における情報漏洩の可能性について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

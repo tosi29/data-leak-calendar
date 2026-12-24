@@ -1,0 +1,52 @@
+{
+  "id": "cm-edd27b66-20261223",
+  "organization": {
+    "name": "ハッカズーク（オフィシャル・アルムナイ）",
+    "sector": "企業・団体"
+  },
+  "title": "退職者向けサービスへの不正アクセスで約6万人の情報が漏えい",
+  "summary": "「オフィシャル・アルムナイ」が不正アクセスを受け、登録者の情報が漏えいした。サービスの全機能を止めた。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「オフィシャル・アルムナイ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 60000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "登録者"
+    },
+    {
+      "count": 7,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "別に漏えいした人数"
+    }
+  ],
+  "data_types": [
+    "登録情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/hackazouk-official-alumni-cyberattack-data-breach-60000-20261223/",
+      "type": "news",
+      "title": "ハッカズーク「オフィシャル・アルムナイ」にサイバー攻撃、約6万人の個人情報漏洩 年内は全機能停止",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

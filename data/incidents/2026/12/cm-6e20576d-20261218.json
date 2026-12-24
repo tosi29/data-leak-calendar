@@ -1,0 +1,51 @@
+{
+  "id": "cm-6e20576d-20261218",
+  "organization": {
+    "name": "浜松市（就職・転職ナビJOBはま！）",
+    "sector": "自治体"
+  },
+  "title": "就職支援サイト「JOBはま！」への不正アクセスで補助金申請者2件の情報が漏えい",
+  "summary": "サイトへの不正アクセスで、令和4年度のUIJターン就職活動応援事業費補助金の申請情報2件が漏えいした。サイトの公開を停止した。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受託事業者が運営するサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "補助金の申請情報"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "氏名",
+    "生年月日",
+    "電話番号",
+    "メールアドレス",
+    "口座情報"
+  ],
+  "related_vendor": "アドウィル",
+  "sources": [
+    {
+      "url": "https://www.city.hamamatsu.shizuoka.jp/koho2/emergency/20261218.html",
+      "type": "official",
+      "title": "浜松就職・転職ナビJOBはま！不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "公表日はページに明示がなく、市が報告を受けた翌日とした。"
+}

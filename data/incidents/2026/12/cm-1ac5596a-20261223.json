@@ -1,0 +1,49 @@
+{
+  "id": "cm-1ac5596a-20261223",
+  "organization": {
+    "name": "セブン‐イレブン・ジャパンなど3社",
+    "sector": "企業・団体"
+  },
+  "title": "チャット窓口「ChatPlus」への不正アクセスで問い合わせ25,006件の情報に漏えいのおそれ",
+  "summary": "アプリやセブンネットショッピングなど4つの窓口のチャットフォームに入力された情報が漏えいしたおそれがある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ChatPlus」のサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 25006,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームの入力情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "チャットプラス",
+  "sources": [
+    {
+      "url": "https://www.sej.co.jp/company/important/185581.html",
+      "type": "official",
+      "title": "チャットサービスへの不正アクセスに伴う、お客様情報漏えいのおそれについてのお知らせとお詫び",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

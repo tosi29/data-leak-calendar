@@ -1,0 +1,48 @@
+{
+  "id": "cm-bf5ec3a5-20261224",
+  "organization": {
+    "name": "ANA X（ANAトラベラーズ海外ツアー）",
+    "sector": "企業・団体"
+  },
+  "title": "海外ツアーのシステムへの不正アクセスで約2万4,800人の情報が漏えい",
+  "summary": "海外ツアーの企画・手配に使うシステムが不正アクセスを受け、旅行者の情報が漏えいした。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "海外ツアーの企画・手配システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 24800,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "海外ツアーの旅行者など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "パスポート番号",
+    "航空券番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.aviationwire.jp/archives/357240",
+      "type": "news",
+      "title": "ANA子会社、海外ツアーで個人情報漏えい 不正アクセスで2万4800人",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

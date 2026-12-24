@@ -1,0 +1,51 @@
+{
+  "id": "cm-b17f7e3e-20261211",
+  "organization": {
+    "name": "岡山ろうさい病院",
+    "sector": "医療・福祉"
+  },
+  "title": "入院指示書1件を別の患者に誤って交付",
+  "summary": "別の患者の入院指示書1件が、渡した書類に混入していた。書類は回収などの対応を取った。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-19",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "交付書類の混入。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "入院指示書"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "病名",
+    "服薬情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.okayamah.johas.go.jp/contents_pdf/news192.pdf?1798117681",
+      "type": "official",
+      "title": "当院における個人情報の漏えい等について New",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

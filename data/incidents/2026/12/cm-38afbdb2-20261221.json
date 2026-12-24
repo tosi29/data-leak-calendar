@@ -1,0 +1,50 @@
+{
+  "id": "cm-38afbdb2-20261221",
+  "organization": {
+    "name": "コーナン商事（eBASE）",
+    "sector": "企業・団体"
+  },
+  "title": "商品情報システムへの不正アクセスで取引先担当者の情報が漏えい、メールアドレス1,690件",
+  "summary": "取引先との商品情報の登録に使う「eBASE」が不正アクセスを受け、担当者の情報が漏えいした。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「eBASE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1690,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "初期パスワード"
+  ],
+  "related_vendor": "eBASE",
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/kohnan-ebase-supplier-data-breach-1690-20261221/",
+      "type": "news",
+      "title": "コーナン商事、eBASEへの不正アクセスで取引先担当者の個人情報漏洩 メールアドレス1,690件、初期パスワードも流出",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

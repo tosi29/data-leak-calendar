@@ -1,0 +1,48 @@
+{
+  "id": "cm-c0ed3b1e-20261218",
+  "organization": {
+    "name": "出雲市（介護の各種研修）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで介護の各種研修の申込者情報に漏えいのおそれ",
+  "summary": "介護の各種研修を委託する介護労働安定センターの予約システム「リザエン」が2026年12月13日未明から不正アクセスを受けた。申込時に登録された情報が漏えいしたおそれがある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護労働安定センターが使う予約システム「リザエン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "連絡先"
+  ],
+  "related_vendor": "介護労働安定センター／鈴与シンワート（リザエン）",
+  "sources": [
+    {
+      "url": "https://www.city.izumo.shimane.jp/www/contents/1797582830624/index.html",
+      "type": "official",
+      "title": "【注意喚起】介護の各種研修参加者の個人情報の流出について",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

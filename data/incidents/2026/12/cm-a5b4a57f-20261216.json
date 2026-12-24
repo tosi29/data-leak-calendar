@@ -1,0 +1,46 @@
+{
+  "id": "cm-a5b4a57f-20261216",
+  "organization": {
+    "name": "長野市教育委員会（給食費・学校徴収金）",
+    "sector": "自治体"
+  },
+  "title": "電算システムへの不正アクセスで児童生徒18人の氏名などが漏えい",
+  "summary": "給食費や学校徴収金の支払者情報を管理する電算システムのサーバーが不正アクセスを受け、市立小中学校の児童生徒18人の片仮名の氏名などが漏えいした。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "決済代行の電算システムのサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 18,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "市立小中学校の児童生徒"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "電算システム",
+  "sources": [
+    {
+      "url": "https://www.shinmai.co.jp/news/article/gf01dch70ag6gaeo67bqhp4g",
+      "type": "news",
+      "title": "長野市の児童生徒18人、氏名漏えい 給食費支払い管理サーバーに不正アクセス",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

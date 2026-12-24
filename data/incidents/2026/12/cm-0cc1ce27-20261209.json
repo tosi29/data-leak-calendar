@@ -1,0 +1,47 @@
+{
+  "id": "cm-0cc1ce27-20261209",
+  "organization": {
+    "name": "九電産業（九電旅行サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約システム「Rikisha」への不正アクセスで予約1,447件に漏えいの可能性",
+  "summary": "利用する宿泊予約システムが不正アクセスを受け、取り扱った予約の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アップルワールドの宿泊予約システム「Rikisha Easy REZ!」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1447,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "予約者情報"
+    }
+  ],
+  "data_types": [
+    "宿泊者氏名",
+    "宿泊ホテル名"
+  ],
+  "related_vendor": "アップルワールド（Rikisha）",
+  "sources": [
+    {
+      "url": "https://www.kyudensangyo.co.jp/new_pdf/1796813254.pdf",
+      "type": "official",
+      "title": "海外ホテル予約システムへの不正アクセスによる情報漏えいの可能性について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

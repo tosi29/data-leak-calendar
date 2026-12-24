@@ -4,14 +4,14 @@
     "name": "長崎大学（証明書発行サービス）",
     "sector": "教育・研究"
   },
-  "title": "NTT西日本の証明書発行サービスへの不正アクセスで一部の証明書が漏えい",
+  "title": "NTT西日本の証明書発行サービスへの不正アクセスで81人の証明書が漏えい",
   "summary": "大学が使うNTT西日本の「証明書発行サービス」が不正アクセスを受け、発行済みの証明書（PDF）の一部が漏えいした。漏えいの対象となった9大学に同大学が含まれることが判明した。",
   "published_on": "2026-12-22",
   "first_published_on": "2026-12-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 81,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "大学別の件数は公表されていない"
+      "qualifier": "exact",
+      "description": "漏えいの対象者"
     }
   ],
   "data_types": [
@@ -39,8 +39,21 @@
       "title": "NTT西日本提供の証明書発行サービスへの不正アクセスに伴う個人情報の漏洩について（第１報）",
       "published_on": "2026-12-22",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.nagasaki-u.ac.jp/ja/news/news5209.html",
+      "type": "official",
+      "title": "【第２報】NTT西日本提供の証明書発行サービスへの不正アクセスに伴う個人情報の漏洩について",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "第2報で、漏えいの対象者は81人と公表。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

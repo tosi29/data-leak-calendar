@@ -1,0 +1,53 @@
+{
+  "id": "cm-ab416fc5-20261222",
+  "organization": {
+    "name": "静岡県立農林環境専門職大学",
+    "sector": "教育・研究"
+  },
+  "title": "教育情報システムへの不正アクセスで職員番号10人分などが漏えい",
+  "summary": "公表された脆弱性を突かれ、職員番号10人分と送信用メールアドレス1件が閲覧された。ほかの漏えいは確認されていない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "Microsoft製品の脆弱性を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 10,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "職員番号"
+    },
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "送信用メールアドレス"
+    }
+  ],
+  "data_types": [
+    "職員番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://shizuoka-norin-u.ac.jp/news/detail.php?CN=451255",
+      "type": "official",
+      "title": "大学教育情報システムへの不正アクセスに係る調査結果等について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

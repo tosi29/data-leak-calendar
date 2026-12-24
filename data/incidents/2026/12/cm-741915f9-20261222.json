@@ -1,0 +1,46 @@
+{
+  "id": "cm-741915f9-20261222",
+  "organization": {
+    "name": "ムービーウォーカー",
+    "sector": "企業・団体"
+  },
+  "title": "映画鑑賞券の販売システムへの不正アクセスで購入者43名の氏名が漏えい",
+  "summary": "購入完了メールの転送機能が悪用され、購入者の氏名が漏えいした。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "購入完了メールの転送機能の悪用。"
+  },
+  "impact": [
+    {
+      "count": 43,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "購入者"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://moviewalker.co.jp/news/release/2026/release_20261222.pdf",
+      "type": "official",
+      "title": "不正アクセスによるお客様情報の漏えいに関するお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

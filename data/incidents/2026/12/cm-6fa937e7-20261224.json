@@ -1,0 +1,53 @@
+{
+  "id": "cm-6fa937e7-20261224",
+  "organization": {
+    "name": "志賀高原索道協会（スキーリフト券予約）",
+    "sector": "企業・団体"
+  },
+  "title": "リフト券の予約・販売システムへの不正アクセスで購入者の情報に漏えいのおそれ",
+  "summary": "WAmazingが提供するシステムの不備や認証情報が悪用された。閲覧された範囲を完全には特定できていない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-23",
+  "detected_on": "2026-11-28",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "システムの脆弱性や認証情報を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "国籍・居住地",
+    "同行者情報"
+  ],
+  "related_vendor": "WAmazing",
+  "sources": [
+    {
+      "url": "https://shigakogen-ski.or.jp/winter/news/2026/12/notice20261224.html",
+      "type": "official",
+      "title": "【重要】志賀高原マウンテンリゾートのスキーリフト券の予約・販売管理システムにおける不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

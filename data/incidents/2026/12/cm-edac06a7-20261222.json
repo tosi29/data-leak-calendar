@@ -1,0 +1,48 @@
+{
+  "id": "cm-edac06a7-20261222",
+  "organization": {
+    "name": "大阪市立美術館",
+    "sector": "国・公的機関"
+  },
+  "title": "寄託品リストを他館の学芸員に誤送信し所有者89件の情報が漏えい",
+  "summary": "作品リストの代わりに、所有者の氏名などを記録した館蔵寄託品リストをメールに添付して1名に送った。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールの添付ファイルの誤り。"
+  },
+  "impact": [
+    {
+      "count": 89,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "寄託作品の所有者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "都道府県",
+    "所有作品"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000695173.html",
+      "type": "official",
+      "title": "大阪市立美術館におけるメール誤送信による個人情報の漏えいについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

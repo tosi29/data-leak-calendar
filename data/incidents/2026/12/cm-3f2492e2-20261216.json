@@ -1,0 +1,47 @@
+{
+  "id": "cm-3f2492e2-20261216",
+  "organization": {
+    "name": "陸上貨物運送事業労働災害防止協会",
+    "sector": "企業・団体"
+  },
+  "title": "受講者管理システムのサーバーへの不正アクセスで顔写真最大145,399件に漏えいの可能性",
+  "summary": "10支部の技能講習の受講者管理システムで、サーバーに置いた顔写真と整理番号が漏えいした可能性がある。氏名などは別サーバーのため対象外。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "利用するホスティングサービスのサーバーへのサイバー攻撃。"
+  },
+  "impact": [
+    {
+      "count": 145399,
+      "unit": "images",
+      "qualifier": "maximum",
+      "description": "受講者の顔写真"
+    }
+  ],
+  "data_types": [
+    "顔写真",
+    "整理番号"
+  ],
+  "related_vendor": "アイシーシー／アシストアップ（Winserver）",
+  "sources": [
+    {
+      "url": "https://rikusai.or.jp/wp-content/uploads/pdfs/system_outage_report2.pdf",
+      "type": "official",
+      "title": "受講者管理システムへの不正アクセスによる稼働停止及び情報漏えいの可能性について（お詫びとお知らせ）",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
