@@ -38,7 +38,7 @@ npm run preview
 | 場所 | 内容 |
 | --- | --- |
 | `public/` | HTML・CSS・ブラウザー用JavaScript |
-| `data/incidents/` | 1事案1JSONの掲載データ |
+| `data/incidents/YYYY/MM/` | 1事案1JSONの掲載データ。年月は公表日（`published_on`） |
 | `data/meta.json` | 収集開始日・最終確認日など |
 | `data/candidates.json` | 確認待ちの候補 |
 | `docs/` | データ仕様・調査記録 |

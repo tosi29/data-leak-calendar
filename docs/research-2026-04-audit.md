@@ -17,77 +17,77 @@
 
 | 公表日 | 組織 | 出典 | 記録 |
 | --- | --- | --- | --- |
-| 2026-04-01 | 広島県（国際平和拠点ひろしま） | [本文](https://www.pref.hiroshima.lg.jp/soshiki/232/juyofusei.html) | [hiroshima-peace-followup-20260401](../data/incidents/hiroshima-peace-followup-20260401.json) |
-| 2026-04-01 | ウエーブ（WAVE） | [本文](https://www.wave-inc.co.jp/corporate/info/20260401/) | [wave-upload-followup-20260401](../data/incidents/wave-upload-followup-20260401.json) |
-| 2026-04-02 | 佐賀県（産業政策課） | [本文](https://www.pref.saga.lg.jp/kiji003118897/index.html) | [saga-industry-mail-20260402](../data/incidents/saga-industry-mail-20260402.json) |
-| 2026-04-02 | 東京都（東京型銭湯PR） | [本文](https://www.metro.tokyo.lg.jp/information/press/2026/04/2026040305) | [tokyo-sento-novelty-20260402](../data/incidents/tokyo-sento-novelty-20260402.json) |
-| 2026-04-03 | 阿波銀行 | [本文](https://www.awabank.co.jp/kojin/news/2026/news20260403a/) | [awa-test-system-20260403](../data/incidents/awa-test-system-20260403.json) |
-| 2026-04-03 | GMOあおぞらネット銀行 | [本文](https://gmo-aozora.com/assets/news/pdf/2026/20260403_kouhyou.pdf) | [gmoaozora-hidden-sheet-20260403](../data/incidents/gmoaozora-hidden-sheet-20260403.json) |
-| 2026-04-03 | 東急リゾーツ＆ステイ | [本文](https://www.tokyustay.co.jp/news/docs/a063edc313cae8596ca81221b53acfeb1834533d.pdf) | [tokyustay-csv-mail-20260403](../data/incidents/tokyustay-csv-mail-20260403.json) |
-| 2026-04-06 | 青山メイン企画 | [本文](https://www.amknet.jp/news/2026/04/06/2492/) | [aoyama-main-ransom-20260406](../data/incidents/aoyama-main-ransom-20260406.json) |
-| 2026-04-06 | 村田製作所 | [本文](https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/0406) | [murata-it-followup-20260406](../data/incidents/murata-it-followup-20260406.json) |
-| 2026-04-06 | 日本美容医療研究機構（リゾナスフェイスクリニック東京） | [本文](https://yamaguchisensei.com/2026/04/06/news202604/) | [resonus-cloud-ransom-20260406](../data/incidents/resonus-cloud-ransom-20260406.json) |
-| 2026-04-07 | 日本カーソリューションズ | [本文](https://www.ncsol.co.jp/cms/wp-content/uploads/2026/04/20260407_NewRelease-jyouhou.pdf) | [ncsol-staff-list-20260407](../data/incidents/ncsol-staff-list-20260407.json) |
-| 2026-04-08 | いえらぶGROUP | [本文](https://www.ielove-group.jp/news/detail-1371) | [ielove-cloud-20260408](../data/incidents/ielove-cloud-20260408.json) |
-| 2026-04-08 | 目黒区教育委員会（区立小学校） | [本文](https://www.city.meguro.tokyo.jp/kouhou/kusei/kouhou/pr20260408.html) | [meguro-school-folder-20260408](../data/incidents/meguro-school-folder-20260408.json) |
-| 2026-04-08 | テイン | [本文](https://www.tein.co.jp/2026/04/08/37433/) | [tein-ransom-followup-20260408](../data/incidents/tein-ransom-followup-20260408.json) |
-| 2026-04-09 | 日本郵船 | [本文](https://www.nyk.com/news/2026/20260409_01.html) | [nyk-fuel-system-20260409](../data/incidents/nyk-fuel-system-20260409.json) |
-| 2026-04-09 | リゼクリニック | [本文](https://www.rizeclinic.com/news/37201.html) | [rize-line-system-20260409](../data/incidents/rize-line-system-20260409.json) |
-| 2026-04-10 | RISEグループ | [本文](https://rise-g.co.jp/2026/04/10/unauthorized-access/) | [rise-ielove-20260410](../data/incidents/rise-ielove-20260410.json) |
-| 2026-04-10 | 佐賀県（空港課） | [本文](https://www.pref.saga.lg.jp/kiji003118994/index.html) | [saga-airport-mail-20260410](../data/incidents/saga-airport-mail-20260410.json) |
-| 2026-04-13 | アーキテクト・ディベロッパー | [本文](https://architectdeveloper.com/news/2749/) | [adi-ielove-20260413](../data/incidents/adi-ielove-20260413.json) |
-| 2026-04-13 | ナンブ | [本文](https://www.nambu-y.jp/info/%E5%BD%93%E7%A4%BE%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9/) | [nambu-higashiyama-20260413](../data/incidents/nambu-higashiyama-20260413.json) |
-| 2026-04-13 | 新潟県（感染症週報速報） | [本文](https://www.pref.niigata.lg.jp/sec/kanyaku/2026413houdoushyuuhou.html) | [niigata-infection-mail-20260413](../data/incidents/niigata-infection-mail-20260413.json) |
-| 2026-04-13 | オーミケンシ | [本文](https://omikenshi.co.jp/wordpress/wp-content/uploads/2026/04/20260413_1.pdf) | [omikenshi-ransom-20260413](../data/incidents/omikenshi-ransom-20260413.json) |
-| 2026-04-16 | 横須賀市（納税課） | [本文](https://www.city.yokosuka.kanagawa.jp/2320/nagekomi/20270416.html) | [yokosuka-tax-mail-20260416](../data/incidents/yokosuka-tax-mail-20260416.json) |
-| 2026-04-17 | 千葉大学 | [本文](https://www.chiba-u.ac.jp/news/notice/security_2026.html) | [chiba-u-m365-20260417](../data/incidents/chiba-u-m365-20260417.json) |
-| 2026-04-17 | 兵庫県（薬務課） | [本文](https://web.pref.hyogo.lg.jp/kf18/press/20260416.html) | [hyogo-pharmacy-form-20260417](../data/incidents/hyogo-pharmacy-form-20260417.json) |
-| 2026-04-17 | インテグラル | [本文](https://www.integralcorp.jp/information/260417/) | [integral-web-followup-20260417](../data/incidents/integral-web-followup-20260417.json) |
-| 2026-04-17 | 河北町（健康福祉課） | [本文](https://www.town.kahoku.yamagata.jp/soshiki/kenko/kenkouzukuri/7752.html) | [kahoku-ycc-20260417](../data/incidents/kahoku-ycc-20260417.json) |
-| 2026-04-17 | 金山町（町立金山診療所） | [本文](https://www.town.kaneyama.yamagata.jp/machinososhiki/shinryojo/1/4645.html) | [kaneyama-ycc-20260417](../data/incidents/kaneyama-ycc-20260417.json) |
-| 2026-04-17 | 松山市営住宅管理センター（穴吹ハウジングサービス） | [本文](https://matsuyama-shijyu.com/news/entry-107.html) | [matsuyama-housing-anabuki-20260417](../data/incidents/matsuyama-housing-anabuki-20260417.json) |
-| 2026-04-17 | 佐賀バルーナーズ | [本文](https://ballooners.jp/news/detail/id=49268?nf=1) | [saga-ballooners-form-20260417](../data/incidents/saga-ballooners-form-20260417.json) |
-| 2026-04-17 | 庄内町・コメっちわくわくクラブ | [本文](https://www.town.shonai.lg.jp/gyousei/johokokai/incident.html) | [shonai-ycc-20260417](../data/incidents/shonai-ycc-20260417.json) |
-| 2026-04-17 | ホワイトエッセンス（メグリー） | [本文](https://www.whiteessence.co.jp/news/?action=detail&id=47&p=1) | [whiteessence-meguree-20260417](../data/incidents/whiteessence-meguree-20260417.json) |
-| 2026-04-17 | 山形交通 | [本文](https://www.yamakobus.jp/b69b3474172b989ad449c3c9999d7c413a119659.pdf) | [yamakobus-ycc-20260417](../data/incidents/yamakobus-ycc-20260417.json) |
-| 2026-04-19 | BELFOR Japan（BELFOR Asia） | [本文](https://www.belfor.com/jp/ja/resources/important-information-following-a-cyberattack-at-belfor-asia/) | [belfor-asia-attack-20260419](../data/incidents/belfor-asia-attack-20260419.json) |
-| 2026-04-20 | 高畠町（転作水田管理システム） | [本文](https://www.town.takahata.yamagata.jp/soshiki/2/3820.html) | [takahata-ycc-20260420](../data/incidents/takahata-ycc-20260420.json) |
-| 2026-04-21 | エスペック | [本文](https://www.espec.co.jp/news/data/20260421.pdf) | [espec-mail-20260421](../data/incidents/espec-mail-20260421.json) |
-| 2026-04-21 | 仙台市教育委員会（市立小学校） | [本文](https://www.city.sendai.jp/kyoikukate/kishahappyou/20260421nagekomi.html) | [sendai-teacher-sns-20260421](../data/incidents/sendai-teacher-sns-20260421.json) |
-| 2026-04-22 | ECOMMIT | [本文](https://www.ecommit.jp/news/61zad-9o4f/) | [ecommit-mail-20260422](../data/incidents/ecommit-mail-20260422.json) |
-| 2026-04-22 | 関東信越税理士国民健康保険組合 | [本文](https://www.ka-z-kokuho.or.jp/news.html?id=252) | [kanto-tax-kokuho-ycc-20260422](../data/incidents/kanto-tax-kokuho-ycc-20260422.json) |
-| 2026-04-22 | LIFULL（LIFULL HOME’S） | [本文](https://lifull.com/news/48473/) | [lifull-ielove-20260422](../data/incidents/lifull-ielove-20260422.json) |
-| 2026-04-22 | 大手前大学（国際看護学部） | [本文](https://www.otemae.ac.jp/news/2026/67565/) | [otemae-medica-20260422](../data/incidents/otemae-medica-20260422.json) |
-| 2026-04-22 | 山形県後期高齢者医療広域連合 | [本文](https://www.yamagata-kouiki.jp/news/entry-365.html) | [yamagata-kouiki-ycc-20260422](../data/incidents/yamagata-kouiki-ycc-20260422.json) |
-| 2026-04-23 | きらぼし銀行 | [本文](https://www.kiraboshibank.co.jp/file.jsp?id=10579) | [kiraboshi-insurance-20260423](../data/incidents/kiraboshi-insurance-20260423.json) |
-| 2026-04-23 | マツダ病院 | [本文](https://hospital.mazda.co.jp/news/20260423/index.html) | [mazda-hospital-cloud-20260423](../data/incidents/mazda-hospital-cloud-20260423.json) |
-| 2026-04-23 | 三川町（介護予防調査） | [本文](https://www.town.mikawa.yamagata.jp/infomation/YCCkinnkyu.html) | [mikawa-ycc-20260423](../data/incidents/mikawa-ycc-20260423.json) |
-| 2026-04-23 | 桜十字病院 | [本文](https://sakurajuji.or.jp/news/?p=9414) | [sakurajuji-sns-20260423](../data/incidents/sakurajuji-sns-20260423.json) |
-| 2026-04-23 | 双日テックイノベーション（おべんとね！っと） | [本文](https://www.sojitz-ti.com/ja/press/obentonet_information_apology/main/00/link/obentonet_information_apology.pdf) | [sojitz-obentonet-20260423](../data/incidents/sojitz-obentonet-20260423.json) |
-| 2026-04-24 | キャネット（北海道） | [本文](https://canet-f.com/news/?p=1779366830KMY3Q) | [canet-hokkaido-login-20260424](../data/incidents/canet-hokkaido-login-20260424.json) |
-| 2026-04-24 | キャネット（京都） | [本文](https://www.canet.co.jp/information/post_5143/) | [canet-kyoto-mypage-20260424](../data/incidents/canet-kyoto-mypage-20260424.json) |
-| 2026-04-24 | コープ北陸事業連合 | [本文](https://www.coop-hokuriku.net/26888) | [coop-hokuriku-gift-20260424](../data/incidents/coop-hokuriku-gift-20260424.json) |
-| 2026-04-24 | 福井県民生活協同組合 | [本文](https://www.fukui.coop/2026/04/134370/) | [fukui-coop-gift-20260424](../data/incidents/fukui-coop-gift-20260424.json) |
-| 2026-04-24 | 生活協同組合コープいしかわ | [本文](https://www.ishikawa.coop/news/137349/) | [ishikawa-coop-gift-20260424](../data/incidents/ishikawa-coop-gift-20260424.json) |
-| 2026-04-24 | とやま生活協同組合 | [本文](https://www.toyama.coop/information/important-thing/2026/16888/) | [toyama-coop-gift-20260424](../data/incidents/toyama-coop-gift-20260424.json) |
-| 2026-04-25 | 日本サッカー協会（JFAクラウドファンディング） | [本文](https://www.jfa.jp/news/00036277/) | [jfa-campfire-20260425](../data/incidents/jfa-campfire-20260425.json) |
-| 2026-04-26 | 日本モンキーセンター | [本文](https://www.j-monkey.jp/news/2026/20260426_campfire/index.html) | [monkey-campfire-20260426](../data/incidents/monkey-campfire-20260426.json) |
-| 2026-04-27 | ボンフォーム | [本文](https://www.bonform.co.jp/ec_site/information/detail/140) | [bonform-ec-followup-20260427](../data/incidents/bonform-ec-followup-20260427.json) |
-| 2026-04-27 | 千葉市教育委員会（市立中学校） | [本文](https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/hisho/hodo/documents/20260427-3.pdf) | [chiba-school-password-20260427](../data/incidents/chiba-school-password-20260427.json) |
-| 2026-04-27 | サインド（BeautyMerit） | [本文](https://cynd.co.jp/2026/04/27/announce02/) | [cynd-beautymerit-20260427](../data/incidents/cynd-beautymerit-20260427.json) |
-| 2026-04-27 | 福島県立医科大学附属病院 | [本文](https://www.fmu.ac.jp/hospitals/hikarigaoka/news/info/20260427_1.html) | [fmu-patient-sharing-20260427](../data/incidents/fmu-patient-sharing-20260427.json) |
-| 2026-04-27 | 東根市（各業務システム） | [本文](https://www.city.higashine.yamagata.jp/news/3508) | [higashine-ycc-20260427](../data/incidents/higashine-ycc-20260427.json) |
-| 2026-04-27 | リヴァ（双極はたらくラボ） | [本文](https://bipolar-work.com/news/9420) | [liva-campfire-20260427](../data/incidents/liva-campfire-20260427.json) |
-| 2026-04-27 | マイネット（ファルキューレの紋章） | [本文](https://www.mynet.co.jp/news/info/260427) | [mynet-campfire-20260427](../data/incidents/mynet-campfire-20260427.json) |
-| 2026-04-27 | 岡山県（おかやまプラスチック3R宣言事業所） | [本文](https://www.pref.okayama.jp/site/presssystem/1034210.html) | [okayama-3r-mail-20260427](../data/incidents/okayama-3r-mail-20260427.json) |
-| 2026-04-28 | スターダム | [本文](https://wwr-stardom.com/news/20260428_news/) | [stardom-campfire-20260428](../data/incidents/stardom-campfire-20260428.json) |
-| 2026-04-30 | 千代田区（おがちよ教育交流事業） | [本文](https://www.city.chiyoda.lg.jp/koho/kuse/koho/pressrelease/r8/r804/20260430-2.html) | [chiyoda-ogachiyo-notice-20260430](../data/incidents/chiyoda-ogachiyo-notice-20260430.json) |
-| 2026-04-30 | トヨタモビリティパーツ（ジェームス） | [本文](https://www.jms-car.com/news/016719.html) | [jms-member-server-20260430](../data/incidents/jms-member-server-20260430.json) |
-| 2026-04-30 | 関西エアポートワシントンホテル（フラット・フィールド・オペレーションズ） | [本文](https://washington-hotels.jp/kansai/information/20670/) | [kansai-washington-booking-20260430](../data/incidents/kansai-washington-booking-20260430.json) |
-| 2026-04-30 | 川崎市（ウェルフェアイノベーション推進業務） | [本文](https://www.city.kawasaki.jp/templates/prs/280/0000186895.html) | [kawasaki-seed-followup-20260430](../data/incidents/kawasaki-seed-followup-20260430.json) |
-| 2026-04-30 | 岡山県（UD協働のパートナー事業） | [本文](https://www.pref.okayama.jp/site/presssystem/1034482.html) | [okayama-ud-mail-20260430](../data/incidents/okayama-ud-mail-20260430.json) |
-| 2026-04-30 | 滋賀県（矢橋帰帆島公園） | [本文](https://www.pref.shiga.lg.jp/kensei/koho/e-shinbun/oshirase/350229.html) | [shiga-yabase-campfire-20260430](../data/incidents/shiga-yabase-campfire-20260430.json) |
-| 2026-04-30 | Udemy（日本向け告知：ベネッセコーポレーション） | [本文](https://udemy.benesse.co.jp/wp-content/uploads/312bca6d239f67a09f49d141b2fb6066-2.pdf) | [udemy-business-contact-20260430](../data/incidents/udemy-business-contact-20260430.json) |
+| 2026-04-01 | 広島県（国際平和拠点ひろしま） | [本文](https://www.pref.hiroshima.lg.jp/soshiki/232/juyofusei.html) | [hiroshima-peace-followup-20260401](../data/incidents/2026/04/hiroshima-peace-followup-20260401.json) |
+| 2026-04-01 | ウエーブ（WAVE） | [本文](https://www.wave-inc.co.jp/corporate/info/20260401/) | [wave-upload-followup-20260401](../data/incidents/2026/04/wave-upload-followup-20260401.json) |
+| 2026-04-02 | 佐賀県（産業政策課） | [本文](https://www.pref.saga.lg.jp/kiji003118897/index.html) | [saga-industry-mail-20260402](../data/incidents/2026/04/saga-industry-mail-20260402.json) |
+| 2026-04-02 | 東京都（東京型銭湯PR） | [本文](https://www.metro.tokyo.lg.jp/information/press/2026/04/2026040305) | [tokyo-sento-novelty-20260402](../data/incidents/2026/04/tokyo-sento-novelty-20260402.json) |
+| 2026-04-03 | 阿波銀行 | [本文](https://www.awabank.co.jp/kojin/news/2026/news20260403a/) | [awa-test-system-20260403](../data/incidents/2026/04/awa-test-system-20260403.json) |
+| 2026-04-03 | GMOあおぞらネット銀行 | [本文](https://gmo-aozora.com/assets/news/pdf/2026/20260403_kouhyou.pdf) | [gmoaozora-hidden-sheet-20260403](../data/incidents/2026/04/gmoaozora-hidden-sheet-20260403.json) |
+| 2026-04-03 | 東急リゾーツ＆ステイ | [本文](https://www.tokyustay.co.jp/news/docs/a063edc313cae8596ca81221b53acfeb1834533d.pdf) | [tokyustay-csv-mail-20260403](../data/incidents/2026/04/tokyustay-csv-mail-20260403.json) |
+| 2026-04-06 | 青山メイン企画 | [本文](https://www.amknet.jp/news/2026/04/06/2492/) | [aoyama-main-ransom-20260406](../data/incidents/2026/01/aoyama-main-ransom-20260406.json) |
+| 2026-04-06 | 村田製作所 | [本文](https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/0406) | [murata-it-followup-20260406](../data/incidents/2026/03/murata-it-followup-20260406.json) |
+| 2026-04-06 | 日本美容医療研究機構（リゾナスフェイスクリニック東京） | [本文](https://yamaguchisensei.com/2026/04/06/news202604/) | [resonus-cloud-ransom-20260406](../data/incidents/2026/04/resonus-cloud-ransom-20260406.json) |
+| 2026-04-07 | 日本カーソリューションズ | [本文](https://www.ncsol.co.jp/cms/wp-content/uploads/2026/04/20260407_NewRelease-jyouhou.pdf) | [ncsol-staff-list-20260407](../data/incidents/2026/04/ncsol-staff-list-20260407.json) |
+| 2026-04-08 | いえらぶGROUP | [本文](https://www.ielove-group.jp/news/detail-1371) | [ielove-cloud-20260408](../data/incidents/2026/04/ielove-cloud-20260408.json) |
+| 2026-04-08 | 目黒区教育委員会（区立小学校） | [本文](https://www.city.meguro.tokyo.jp/kouhou/kusei/kouhou/pr20260408.html) | [meguro-school-folder-20260408](../data/incidents/2026/04/meguro-school-folder-20260408.json) |
+| 2026-04-08 | テイン | [本文](https://www.tein.co.jp/2026/04/08/37433/) | [tein-ransom-followup-20260408](../data/incidents/2026/04/tein-ransom-followup-20260408.json) |
+| 2026-04-09 | 日本郵船 | [本文](https://www.nyk.com/news/2026/20260409_01.html) | [nyk-fuel-system-20260409](../data/incidents/2026/04/nyk-fuel-system-20260409.json) |
+| 2026-04-09 | リゼクリニック | [本文](https://www.rizeclinic.com/news/37201.html) | [rize-line-system-20260409](../data/incidents/2026/04/rize-line-system-20260409.json) |
+| 2026-04-10 | RISEグループ | [本文](https://rise-g.co.jp/2026/04/10/unauthorized-access/) | [rise-ielove-20260410](../data/incidents/2026/04/rise-ielove-20260410.json) |
+| 2026-04-10 | 佐賀県（空港課） | [本文](https://www.pref.saga.lg.jp/kiji003118994/index.html) | [saga-airport-mail-20260410](../data/incidents/2026/04/saga-airport-mail-20260410.json) |
+| 2026-04-13 | アーキテクト・ディベロッパー | [本文](https://architectdeveloper.com/news/2749/) | [adi-ielove-20260413](../data/incidents/2026/04/adi-ielove-20260413.json) |
+| 2026-04-13 | ナンブ | [本文](https://www.nambu-y.jp/info/%E5%BD%93%E7%A4%BE%E5%A7%94%E8%A8%97%E5%85%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9/) | [nambu-higashiyama-20260413](../data/incidents/2026/04/nambu-higashiyama-20260413.json) |
+| 2026-04-13 | 新潟県（感染症週報速報） | [本文](https://www.pref.niigata.lg.jp/sec/kanyaku/2026413houdoushyuuhou.html) | [niigata-infection-mail-20260413](../data/incidents/2026/04/niigata-infection-mail-20260413.json) |
+| 2026-04-13 | オーミケンシ | [本文](https://omikenshi.co.jp/wordpress/wp-content/uploads/2026/04/20260413_1.pdf) | [omikenshi-ransom-20260413](../data/incidents/2026/04/omikenshi-ransom-20260413.json) |
+| 2026-04-16 | 横須賀市（納税課） | [本文](https://www.city.yokosuka.kanagawa.jp/2320/nagekomi/20270416.html) | [yokosuka-tax-mail-20260416](../data/incidents/2026/04/yokosuka-tax-mail-20260416.json) |
+| 2026-04-17 | 千葉大学 | [本文](https://www.chiba-u.ac.jp/news/notice/security_2026.html) | [chiba-u-m365-20260417](../data/incidents/2026/04/chiba-u-m365-20260417.json) |
+| 2026-04-17 | 兵庫県（薬務課） | [本文](https://web.pref.hyogo.lg.jp/kf18/press/20260416.html) | [hyogo-pharmacy-form-20260417](../data/incidents/2026/04/hyogo-pharmacy-form-20260417.json) |
+| 2026-04-17 | インテグラル | [本文](https://www.integralcorp.jp/information/260417/) | [integral-web-followup-20260417](../data/incidents/2026/01/integral-web-followup-20260417.json) |
+| 2026-04-17 | 河北町（健康福祉課） | [本文](https://www.town.kahoku.yamagata.jp/soshiki/kenko/kenkouzukuri/7752.html) | [kahoku-ycc-20260417](../data/incidents/2026/04/kahoku-ycc-20260417.json) |
+| 2026-04-17 | 金山町（町立金山診療所） | [本文](https://www.town.kaneyama.yamagata.jp/machinososhiki/shinryojo/1/4645.html) | [kaneyama-ycc-20260417](../data/incidents/2026/04/kaneyama-ycc-20260417.json) |
+| 2026-04-17 | 松山市営住宅管理センター（穴吹ハウジングサービス） | [本文](https://matsuyama-shijyu.com/news/entry-107.html) | [matsuyama-housing-anabuki-20260417](../data/incidents/2026/04/matsuyama-housing-anabuki-20260417.json) |
+| 2026-04-17 | 佐賀バルーナーズ | [本文](https://ballooners.jp/news/detail/id=49268?nf=1) | [saga-ballooners-form-20260417](../data/incidents/2026/04/saga-ballooners-form-20260417.json) |
+| 2026-04-17 | 庄内町・コメっちわくわくクラブ | [本文](https://www.town.shonai.lg.jp/gyousei/johokokai/incident.html) | [shonai-ycc-20260417](../data/incidents/2026/04/shonai-ycc-20260417.json) |
+| 2026-04-17 | ホワイトエッセンス（メグリー） | [本文](https://www.whiteessence.co.jp/news/?action=detail&id=47&p=1) | [whiteessence-meguree-20260417](../data/incidents/2026/03/whiteessence-meguree-20260306.json) |
+| 2026-04-17 | 山形交通 | [本文](https://www.yamakobus.jp/b69b3474172b989ad449c3c9999d7c413a119659.pdf) | [yamakobus-ycc-20260417](../data/incidents/2026/04/yamakobus-ycc-20260417.json) |
+| 2026-04-19 | BELFOR Japan（BELFOR Asia） | [本文](https://www.belfor.com/jp/ja/resources/important-information-following-a-cyberattack-at-belfor-asia/) | [belfor-asia-attack-20260419](../data/incidents/2026/04/belfor-asia-attack-20260419.json) |
+| 2026-04-20 | 高畠町（転作水田管理システム） | [本文](https://www.town.takahata.yamagata.jp/soshiki/2/3820.html) | [takahata-ycc-20260420](../data/incidents/2026/04/takahata-ycc-20260420.json) |
+| 2026-04-21 | エスペック | [本文](https://www.espec.co.jp/news/data/20260421.pdf) | [espec-mail-20260421](../data/incidents/2026/04/espec-mail-20260421.json) |
+| 2026-04-21 | 仙台市教育委員会（市立小学校） | [本文](https://www.city.sendai.jp/kyoikukate/kishahappyou/20260421nagekomi.html) | [sendai-teacher-sns-20260421](../data/incidents/2026/04/sendai-teacher-sns-20260421.json) |
+| 2026-04-22 | ECOMMIT | [本文](https://www.ecommit.jp/news/61zad-9o4f/) | [ecommit-mail-20260422](../data/incidents/2026/04/ecommit-mail-20260422.json) |
+| 2026-04-22 | 関東信越税理士国民健康保険組合 | [本文](https://www.ka-z-kokuho.or.jp/news.html?id=252) | [kanto-tax-kokuho-ycc-20260422](../data/incidents/2026/04/kanto-tax-kokuho-ycc-20260422.json) |
+| 2026-04-22 | LIFULL（LIFULL HOME’S） | [本文](https://lifull.com/news/48473/) | [lifull-ielove-20260422](../data/incidents/2026/04/lifull-ielove-20260422.json) |
+| 2026-04-22 | 大手前大学（国際看護学部） | [本文](https://www.otemae.ac.jp/news/2026/67565/) | [otemae-medica-20260422](../data/incidents/2026/04/otemae-medica-20260422.json) |
+| 2026-04-22 | 山形県後期高齢者医療広域連合 | [本文](https://www.yamagata-kouiki.jp/news/entry-365.html) | [yamagata-kouiki-ycc-20260422](../data/incidents/2026/04/yamagata-kouiki-ycc-20260422.json) |
+| 2026-04-23 | きらぼし銀行 | [本文](https://www.kiraboshibank.co.jp/file.jsp?id=10579) | [kiraboshi-insurance-20260423](../data/incidents/2026/04/kiraboshi-insurance-20260423.json) |
+| 2026-04-23 | マツダ病院 | [本文](https://hospital.mazda.co.jp/news/20260423/index.html) | [mazda-hospital-cloud-20260423](../data/incidents/2026/04/mazda-hospital-cloud-20260423.json) |
+| 2026-04-23 | 三川町（介護予防調査） | [本文](https://www.town.mikawa.yamagata.jp/infomation/YCCkinnkyu.html) | [mikawa-ycc-20260423](../data/incidents/2026/04/mikawa-ycc-20260423.json) |
+| 2026-04-23 | 桜十字病院 | [本文](https://sakurajuji.or.jp/news/?p=9414) | [sakurajuji-sns-20260423](../data/incidents/2026/04/sakurajuji-sns-20260423.json) |
+| 2026-04-23 | 双日テックイノベーション（おべんとね！っと） | [本文](https://www.sojitz-ti.com/ja/press/obentonet_information_apology/main/00/link/obentonet_information_apology.pdf) | [sojitz-obentonet-20260423](../data/incidents/2026/04/sojitz-obentonet-20260423.json) |
+| 2026-04-24 | キャネット（北海道） | [本文](https://canet-f.com/news/?p=1779366830KMY3Q) | [canet-hokkaido-login-20260424](../data/incidents/2026/04/canet-hokkaido-login-20260424.json) |
+| 2026-04-24 | キャネット（京都） | [本文](https://www.canet.co.jp/information/post_5143/) | [canet-kyoto-mypage-20260424](../data/incidents/2026/04/canet-kyoto-mypage-20260424.json) |
+| 2026-04-24 | コープ北陸事業連合 | [本文](https://www.coop-hokuriku.net/26888) | [coop-hokuriku-gift-20260424](../data/incidents/2026/04/coop-hokuriku-gift-20260424.json) |
+| 2026-04-24 | 福井県民生活協同組合 | [本文](https://www.fukui.coop/2026/04/134370/) | [fukui-coop-gift-20260424](../data/incidents/2026/04/fukui-coop-gift-20260424.json) |
+| 2026-04-24 | 生活協同組合コープいしかわ | [本文](https://www.ishikawa.coop/news/137349/) | [ishikawa-coop-gift-20260424](../data/incidents/2026/04/ishikawa-coop-gift-20260424.json) |
+| 2026-04-24 | とやま生活協同組合 | [本文](https://www.toyama.coop/information/important-thing/2026/16888/) | [toyama-coop-gift-20260424](../data/incidents/2026/04/toyama-coop-gift-20260424.json) |
+| 2026-04-25 | 日本サッカー協会（JFAクラウドファンディング） | [本文](https://www.jfa.jp/news/00036277/) | [jfa-campfire-20260425](../data/incidents/2026/04/jfa-campfire-20260425.json) |
+| 2026-04-26 | 日本モンキーセンター | [本文](https://www.j-monkey.jp/news/2026/20260426_campfire/index.html) | [monkey-campfire-20260426](../data/incidents/2026/04/monkey-campfire-20260426.json) |
+| 2026-04-27 | ボンフォーム | [本文](https://www.bonform.co.jp/ec_site/information/detail/140) | [bonform-ec-followup-20260427](../data/incidents/2026/01/bonform-ec-followup-20260427.json) |
+| 2026-04-27 | 千葉市教育委員会（市立中学校） | [本文](https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/hisho/hodo/documents/20260427-3.pdf) | [chiba-school-password-20260427](../data/incidents/2026/04/chiba-school-password-20260427.json) |
+| 2026-04-27 | サインド（BeautyMerit） | [本文](https://cynd.co.jp/2026/04/27/announce02/) | [cynd-beautymerit-20260427](../data/incidents/2026/03/cynd-beautymerit-20260324.json) |
+| 2026-04-27 | 福島県立医科大学附属病院 | [本文](https://www.fmu.ac.jp/hospitals/hikarigaoka/news/info/20260427_1.html) | [fmu-patient-sharing-20260427](../data/incidents/2026/04/fmu-patient-sharing-20260427.json) |
+| 2026-04-27 | 東根市（各業務システム） | [本文](https://www.city.higashine.yamagata.jp/news/3508) | [higashine-ycc-20260427](../data/incidents/2026/04/higashine-ycc-20260427.json) |
+| 2026-04-27 | リヴァ（双極はたらくラボ） | [本文](https://bipolar-work.com/news/9420) | [liva-campfire-20260427](../data/incidents/2026/04/liva-campfire-20260427.json) |
+| 2026-04-27 | マイネット（ファルキューレの紋章） | [本文](https://www.mynet.co.jp/news/info/260427) | [mynet-campfire-20260427](../data/incidents/2026/04/mynet-campfire-20260427.json) |
+| 2026-04-27 | 岡山県（おかやまプラスチック3R宣言事業所） | [本文](https://www.pref.okayama.jp/site/presssystem/1034210.html) | [okayama-3r-mail-20260427](../data/incidents/2026/04/okayama-3r-mail-20260427.json) |
+| 2026-04-28 | スターダム | [本文](https://wwr-stardom.com/news/20260428_news/) | [stardom-campfire-20260428](../data/incidents/2026/04/stardom-campfire-20260428.json) |
+| 2026-04-30 | 千代田区（おがちよ教育交流事業） | [本文](https://www.city.chiyoda.lg.jp/koho/kuse/koho/pressrelease/r8/r804/20260430-2.html) | [chiyoda-ogachiyo-notice-20260430](../data/incidents/2026/04/chiyoda-ogachiyo-notice-20260430.json) |
+| 2026-04-30 | トヨタモビリティパーツ（ジェームス） | [本文](https://www.jms-car.com/news/016719.html) | [jms-member-server-20260430](../data/incidents/2026/04/jms-member-server-20260430.json) |
+| 2026-04-30 | 関西エアポートワシントンホテル（フラット・フィールド・オペレーションズ） | [本文](https://washington-hotels.jp/kansai/information/20670/) | [kansai-washington-booking-20260430](../data/incidents/2026/01/kansai-washington-booking-20260430.json) |
+| 2026-04-30 | 川崎市（ウェルフェアイノベーション推進業務） | [本文](https://www.city.kawasaki.jp/templates/prs/280/0000186895.html) | [kawasaki-seed-followup-20260430](../data/incidents/2026/04/kawasaki-seed-followup-20260430.json) |
+| 2026-04-30 | 岡山県（UD協働のパートナー事業） | [本文](https://www.pref.okayama.jp/site/presssystem/1034482.html) | [okayama-ud-mail-20260430](../data/incidents/2026/04/okayama-ud-mail-20260430.json) |
+| 2026-04-30 | 滋賀県（矢橋帰帆島公園） | [本文](https://www.pref.shiga.lg.jp/kensei/koho/e-shinbun/oshirase/350229.html) | [shiga-yabase-campfire-20260430](../data/incidents/2026/04/shiga-yabase-campfire-20260430.json) |
+| 2026-04-30 | Udemy（日本向け告知：ベネッセコーポレーション） | [本文](https://udemy.benesse.co.jp/wp-content/uploads/312bca6d239f67a09f49d141b2fb6066-2.pdf) | [udemy-business-contact-20260430](../data/incidents/2026/04/udemy-business-contact-20260430.json) |
 
 ## 既存記録の修正
 
@@ -95,24 +95,24 @@ IDは既存参照を維持するため変更しない。初報が期間外のも
 
 | 組織 | 修正前 | 修正後 | 根拠・補足 |
 | --- | --- | --- | --- |
-| [CAMPFIRE](../data/incidents/campfire-github-cloud-20260602.json) | 2026-05-11 | 2026-04-03 | [本文](https://campfire.co.jp/press/2026/04/03/campfire/)4月3日公式初報と4月14日以降の個人情報への影響を照合。 |
-| [ADワークスグループ（エー・ディー・ワークス）](../data/incidents/adworks-ielove-20260511.json) | 2026-05-11 | 2026-04-10 | [本文](https://www.re-adworks.com/news/2026/04/post-2.html) |
-| [エイテックプロ](../data/incidents/eitecpro-final-20260630.json) | 2026-05-11 | 2026-04-30 | [本文](https://www.eitecpro.co.jp/)公式トップページに各公表日を確認。 |
-| [２りんかんイエローハット](../data/incidents/2rinkan-api-20260619.json) | 2026-05-01 | 2026-04-23 | [本文](https://www.yellowhat.jp/information/2rinnkan/202604.html) |
-| [西日本シティ銀行](../data/incidents/ncbank-sns-20260512.json) | 2026-05-12 | 2026-04-30 | [本文](https://www.ncbank.co.jp/assets/a5d6dd906a3c43e5bbf96d8adc3d2a13/8d0eab990c95489db41bcd1b4185802e/osirase260430-01.pdf) |
-| [朝日住宅（島根県松江市）](../data/incidents/asahi-ielove-20260502.json) | 2026-05-02 | 2026-04-25 | [本文](https://asahijyutaku-corporate.jp/news/archives/235) |
-| [アットホーム](../data/incidents/athome-ielove-20260501.json) | 2026-05-01 | 2026-04-10 | [本文](https://www.athome.co.jp/corporate/news/topics/oshirase-202604/) |
-| [新エフエイコム](../data/incidents/s-facom-ransom-20260721.json) | 2026-07-21 | 2026-04-14 | [本文](https://s-facom.jp/news/ua/)初報本文に日付表示がないため、公式お知らせ一覧の4月14日表示も照合。 |
-| [幸手市（高額療養費管理システム）](../data/incidents/satte-ycc-followup-20260525.json) | 2026-05-25 | 2026-04-17 | [本文](https://www.city.satte.lg.jp/soshiki/hokennenkin/3/15557.html) |
-| [マルタケ](../data/incidents/marutake-ransom-20260624.json) | 2026-05-08 | 2026-04-28 | [本文](https://www.kk-marutake.co.jp/2026/04/28/6610) |
-| [キャネット（鹿児島）](../data/incidents/canet-kagoshima-20260714.json) | 2026-07-14 | 2026-04-24 | [本文](https://canet-k.com/archives/384)4月24日初報を取得。5月8日続報の検知日表現の不整合は未解決のため、発生日は推定しない。 |
-| [YCC情報システム](../data/incidents/ycc-ransom-followup-20260520.json) | 2026-05-20 | 2026-04-03 | [本文](https://www.yamagata-ycc.co.jp/news/20260403-1/) |
-| [ファースト](../data/incidents/first-loan-20260709.json) | 2026-07-09 | 2026-04-28 | [本文](https://first-loan.co.jp/information/%ef%bc%bb%e9%87%8d%e8%a6%81%ef%bc%bd%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e6%b5%81%e5%87%ba%e4%ba%8b%e6%a1%88%e3%81%ab/)日付表示のない初報本文と、7月31日のScanNetSecurityが明記した初報4月28日を照合。 |
-| [東山産業](../data/incidents/higashiyama-ransom-20260512.json) | 2026-05-12 | 2026-04-22 | [本文](https://www.higashiyama.com/816/) |
-| [メディカ出版](../data/incidents/medica-ransom-20260513.json) | 2026-05-13 | 2026-04-09 | [本文](https://www.medica.co.jp/news/information/3479/)4月の77.2万件と5月調査の約64.1万人は時点・単位が異なる。最新の人数表示を4月の件数へ戻さない。 |
-| [ワシントンホテル](../data/incidents/washington-hotel-20260907.json) | 2026-09-07 | 2026-04-06 | [本文](https://www.washingtonhotel.co.jp/corporation/news/207/)4月の第3報を期間内続報として追加。9月公表で案内された従業員情報への影響は保持。 |
-| [大阪国税局](../data/incidents/osaka-nta-fake-police-20260619.json) | 2026-06-19 | 2026-04-15 | [本文](https://cybersecurity-jp.com/news/114438)既存の6月23日記事が4月15日初報を明記。報道配信日を初報日へ転用せず、既存の二次資料確認を維持。 |
-| [山形県（YCC委託業務）](../data/incidents/yamagata-nurse-ycc-20260511.json) | 2026-05-11 | 2026-04-17 | [本文](https://www.pref.yamagata.jp/020023/johokokai/yccpress.html) [本文](https://www.pref.yamagata.jp/documents/51972/080417yccpress.pdf)県全体の公表に看護職員届も含まれるため、既存記録を統合・拡張して重複加算を防止。 |
+| [CAMPFIRE](../data/incidents/2026/04/campfire-github-cloud-20260602.json) | 2026-05-11 | 2026-04-03 | [本文](https://campfire.co.jp/press/2026/04/03/campfire/)4月3日公式初報と4月14日以降の個人情報への影響を照合。 |
+| [ADワークスグループ（エー・ディー・ワークス）](../data/incidents/2026/04/adworks-ielove-20260511.json) | 2026-05-11 | 2026-04-10 | [本文](https://www.re-adworks.com/news/2026/04/post-2.html) |
+| [エイテックプロ](../data/incidents/2026/04/eitecpro-final-20260630.json) | 2026-05-11 | 2026-04-30 | [本文](https://www.eitecpro.co.jp/)公式トップページに各公表日を確認。 |
+| [２りんかんイエローハット](../data/incidents/2026/04/2rinkan-api-20260619.json) | 2026-05-01 | 2026-04-23 | [本文](https://www.yellowhat.jp/information/2rinnkan/202604.html) |
+| [西日本シティ銀行](../data/incidents/2026/04/ncbank-sns-20260512.json) | 2026-05-12 | 2026-04-30 | [本文](https://www.ncbank.co.jp/assets/a5d6dd906a3c43e5bbf96d8adc3d2a13/8d0eab990c95489db41bcd1b4185802e/osirase260430-01.pdf) |
+| [朝日住宅（島根県松江市）](../data/incidents/2026/04/asahi-ielove-20260502.json) | 2026-05-02 | 2026-04-25 | [本文](https://asahijyutaku-corporate.jp/news/archives/235) |
+| [アットホーム](../data/incidents/2026/04/athome-ielove-20260501.json) | 2026-05-01 | 2026-04-10 | [本文](https://www.athome.co.jp/corporate/news/topics/oshirase-202604/) |
+| [新エフエイコム](../data/incidents/2026/04/s-facom-ransom-20260721.json) | 2026-07-21 | 2026-04-14 | [本文](https://s-facom.jp/news/ua/)初報本文に日付表示がないため、公式お知らせ一覧の4月14日表示も照合。 |
+| [幸手市（高額療養費管理システム）](../data/incidents/2026/04/satte-ycc-followup-20260525.json) | 2026-05-25 | 2026-04-17 | [本文](https://www.city.satte.lg.jp/soshiki/hokennenkin/3/15557.html) |
+| [マルタケ](../data/incidents/2026/04/marutake-ransom-20260624.json) | 2026-05-08 | 2026-04-28 | [本文](https://www.kk-marutake.co.jp/2026/04/28/6610) |
+| [キャネット（鹿児島）](../data/incidents/2026/04/canet-kagoshima-20260714.json) | 2026-07-14 | 2026-04-24 | [本文](https://canet-k.com/archives/384)4月24日初報を取得。5月8日続報の検知日表現の不整合は未解決のため、発生日は推定しない。 |
+| [YCC情報システム](../data/incidents/2026/04/ycc-ransom-followup-20260520.json) | 2026-05-20 | 2026-04-03 | [本文](https://www.yamagata-ycc.co.jp/news/20260403-1/) |
+| [ファースト](../data/incidents/2026/04/first-loan-20260709.json) | 2026-07-09 | 2026-04-28 | [本文](https://first-loan.co.jp/information/%ef%bc%bb%e9%87%8d%e8%a6%81%ef%bc%bd%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e6%b5%81%e5%87%ba%e4%ba%8b%e6%a1%88%e3%81%ab/)日付表示のない初報本文と、7月31日のScanNetSecurityが明記した初報4月28日を照合。 |
+| [東山産業](../data/incidents/2026/04/higashiyama-ransom-20260512.json) | 2026-05-12 | 2026-04-22 | [本文](https://www.higashiyama.com/816/) |
+| [メディカ出版](../data/incidents/2026/03/medica-ransom-20260513.json) | 2026-05-13 | 2026-04-09 | [本文](https://www.medica.co.jp/news/information/3479/)4月の77.2万件と5月調査の約64.1万人は時点・単位が異なる。最新の人数表示を4月の件数へ戻さない。 |
+| [ワシントンホテル](../data/incidents/2026/04/washington-hotel-20260907.json) | 2026-09-07 | 2026-04-06 | [本文](https://www.washingtonhotel.co.jp/corporation/news/207/)4月の第3報を期間内続報として追加。9月公表で案内された従業員情報への影響は保持。 |
+| [大阪国税局](../data/incidents/2026/04/osaka-nta-fake-police-20260619.json) | 2026-06-19 | 2026-04-15 | [本文](https://cybersecurity-jp.com/news/114438)既存の6月23日記事が4月15日初報を明記。報道配信日を初報日へ転用せず、既存の二次資料確認を維持。 |
+| [山形県（YCC委託業務）](../data/incidents/2026/04/yamagata-nurse-ycc-20260511.json) | 2026-05-11 | 2026-04-17 | [本文](https://www.pref.yamagata.jp/020023/johokokai/yccpress.html) [本文](https://www.pref.yamagata.jp/documents/51972/080417yccpress.pdf)県全体の公表に看護職員届も含まれるため、既存記録を統合・拡張して重複加算を防止。 |
 
 山形県の看護職員届の記録は、4月の県全体公表に含まれるため、同じYCC事故として統合した。約26,800件は4月16日時点の県業務全体の保管対象。看護職員届約15,000件は内数であり加算しない。5月調査時の記録は当時の範囲を示す履歴として保存する。
 
@@ -120,12 +120,12 @@ IDは既存参照を維持するため変更しない。初報が期間外のも
 
 | 元候補 | 掲載先 |
 | --- | --- |
-| [メルアカに不正アクセス、総当り攻撃受け - エスペック](https://www.security-next.com/184469) | [espec-mail-20260421](../data/incidents/espec-mail-20260421.json) |
-| [職員が患者情報を第三者に漏洩 - 福島県立医科大病院](https://www.security-next.com/184355) | [fmu-patient-sharing-20260427](../data/incidents/fmu-patient-sharing-20260427.json) |
-| [委託先がランサム被害、サーバ内部に組合員の個人情報 - コープいしかわ](https://www.security-next.com/184416) | [ishikawa-coop-gift-20260424](../data/incidents/ishikawa-coop-gift-20260424.json) |
-| [ワンコインチケットの申込フォームで設定ミス - 佐賀バスケチーム](https://www.security-next.com/184034) | [saga-ballooners-form-20260417](../data/incidents/saga-ballooners-form-20260417.json) |
-| [3R宣言事業者向けのメールで誤送信 - 岡山県](https://www.security-next.com/184186) | [okayama-3r-mail-20260427](../data/incidents/okayama-3r-mail-20260427.json) |
-| [画像診断委託先でクラウド設定ミス、患者情報が閲覧可能に - マツダ病院](https://www.security-next.com/184223) | [mazda-hospital-cloud-20260423](../data/incidents/mazda-hospital-cloud-20260423.json) |
+| [メルアカに不正アクセス、総当り攻撃受け - エスペック](https://www.security-next.com/184469) | [espec-mail-20260421](../data/incidents/2026/04/espec-mail-20260421.json) |
+| [職員が患者情報を第三者に漏洩 - 福島県立医科大病院](https://www.security-next.com/184355) | [fmu-patient-sharing-20260427](../data/incidents/2026/04/fmu-patient-sharing-20260427.json) |
+| [委託先がランサム被害、サーバ内部に組合員の個人情報 - コープいしかわ](https://www.security-next.com/184416) | [ishikawa-coop-gift-20260424](../data/incidents/2026/04/ishikawa-coop-gift-20260424.json) |
+| [ワンコインチケットの申込フォームで設定ミス - 佐賀バスケチーム](https://www.security-next.com/184034) | [saga-ballooners-form-20260417](../data/incidents/2026/04/saga-ballooners-form-20260417.json) |
+| [3R宣言事業者向けのメールで誤送信 - 岡山県](https://www.security-next.com/184186) | [okayama-3r-mail-20260427](../data/incidents/2026/04/okayama-3r-mail-20260427.json) |
+| [画像診断委託先でクラウド設定ミス、患者情報が閲覧可能に - マツダ病院](https://www.security-next.com/184223) | [mazda-hospital-cloud-20260423](../data/incidents/2026/04/mazda-hospital-cloud-20260423.json) |
 
 ## 新たな確認待ち
 

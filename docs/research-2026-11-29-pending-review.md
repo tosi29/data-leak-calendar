@@ -8,12 +8,12 @@
 
 | 候補 | 掲載 | 確認内容 |
 | --- | --- | --- |
-| 長久手市（`nov10-nagakute-mynumber-arara-review`） | [nagakute-mynumber-arara-20261104](../data/incidents/nagakute-mynumber-arara-20261104.json) | 11月27日の更新で市内の流出件数（メールアドレス591件）と初報日（11月4日）を本文で確認。 |
-| 医学生物学研究所（`nov18-mbl-cloud-review`） | [mbl-vendor-cloud-20261116](../data/incidents/mbl-vendor-cloud-20261116.json) | 公式本文を取得でき、委託先のクラウドサービスの不正利用で氏名・勤務先・メールアドレスが漏えいした可能性が高いことを確認。件数は未記載。 |
-| 日本新薬（WINZONE）（`nov26-nippon-shinyaku-comsbi-review`） | [nippon-shinyaku-comsbi-20261120](../data/incidents/nippon-shinyaku-comsbi-20261120.json) | 公式本文を取得でき、COMSBI経由でLINE表示名等最大40,921名分の流出を確認。 |
-| 日本カーソリューションズ（`nov26-ncsol-pcs-review`） | [ncsol-pcs-20261102](../data/incidents/ncsol-pcs-20261102.json) | 11月19日の第二報PDFを取得でき、契約情報約48万件などの流出を確認。初報日11月2日は第二報の記載による。 |
-| Creema（KARTE）（`nov26b-a8abe224a4-review`） | [creema-karte-20261118](../data/incidents/creema-karte-20261118.json) | 公式本文を取得でき、ユーザーID・都道府県情報・メールマガジン受信設定の漏えいを確認。件数は未記載。 |
-| 泉佐野市（はなまる連絡帳）（`nov26b-6bc97429be-review`） | [izumisano-hanamaru-arara-20261112](../data/incidents/izumisano-hanamaru-arara-20261112.json) | 公式本文を取得でき、配信先メールアドレスの流出の発表を確認。市内の件数は未記載。 |
+| 長久手市（`nov10-nagakute-mynumber-arara-review`） | [nagakute-mynumber-arara-20261104](../data/incidents/2026/11/nagakute-mynumber-arara-20261104.json) | 11月27日の更新で市内の流出件数（メールアドレス591件）と初報日（11月4日）を本文で確認。 |
+| 医学生物学研究所（`nov18-mbl-cloud-review`） | [mbl-vendor-cloud-20261116](../data/incidents/2026/11/mbl-vendor-cloud-20261116.json) | 公式本文を取得でき、委託先のクラウドサービスの不正利用で氏名・勤務先・メールアドレスが漏えいした可能性が高いことを確認。件数は未記載。 |
+| 日本新薬（WINZONE）（`nov26-nippon-shinyaku-comsbi-review`） | [nippon-shinyaku-comsbi-20261120](../data/incidents/2026/11/nippon-shinyaku-comsbi-20261120.json) | 公式本文を取得でき、COMSBI経由でLINE表示名等最大40,921名分の流出を確認。 |
+| 日本カーソリューションズ（`nov26-ncsol-pcs-review`） | [ncsol-pcs-20261102](../data/incidents/2026/11/ncsol-pcs-20261102.json) | 11月19日の第二報PDFを取得でき、契約情報約48万件などの流出を確認。初報日11月2日は第二報の記載による。 |
+| Creema（KARTE）（`nov26b-a8abe224a4-review`） | [creema-karte-20261118](../data/incidents/2026/11/creema-karte-20261118.json) | 公式本文を取得でき、ユーザーID・都道府県情報・メールマガジン受信設定の漏えいを確認。件数は未記載。 |
+| 泉佐野市（はなまる連絡帳）（`nov26b-6bc97429be-review`） | [izumisano-hanamaru-arara-20261112](../data/incidents/2026/11/izumisano-hanamaru-arara-20261112.json) | 公式本文を取得でき、配信先メールアドレスの流出の発表を確認。市内の件数は未記載。 |
 
 ## 継続
 

@@ -14,81 +14,81 @@
 
 | 組織 | 公表日 | 内容 |
 | --- | --- | --- |
-| 群馬県 | 2026-10-29 | [健康講演会の案内メール誤送信で職員57人の健康状態が判別可能に](../data/incidents/gunma-health-mail-20261029.json) |
-| 東急不動産 | 2026-10-30 | [Studioの2施設のフォーム情報25件に漏えいのおそれ](../data/incidents/tokyu-land-studio-20261030.json) |
-| 岩手県立大学 | 2026-10-30 | [ANPICの登録メールアドレスに外部サービス経由の漏えいのおそれ](../data/incidents/iwate-pu-anpic-20261030.json) |
-| 沖縄県（島まーる） | 2026-10-29 | [島まーるの登録メールアドレス2,560件に漏えいのおそれ](../data/incidents/okinawa-shimamaru-arara-20261029.json) |
-| ケーブルテレビ富山 | 2026-10-27 | [Studioに保存された申込・問い合わせフォーム情報に漏えいのおそれ](../data/incidents/ctt-studio-20261027.json) |
-| 宮崎県 | 2026-10-27 | [キキタビ観光ガイドのアンケート情報551件が漏えい](../data/incidents/miyazaki-kikitabi-palan-20261027.json) |
-| MICIN | 2026-10-27 | [クロンの医療機関・患者アカウントへの不正アクセスで患者情報が漏えい](../data/incidents/micin-curon-20261027.json) |
-| 茨城県教育委員会 | 2026-10-27 | [生涯学習情報メールの登録アドレスへの影響を調査](../data/incidents/ibaraki-learning-blastmail-20261027.json) |
-| パンハウス | 2026-10-26 | [Studioの問い合わせ情報739人・延べ1,209件に漏えいのおそれ](../data/incidents/panhouse-studio-20261026.json) |
-| 静岡ガス | 2026-10-26 | [Webエネリアのメールアドレス95,412件の漏えいを確認](../data/incidents/shizuokagas-blastmail-20261026.json) |
-| いわきフィルム・コミッション協議会 | 2026-10-26 | [メール配信先の氏名・アドレスへの影響を調査](../data/incidents/iwaki-fc-blastmail-20261026.json) |
-| 日本郵政グループ労働組合 | 2026-10-26 | [旧メールマガジンの配信リストから個人情報の一部が流出](../data/incidents/jprouso-mail-list-20261026.json) |
-| あさかわシステムズ | 2026-10-26 | [BowNowの配信情報が流出し最大8,500件が対象](../data/incidents/asakawa-bownow-20261026.json) |
-| アピデ | 2026-10-26 | [BowNowの配信情報が流出し最大4,483件が対象](../data/incidents/apides-bownow-20261026.json) |
-| 共生 | 2026-10-26 | [BowNowの配信情報が流出し最大約5,500件が対象](../data/incidents/kyosei-bownow-20261026.json) |
-| アカツキグループ | 2026-10-26 | [グループ4社のStudioフォーム情報最大2,884件に漏えいのおそれ](../data/incidents/akatsuki-studio-20261026.json) |
-| palan | 2026-10-26 | [Metabaseへの不正アクセスで利用者・応募者等の個人情報が流出](../data/incidents/palan-metabase-20261026.json) |
-| エニグモ（BUYMA） | 2026-10-27 | [Cuenoteの配信先情報に漏えいのおそれ](../data/incidents/enigmo-cuenote-20261027.json) |
-| e-CHANNEL（ほいくis） | 2026-10-29 | [ほいくisのメールアドレスにアララ経由の漏えいのおそれ](../data/incidents/echannel-hoikuis-arara-20261029.json) |
-| 名古屋市南区 | 2026-10-29 | [保護決定通知書の誤封入で1人の情報が漏えい](../data/incidents/nagoya-minami-welfare-mail-20261029.json) |
-| 岸和田市 | 2026-10-28 | [口座振替開始通知87人分を誤送付](../data/incidents/kishiwada-bank-mail-20261028.json) |
-| 品川区 | 2026-10-29 | [支援給付金の通知3件を誤送付](../data/incidents/shinagawa-benefit-mail-20261029.json) |
-| 飛騨・高山観光コンベンション協会 | 2026-10-25 | [観光サイトの問い合わせ・視察申込情報449件が流出](../data/incidents/hidatakayama-travelzip-20261025.json) |
-| ゴールデンウェイ・ジャパン（FXTF） | 2026-10-22 | [外部VPS経由で取引口座の認証情報が閲覧され不正取引が発生](../data/incidents/fxtf-onamae-20261022.json) |
-| SBI証券 | 2026-10-31 | [デジタル特典付き社債の購入者1,169人に情報漏えいのおそれ](../data/incidents/sbi-sec-bond-platform-20261031.json) |
-| フィリップ・キャピタル証券 | 2026-10-31 | [デジタル証券プラットフォームから顧客162人の情報が漏えい](../data/incidents/phillip-digital-securities-20261031.json) |
-| AIRDO | 2026-10-30 | [Amadeusの予約情報で一部個人情報が参照された形跡](../data/incidents/airdo-amadeus-20261030.json) |
-| サンケイリビング新聞社 | 2026-10-30 | [Cuenoteの配信先情報に漏えいのおそれ](../data/incidents/sankeiliving-cuenote-20261030.json) |
-| 全国共済農業協同組合連合会 | 2026-10-30 | [JA共済アンパンマンクラブのメール配信情報が漏えい](../data/incidents/ja-kyosai-hiroshima-blastmail-20261030.json) |
-| メディアナビ | 2026-10-30 | [メール配信先の氏名・アドレス約11万件が漏えい](../data/incidents/medianavi-blastmail-20261030.json) |
-| 埼玉県 | 2026-10-30 | [シニア活躍推進宣言企業約2,900社の担当者情報に漏えいのおそれ](../data/incidents/saitama-senior-blastmail-20261030.json) |
-| JERA | 2026-10-30 | [サンデイのメール配信先アドレスへの影響を調査](../data/incidents/jera-sunday-arara-20261030.json) |
-| ソニー銀行 | 2026-10-30 | [デジタル証券関連の外部委託先で顧客情報が漏えい](../data/incidents/sonybank-digital-platform-20261030.json) |
-| スターフライヤー | 2026-10-29 | [Amadeusで予約者の個人情報が参照された形跡](../data/incidents/starflyer-amadeus-20261029.json) |
-| 八十二長野銀行 | 2026-10-29 | [Wallet+の登録メールアドレス88,107件が漏えい](../data/incidents/82bank-wallet-20261029.json) |
-| 十八親和銀行 | 2026-10-29 | [Wallet+の登録メールアドレス37,737件が漏えい](../data/incidents/18shinwa-wallet-20261029.json) |
-| 福岡銀行 | 2026-10-29 | [Wallet+の登録メールアドレス136,011件が漏えい](../data/incidents/fukuokabank-wallet-20261029.json) |
-| 山梨県 | 2026-10-29 | [在宅医療研修会・相談事業のフォーム情報305件に漏えいのおそれ](../data/incidents/yamanashi-homecare-studio-20261029.json) |
-| ソラシドエア | 2026-10-29 | [Amadeusの予約個人情報への不正アクセスの影響を調査](../data/incidents/solaseedair-amadeus-20261029.json) |
-| おきなわコークリエーション（しまたび） | 2026-10-29 | [しまたびのメールマガジン登録アドレスに漏えいのおそれ](../data/incidents/shimatabi-arara-20261029.json) |
-| 台東区 | 2026-10-28 | [竜泉福祉センターの申込情報737件に漏えいのおそれ](../data/incidents/taito-ryusen-studio-20261028.json) |
-| ピクスタ（fotowa） | 2026-10-28 | [fotowaの氏名・メールアドレス86,300件が漏えい](../data/incidents/pixta-fotowa-blastmail-20261028.json) |
-| クレディセゾン（トク買） | 2026-10-28 | [トク買の登録者29,465人の個人情報が漏えい](../data/incidents/saison-tokukai-benefit-20261028.json) |
-| 2りんかんイエローハット | 2026-10-29 | [メールマガジンのアドレス最大489,564人分が漏えい](../data/incidents/2rinkan-blastmail-20261029.json) |
-| 大田区 | 2026-10-29 | [狂犬病予防注射済票等の発送情報1,191件に漏えいのおそれ](../data/incidents/ota-rabies-sagawa-20261029.json) |
-| 建築コスト管理システム研究所 | 2026-10-27 | [公共建築月間の案内先メールアドレスが漏えい](../data/incidents/ribc-blastmail-20261027.json) |
-| iBankマーケティング | 2026-10-27 | [Wallet+のメールアドレス261,855件が漏えい](../data/incidents/ibank-wallet-cuenote-20261027.json) |
-| DCMホールディングス（DCM） | 2026-10-27 | [マイボのメール配信用会員情報753,272人分が漏えい](../data/incidents/dcm-cuenote-20261027.json) |
-| 長渕剛クラブ | 2026-10-26 | [ファンクラブのメールマガジン配信先リストが漏えい](../data/incidents/nagabuchi-club-blastmail-20261026.json) |
-| スタークス | 2026-10-26 | [クラウドロジ関連のMetabaseからAPIキーが漏えいし個人情報への影響も調査](../data/incidents/starx-cloudlogi-metabase-20261026.json) |
-| 台東区大河ドラマ「べらぼう」活用推進協議会 | 2026-10-26 | [公開終了した観光サイトの問い合わせ者93人の情報が流出](../data/incidents/taito-tsutaju-travelzip-20261026.json) |
-| 台東区 | 2026-10-26 | [障害者支援アプリの登録メールアドレス197件が流出](../data/incidents/taito-sasayeru-mirabo-20261026.json) |
-| 企業環境リスク解決機構 | 2026-10-26 | [講習案内等のメール配信先の氏名・アドレスが漏えい](../data/incidents/cersi-blastmail-20261026.json) |
-| 桑原 | 2026-10-26 | [メール配信用に登録した個人情報に漏えいのおそれ](../data/incidents/kuwahara-blastmail-20261026.json) |
-| トラベルジップ | 2026-10-26 | [自治体観光サイトのデータベース等から個人情報が流出](../data/incidents/travelzip-tourism-20261026.json) |
-| 三栄メンテナンス（成田空港温泉 空の湯） | 2026-10-26 | [取引先・会員等のメール配信先情報に漏えいのおそれ](../data/incidents/soranoyu-blastmail-20261026.json) |
-| 日本カノマックス | 2026-10-26 | [メールマガジンの配信先リスト全件の漏えいを確認](../data/incidents/kanomax-blastmail-20261026.json) |
-| 京都市住宅供給公社 | 2026-10-28 | [家賃催告書2通に別人の個人情報を印刷して誤送付](../data/incidents/kyoto-housing-mail-20261028.json) |
-| クリエイティブオフィスキュー | 2026-10-30 | [ThankCUE+・coron web shopのメールアドレスへの影響を調査](../data/incidents/officecue-arara-20261030.json) |
-| 中央区 | 2026-10-27 | [ふるさとチョイス経由の寄附者情報への流出影響を公表](../data/incidents/chuo-furusato-choice-20261027.json) |
-| カホエンタープライズ | 2026-10-27 | [受託した勤怠管理システムの設定不備で従業員情報に漏えいのおそれ](../data/incidents/kaho-sukesan-attendance-20261027.json) |
+| 群馬県 | 2026-10-29 | [健康講演会の案内メール誤送信で職員57人の健康状態が判別可能に](../data/incidents/2026/10/gunma-health-mail-20261029.json) |
+| 東急不動産 | 2026-10-30 | [Studioの2施設のフォーム情報25件に漏えいのおそれ](../data/incidents/2026/10/tokyu-land-studio-20261030.json) |
+| 岩手県立大学 | 2026-10-30 | [ANPICの登録メールアドレスに外部サービス経由の漏えいのおそれ](../data/incidents/2026/10/iwate-pu-anpic-20261030.json) |
+| 沖縄県（島まーる） | 2026-10-29 | [島まーるの登録メールアドレス2,560件に漏えいのおそれ](../data/incidents/2026/10/okinawa-shimamaru-arara-20261029.json) |
+| ケーブルテレビ富山 | 2026-10-27 | [Studioに保存された申込・問い合わせフォーム情報に漏えいのおそれ](../data/incidents/2026/10/ctt-studio-20261027.json) |
+| 宮崎県 | 2026-10-27 | [キキタビ観光ガイドのアンケート情報551件が漏えい](../data/incidents/2026/10/miyazaki-kikitabi-palan-20261027.json) |
+| MICIN | 2026-10-27 | [クロンの医療機関・患者アカウントへの不正アクセスで患者情報が漏えい](../data/incidents/2026/10/micin-curon-20261027.json) |
+| 茨城県教育委員会 | 2026-10-27 | [生涯学習情報メールの登録アドレスへの影響を調査](../data/incidents/2026/10/ibaraki-learning-blastmail-20261027.json) |
+| パンハウス | 2026-10-26 | [Studioの問い合わせ情報739人・延べ1,209件に漏えいのおそれ](../data/incidents/2026/10/panhouse-studio-20261026.json) |
+| 静岡ガス | 2026-10-26 | [Webエネリアのメールアドレス95,412件の漏えいを確認](../data/incidents/2026/10/shizuokagas-blastmail-20261026.json) |
+| いわきフィルム・コミッション協議会 | 2026-10-26 | [メール配信先の氏名・アドレスへの影響を調査](../data/incidents/2026/10/iwaki-fc-blastmail-20261026.json) |
+| 日本郵政グループ労働組合 | 2026-10-26 | [旧メールマガジンの配信リストから個人情報の一部が流出](../data/incidents/2026/10/jprouso-mail-list-20261026.json) |
+| あさかわシステムズ | 2026-10-26 | [BowNowの配信情報が流出し最大8,500件が対象](../data/incidents/2026/10/asakawa-bownow-20261026.json) |
+| アピデ | 2026-10-26 | [BowNowの配信情報が流出し最大4,483件が対象](../data/incidents/2026/10/apides-bownow-20261026.json) |
+| 共生 | 2026-10-26 | [BowNowの配信情報が流出し最大約5,500件が対象](../data/incidents/2026/10/kyosei-bownow-20261026.json) |
+| アカツキグループ | 2026-10-26 | [グループ4社のStudioフォーム情報最大2,884件に漏えいのおそれ](../data/incidents/2026/10/akatsuki-studio-20261026.json) |
+| palan | 2026-10-26 | [Metabaseへの不正アクセスで利用者・応募者等の個人情報が流出](../data/incidents/2026/10/palan-metabase-20261026.json) |
+| エニグモ（BUYMA） | 2026-10-27 | [Cuenoteの配信先情報に漏えいのおそれ](../data/incidents/2026/10/enigmo-cuenote-20261027.json) |
+| e-CHANNEL（ほいくis） | 2026-10-29 | [ほいくisのメールアドレスにアララ経由の漏えいのおそれ](../data/incidents/2026/10/echannel-hoikuis-arara-20261029.json) |
+| 名古屋市南区 | 2026-10-29 | [保護決定通知書の誤封入で1人の情報が漏えい](../data/incidents/2026/10/nagoya-minami-welfare-mail-20261029.json) |
+| 岸和田市 | 2026-10-28 | [口座振替開始通知87人分を誤送付](../data/incidents/2026/10/kishiwada-bank-mail-20261028.json) |
+| 品川区 | 2026-10-29 | [支援給付金の通知3件を誤送付](../data/incidents/2026/10/shinagawa-benefit-mail-20261029.json) |
+| 飛騨・高山観光コンベンション協会 | 2026-10-25 | [観光サイトの問い合わせ・視察申込情報449件が流出](../data/incidents/2026/10/hidatakayama-travelzip-20261025.json) |
+| ゴールデンウェイ・ジャパン（FXTF） | 2026-10-22 | [外部VPS経由で取引口座の認証情報が閲覧され不正取引が発生](../data/incidents/2026/10/fxtf-onamae-20261022.json) |
+| SBI証券 | 2026-10-31 | [デジタル特典付き社債の購入者1,169人に情報漏えいのおそれ](../data/incidents/2026/10/sbi-sec-bond-platform-20261031.json) |
+| フィリップ・キャピタル証券 | 2026-10-31 | [デジタル証券プラットフォームから顧客162人の情報が漏えい](../data/incidents/2026/10/phillip-digital-securities-20261031.json) |
+| AIRDO | 2026-10-30 | [Amadeusの予約情報で一部個人情報が参照された形跡](../data/incidents/2026/10/airdo-amadeus-20261030.json) |
+| サンケイリビング新聞社 | 2026-10-30 | [Cuenoteの配信先情報に漏えいのおそれ](../data/incidents/2026/10/sankeiliving-cuenote-20261030.json) |
+| 全国共済農業協同組合連合会 | 2026-10-30 | [JA共済アンパンマンクラブのメール配信情報が漏えい](../data/incidents/2026/10/ja-kyosai-hiroshima-blastmail-20261030.json) |
+| メディアナビ | 2026-10-30 | [メール配信先の氏名・アドレス約11万件が漏えい](../data/incidents/2026/10/medianavi-blastmail-20261030.json) |
+| 埼玉県 | 2026-10-30 | [シニア活躍推進宣言企業約2,900社の担当者情報に漏えいのおそれ](../data/incidents/2026/10/saitama-senior-blastmail-20261030.json) |
+| JERA | 2026-10-30 | [サンデイのメール配信先アドレスへの影響を調査](../data/incidents/2026/10/jera-sunday-arara-20261030.json) |
+| ソニー銀行 | 2026-10-30 | [デジタル証券関連の外部委託先で顧客情報が漏えい](../data/incidents/2026/10/sonybank-digital-platform-20261030.json) |
+| スターフライヤー | 2026-10-29 | [Amadeusで予約者の個人情報が参照された形跡](../data/incidents/2026/10/starflyer-amadeus-20261029.json) |
+| 八十二長野銀行 | 2026-10-29 | [Wallet+の登録メールアドレス88,107件が漏えい](../data/incidents/2026/10/82bank-wallet-20261029.json) |
+| 十八親和銀行 | 2026-10-29 | [Wallet+の登録メールアドレス37,737件が漏えい](../data/incidents/2026/10/18shinwa-wallet-20261029.json) |
+| 福岡銀行 | 2026-10-29 | [Wallet+の登録メールアドレス136,011件が漏えい](../data/incidents/2026/10/fukuokabank-wallet-20261029.json) |
+| 山梨県 | 2026-10-29 | [在宅医療研修会・相談事業のフォーム情報305件に漏えいのおそれ](../data/incidents/2026/10/yamanashi-homecare-studio-20261029.json) |
+| ソラシドエア | 2026-10-29 | [Amadeusの予約個人情報への不正アクセスの影響を調査](../data/incidents/2026/10/solaseedair-amadeus-20261029.json) |
+| おきなわコークリエーション（しまたび） | 2026-10-29 | [しまたびのメールマガジン登録アドレスに漏えいのおそれ](../data/incidents/2026/10/shimatabi-arara-20261029.json) |
+| 台東区 | 2026-10-28 | [竜泉福祉センターの申込情報737件に漏えいのおそれ](../data/incidents/2026/10/taito-ryusen-studio-20261028.json) |
+| ピクスタ（fotowa） | 2026-10-28 | [fotowaの氏名・メールアドレス86,300件が漏えい](../data/incidents/2026/10/pixta-fotowa-blastmail-20261028.json) |
+| クレディセゾン（トク買） | 2026-10-28 | [トク買の登録者29,465人の個人情報が漏えい](../data/incidents/2026/10/saison-tokukai-benefit-20261028.json) |
+| 2りんかんイエローハット | 2026-10-29 | [メールマガジンのアドレス最大489,564人分が漏えい](../data/incidents/2026/10/2rinkan-blastmail-20261029.json) |
+| 大田区 | 2026-10-29 | [狂犬病予防注射済票等の発送情報1,191件に漏えいのおそれ](../data/incidents/2026/10/ota-rabies-sagawa-20261029.json) |
+| 建築コスト管理システム研究所 | 2026-10-27 | [公共建築月間の案内先メールアドレスが漏えい](../data/incidents/2026/10/ribc-blastmail-20261027.json) |
+| iBankマーケティング | 2026-10-27 | [Wallet+のメールアドレス261,855件が漏えい](../data/incidents/2026/10/ibank-wallet-cuenote-20261027.json) |
+| DCMホールディングス（DCM） | 2026-10-27 | [マイボのメール配信用会員情報753,272人分が漏えい](../data/incidents/2026/10/dcm-cuenote-20261027.json) |
+| 長渕剛クラブ | 2026-10-26 | [ファンクラブのメールマガジン配信先リストが漏えい](../data/incidents/2026/10/nagabuchi-club-blastmail-20261026.json) |
+| スタークス | 2026-10-26 | [クラウドロジ関連のMetabaseからAPIキーが漏えいし個人情報への影響も調査](../data/incidents/2026/10/starx-cloudlogi-metabase-20261026.json) |
+| 台東区大河ドラマ「べらぼう」活用推進協議会 | 2026-10-26 | [公開終了した観光サイトの問い合わせ者93人の情報が流出](../data/incidents/2026/10/taito-tsutaju-travelzip-20261026.json) |
+| 台東区 | 2026-10-26 | [障害者支援アプリの登録メールアドレス197件が流出](../data/incidents/2026/10/taito-sasayeru-mirabo-20261026.json) |
+| 企業環境リスク解決機構 | 2026-10-26 | [講習案内等のメール配信先の氏名・アドレスが漏えい](../data/incidents/2026/10/cersi-blastmail-20261026.json) |
+| 桑原 | 2026-10-26 | [メール配信用に登録した個人情報に漏えいのおそれ](../data/incidents/2026/10/kuwahara-blastmail-20261026.json) |
+| トラベルジップ | 2026-10-26 | [自治体観光サイトのデータベース等から個人情報が流出](../data/incidents/2026/10/travelzip-tourism-20261026.json) |
+| 三栄メンテナンス（成田空港温泉 空の湯） | 2026-10-26 | [取引先・会員等のメール配信先情報に漏えいのおそれ](../data/incidents/2026/10/soranoyu-blastmail-20261026.json) |
+| 日本カノマックス | 2026-10-26 | [メールマガジンの配信先リスト全件の漏えいを確認](../data/incidents/2026/10/kanomax-blastmail-20261026.json) |
+| 京都市住宅供給公社 | 2026-10-28 | [家賃催告書2通に別人の個人情報を印刷して誤送付](../data/incidents/2026/10/kyoto-housing-mail-20261028.json) |
+| クリエイティブオフィスキュー | 2026-10-30 | [ThankCUE+・coron web shopのメールアドレスへの影響を調査](../data/incidents/2026/10/officecue-arara-20261030.json) |
+| 中央区 | 2026-10-27 | [ふるさとチョイス経由の寄附者情報への流出影響を公表](../data/incidents/2026/10/chuo-furusato-choice-20261027.json) |
+| カホエンタープライズ | 2026-10-27 | [受託した勤怠管理システムの設定不備で従業員情報に漏えいのおそれ](../data/incidents/2026/10/kaho-sukesan-attendance-20261027.json) |
 
 ## 既存記録の更新
 
-- [環境パートナーシップ会議](../data/incidents/epc-blastmail-20261027.json)：12時時点で3メールマガジンの配信先漏えいは未確認と追記。調査を継続。 / 31日12時更新：対象の3種類のメール配信について漏えいは確認されておらず、引き続き調査。
-- [サイボウズ株式会社](../data/incidents/cybozu-cuenote-20261026.json)：28日の当初発表では配信先情報23,384件と説明。その後同日中に件数・項目を訂正。 / 28日21時43分訂正：対象件数を23,392件へ変更し、対象項目に氏名を追加。 / 29日15時15分から対象者に個別通知を開始。17時56分更新で案内。
-- [日本郵便（JP Business Tool Box）](../data/incidents/japanpost-business-toolbox-20261013.json)：27日6時に送り状注文・集荷依頼機能を再開。お試しIDの新規登録は引き続き停止。
-- [ワサビ（WASABI SWITCH）](../data/incidents/wasabi-switch-20261016.json)：外部調査で特定した取得条件をDB上で再現し、対象データを照合。25日に利用店舗への個別案内を完了し、安全性の検証と購入者の対象確認を継続。 / 28日18時6分公表：実際の購入者メールアドレスを取得していた販売チャネルでフィッシング報告。他チャネルでは報告がないという説明であり、情報流出全般を否定するものではない。
-- [アルカディア（SpeeCAN RAIDEN・NET119等）](../data/incidents/arcadia-raiden-20261013.json)：26日第23報：同意を得た団体の個人情報保護委員会への代行報告を23日に実施。 / 30日第24報：SpeeCAN RAIDENスマホサイトにログイン時2段階認証機能を追加。
-- [ライドオンエクスプレスホールディングス](../data/incidents/rideonexpress-20261013.json)：29日公表：システム障害による通期業績への影響を合理的に見積もれず、業績予想を取り下げ未定に変更。公式サイト・アプリ停止の一方、電話等で受注を継続。
-- [京王電鉄株式会社](../data/incidents/keio-ransomware-20261021.json)：30日公表：9月26日のランサムウェア被害で決算業務が遅れ、中間決算発表を11月10日から12月上旬予定へ延期。漏えい範囲の新たな確定とは区別。
-- [株式会社毎日新聞社](../data/incidents/mainichi-cuenote-20261026.json)：第4報：対象2,061件の契約条件を案内。28日17時30分以降に個別メールを送ったが一部不達。メール配信は28日から再開。30日に新たな漏えいを確認したという意味ではない。
-- [全日本空輸（ANA）](../data/incidents/ana-amadeus-20261029.json)：日本語の30日公式続報を取得し、既に反映済みの英語版の約37,800名・情報項目と照合。
-- [ヤクルト本社](../data/incidents/yakult-website-20261026.json)：第2報で漏えい確認と対象4区分を公表。件数・期間の詳細は調査中。 / 30日の適時開示で暫定約4万件と公表。対象4区分は維持し、最終件数は調査中。
-- [TBSグロウディア（TBSショッピング）](../data/incidents/tbs-shopping-mail-20261028.json)：30日の公式公表で49,995人と明記し、対象者への個別通知を開始。氏名・住所・電話・カード情報は流出していない。
+- [環境パートナーシップ会議](../data/incidents/2026/10/epc-blastmail-20261027.json)：12時時点で3メールマガジンの配信先漏えいは未確認と追記。調査を継続。 / 31日12時更新：対象の3種類のメール配信について漏えいは確認されておらず、引き続き調査。
+- [サイボウズ株式会社](../data/incidents/2026/10/cybozu-cuenote-20261026.json)：28日の当初発表では配信先情報23,384件と説明。その後同日中に件数・項目を訂正。 / 28日21時43分訂正：対象件数を23,392件へ変更し、対象項目に氏名を追加。 / 29日15時15分から対象者に個別通知を開始。17時56分更新で案内。
+- [日本郵便（JP Business Tool Box）](../data/incidents/2026/10/japanpost-business-toolbox-20261013.json)：27日6時に送り状注文・集荷依頼機能を再開。お試しIDの新規登録は引き続き停止。
+- [ワサビ（WASABI SWITCH）](../data/incidents/2026/10/wasabi-switch-20261016.json)：外部調査で特定した取得条件をDB上で再現し、対象データを照合。25日に利用店舗への個別案内を完了し、安全性の検証と購入者の対象確認を継続。 / 28日18時6分公表：実際の購入者メールアドレスを取得していた販売チャネルでフィッシング報告。他チャネルでは報告がないという説明であり、情報流出全般を否定するものではない。
+- [アルカディア（SpeeCAN RAIDEN・NET119等）](../data/incidents/2026/10/arcadia-raiden-20261013.json)：26日第23報：同意を得た団体の個人情報保護委員会への代行報告を23日に実施。 / 30日第24報：SpeeCAN RAIDENスマホサイトにログイン時2段階認証機能を追加。
+- [ライドオンエクスプレスホールディングス](../data/incidents/2026/10/rideonexpress-20261013.json)：29日公表：システム障害による通期業績への影響を合理的に見積もれず、業績予想を取り下げ未定に変更。公式サイト・アプリ停止の一方、電話等で受注を継続。
+- [京王電鉄株式会社](../data/incidents/2026/10/keio-ransomware-20261021.json)：30日公表：9月26日のランサムウェア被害で決算業務が遅れ、中間決算発表を11月10日から12月上旬予定へ延期。漏えい範囲の新たな確定とは区別。
+- [株式会社毎日新聞社](../data/incidents/2026/10/mainichi-cuenote-20261026.json)：第4報：対象2,061件の契約条件を案内。28日17時30分以降に個別メールを送ったが一部不達。メール配信は28日から再開。30日に新たな漏えいを確認したという意味ではない。
+- [全日本空輸（ANA）](../data/incidents/2026/10/ana-amadeus-20261029.json)：日本語の30日公式続報を取得し、既に反映済みの英語版の約37,800名・情報項目と照合。
+- [ヤクルト本社](../data/incidents/2026/10/yakult-website-20261026.json)：第2報で漏えい確認と対象4区分を公表。件数・期間の詳細は調査中。 / 30日の適時開示で暫定約4万件と公表。対象4区分は維持し、最終件数は調査中。
+- [TBSグロウディア（TBSショッピング）](../data/incidents/2026/10/tbs-shopping-mail-20261028.json)：30日の公式公表で49,995人と明記し、対象者への個別通知を開始。氏名・住所・電話・カード情報は流出していない。
 
 京王電鉄は同じ21日第3報の報道版 `keio-railway-20261021` を公式版 `keio-ransomware-20261021` に統合。報道出典を引き継ぎ、業種の誤りも訂正。過去の調査ログのIDは当時の履歴として保持。
 

@@ -78,12 +78,21 @@ export function validate(items, meta) {
   }
   return items;
 }
+export function incidentPath(item) {
+  if (!validDate(item.published_on)) throw new Error(`${item.id}: Invalid published_on`);
+  const [year, month] = item.published_on.split('-');
+  return `${year}/${month}/${item.id}.json`;
+}
+export async function incidentFiles() {
+  const files = await readdir(`${root}data/incidents`, { recursive: true });
+  return files.map(file => file.replaceAll('\\', '/')).filter(file => file.endsWith('.json')).sort();
+}
 export async function loadData() {
   const meta = JSON.parse(await readFile(`${root}data/meta.json`, 'utf8'));
-  const files = (await readdir(`${root}data/incidents`)).filter(f => f.endsWith('.json')).sort();
+  const files = await incidentFiles();
   const incidents = await Promise.all(files.map(async file => {
     const item = JSON.parse(await readFile(`${root}data/incidents/${file}`, 'utf8'));
-    if (file !== `${item.id}.json`) throw new Error(`Filename mismatch: ${file}`);
+    if (file !== incidentPath(item)) throw new Error(`Misplaced incident: ${file} should be ${incidentPath(item)} (npm run organize)`);
     return item;
   }));
   validate(incidents, meta);

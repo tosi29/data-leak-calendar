@@ -23,35 +23,35 @@
 
 | 公表日 | 組織 | 内容 |
 | --- | --- | --- |
-| 2026-01-31 | 流通科学大学 | [クラウドの設定ミスで学生の個人情報を含むファイルが学内で閲覧可能に](../data/incidents/umds-cloud-permissions-20260131.json) |
-| 2026-02-09 | フクダライフテック東京／フクダ電子 | [患者550人の情報を含む納品書PDFを複数の取引先へ誤送信](../data/incidents/fukuda-tokyo-patient-delivery-mail-20260209.json) |
-| 2026-02-10 | 日本航空（手荷物当日配送サービス） | [予約システムの不正アクセス疑いを訂正、調査で外部流出を否定](../data/incidents/jal-sameday-baggage-investigation-20260210.json) |
-| 2026-02-17 | 静岡県 | [こどもの居場所一覧表で公開同意のない運営者84人の情報を掲載](../data/incidents/shizuoka-child-place-list-20260217.json) |
-| 2026-02-18 | 高槻市選挙管理委員会 | [投票所へ向かう職員が従事者12人の連絡先書類を紛失](../data/incidents/takatsuki-election-staff-list-loss-20260218.json) |
-| 2026-03-10 | 伊丹市 | [避難行動要支援者の同意確認書で宛名と住所が不一致](../data/incidents/itami-evacuation-consent-mail-20260310.json) |
-| 2026-03-23 | 鳥取県 | [医療DXセミナー申込者のメールアドレス65件を誤送信](../data/incidents/tottori-medical-dx-seminar-mail-20260323.json) |
-| 2026-03-26 | 大阪市東淀川区 | [選挙従事者31人分の出勤簿を紛失](../data/incidents/osaka-higashiyodogawa-election-loss-20260326.json) |
-| 2026-03-30 | 門川町 | [保育所職員が園児の情報を含むUSBメモリを紛失](../data/incidents/kadogawa-nursery-usb-loss-20260330.json) |
-| 2026-04-17 | ケイ・ウノ | [不正アクセスの調査完了後も顧客情報の漏えい可能性を否定できず](../data/incidents/kuno-access-investigation-20260417.json) |
-| 2026-04-23 | 熊本市西区 | [生活保護相談の記録票7件・14人分が所在不明に](../data/incidents/kumamoto-nishi-welfare-record-loss-20260423.json) |
-| 2026-04-27 | 日本郵便（北陸支社） | [配達中のバイク転落で郵便物等の一部を紛失した可能性](../data/incidents/japanpost-hokuriku-canal-loss-20260427.json) |
-| 2026-04-27 | 堺市立市小学校 | [別児童の園児指導要録を誤送付し12人の情報が漏えい](../data/incidents/sakai-ichi-school-record-mail-20260427.json) |
-| 2026-05-01 | 名古屋市 | [交通指導員が小学校1年生の下校名簿を紛失](../data/incidents/nagoya-meito-school-list-loss-20260501.json) |
-| 2026-05-02 | ダンダダン | [フランチャイズ店舗の従業員が応募者の履歴書情報をSNSへ投稿](../data/incidents/dandadan-applicant-sns-20260502.json) |
-| 2026-05-12 | キャンディルグループ | [ランサムウェア被害の最終調査で47,014件の情報に閲覧のおそれ](../data/incidents/candeal-ransom-final-20260512.json) |
-| 2026-08-26 | 岡山県危機管理課 | [地区防災計画PDFの削除不備で24人の連絡先等が閲覧可能に](../data/incidents/okayama-disaster-plan-redaction-20260826.json) |
-| 2026-09-17 | 宇部市 | [受診者2人の検診結果通知書を入れ違えて発送](../data/incidents/ube-screening-result-mail-20260917.json) |
-| 2026-10-07 | こしの都ネットワーク | [メールサーバーへの侵入でアドレス4,082件に不正アクセス](../data/incidents/koshinomiyako-mail-server-20261007.json) |
-| 2026-10-13 | JR札幌病院 | [職員による患者に関する動画のSNS投稿を公表](../data/incidents/jr-sapporo-hospital-patient-sns-20261013.json) |
-| 2026-10-14 | ポータス | [社内サーバー侵害の第3報で個人情報を含む情報に流出のおそれ](../data/incidents/portus-server-third-report-20261014.json) |
+| 2026-01-31 | 流通科学大学 | [クラウドの設定ミスで学生の個人情報を含むファイルが学内で閲覧可能に](../data/incidents/2026/01/umds-cloud-permissions-20260131.json) |
+| 2026-02-09 | フクダライフテック東京／フクダ電子 | [患者550人の情報を含む納品書PDFを複数の取引先へ誤送信](../data/incidents/2026/02/fukuda-tokyo-patient-delivery-mail-20260209.json) |
+| 2026-02-10 | 日本航空（手荷物当日配送サービス） | [予約システムの不正アクセス疑いを訂正、調査で外部流出を否定](../data/incidents/2026/02/jal-sameday-baggage-investigation-20260210.json) |
+| 2026-02-17 | 静岡県 | [こどもの居場所一覧表で公開同意のない運営者84人の情報を掲載](../data/incidents/2026/02/shizuoka-child-place-list-20260217.json) |
+| 2026-02-18 | 高槻市選挙管理委員会 | [投票所へ向かう職員が従事者12人の連絡先書類を紛失](../data/incidents/2026/02/takatsuki-election-staff-list-loss-20260218.json) |
+| 2026-03-10 | 伊丹市 | [避難行動要支援者の同意確認書で宛名と住所が不一致](../data/incidents/2026/03/itami-evacuation-consent-mail-20260310.json) |
+| 2026-03-23 | 鳥取県 | [医療DXセミナー申込者のメールアドレス65件を誤送信](../data/incidents/2026/03/tottori-medical-dx-seminar-mail-20260323.json) |
+| 2026-03-26 | 大阪市東淀川区 | [選挙従事者31人分の出勤簿を紛失](../data/incidents/2026/03/osaka-higashiyodogawa-election-loss-20260326.json) |
+| 2026-03-30 | 門川町 | [保育所職員が園児の情報を含むUSBメモリを紛失](../data/incidents/2026/03/kadogawa-nursery-usb-loss-20260330.json) |
+| 2026-04-17 | ケイ・ウノ | [不正アクセスの調査完了後も顧客情報の漏えい可能性を否定できず](../data/incidents/2026/04/kuno-access-investigation-20260417.json) |
+| 2026-04-23 | 熊本市西区 | [生活保護相談の記録票7件・14人分が所在不明に](../data/incidents/2026/04/kumamoto-nishi-welfare-record-loss-20260423.json) |
+| 2026-04-27 | 日本郵便（北陸支社） | [配達中のバイク転落で郵便物等の一部を紛失した可能性](../data/incidents/2026/04/japanpost-hokuriku-canal-loss-20260427.json) |
+| 2026-04-27 | 堺市立市小学校 | [別児童の園児指導要録を誤送付し12人の情報が漏えい](../data/incidents/2026/04/sakai-ichi-school-record-mail-20260427.json) |
+| 2026-05-01 | 名古屋市 | [交通指導員が小学校1年生の下校名簿を紛失](../data/incidents/2026/05/nagoya-meito-school-list-loss-20260501.json) |
+| 2026-05-02 | ダンダダン | [フランチャイズ店舗の従業員が応募者の履歴書情報をSNSへ投稿](../data/incidents/2026/05/dandadan-applicant-sns-20260502.json) |
+| 2026-05-12 | キャンディルグループ | [ランサムウェア被害の最終調査で47,014件の情報に閲覧のおそれ](../data/incidents/2026/05/candeal-ransom-final-20260512.json) |
+| 2026-08-26 | 岡山県危機管理課 | [地区防災計画PDFの削除不備で24人の連絡先等が閲覧可能に](../data/incidents/2026/08/okayama-disaster-plan-redaction-20260826.json) |
+| 2026-09-17 | 宇部市 | [受診者2人の検診結果通知書を入れ違えて発送](../data/incidents/2026/09/ube-screening-result-mail-20260917.json) |
+| 2026-10-07 | こしの都ネットワーク | [メールサーバーへの侵入でアドレス4,082件に不正アクセス](../data/incidents/2026/10/koshinomiyako-mail-server-20261007.json) |
+| 2026-10-13 | JR札幌病院 | [職員による患者に関する動画のSNS投稿を公表](../data/incidents/2026/10/jr-sapporo-hospital-patient-sns-20261013.json) |
+| 2026-10-14 | ポータス | [社内サーバー侵害の第3報で個人情報を含む情報に流出のおそれ](../data/incidents/2026/10/portus-server-third-report-20261014.json) |
 
 ## 既存掲載として整理
 
-- 福岡市早良図書館：[既存掲載](../data/incidents/fukuoka-sawara-library-mail-20260916.json)
-- SNS公開のインタビュー動画に患者が映り込み - 大田記念病院：[既存掲載](../data/incidents/ota-hospital-recruit-video-20260501.json)
-- 制服の受け渡し連絡メールで誤送信 - カンコー学生服：[既存掲載](../data/incidents/kanko-morioka-mail-20260409.json)
-- 予約管理システムの管理者アカウントに不正アクセス - ホテルプリンセス京都：[既存掲載](../data/incidents/princess-kyoto-expedia-20260319.json)
-- ユタカ電業株式会社：[既存掲載](../data/incidents/yutaka-chatwork-20260424.json)
+- 福岡市早良図書館：[既存掲載](../data/incidents/2026/09/fukuoka-sawara-library-mail-20260916.json)
+- SNS公開のインタビュー動画に患者が映り込み - 大田記念病院：[既存掲載](../data/incidents/2026/05/ota-hospital-recruit-video-20260501.json)
+- 制服の受け渡し連絡メールで誤送信 - カンコー学生服：[既存掲載](../data/incidents/2026/04/kanko-morioka-mail-20260409.json)
+- 予約管理システムの管理者アカウントに不正アクセス - ホテルプリンセス京都：[既存掲載](../data/incidents/2026/03/princess-kyoto-expedia-20260319.json)
+- ユタカ電業株式会社：[既存掲載](../data/incidents/2026/04/yutaka-chatwork-20260424.json)
 
 ## 対象外として解消
 
