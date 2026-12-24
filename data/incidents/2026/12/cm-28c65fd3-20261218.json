@@ -1,0 +1,47 @@
+{
+  "id": "cm-28c65fd3-20261218",
+  "organization": {
+    "name": "ジェイアールグループ健康保険組合",
+    "sector": "医療・福祉"
+  },
+  "title": "「kencom」への不正アクセスで利用者8,979件の会員IDとギフトコードが不正取得",
+  "summary": "健康増進サービス「kencom」が不正アクセスを受け、ギフトコードと紐づく会員ID 8,979件が不正に取得された。氏名や健診結果などの取得は確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「kencom」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8979,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "同組合の利用者の会員ID"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "ギフトコード"
+  ],
+  "related_vendor": "DeSCヘルスケア",
+  "sources": [
+    {
+      "url": "https://www.jrkenpo.or.jp/archives/002/202612/7fa71480ca7d2351f62bcc526e82120b31cc6c3371bc623da7aecb44a3403466.pdf",
+      "type": "official",
+      "title": "健康づくり支援ツール「kencom」への不正アクセスについて（続報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "続報のページで確認した。初報の公表日は確認できていないため、公表日には続報の日付を用いた。"
+}

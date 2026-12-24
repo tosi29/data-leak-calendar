@@ -1,0 +1,51 @@
+{
+  "id": "cm-7e14a88f-20261218",
+  "organization": {
+    "name": "山陽小野田市立山口東京理科大学（入学前教育）",
+    "sector": "教育・研究"
+  },
+  "title": "委託先ナガセが使う「ChatPlus」への不正アクセスで入学前教育の受講生の情報に漏えいの可能性",
+  "summary": "委託先ナガセが使う「ChatPlus」が不正アクセスを受け、入学前教育の受講生の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先ナガセが使う「ChatPlus」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "在籍高校名",
+    "進学先",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "ナガセ・チャットプラス",
+  "sources": [
+    {
+      "url": "https://www.socu.ac.jp/news/2026/12/post-975.html",
+      "type": "official",
+      "title": "入学前教育プログラムに係る個人情報漏えいの可能性について （お詫びとお知らせ）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

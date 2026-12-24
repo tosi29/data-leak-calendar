@@ -1,0 +1,53 @@
+{
+  "id": "cm-cfce3570-20261207",
+  "organization": {
+    "name": "デジキュー（digiq.jp）",
+    "sector": "企業・団体"
+  },
+  "title": "予約サイトの管理画面への不正アクセスで会員と取引先の個人情報が流出",
+  "summary": "管理画面のログイン処理の不備を突かれ、会員の氏名・住所・電話番号・メールアドレスなどと、取引先のログインID・パスワードなどが流出した。退会した会員も対象になる。件数は公表されていない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-23",
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "管理画面のログイン処理の不備を悪用した不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "保有ポイント",
+    "取引先のログイン情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://digiq.jp/portal/oshirase-20261207",
+      "type": "official",
+      "title": "不正アクセスによる個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

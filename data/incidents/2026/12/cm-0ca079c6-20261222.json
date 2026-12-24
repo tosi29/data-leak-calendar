@@ -1,0 +1,48 @@
+{
+  "id": "cm-0ca079c6-20261222",
+  "organization": {
+    "name": "福井市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで寄附者と返礼品の届け先の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」が不正アクセスを受け、寄附者と返礼品の届け先の情報が漏えいした可能性がある。6月21日から9月30日までに配送した返礼品の送り状が対象。対象の件数は公表されていない。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.city.fukui.lg.jp/kurasi/tax/furusato/p073674.html",
+      "type": "official",
+      "title": "【ふるさと納税】佐川急便株式会社に対する不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

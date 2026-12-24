@@ -1,0 +1,46 @@
+{
+  "id": "cm-4d82d7ea-20261218",
+  "organization": {
+    "name": "弥生（弥生経費 Next）",
+    "sector": "企業・団体"
+  },
+  "title": "開発委託先Miletosへの不正アクセスで「弥生経費 Next」の最大約1,500件に流出の可能性",
+  "summary": "「弥生経費 Next」の開発・運用を委託するMiletosの環境が不正アクセスを受けた。流出したとみられるアクセストークンが悪用され、最大1,500件程度の情報が閲覧・取得された可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先から流出したとみられるアクセストークンの悪用。"
+  },
+  "impact": [
+    {
+      "count": 1500,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "対象となる顧客（精査中）"
+    }
+  ],
+  "data_types": [
+    "アクセストークン"
+  ],
+  "related_vendor": "Miletos",
+  "sources": [
+    {
+      "url": "https://www.yayoi-kk.co.jp/news/detail.20261218-2/",
+      "type": "official",
+      "title": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

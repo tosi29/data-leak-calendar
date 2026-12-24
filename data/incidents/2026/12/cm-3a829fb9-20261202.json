@@ -1,0 +1,51 @@
+{
+  "id": "cm-3a829fb9-20261202",
+  "organization": {
+    "name": "ならコープ（CLYTIA吉野のお水）",
+    "sector": "企業・団体"
+  },
+  "title": "取引先プレミアムウォーターが使う「KARTE」への不正アクセスでウォーターサーバーの契約者1,151件の情報が漏えい",
+  "summary": "取引先プレミアムウォーターが使う「KARTE」が不正アクセスを受け、ウォーターサーバーの契約者の情報が漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "取引先プレミアムウォーターが使う「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1151,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ウォーターサーバーの契約者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "郵便番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "プレミアムウォーター・プレイド",
+  "sources": [
+    {
+      "url": "https://www.naracoop.or.jp/information/post_71.html",
+      "type": "official",
+      "title": "【重要なお知らせ】取引先が利用する外部サービスへの不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

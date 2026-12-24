@@ -1,0 +1,47 @@
+{
+  "id": "cm-f78d457a-20261223",
+  "organization": {
+    "name": "ヘルスケアテクノロジーズ（HELPO）",
+    "sector": "企業・団体"
+  },
+  "title": "業務系システムへの不正アクセスで顧客のメールアドレス4,304件が漏えい、「HELPO」を停止",
+  "summary": "サービス運営・管理用のシステムが不正アクセスを受け、メールアドレス4,304件が漏えいした。うち62件は電話番号も含む。正規のメールアドレスから不正なメール18件も送られた。健康相談や診療の情報の漏えいは確認されていない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4304,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス（電話番号を含む62件を含む）"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.healthcare-tech.co.jp/news/20261223",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいおよびサービス提供の一時停止について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-5d3dbf7a-20261204",
+  "organization": {
+    "name": "高千穂交易",
+    "sector": "企業・団体"
+  },
+  "title": "Webサイトの管理を委託するインフォネットのCMSへの不正アクセスで問い合わせフォームの送信者1,079件の情報が漏えい",
+  "summary": "Webサイトの管理を委託するインフォネットのCMSが不正アクセスを受け、問い合わせフォームの送信者の情報が漏えいした。2025年4月16日から2026年11月21日までの送信分が対象。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Webサイトの管理を委託するインフォネットのCMSへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1079,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームの送信者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "インフォネット",
+  "sources": [
+    {
+      "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=261204&dispmid=750",
+      "type": "official",
+      "title": "当社ホームページ（コーポレートサイト）における委託先外部サービスへの不正アクセスに伴う個人情報漏えいのお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

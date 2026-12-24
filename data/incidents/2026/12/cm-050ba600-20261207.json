@@ -1,0 +1,55 @@
+{
+  "id": "cm-050ba600-20261207",
+  "organization": {
+    "name": "蓼科グランドホテル滝の湯",
+    "sector": "企業・団体"
+  },
+  "title": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への不正アクセスでアクティビティやおせちの予約者3,084件の情報に漏えいの可能性",
+  "summary": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」が不正アクセスを受け、アクティビティやおせちの予約者の情報が漏えいした可能性がある。件数は申込みの延べ数。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "申込・問い合わせの受付に使う「talkappi INQUIRY/ORDER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3084,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アクティビティやおせちの予約者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "アクティバリューズ",
+  "sources": [
+    {
+      "url": "https://takinoyu.co.jp/topics/20142",
+      "type": "official",
+      "title": "業務委託先システムへの不正アクセスに伴う個人情報漏洩の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "対象は申込み3,084件と公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

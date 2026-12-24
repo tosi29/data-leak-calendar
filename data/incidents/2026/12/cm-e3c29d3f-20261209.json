@@ -1,0 +1,52 @@
+{
+  "id": "cm-e3c29d3f-20261209",
+  "organization": {
+    "name": "国立あおやぎ会（国立あおやぎ苑）",
+    "sector": "医療・福祉"
+  },
+  "title": "介護事業所向けサービス「Care-wing」への不正アクセスで訪問介護利用者の情報への影響を調査",
+  "summary": "訪問介護で使う「Care-wing」が不正アクセスを受けた。利用者の情報が漏えいの対象に含まれるかを提供元に確認している。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「Care-wing」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象かどうかを確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "FAX番号",
+    "利用者ID"
+  ],
+  "related_vendor": "ロジック",
+  "sources": [
+    {
+      "url": "https://aoyagien.or.jp/news/post5555/",
+      "type": "official",
+      "title": "第三者によるCare-wingの不正アクセスと情報漏洩について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

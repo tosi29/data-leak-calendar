@@ -1,0 +1,56 @@
+{
+  "id": "cm-43b88c02-20261211",
+  "organization": {
+    "name": "まちのわ（電子商品券決済システム）",
+    "sector": "企業・団体"
+  },
+  "title": "電子商品券システムへの不正アクセスで利用者6,071人と加盟店104店の情報に漏えいの可能性",
+  "summary": "発行団体の担当者用と店舗用のアカウントが不正に使われた。1団体の利用者6,071人の氏名・住所・電話番号・メールアドレスなどと、加盟店104店舗の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-06",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "発行団体の担当者用と店舗用のアカウントの不正利用。"
+  },
+  "impact": [
+    {
+      "count": 6071,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "電子商品券の利用者"
+    },
+    {
+      "count": 104,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "加盟店"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "加盟店情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.machinowa.co.jp/news/detail/93d5dbf4-f93f-40db-9501-8b21df219bcd",
+      "type": "official",
+      "title": "不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

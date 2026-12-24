@@ -1,0 +1,50 @@
+{
+  "id": "cm-fe816dc6-20261207",
+  "organization": {
+    "name": "JAバンク北海道（よりぞうクラブ北海道）",
+    "sector": "金融"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスで友だち情報6,237件が漏えい",
+  "summary": "LINE公式アカウントの運営に使う「COMSBI」が不正アクセスを受け、友だち情報6,237件が漏えいした。うち761件は特典応募時の氏名・電話番号・住所・生年月日を含む。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-13",
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "提供元の運用・サポート用アカウントの認証情報が悪用された。"
+  },
+  "impact": [
+    {
+      "count": 6237,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "LINE公式アカウントの友だち情報（特典応募者の情報を含む761件を含む）"
+    }
+  ],
+  "data_types": [
+    "LINEの表示名など",
+    "氏名",
+    "電話番号",
+    "住所",
+    "生年月日"
+  ],
+  "related_vendor": "北海道博報堂・ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.jabank-hokkaido.or.jp/pdf/20261204-oshirase.pdf",
+      "type": "official",
+      "title": "JAバンク北海道LINE公式アカウント「よりぞうクラブ北海道」における情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

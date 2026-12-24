@@ -1,0 +1,51 @@
+{
+  "id": "cm-a921c0fb-20261223",
+  "organization": {
+    "name": "東京スポーツ・レクリエーション専門学校",
+    "sector": "教育・研究"
+  },
+  "title": "研修旅行の手配を委託する名鉄観光サービスのサーバーへの不正アクセスで在校生・卒業生・教職員などの情報に漏えいの可能性",
+  "summary": "研修旅行の手配を委託する名鉄観光サービスのサーバーが不正アクセスを受け、在校生・卒業生・教職員などの情報が漏えいした可能性がある。2008年以降の海外研修の参加者などが対象になりうる。対象の件数は公表されていない。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "研修旅行の手配を委託する名鉄観光サービスのサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "連絡先",
+    "パスポート番号"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.tsr.ac.jp/news/19808/",
+      "type": "official",
+      "title": "名鉄観光サービス株式会社のシステムへの不正アクセスに伴う 個人情報漏えいの可能性について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

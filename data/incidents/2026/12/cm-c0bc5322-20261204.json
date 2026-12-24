@@ -1,0 +1,51 @@
+{
+  "id": "cm-c0bc5322-20261204",
+  "organization": {
+    "name": "DJ Insight（TsutaeAI）",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで2サイトのフォーム送信者の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が不正アクセスを受け、2サイトのフォーム送信者の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "会社名",
+    "年齢・職業",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://dj-insight.jp/news/studio-form-notice-20261204",
+      "type": "official",
+      "title": "当社Webサイトのフォームにご入力いただいた情報の流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

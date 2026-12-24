@@ -1,0 +1,52 @@
+{
+  "id": "cm-2369e0cf-20261207",
+  "organization": {
+    "name": "JESライタス",
+    "sector": "企業・団体"
+  },
+  "title": "電子チケット「teket」への不正アクセスで「飛翔」イベントなどの会員・購入者320件の情報に漏えいの可能性",
+  "summary": "電子チケット「teket」が不正アクセスを受け、「飛翔」イベントなどの会員・購入者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電子チケット「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 320,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「飛翔」イベントなどの会員・購入者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "チケット情報"
+  ],
+  "related_vendor": "teket",
+  "sources": [
+    {
+      "url": "https://www.jes-litus.co.jp/news/z87fu4g3w",
+      "type": "official",
+      "title": "電子チケットサービス「teket」への不正アクセスに伴う個人情報流出についてのお詫び",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

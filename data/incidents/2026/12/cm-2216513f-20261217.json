@@ -1,0 +1,50 @@
+{
+  "id": "cm-2216513f-20261217",
+  "organization": {
+    "name": "ニコン日総プライム",
+    "sector": "企業・団体"
+  },
+  "title": "Webサイトの管理を委託するインフォネットのCMSへの不正アクセスで問い合わせフォームの送信者1,277件の情報が漏えい",
+  "summary": "Webサイトの管理を委託するインフォネットのCMSが不正アクセスを受け、問い合わせフォームの送信者の情報が漏えいした。2020年1月14日から2026年11月21日までの送信分が対象。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Webサイトの管理を委託するインフォネットのCMSへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1277,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームの送信者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "インフォネット",
+  "sources": [
+    {
+      "url": "https://www.n-prime.co.jp/Portals/0/pdf/news_261216.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

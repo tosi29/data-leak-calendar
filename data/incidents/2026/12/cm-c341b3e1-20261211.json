@@ -1,0 +1,48 @@
+{
+  "id": "cm-c341b3e1-20261211",
+  "organization": {
+    "name": "ぐるなび",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで会員約60,000件の情報に漏えいの可能性",
+  "summary": "「KARTE」が不正アクセスを受け、会員の情報が漏えいした可能性がある。氏名や連絡先は含まれない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 60000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "会員"
+    }
+  ],
+  "data_types": [
+    "会員識別ID",
+    "年代",
+    "性別"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://corporate.gnavi.co.jp/top/2026/72bqzphhck/",
+      "type": "official",
+      "title": "株式会社プレイドで発生した不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

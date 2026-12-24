@@ -1,0 +1,47 @@
+{
+  "id": "cm-7ec6a547-20261126",
+  "organization": {
+    "name": "ETERNAL",
+    "sector": "企業・団体"
+  },
+  "title": "メールセキュリティサービスへの不正アクセスで送信先や添付ファイルの情報に閲覧の可能性",
+  "summary": "メールの暗号化に使うデジタルアーツのサービスが不正アクセスを受け、社外へ送ったメールの宛先と添付ファイルの情報が閲覧された可能性がある。件数は公表されていない。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "デジタルアーツのサービス運用環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "添付ファイルに含まれる情報"
+  ],
+  "related_vendor": "デジタルアーツ",
+  "sources": [
+    {
+      "url": "https://e-fca.jp/post-11635/",
+      "type": "official",
+      "title": "当社が利用する外部サービスにおける不正アクセス事案についてのお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-21",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,22 +22,22 @@
   },
   "impact": [
     {
-      "count": 1400,
+      "count": 1424,
       "unit": "records",
-      "qualifier": "approximate",
+      "qualifier": "exact",
       "description": "登録事業者の情報"
     },
     {
-      "count": 170000,
+      "count": 171955,
       "unit": "records",
-      "qualifier": "approximate",
+      "qualifier": "exact",
       "description": "プログラムの予約情報"
     },
     {
-      "count": 13000,
+      "count": 12792,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "精算情報"
+      "qualifier": "exact",
+      "description": "登録事業者の精算情報"
     }
   ],
   "data_types": [
@@ -57,8 +57,21 @@
       "title": "クトの専用サイトにおいて、不正アクセスによる個人情報の漏えいが確認さ",
       "published_on": "2026-12-14",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.city.nagano.nagano.jp/documents/26245/1221-1-1.pdf",
+      "type": "official",
+      "title": "「みらいハッ！ケン」プロジェクト専用サイトへの不正アクセスによる個人情報の漏えい事案の発生【第2報】",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "第2報で件数を確定。登録事業者1,424件、予約情報171,955件、精算情報12,792件。",
+      "source_index": 1
+    }
+  ],
   "notes": "運営を受託するCFCも12月14日に公表（https://cfc.or.jp/archives/45130）。"
 }

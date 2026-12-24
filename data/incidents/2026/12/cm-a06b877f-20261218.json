@@ -1,0 +1,49 @@
+{
+  "id": "cm-a06b877f-20261218",
+  "organization": {
+    "name": "凌雲堂",
+    "sector": "医療・福祉"
+  },
+  "title": "口座振替を委託するデンサンのシステムへの不正アクセスで口座振替の利用者の情報が漏えい",
+  "summary": "口座振替を委託するデンサンのシステムが不正アクセスを受け、口座振替の利用者の情報が漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "口座振替を委託するデンサンのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "金融機関名",
+    "口座番号",
+    "口座名義（カナ）",
+    "振替金額"
+  ],
+  "related_vendor": "デンサン",
+  "sources": [
+    {
+      "url": "https://ryoundo.or.jp/news/news-ryoundo/2988/",
+      "type": "official",
+      "title": "業務委託先における個人情報の漏えいに関するご報告",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

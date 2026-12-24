@@ -1,0 +1,51 @@
+{
+  "id": "cm-0153575d-20261207",
+  "organization": {
+    "name": "日本分析センター",
+    "sector": "企業・団体"
+  },
+  "title": "研修管理システム「manaable」への不正アクセスで研修受講者の情報に漏えいの可能性",
+  "summary": "研修管理システム「manaable」が不正アクセスを受け、研修受講者の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "研修管理システム「manaable」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "manaable",
+  "sources": [
+    {
+      "url": "https://www.jcac.or.jp/soshiki/2/20261208.html",
+      "type": "official",
+      "title": "当センターの委託先（manaable株式会社）における個人情報漏えいの可能性について",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

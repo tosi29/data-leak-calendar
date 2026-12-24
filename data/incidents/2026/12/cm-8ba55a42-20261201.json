@@ -1,0 +1,46 @@
+{
+  "id": "cm-8ba55a42-20261201",
+  "organization": {
+    "name": "河合薬業（カワイ肝油ドロップ）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで通販サイトのメールマガジンの配信先のメールアドレス21,599件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、通販サイトのメールマガジンの配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 21599,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "通販サイトのメールマガジンの配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.kawai-kanyu.co.jp/news/20035/",
+      "type": "official",
+      "title": "委託先への不正アクセスによる情報流出について（第4報）",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "第4報のページで確認した。初報の公表日は確認できていないため、公表日には第4報の日付を用いた。"
+}

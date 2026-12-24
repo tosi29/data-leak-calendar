@@ -1,0 +1,52 @@
+{
+  "id": "cm-b7bbd38f-20261201",
+  "organization": {
+    "name": "ソシオネット",
+    "sector": "企業・団体"
+  },
+  "title": "マッチングサービス「アサインナビ」の不具合で氏名付きレジュメ21件に漏えいのおそれ",
+  "summary": "営業で利用する「アサインナビ」で、画面に表示されないはずの登録情報が外部から取得できる状態だった。同社が登録した氏名付きレジュメ21件（うち削除済み10件）が対象。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "accident",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サービスのプログラムの不具合により、非公開の情報が取得できる状態だった。"
+  },
+  "impact": [
+    {
+      "count": 21,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名付きレジュメ"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "国籍",
+    "最寄り駅・地域",
+    "経歴などの自由記述",
+    "社内メモ"
+  ],
+  "related_vendor": "エル・ティー・エス リンク",
+  "sources": [
+    {
+      "url": "https://socionet.co.jp/2026/12/675/",
+      "type": "official",
+      "title": "【重要】委託先システムによる個人情報漏えいのおそれについて",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

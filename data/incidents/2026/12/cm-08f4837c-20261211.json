@@ -1,0 +1,56 @@
+{
+  "id": "cm-08f4837c-20261211",
+  "organization": {
+    "name": "ロッピングライフ",
+    "sector": "企業・団体"
+  },
+  "title": "委託先ヤマダデンキのリフォーム管理システムへの不正アクセスでリフォームサービスの利用者1,469人の情報に漏えいの可能性",
+  "summary": "委託先ヤマダデンキのリフォーム管理システムが不正アクセスを受け、リフォームサービスの利用者の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先ヤマダデンキのリフォーム管理システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1469,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "リフォームサービスの利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "リフォームの見積もり",
+    "施工前後の写真"
+  ],
+  "related_vendor": "ヤマダデンキ",
+  "sources": [
+    {
+      "url": "https://www.roppinglife.co.jp/news/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e6%a5%ad%e5%8b%99%e5%a7%94%e8%a8%97%e5%85%88%ef%bc%88%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e3%83%a4%e3%83%9e%e3%83%80%e3%83%87%e3%83%b3%e3%82%ad/",
+      "type": "official",
+      "title": "【お知らせ】 業務委託先（株式会社ヤマダデンキ）不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "第2報で、対象になりうる利用者は1,469人と公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

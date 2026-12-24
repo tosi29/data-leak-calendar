@@ -1,0 +1,57 @@
+{
+  "id": "cm-2436209a-20261204",
+  "organization": {
+    "name": "山口県看護協会",
+    "sector": "医療・福祉"
+  },
+  "title": "研修管理システム「manaable」への不正アクセスで会員・研修受講者の情報に漏えいの可能性",
+  "summary": "研修管理システム「manaable」が不正アクセスを受け、会員・研修受講者の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "研修管理システム「manaable」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "manaable",
+  "sources": [
+    {
+      "url": "https://y-kango.or.jp/news/%e7%a0%94%e4%bf%ae%e7%ae%a1%e7%90%86%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cmanaable%ef%bc%88%e3%83%9e%e3%83%8a%e3%83%96%e3%83%ab%ef%bc%89%e3%80%8d%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2-2/",
+      "type": "official",
+      "title": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新）",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "対象者への連絡方法と、会員登録だけの人も対象になりうることを公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

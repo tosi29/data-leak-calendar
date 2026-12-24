@@ -1,0 +1,46 @@
+{
+  "id": "cm-fe3b7575-20261224",
+  "organization": {
+    "name": "東電生協",
+    "sector": "企業・団体"
+  },
+  "title": "損害保険ジャパンの委託先への不正アクセスで組合員1人の氏名に漏えいの可能性",
+  "summary": "損害保険ジャパンが事故・ロードサービスの受付を委託するプレステージ・コアソリューションのシステムが不正アクセスを受け、組合員1人の氏名が漏えいした可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "組合員"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.t-seikyo.or.jp/newsDetail/956",
+      "type": "official",
+      "title": "損害保険ジャパン株式会社の委託先による情報漏えいについて（PCS社）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

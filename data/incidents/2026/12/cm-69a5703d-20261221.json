@@ -1,0 +1,57 @@
+{
+  "id": "cm-69a5703d-20261221",
+  "organization": {
+    "name": "社会調査協会",
+    "sector": "教育・研究"
+  },
+  "title": "Web申請システムの保守委託先への不正アクセスで担当者情報6,918件などに漏えいのおそれ",
+  "summary": "保守を委託するネオジニアのテスト環境が12月14日に不正アクセスを受けた。連絡責任者・科目担当者の氏名、メールアドレス、ハッシュ化済みパスワードなど、2026年6月時点の6,918件と2019・2020年の9,771件（重複を含む）が漏えいしたおそれがある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-14",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "委託先のテスト環境にあるデータ分析ツールの脆弱性を突いた侵入。"
+  },
+  "impact": [
+    {
+      "count": 6918,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "連絡責任者・科目担当者（2026年6月時点）"
+    },
+    {
+      "count": 9771,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "連絡責任者・科目担当者（2019・2020年、重複を含む）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "ハッシュ化パスワード",
+    "学部学科",
+    "職位",
+    "電話番号"
+  ],
+  "related_vendor": "ネオジニア",
+  "sources": [
+    {
+      "url": "https://jasr.or.jp/jasr/documents/20261221_incident-report.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれについてのお詫びとご報告",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

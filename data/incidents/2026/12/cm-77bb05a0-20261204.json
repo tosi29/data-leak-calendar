@@ -1,0 +1,56 @@
+{
+  "id": "cm-77bb05a0-20261204",
+  "organization": {
+    "name": "ふくおか福祉サービス協会",
+    "sector": "医療・福祉"
+  },
+  "title": "介護事業所向けサービス「Care-wing」への不正アクセスで訪問介護の利用者約600件の情報が漏えい",
+  "summary": "介護事業所向けサービス「Care-wing」が不正アクセスを受け、訪問介護の利用者の情報が漏えいした。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護事業所向けサービス「Care-wing」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 600,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "訪問介護の利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "利用者ID"
+  ],
+  "related_vendor": "ロジック",
+  "sources": [
+    {
+      "url": "https://fukuwel.or.jp/wp/wp-content/uploads/2026/12/security_incident2.pdf",
+      "type": "official",
+      "title": "訪問介護事業で利用する外部システムへの不正アクセスによる 個人情報漏えいに関するお詫び",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "第2報で、別府支部の約600件が漏えいしたと公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

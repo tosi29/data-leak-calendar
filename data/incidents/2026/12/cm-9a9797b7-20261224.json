@@ -1,0 +1,54 @@
+{
+  "id": "cm-9a9797b7-20261224",
+  "organization": {
+    "name": "オートバックスセブン（オートバックスアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "公式アプリのシステムへの不正アクセスで会員409名の情報に漏えいの可能性",
+  "summary": "「オートバックスアプリ」と会員情報を連携する仕組みが不正に利用され、会員409名の氏名、住所、電話番号、来店状況などが取得された可能性がある。クレジットカード情報は含まれない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 409,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "オートバックス会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会員番号",
+    "来店状況",
+    "利用金額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261224.html",
+      "type": "official",
+      "title": "オートバックス公式アプリへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

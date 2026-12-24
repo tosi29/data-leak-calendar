@@ -1,0 +1,49 @@
+{
+  "id": "cm-24139489-20261209",
+  "organization": {
+    "name": "電通ランウェイ（アド・スタディ）",
+    "sector": "企業・団体"
+  },
+  "title": "社員教育用サイトへの不正ログインで登録した従業員の情報に漏えいのおそれ",
+  "summary": "社員教育用サイト「アド・スタディ」のWordPressに不正ログインされ、利用登録した従業員の氏名、社用メールアドレス、所属部門、パスワードが漏えいしたおそれがある。サイトは閉鎖した。人数は公表されていない。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-19",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "WordPressへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属部門",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.d-runway.co.jp/topics/個人情報漏えいのおそれに関するお知らせとお詫び",
+      "type": "official",
+      "title": "個人情報漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
