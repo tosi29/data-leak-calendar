@@ -1,0 +1,50 @@
+{
+  "id": "cm-923a63c4-20261127",
+  "organization": {
+    "name": "オアシスリンク",
+    "sector": "企業・団体"
+  },
+  "title": "顧客分析サービス「KARTE」への不正アクセスで会員3,974件の情報が漏えい",
+  "summary": "顧客分析サービス「KARTE」が第三者による不正アクセスを受け、会員の氏名、電話番号、メールアドレス、生年月日、性別が漏えいした。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "顧客分析サービス「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3974,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://oasislink.co.jp/news/20261127.php",
+      "type": "official",
+      "title": "【重要なお知らせ】外部サービス「KARTE」への不正アクセスに伴うお客様情報漏えいについて",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

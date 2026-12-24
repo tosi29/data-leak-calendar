@@ -1,0 +1,48 @@
+{
+  "id": "cm-1279eacc-20261030",
+  "organization": {
+    "name": "テキスタイルデポ",
+    "sector": "企業・団体"
+  },
+  "title": "受注データを扱う外部サーバーへの不正アクセスで約23万件の注文情報に漏えいの可能性",
+  "summary": "受注データを管理するシステムのサーバーに不正なプログラムが置かれ、2021年11月～2026年10月に閲覧できる状態だった。カーテンなどの注文に記載された氏名、納品先住所、電話番号が対象で、約23万件は速報値。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-24",
+  "updated_on": "2026-10-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "古いソフトウェアの脆弱性を突いた不正プログラムの設置。"
+  },
+  "impact": [
+    {
+      "count": 230000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "注文情報（重複を除く速報値）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.textile-depo.co.jp/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5/",
+      "type": "official",
+      "title": "サーバーへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

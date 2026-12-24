@@ -1,0 +1,51 @@
+{
+  "id": "cm-7e174a88-20261111",
+  "organization": {
+    "name": "名古屋市熱田区",
+    "sector": "自治体"
+  },
+  "title": "介護保険証などを別の人に誤って交付",
+  "summary": "11月10日、窓口で交付する介護保険被保険者証と負担割合証を、直前に処理した別の1人の情報で作成し、交付した。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-10",
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "処理対象者の選択誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "被保険者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別",
+    "介護保険被保険者番号",
+    "負担割合"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/press-atsuta/3004009/3006342.html",
+      "type": "official",
+      "title": "熱田区役所における個人情報が含まれる文書の誤交付について",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

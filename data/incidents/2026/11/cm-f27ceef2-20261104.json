@@ -1,0 +1,48 @@
+{
+  "id": "cm-f27ceef2-20261104",
+  "organization": {
+    "name": "宮城学院高等学校（AI.R-Scorer）",
+    "sector": "教育・研究"
+  },
+  "title": "レベルエンターのサービス「AI.R-Scorer」への不正アクセスで教員40人と生徒3人の計43人の情報に漏えいの可能性",
+  "summary": "レベルエンターのサービス「AI.R-Scorer」が不正アクセスを受け、教員40人と生徒3人の計の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "レベルエンターのサービス「AI.R-Scorer」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 43,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "教員40人と生徒3人の計"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "学年・クラス・出席番号"
+  ],
+  "related_vendor": "レベルエンター",
+  "sources": [
+    {
+      "url": "https://news.mgu.ac.jp/co/newsco/2862.html",
+      "type": "official",
+      "title": "本学院高等学校が利用する外部サービスへの不正アクセスによる個人情報漏えいのおそれについて « 学校法人 宮城学院",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

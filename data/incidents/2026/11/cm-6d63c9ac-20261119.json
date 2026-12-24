@@ -1,0 +1,49 @@
+{
+  "id": "cm-6d63c9ac-20261119",
+  "organization": {
+    "name": "東急不動産SCマネジメント（ココノ ススキノ）",
+    "sector": "企業・団体"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスでLINE公式アカウントの友だち最大34,371件の情報が漏えい",
+  "summary": "LINE連携サービス「COMSBI」が第三者による不正アクセスを受け、LINE公式アカウントの友だちの氏名、住所、電話番号、LINEの表示名などが漏えいした。キャンペーン応募者の氏名、電話番号、住所は最大73人。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "LINE連携サービス「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 34371,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "LINE公式アカウントの友だち"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "LINEの表示名など"
+  ],
+  "related_vendor": "ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://cocono-susukino.jp/information/detail/93",
+      "type": "official",
+      "title": "当社LINE公式アカウントに関する個人情報の流出についてのお詫びとお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-600a9c1b-20261118",
+  "organization": {
+    "name": "弥吉丸（yakichimaru）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで通販の注文者・届け先260人の情報に漏えいの可能性",
+  "summary": "受注管理システム「GoQSystem」が第三者による不正アクセスを受け、通販の注文者・届け先の注文・購入情報、氏名、住所、電話番号、メールアドレスが漏えいした可能性がある。注文情報は219件。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 260,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "通販の注文者・届け先"
+    }
+  ],
+  "data_types": [
+    "注文・購入情報",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.yakichimaru.jp/news/entry-90.html",
+      "type": "official",
+      "title": "【重要なお知らせ】受注管理システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-d8078361-20261116",
+  "organization": {
+    "name": "イオンバイク（旧ECサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "旧ECサイトへの不正アクセスで顧客情報1,039件が漏えい",
+  "summary": "11月4日に停止した旧「イオンバイクモール」のシステムが不正アクセスを受け、顧客の氏名、住所、メールアドレス、電話番号など1,039件が流出した。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-03",
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1039,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.aeonbike.jp/wp/wp-content/uploads/2026/11/d596b8a1b7979dbb5e378f428f9896a5.pdf",
+      "type": "official",
+      "title": "旧 EC サイト（2026 年 11 月 4 日停止）への不正アクセスと個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

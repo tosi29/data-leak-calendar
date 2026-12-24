@@ -1,0 +1,46 @@
+{
+  "id": "cm-3aee768a-20261124",
+  "organization": {
+    "name": "五反田駅前商店会（五反田PAY）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで地域通貨の利用者214件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、地域通貨の利用者のメールアドレスが漏えいした。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 214,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "地域通貨の利用者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://gotandapay.jp/news/update-414/",
+      "type": "official",
+      "title": "【重要】外部メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

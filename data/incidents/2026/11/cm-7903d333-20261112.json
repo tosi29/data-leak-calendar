@@ -1,0 +1,46 @@
+{
+  "id": "cm-7903d333-20261112",
+  "organization": {
+    "name": "ITプレナーズジャパン・アジアパシフィック",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで請求書の送付先73件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、請求書の送付先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 73,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "請求書の送付先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.itpreneurs.co.jp/news/topics/20261112",
+      "type": "official",
+      "title": "当社が利用する外部サービスへの不正アクセスによるメールアドレス漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

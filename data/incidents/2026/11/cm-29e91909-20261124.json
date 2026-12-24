@@ -1,0 +1,50 @@
+{
+  "id": "cm-29e91909-20261124",
+  "organization": {
+    "name": "ライトローズ",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで自社サイトの問い合わせ者1,303件の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、自社サイトの問い合わせ者の氏名、電話番号、メールアドレス、会社名・所属、問い合わせ内容が漏えいした可能性がある。2つのサイトのフォーム送信件数（84件と1,219件）の合計。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1303,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "自社サイトの問い合わせ者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "会社名・所属",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://lightroads.co.jp/news/studio-incident/",
+      "type": "official",
+      "title": "【重要】外部サービス「Studio」への不正アクセスに伴うお問い合わせ情報の流出の可能性について",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

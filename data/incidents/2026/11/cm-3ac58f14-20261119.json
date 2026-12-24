@@ -1,0 +1,49 @@
+{
+  "id": "cm-3ac58f14-20261119",
+  "organization": {
+    "name": "eumo（旧eumoアプリ）",
+    "sector": "企業・団体"
+  },
+  "title": "外部決済システムへの不正アクセスで旧アプリの利用者1,034件の情報が漏えい",
+  "summary": "外部決済システムが不正アクセスを受け、旧アプリの利用者の情報が漏えいした。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "外部決済システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1034,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "旧アプリの利用者"
+    }
+  ],
+  "data_types": [
+    "ユーザー識別番号",
+    "電話番号",
+    "メールアドレス",
+    "残高"
+  ],
+  "related_vendor": "ポケットチェンジ",
+  "sources": [
+    {
+      "url": "https://eumo.co.jp/2026/11/19/2355/",
+      "type": "official",
+      "title": "旧eumoアプリで利用していた外部決済システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

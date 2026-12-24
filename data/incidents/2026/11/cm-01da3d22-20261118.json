@@ -1,0 +1,46 @@
+{
+  "id": "cm-01da3d22-20261118",
+  "organization": {
+    "name": "日本バドミントン協会",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスでメールマガジン配信先14,920件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、メールマガジン配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14920,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールマガジン配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.badminton.or.jp/news/detail/2325",
+      "type": "official",
+      "title": "【続報（第三報）】外部メール配信サービスへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "続報のページを出典とし、公表日はその日付による。初回の公表日は確認できていない。"
+}

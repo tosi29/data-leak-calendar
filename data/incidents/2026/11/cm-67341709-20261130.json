@@ -1,0 +1,48 @@
+{
+  "id": "cm-67341709-20261130",
+  "organization": {
+    "name": "にしたんクリニック（LINE公式アカウント）",
+    "sector": "医療・福祉"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスでLINE公式アカウントの友だち最大23,540人の情報が漏えい",
+  "summary": "LINE連携サービス「COMSBI」が第三者による不正アクセスを受け、LINE公式アカウントの友だちの生年月日、性別、LINEの表示名などが漏えいした。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "LINE連携サービス「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 23540,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "LINE公式アカウントの友だち"
+    }
+  ],
+  "data_types": [
+    "生年月日",
+    "性別",
+    "LINEの表示名など"
+  ],
+  "related_vendor": "ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.nishitanclinic.jp/cmc/news/202611301450/",
+      "type": "official",
+      "title": "【重要】ユーザー情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

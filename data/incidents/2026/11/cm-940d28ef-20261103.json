@@ -1,0 +1,46 @@
+{
+  "id": "cm-940d28ef-20261103",
+  "organization": {
+    "name": "横浜ケーブルビジョン",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスでメール配信先29,791件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、メール配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-03",
+  "first_published_on": "2026-11-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 29791,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.catv-yokohama.ne.jp/info/29675/",
+      "type": "official",
+      "title": "メール配信委託先への不正アクセスによる一部のお客さまメールアドレスの漏洩に関するお知らせとお詫び",
+      "published_on": "2026-11-03",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

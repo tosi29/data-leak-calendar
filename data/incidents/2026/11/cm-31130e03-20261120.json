@@ -1,0 +1,50 @@
+{
+  "id": "cm-31130e03-20261120",
+  "organization": {
+    "name": "石渡商店（オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで通販の注文者・届け先136件の情報に漏えいの可能性",
+  "summary": "受注管理システム「GoQSystem」が第三者による不正アクセスを受け、通販の注文者・届け先の氏名、住所、電話番号、メールアドレス、注文・購入情報が漏えいした可能性がある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 136,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "通販の注文者・届け先"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "注文・購入情報"
+  ],
+  "related_vendor": "GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.ishiwatashoten.co.jp/wp/2837/",
+      "type": "official",
+      "title": "【重要】受注管理システムへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

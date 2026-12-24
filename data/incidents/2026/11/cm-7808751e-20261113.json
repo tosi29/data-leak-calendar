@@ -1,0 +1,46 @@
+{
+  "id": "cm-7808751e-20261113",
+  "organization": {
+    "name": "近畿日本ツーリスト商事（近畿日本ツーリストWEBSHOP）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで通販サイトのメール配信先223件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、通販サイトのメール配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 223,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "通販サイトのメール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://web-store.knts.co.jp/view/news/20261113145418",
+      "type": "official",
+      "title": "【重要】業務委託先におけるメール配信サービスへの不正アクセスによるメールアドレス漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

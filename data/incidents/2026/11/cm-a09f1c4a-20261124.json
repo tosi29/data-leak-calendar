@@ -1,0 +1,63 @@
+{
+  "id": "cm-a09f1c4a-20261124",
+  "organization": {
+    "name": "三井金属",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページへの不正アクセスで問い合わせ者など最大6,021件の情報に漏えいの可能性",
+  "summary": "ホームページを運用するサーバーが11月18～19日に不正アクセスを受けた。第二報で、問い合わせ者らの情報6,021件（延べ8,618件）に漏えいの可能性があると公表した。漏えいの有無は確認できていない。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-18",
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6021,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "問い合わせ者などの個人情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "インフォネット",
+  "sources": [
+    {
+      "url": "https://www.mitsui-kinzoku.com/20261124_important_notice.pdf",
+      "type": "official",
+      "title": "当社ホームページへの不正アクセスについて",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.mitsui-kinzoku.com/20261209_important_notice.pdf",
+      "type": "official",
+      "title": "当社ホームページへの不正アクセスについて（第二報）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "第二報で、最大6,021件（延べ8,618件）の個人情報に漏えいの可能性があると公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

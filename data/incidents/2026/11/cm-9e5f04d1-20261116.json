@@ -1,0 +1,49 @@
+{
+  "id": "cm-9e5f04d1-20261116",
+  "organization": {
+    "name": "高知ハウス",
+    "sector": "企業・団体"
+  },
+  "title": "不動産業務に使うGoWebクラウドのサービスへの不正アクセスで入居申込者・同居人・緊急連絡先などの情報に漏えいの可能性",
+  "summary": "不動産業務に使うGoWebクラウドのサービスが第三者による不正アクセスを受け、入居申込者・同居人・緊急連絡先などの氏名、住所、電話番号、メールアドレスが漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "不動産業務に使うGoWebクラウドのサービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://kochihouse.co.jp/news/?p=8488",
+      "type": "official",
+      "title": "当社が利用する外部システムへの不正アクセスによる個人情報流出の可能性について",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

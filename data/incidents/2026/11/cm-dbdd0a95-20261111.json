@@ -1,0 +1,46 @@
+{
+  "id": "cm-dbdd0a95-20261111",
+  "organization": {
+    "name": "みやま市（ヘルスケアパスポートPlus）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービスの委託先への不正アクセスで健康管理アプリの登録者のメールアドレスが漏えい",
+  "summary": "メール配信に使うの委託先が不正アクセスを受け、健康管理アプリの登録者のメールアドレスが漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-11",
+  "first_published_on": "2026-11-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "Welby",
+  "sources": [
+    {
+      "url": "https://www.city.miyama.lg.jp/s022/kenko/150/20261110.html",
+      "type": "official",
+      "title": "ヘルスケアパスポートplus登録時のメールアドレスの漏えいについて",
+      "published_on": "2026-11-11",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

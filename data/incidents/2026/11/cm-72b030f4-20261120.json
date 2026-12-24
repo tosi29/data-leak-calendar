@@ -1,0 +1,48 @@
+{
+  "id": "cm-72b030f4-20261120",
+  "organization": {
+    "name": "三菱地所リアルエステートサービス",
+    "sector": "企業・団体"
+  },
+  "title": "「KARTE」への不正アクセスで顧客らの情報24,395件に漏えいの可能性",
+  "summary": "顧客分析サービス「KARTE」が不正アクセスを受け、担当者が名刺交換した人やイベント参加者などの情報24,395件が漏えいした可能性がある。うち2,458件はメールアドレスを含み、21,937件は会社名と氏名。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 24395,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "名刺交換した人やイベント参加者など"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.mecyes.co.jp/pdf/news/20261120.pdf",
+      "type": "official",
+      "title": "「KARTE」への不正アクセスに伴う情報漏えいに関するお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

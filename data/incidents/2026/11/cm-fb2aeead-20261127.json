@@ -1,0 +1,49 @@
+{
+  "id": "cm-fb2aeead-20261127",
+  "organization": {
+    "name": "タコとハイボール（LINE公式アカウント）",
+    "sector": "企業・団体"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスでLINE公式アカウントの登録者の情報が漏えい",
+  "summary": "LINE連携サービス「COMSBI」が第三者による不正アクセスを受け、LINE公式アカウントの登録者の住所、生年月日、性別、LINEの表示名などが漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "LINE連携サービス「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "生年月日",
+    "性別",
+    "LINEの表示名など"
+  ],
+  "related_vendor": "ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://tako-hai.jp/information/20760",
+      "type": "official",
+      "title": "当社LINE公式アカウントにご登録のお客様の個人情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

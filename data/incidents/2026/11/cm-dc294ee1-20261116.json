@@ -1,0 +1,47 @@
+{
+  "id": "cm-dc294ee1-20261116",
+  "organization": {
+    "name": "インター・アート・コミッティーズ（LINE公式アカウント）",
+    "sector": "企業・団体"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスでLINE公式アカウントの利用者9件の情報が漏えい",
+  "summary": "LINE連携サービス「COMSBI」が第三者による不正アクセスを受け、LINE公式アカウントの利用者のLINEの表示名など、メールアドレスが漏えいした。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "LINE連携サービス「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "LINE公式アカウントの利用者"
+    }
+  ],
+  "data_types": [
+    "LINEの表示名など",
+    "メールアドレス"
+  ],
+  "related_vendor": "ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://www.interart.co.jp/apology.html",
+      "type": "official",
+      "title": "【重要】外部提供サービスにおける不正アクセスに関するお知らせ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

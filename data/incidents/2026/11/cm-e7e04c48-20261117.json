@@ -1,0 +1,58 @@
+{
+  "id": "cm-e7e04c48-20261117",
+  "organization": {
+    "name": "小ざさ",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインショップの脆弱性を突かれ注文者と届け先約5万人の情報が漏えい",
+  "summary": "オンラインショップへの不正アクセスで、2013年1月～2026年8月の注文記録にある約5万人の情報が漏えいした。2002年12月以降に登録された全顧客の情報にも漏えいのおそれがある。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "SQLインジェクションによる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 50000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "注文者と届け先"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "FAX番号",
+    "パスワード",
+    "注文情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ozasa.co.jp/owabi.php",
+      "type": "official",
+      "title": "小ざさ",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "summary": "漏えいを確認した対象と、おそれのある対象を分けて公表。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

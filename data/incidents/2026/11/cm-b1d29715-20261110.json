@@ -1,0 +1,47 @@
+{
+  "id": "cm-b1d29715-20261110",
+  "organization": {
+    "name": "KITTE博多（LINE公式アカウント）",
+    "sector": "企業・団体"
+  },
+  "title": "LINE連携サービス「COMSBI」への不正アクセスでLINE公式アカウントの友だち25,681人の情報が漏えい",
+  "summary": "LINE連携サービス「COMSBI」が第三者による不正アクセスを受け、LINE公式アカウントの友だちの性別、LINEの表示名などが漏えいした。登録情報があるのはうち8,428人。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "LINE連携サービス「COMSBI」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 25681,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "LINE公式アカウントの友だち"
+    }
+  ],
+  "data_types": [
+    "性別",
+    "LINEの表示名など"
+  ],
+  "related_vendor": "ソニックムーブ",
+  "sources": [
+    {
+      "url": "https://hakata.jp-kitte.jp/event/item_eventnews.jsp?id=210",
+      "type": "official",
+      "title": "LINE連携サービスにおける不正アクセスによる情報漏えいについて",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

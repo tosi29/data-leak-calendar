@@ -1,0 +1,48 @@
+{
+  "id": "cm-824e5558-20261117",
+  "organization": {
+    "name": "エフエービジャパン（fab.JAPAN）",
+    "sector": "企業・団体"
+  },
+  "title": "販売管理システム「One's Closet」への不正アクセスで通販の購入者・配送先約129万人の情報に漏えいの可能性",
+  "summary": "販売管理システム「One's Closet」が第三者による不正アクセスを受け、通販の購入者・配送先の住所、電話番号、メールアドレスが漏えいした可能性がある。対象の件数は公表されていない。影響の可能性がある顧客数は名寄せ後で約129万人。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "販売管理システム「One's Closet」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1290000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "影響の可能性がある顧客（名寄せ後）"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "フレイトリンクスジャパン",
+  "sources": [
+    {
+      "url": "https://www.fab-japan.co.jp/ccke6h9d/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "type": "official",
+      "title": "個人情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

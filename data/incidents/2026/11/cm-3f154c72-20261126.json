@@ -1,0 +1,46 @@
+{
+  "id": "cm-3f154c72-20261126",
+  "organization": {
+    "name": "アトミックソフトウェア",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスでサイトのフォーム送信者最大1,065人の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、サイトのフォーム送信者のメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1065,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "サイトのフォーム送信者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://atomic-software.co.jp/blog/2026/11/26/studio-11/",
+      "type": "official",
+      "title": "Studio株式会社への不正アクセスに伴う、フォーム送信情報の流出可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-e4af1c0a-20261116",
+  "organization": {
+    "name": "三十三総研（リージョネット三重）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで登録会員5,319人のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、登録会員のメールアドレスが漏えいした。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5319,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "登録会員"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://mie.regionet.ne.jp/view/news/20261116151802",
+      "type": "official",
+      "title": "メールマガジン配信におけるお客さま情報の漏洩に関するお知らせ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

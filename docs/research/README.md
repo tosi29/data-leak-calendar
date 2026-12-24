@@ -1,5 +1,7 @@
 # 調査記録
 
+- [11月の掲載漏れ調査：新規271件](../research-2026-12-24-november-resweep.md)
+
 - [12月の掲載漏れ調査：新規171件・既存20件の続報](../research-2026-12-24-december-sweep.md)
 
 - [2026年4〜11月の掲載漏れの洗い直し（12月24日）](../research-2026-12-24-april-november-recheck.md)

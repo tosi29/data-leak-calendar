@@ -1,0 +1,46 @@
+{
+  "id": "cm-66f27cbf-20261106",
+  "organization": {
+    "name": "メルローズ（オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「repica」への不正アクセスで通販サイトのメール配信先のメールアドレス88,500件が漏えい",
+  "summary": "メール配信に使う「repica」が不正アクセスを受け、通販サイトのメール配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 88500,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "通販サイトのメール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://store.melrose.co.jp/news/1648",
+      "type": "official",
+      "title": "一部メールアドレス流出に関するお知らせとお詫び",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

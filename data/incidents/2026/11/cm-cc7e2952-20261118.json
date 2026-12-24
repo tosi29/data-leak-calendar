@@ -1,0 +1,49 @@
+{
+  "id": "cm-cc7e2952-20261118",
+  "organization": {
+    "name": "長谷工コミュニティ（すてきテラス）",
+    "sector": "企業・団体"
+  },
+  "title": "顧客分析サービス「KARTE」への不正アクセスでメールマガジン利用者約160,000件の情報が漏えい",
+  "summary": "顧客分析サービス「KARTE」が第三者による不正アクセスを受け、メールマガジン利用者の氏名、住所、生年月日、性別が漏えいした。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "顧客分析サービス「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 160000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "メールマガジン利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://e-suteki.haseko.jp/important261118.html",
+      "type": "official",
+      "title": "当社が利用する外部サービスへの不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

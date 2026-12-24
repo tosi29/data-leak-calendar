@@ -1,0 +1,52 @@
+{
+  "id": "cm-44cc7f04-20261121",
+  "organization": {
+    "name": "アミーゴ（ペットフォレスト）",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで通販の注文者・届け先4,906件の情報に漏えいの可能性",
+  "summary": "受注管理システム「GoQSystem」が第三者による不正アクセスを受け、通販の注文者・届け先の氏名、住所、電話番号、メールアドレス、生年月日、性別、注文・購入情報が漏えいした可能性がある。",
+  "published_on": "2026-11-21",
+  "first_published_on": "2026-11-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4906,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "通販の注文者・届け先"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "注文・購入情報"
+  ],
+  "related_vendor": "GoQSystem",
+  "sources": [
+    {
+      "url": "https://petforest.co.jp/264934/",
+      "type": "official",
+      "title": "受注管理システムへの不正アクセスによるお詫びとお知らせ",
+      "published_on": "2026-11-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-73e357e6-20261108",
+  "organization": {
+    "name": "バブル（ヴィヴェル）",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスでサイトのフォーム送信者の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が不正アクセスを受け、サイトのフォーム送信者の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-11-08",
+  "first_published_on": "2026-11-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "フォームの入力内容"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://vivel.co.jp/news/studio-unauthorized-access-20261108",
+      "type": "official",
+      "title": "ノーコードWebサイトプラットフォーム「Studio」への不正アクセスに伴う、情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-08",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

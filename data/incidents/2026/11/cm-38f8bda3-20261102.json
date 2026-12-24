@@ -1,0 +1,46 @@
+{
+  "id": "cm-38f8bda3-20261102",
+  "organization": {
+    "name": "アポプラスキャリア",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「repica」への不正アクセスでメール配信先のメールアドレス最大38,718件が漏えい",
+  "summary": "メール配信に使う「repica」が不正アクセスを受け、メール配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 38718,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "メール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://ap-c.co.jp/pdf/20261102.pdf",
+      "type": "official",
+      "title": "メール配信サービス「repica」への不正アクセスでメール配信先のメールアドレス最大38,718件が漏えい",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-4b7d6f1f-20261105",
+  "organization": {
+    "name": "アクサ生命健康保険組合（plus Baton）",
+    "sector": "医療・福祉"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで健康相談サービスの利用者のメールアドレスが漏えい",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、健康相談サービスの利用者のメールアドレスが漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ティーペック・アララ",
+  "sources": [
+    {
+      "url": "https://axakenpo.or.jp/news/3404/",
+      "type": "official",
+      "title": "委託先サービスにおけるメールアドレス流出に関するお知らせ",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

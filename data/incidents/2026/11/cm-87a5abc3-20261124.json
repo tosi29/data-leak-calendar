@@ -1,0 +1,49 @@
+{
+  "id": "cm-87a5abc3-20261124",
+  "organization": {
+    "name": "恵比寿みかレディースクリニック",
+    "sector": "医療・福祉"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで患者の情報が漏えい",
+  "summary": "予約システム「アットリンク」が第三者による不正アクセスを受け、患者の氏名、生年月日、ログイン情報、来院・予約の履歴が漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "予約システム「アットリンク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "ログイン情報",
+    "来院・予約の履歴"
+  ],
+  "related_vendor": "メドレー",
+  "sources": [
+    {
+      "url": "https://www.mika-lc.jp/news/920/",
+      "type": "official",
+      "title": "【重要】アットリンクへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

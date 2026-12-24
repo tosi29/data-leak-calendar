@@ -1,0 +1,46 @@
+{
+  "id": "cm-bd3c81ef-20261118",
+  "organization": {
+    "name": "日光市（メール配信サービス）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスでメール配信サービスの登録者7,311件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、メール配信サービスの登録者のメールアドレスが漏えいした。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7311,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メール配信サービスの登録者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.city.nikko.lg.jp/soshiki/1/1002/12115.html",
+      "type": "official",
+      "title": "日光市での情報漏えい事案の発生状況について／日光市公式ホームページ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

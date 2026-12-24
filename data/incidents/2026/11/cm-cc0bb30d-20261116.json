@@ -1,0 +1,46 @@
+{
+  "id": "cm-cc0bb30d-20261116",
+  "organization": {
+    "name": "守口市（オンライン申請システム）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスでオンライン申請システムの利用者のメールアドレス39,220件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、オンライン申請システムの利用者のメールアドレスが漏えいした。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 39220,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "オンライン申請システムの利用者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "TKC・アララ",
+  "sources": [
+    {
+      "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kikakuzaiseibu/miryokusouzouhasshin/houdouhappyou/21541.html",
+      "type": "official",
+      "title": "【令和8年11月16日】守口市オンライン申請システムでの情報漏えいについて／守口市ホームページ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "11月4日に初報、16日に件数を公表。"
+}

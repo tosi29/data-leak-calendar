@@ -1,0 +1,50 @@
+{
+  "id": "cm-a29c49b7-20261121",
+  "organization": {
+    "name": "福田病院",
+    "sector": "医療・福祉"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで患者の情報が漏えい",
+  "summary": "予約システム「アットリンク」が不正アクセスを受け、患者の情報が漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-21",
+  "first_published_on": "2026-11-21",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "予約システム「アットリンク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "誕生月日",
+    "メールアドレス",
+    "ログイン情報",
+    "来院・予約の履歴"
+  ],
+  "related_vendor": "メドレー",
+  "sources": [
+    {
+      "url": "https://www.fukuda-hp.or.jp/news/8720/",
+      "type": "official",
+      "title": "予約システム「アットリンク」における情報漏えいについて（更新&hellip;",
+      "published_on": "2026-11-21",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "11月21日の更新による。初回の公表日は確認できていない。"
+}

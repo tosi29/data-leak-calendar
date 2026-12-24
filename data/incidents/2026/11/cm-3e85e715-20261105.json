@@ -1,0 +1,49 @@
+{
+  "id": "cm-3e85e715-20261105",
+  "organization": {
+    "name": "NTTデータセキスイシステムズ（SKit FLEXi）",
+    "sector": "企業・団体"
+  },
+  "title": "マーケティング業務で使う外部サービスへの不正アクセスで製品サイトの問い合わせ者2,416人の情報が漏えい",
+  "summary": "マーケティング業務で使う外部サービスが第三者による不正アクセスを受け、製品サイトの問い合わせ者の氏名、住所、メールアドレス、会社名・所属が漏えいした。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "マーケティング業務で使う外部サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2416,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "製品サイトの問い合わせ者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "会社名・所属"
+  ],
+  "related_vendor": "クラウドサーカス",
+  "sources": [
+    {
+      "url": "https://skitflexi.jp/news/news04/",
+      "type": "official",
+      "title": "【重要】当社委託先システムへの不正アクセスによるお客様の個人情報漏えいに関する",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

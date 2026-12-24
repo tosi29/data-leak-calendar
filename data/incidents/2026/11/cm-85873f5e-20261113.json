@@ -1,0 +1,47 @@
+{
+  "id": "cm-85873f5e-20261113",
+  "organization": {
+    "name": "I・TECソリューションズ（AiNS!）",
+    "sector": "企業・団体"
+  },
+  "title": "プロバイダーサービスへのサイバー攻撃でメールアドレスとパスワード最大400件に漏えいの可能性",
+  "summary": "インターネットプロバイダーサービス「AiNS!」の問い合わせフォームが攻撃を受け、利用者のメールアドレスとメール用パスワードが漏えいした可能性がある。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 400,
+      "unit": "accounts",
+      "qualifier": "maximum",
+      "description": "利用者のアカウント"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tomakomai.or.jp/information/20261113-01.html",
+      "type": "official",
+      "title": "サイバー攻撃によるメールアドレス・パスワード流出の可能性とお詫びについて",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

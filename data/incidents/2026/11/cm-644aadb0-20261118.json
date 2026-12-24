@@ -1,0 +1,55 @@
+{
+  "id": "cm-644aadb0-20261118",
+  "organization": {
+    "name": "ADDIX（FUNQTEN）",
+    "sector": "企業・団体"
+  },
+  "title": "販売管理システム「One's Closet」への不正アクセスで通販の顧客3,843名などの情報に漏えいの可能性",
+  "summary": "運営する通販で使う外部システムが不正アクセスを受け、顧客3,843名と取引先355件の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3843,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客"
+    },
+    {
+      "count": 355,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取引先"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "フレイトリンクスジャパン",
+  "sources": [
+    {
+      "url": "https://addix.co.jp/news/info/20261118/",
+      "type": "official",
+      "title": "お知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

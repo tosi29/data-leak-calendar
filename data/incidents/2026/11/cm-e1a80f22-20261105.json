@@ -1,0 +1,46 @@
+{
+  "id": "cm-e1a80f22-20261105",
+  "organization": {
+    "name": "ジーンズファクトリー",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで登録顧客104,558件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、登録顧客のメールアドレスが漏えいした。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 104558,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録顧客"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.jeansfactory.jp/pc/pc_news.php?d=1793853293",
+      "type": "official",
+      "title": "メール配信委託先への不正アクセスによるお客様メールアドレスの流出に関するお知らせとお詫び",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

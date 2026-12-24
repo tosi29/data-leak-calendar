@@ -1,0 +1,46 @@
+{
+  "id": "cm-7b91d26a-20261113",
+  "organization": {
+    "name": "文明堂総本店",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで通販サイトのメール配信先6,629件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、通販サイトのメール配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6629,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "通販サイトのメール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://bunmeido.ne.jp/information/post-2531/",
+      "type": "official",
+      "title": "委託先メール配信サービスへの不正アクセスによるメールアドレス情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

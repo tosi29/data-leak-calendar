@@ -1,0 +1,50 @@
+{
+  "id": "cm-f120f7fd-20261125",
+  "organization": {
+    "name": "シンキングリード",
+    "sector": "企業・団体"
+  },
+  "title": "受託して運用するシステムへの不正アクセスで受託システムの問い合わせ者・取引先担当者など6,343件の情報が漏えい",
+  "summary": "受託して運用するシステムが第三者による不正アクセスを受け、受託システムの問い合わせ者・取引先担当者などの情報が漏えいした。",
+  "published_on": "2026-11-25",
+  "first_published_on": "2026-11-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受託して運用するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6343,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "受託システムの問い合わせ者・取引先担当者など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "メールアドレス",
+    "電話番号",
+    "アカウント情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.thinkingreed.co.jp/information/20261125/",
+      "type": "official",
+      "title": "当社受託システムへの不正アクセスに関するご報告とお詫び",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

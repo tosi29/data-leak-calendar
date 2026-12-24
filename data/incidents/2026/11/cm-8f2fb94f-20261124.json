@@ -1,0 +1,47 @@
+{
+  "id": "cm-8f2fb94f-20261124",
+  "organization": {
+    "name": "スタンディングポイント",
+    "sector": "企業・団体"
+  },
+  "title": "顧客分析サービス「KARTE」への不正アクセスで顧客6,824件の情報が漏えい",
+  "summary": "顧客分析サービス「KARTE」が第三者による不正アクセスを受け、顧客の氏名、メールアドレスが漏えいした。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "顧客分析サービス「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6824,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://www.standingpoint.co.jp/news/261124/",
+      "type": "official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

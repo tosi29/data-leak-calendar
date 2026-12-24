@@ -1,0 +1,46 @@
+{
+  "id": "cm-4728db54-20261116",
+  "organization": {
+    "name": "埼玉県物産観光協会（ちょこたび埼玉オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで通販サイトの会員・注文者のメールアドレス最大326件に漏えいの可能性",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、通販サイトの会員・注文者のメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 326,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "通販サイトの会員・注文者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://chocotabi-saitama.jp/topics/160408/",
+      "type": "official",
+      "title": "ちょこたび埼玉オンラインショップ 外部委託先への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

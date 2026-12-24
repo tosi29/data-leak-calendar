@@ -1,0 +1,46 @@
+{
+  "id": "cm-11b3eca4-20261120",
+  "organization": {
+    "name": "深谷市（メール配信サービス）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで市のメール配信サービス登録者のメールアドレス約14,000件に漏えいの可能性",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、市のメール配信サービス登録者のメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 14000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "市のメール配信サービス登録者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ウイングアークNEX・アララ",
+  "sources": [
+    {
+      "url": "https://www.city.fukaya.saitama.jp/topics/20941.html",
+      "type": "official",
+      "title": "「深谷市メール配信サービス」への不正アクセスによる影響について／深谷市ホームページ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

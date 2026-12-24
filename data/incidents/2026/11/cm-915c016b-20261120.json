@@ -1,0 +1,50 @@
+{
+  "id": "cm-915c016b-20261120",
+  "organization": {
+    "name": "経団連会館カンファレンス",
+    "sector": "企業・団体"
+  },
+  "title": "会議室予約に使うユニコーンのシステムへの不正アクセスで会議室の予約者約1,100人の情報に漏えいの可能性",
+  "summary": "会議室予約に使うユニコーンのシステムが第三者による不正アクセスを受け、会議室の予約者の氏名、住所、電話番号、メールアドレス、会社名・所属が漏えいした可能性がある。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "会議室予約に使うユニコーンのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1100,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "会議室の予約者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会社名・所属"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "http://www.keidanren-kaikan.jp/unauthorized_access.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいの可能性について 2026 年 11 月 20 日 （一社）日本経済団",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

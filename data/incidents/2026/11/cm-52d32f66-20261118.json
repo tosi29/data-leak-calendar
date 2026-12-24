@@ -1,0 +1,48 @@
+{
+  "id": "cm-52d32f66-20261118",
+  "organization": {
+    "name": "日本アイソトープ協会（アイソトープ・放射線研究発表会）",
+    "sector": "企業・団体"
+  },
+  "title": "学術大会支援システム「Confit」への不正アクセスで研究発表会の発表者20人の情報に漏えいの可能性",
+  "summary": "学術大会支援システム「Confit」が第三者による不正アクセスを受け、研究発表会の発表者のメールアドレス、氏名、会社名・所属が漏えいした可能性がある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "学術大会支援システム「Confit」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 20,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "研究発表会の発表者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "会社名・所属"
+  ],
+  "related_vendor": "アトラス",
+  "sources": [
+    {
+      "url": "https://www.jrias.or.jp/topics0/topics4/202611oshirase.html",
+      "type": "official",
+      "title": "学術大会支援システム（Confit）への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

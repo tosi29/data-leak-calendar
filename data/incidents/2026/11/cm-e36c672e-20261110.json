@@ -1,0 +1,47 @@
+{
+  "id": "cm-e36c672e-20261110",
+  "organization": {
+    "name": "本田顕子参議院議員事務所（メールマガジン）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先イグレックスのメール配信システムへの不正アクセスでメールマガジンの登録者30件の情報に漏えいの可能性",
+  "summary": "委託先イグレックスのメール配信システムが不正アクセスを受け、メールマガジンの登録者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-24",
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先イグレックスのメール配信システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールマガジンの登録者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "イグレックス",
+  "sources": [
+    {
+      "url": "https://www.honda-akiko.jp/news/%E5%A4%96%E9%83%A8%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6/",
+      "type": "official",
+      "title": "外部クラウドサービスへの不正アクセスによって不審なメールが送信されたことへのお詫びとお知らせ",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

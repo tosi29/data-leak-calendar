@@ -1,0 +1,53 @@
+{
+  "id": "cm-0f13288a-20261106",
+  "organization": {
+    "name": "沖縄県（地域の文化芸術振興事業）",
+    "sector": "自治体"
+  },
+  "title": "受託事業者のインターネット予約システムへの不正アクセスで公演観覧の応募者62件の情報に漏えいの可能性",
+  "summary": "受託事業者のインターネット予約システムが不正アクセスを受け、公演観覧の応募者の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受託事業者のインターネット予約システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 62,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "公演観覧の応募者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "国籍",
+    "性別",
+    "生年月日",
+    "緊急連絡先"
+  ],
+  "related_vendor": "クラブツーリズム",
+  "sources": [
+    {
+      "url": "https://www.pref.okinawa.lg.jp/bunkakoryu/bunkageijutsu/1009556/1041870.html",
+      "type": "official",
+      "title": "「令和8年度地域の文化芸術振興事業」の委託先における不正アクセスによる情報漏えいの可能性について",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

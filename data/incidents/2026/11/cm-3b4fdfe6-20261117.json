@@ -1,0 +1,49 @@
+{
+  "id": "cm-3b4fdfe6-20261117",
+  "organization": {
+    "name": "ジークス",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで専門サイトの問い合わせ者・セミナー申込者の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、専門サイトの問い合わせ者・セミナー申込者の氏名、メールアドレス、会社名・所属、問い合わせ内容が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名・所属",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.zyyx.jp/service/solution/docker/news/2026-11-apology",
+      "type": "official",
+      "title": "外部サービス「Studio」への不正アクセスによる個人情報流出の可能性についてのお詫び",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

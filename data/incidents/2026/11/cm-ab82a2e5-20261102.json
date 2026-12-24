@@ -1,0 +1,46 @@
+{
+  "id": "cm-ab82a2e5-20261102",
+  "organization": {
+    "name": "FOODCODE",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで自社サイトのフォーム送信者503人の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、自社サイトのフォーム送信者のメールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-11-02",
+  "first_published_on": "2026-11-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 503,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "自社サイトのフォーム送信者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://foodcode.jp/news/0XJBuFSJ",
+      "type": "official",
+      "title": "当社ウェブサイトのフォーム送信情報の漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-11-02",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-8ae07433-20261105",
+  "organization": {
+    "name": "Tokyo Sakura International School",
+    "sector": "教育・研究"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで学校サイトのフォーム送信者約75件の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、学校サイトのフォーム送信者の氏名、電話番号、メールアドレス、生年月日、性別、問い合わせ内容が漏えいした可能性がある。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-05",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 75,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "学校サイトのフォーム送信者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://tsis.jp/news/YTOcF7xW",
+      "type": "official",
+      "title": "【重要】Webサイト利用ツール（Studio）への不正アクセスに関するご報告とお詫び",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

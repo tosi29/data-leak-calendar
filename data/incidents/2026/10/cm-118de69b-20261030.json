@@ -1,0 +1,49 @@
+{
+  "id": "cm-118de69b-20261030",
+  "organization": {
+    "name": "にいつフード・リオン・ドールコーポレーション（グリーンカード）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先グリーンスタンプの名簿入力システムへの不正アクセスでポイントカードの新規会員297人の情報に漏えいの可能性",
+  "summary": "委託先グリーンスタンプの名簿入力システムが不正アクセスを受け、ポイントカードの新規会員の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-30",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先グリーンスタンプの名簿入力システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 297,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ポイントカードの新規会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日"
+  ],
+  "related_vendor": "グリーンスタンプ",
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/niitsufood_green_card_data_leak_risk_20261102/",
+      "type": "news",
+      "title": "にいつフード「グリーンカード」会員297名に個人情報漏えいの可能性 委託先へ不正アクセス、住所・生年月日など対象",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

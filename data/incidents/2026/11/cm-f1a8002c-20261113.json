@@ -1,0 +1,49 @@
+{
+  "id": "cm-f1a8002c-20261113",
+  "organization": {
+    "name": "ジャフコ グループ（First Leap）",
+    "sector": "金融"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで起業家支援プログラムの応募者107件の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、起業家支援プログラムの応募者の氏名、電話番号、メールアドレス、会社名・所属が漏えいした可能性がある。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 107,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "起業家支援プログラムの応募者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "会社名・所属"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.jafco.co.jp/news/w2d824aunvn/",
+      "type": "official",
+      "title": "委託先サービスへの不正アクセスに伴う個人情報流出の可能性についてのお詫びとお知らせ",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

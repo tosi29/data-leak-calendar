@@ -1,0 +1,46 @@
+{
+  "id": "cm-b1f4b425-20261113",
+  "organization": {
+    "name": "桐朋学園芸術短期大学（安否確認システムANPIC）",
+    "sector": "教育・研究"
+  },
+  "title": "安否確認システム「ANPIC」が使うアララのメール配信サービスへの不正アクセスで安否確認メールの配信先のメールアドレスに漏えいの可能性",
+  "summary": "安否確認システム「ANPIC」が使うアララのメール配信サービスが第三者による不正アクセスを受け、安否確認メールの配信先のメールアドレスが漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "安否確認システム「ANPIC」が使うアララのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アバンセシステム・アララ",
+  "sources": [
+    {
+      "url": "https://college.toho.ac.jp/news/taifusaigai-33296/",
+      "type": "official",
+      "title": "安否確認サービス「ANPIC」における個人情報漏えいの可能性について",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

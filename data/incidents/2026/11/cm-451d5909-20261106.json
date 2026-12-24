@@ -1,0 +1,48 @@
+{
+  "id": "cm-451d5909-20261106",
+  "organization": {
+    "name": "JR東日本商事（Cosme à la Mode）",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで試験運用サイトの申込者272件の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、試験運用サイトの申込者の氏名、メールアドレス、性別が漏えいした可能性がある。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-06",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 272,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "試験運用サイトの申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "性別"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.ejrt.co.jp/pdf/info20261106.pdf",
+      "type": "official",
+      "title": "「Cosme à la Mode」Webサイトにおける個人情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

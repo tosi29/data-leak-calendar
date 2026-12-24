@@ -1,0 +1,51 @@
+{
+  "id": "cm-b1a34c93-20261117",
+  "organization": {
+    "name": "関西国際大学（eポートフォリオ）",
+    "sector": "教育・研究"
+  },
+  "title": "eポートフォリオシステムへの不正アクセスで卒業生・教職員の氏名や学修記録が漏えい",
+  "summary": "9月29日に確認した不正アクセスの第3報で、教職員と退職者、2003～2023年度に在籍した卒業生の利用者ID、氏名、メールアドレスなどの漏えいを確認したと公表した。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2026-09-29",
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "利用者ID",
+    "教職員番号・学籍番号",
+    "メールアドレス",
+    "パスワードとみられる情報",
+    "学修記録"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kuins.ac.jp/news/2026/11/e_3.html",
+      "type": "official",
+      "title": "e ポートフォリオシステムへの不正アクセスに関する第 3 報",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": "第2報は10月6日。初報の公表日は確認できていないため、公表日には第3報の日付を用いた。"
+}

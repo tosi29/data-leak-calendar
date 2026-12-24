@@ -1,0 +1,49 @@
+{
+  "id": "cm-432917f1-20261112",
+  "organization": {
+    "name": "スタンダードファクトリー",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスで資料請求・問い合わせなどのフォーム送信者の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、資料請求・問い合わせなどのフォーム送信者の氏名、電話番号、メールアドレス、会社名・所属が漏えいした可能性がある。対象の件数は公表されていない。",
+  "published_on": "2026-11-12",
+  "first_published_on": "2026-11-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-12",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "会社名・所属"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.standardfactory.jp/blog/others/studio-unauthorized-access/",
+      "type": "official",
+      "title": "【重要】「Studio」への不正アクセスに伴う、情報流出の可能性に関するお詫びとお願い",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

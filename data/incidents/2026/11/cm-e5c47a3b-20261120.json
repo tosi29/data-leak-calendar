@@ -1,0 +1,50 @@
+{
+  "id": "cm-e5c47a3b-20261120",
+  "organization": {
+    "name": "グッズカンパニー",
+    "sector": "企業・団体"
+  },
+  "title": "受注管理システム「GoQSystem」への不正アクセスで通販の注文者・届け先の情報が漏えい",
+  "summary": "受注管理システム「GoQSystem」が第三者による不正アクセスを受け、通販の注文者・届け先の注文・購入情報、氏名、住所、電話番号、メールアドレスが漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「GoQSystem」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "注文・購入情報",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "GoQSystem",
+  "sources": [
+    {
+      "url": "https://www.goods-company.co.jp/news/20261120/",
+      "type": "official",
+      "title": "【重要】GoQSystemへの不正アクセスによる個人情報漏えいのお詫びとお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

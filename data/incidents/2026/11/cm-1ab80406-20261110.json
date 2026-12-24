@@ -1,0 +1,47 @@
+{
+  "id": "cm-1ab80406-20261110",
+  "organization": {
+    "name": "メディカルホットライン（ひかりライフサポート）",
+    "sector": "企業・団体"
+  },
+  "title": "サイト制作サービス「Studio」への不正アクセスでサイトの問い合わせ者68件の情報に漏えいの可能性",
+  "summary": "サイト制作サービス「Studio」が第三者による不正アクセスを受け、サイトの問い合わせ者の氏名、メールアドレスが漏えいした可能性がある。",
+  "published_on": "2026-11-10",
+  "first_published_on": "2026-11-10",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-10",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サイト制作サービス「Studio」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 68,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サイトの問い合わせ者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.m-hotline.jp/news/1-5/",
+      "type": "official",
+      "title": "Studio株式会社への不正アクセスに伴うご報告とご案内",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

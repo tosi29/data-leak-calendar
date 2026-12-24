@@ -1,0 +1,46 @@
+{
+  "id": "cm-429738fb-20261113",
+  "organization": {
+    "name": "京都府立医科大学（安否確認システムANPIC）",
+    "sector": "教育・研究"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで安否確認メールの配信先のメールアドレス1,346件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、安否確認メールの配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1346,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "安否確認メールの配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アバンセシステム・アララ",
+  "sources": [
+    {
+      "url": "https://www.kpu-m.ac.jp/doc/news/2026/20261113-2.html",
+      "type": "official",
+      "title": "京都府立医科大学：安否確認システム（ANPIC）に関連するメールアドレスの流出について",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

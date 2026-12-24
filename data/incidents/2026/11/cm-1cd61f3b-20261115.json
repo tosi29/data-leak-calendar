@@ -1,0 +1,46 @@
+{
+  "id": "cm-1cd61f3b-20261115",
+  "organization": {
+    "name": "創造学園",
+    "sector": "教育・研究"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで講習会などの案内メール配信先20,323件のメールアドレスが漏えい",
+  "summary": "メール配信サービス「アララメッセージ」が第三者による不正アクセスを受け、講習会などの案内メール配信先のメールアドレスが漏えいした。",
+  "published_on": "2026-11-15",
+  "first_published_on": "2026-11-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 20323,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "講習会などの案内メール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.sozogakuen.co.jp/news/?no=86",
+      "type": "official",
+      "title": "メール配信システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-15",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

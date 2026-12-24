@@ -1,0 +1,50 @@
+{
+  "id": "cm-74acbc34-20261126",
+  "organization": {
+    "name": "鳥取県（米子保健所）",
+    "sector": "自治体"
+  },
+  "title": "医療受給者証の申請に使う診断書を別の医療機関へ誤郵送",
+  "summary": "医療受給者証の交付申請に係る患者1名の診断書を、西部総合事務所米子保健所が誤って別の医療機関へ郵送した。",
+  "published_on": "2026-11-26",
+  "first_published_on": "2026-11-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-24",
+  "updated_on": "2026-11-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "職員の思い込みによる宛先の誤り。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "性別",
+    "生年月日",
+    "診断内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "http://db.pref.tottori.jp/pressrelease.nsf/webview/6E68A25AA805877049258EBB0007E3D8?OpenDocument",
+      "type": "official",
+      "title": "西部総合事務所米子保健所における個人情報の漏えい／報道提供資料／とりネット／鳥取県公式ホームページ",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

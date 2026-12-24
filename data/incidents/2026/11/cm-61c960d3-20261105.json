@@ -1,0 +1,60 @@
+{
+  "id": "cm-61c960d3-20261105",
+  "organization": {
+    "name": "山と溪谷社",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで会員らのメールアドレスなど265,835件が漏えい",
+  "summary": "メール配信に使う外部サービスが不正アクセスを受け、メールアドレス264,377件と、氏名とメールアドレスの組1,458件が漏えいした。",
+  "published_on": "2026-11-05",
+  "first_published_on": "2026-11-05",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 265835,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メール配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.yamakei.co.jp/news/apology/20261105.html",
+      "type": "official",
+      "title": "メール配信サービス「アララメッセージ」への不正アクセスで会員らのメールアドレスなど265,835件が漏えい",
+      "published_on": "2026-11-05",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.yamakei.co.jp/news/apology/20261109.html",
+      "type": "official",
+      "title": "【重要】当社委託先のメール配信システムにおける情報漏えい事案に関するお知らせ（第2報）",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-09",
+      "summary": "第2報で漏えい件数を公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-ed89a664-20261127",
+  "organization": {
+    "name": "加須市（がん検診・脊柱側わん症検診）",
+    "sector": "自治体"
+  },
+  "title": "検診の委託先への2024年の不正アクセスで受診者のX線画像データに漏えいのおそれ",
+  "summary": "集団がん検診と小中学校の検診を委託する埼玉県健康づくり事業団のX線画像読影システムが、2024年1月29日に不正アクセスを受けた。調査でデータ窃取の痕跡は見つからなかったが、可能性を否定できないとして対象者に通知する。",
+  "published_on": "2026-11-27",
+  "first_published_on": "2026-11-27",
+  "publication_kind": "initial",
+  "occurred_on": "2024-01-29",
+  "detected_on": null,
+  "updated_on": "2026-11-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "検診の受診者情報",
+    "X線画像"
+  ],
+  "related_vendor": "埼玉県健康づくり事業団",
+  "sources": [
+    {
+      "url": "https://www.city.kazo.lg.jp/soshiki/kenkou/news/38649.html",
+      "type": "official",
+      "title": "検診業務受託者のシステムへの不正アクセスについて／加須市",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

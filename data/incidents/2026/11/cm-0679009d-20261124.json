@@ -1,0 +1,47 @@
+{
+  "id": "cm-0679009d-20261124",
+  "organization": {
+    "name": "クロス・ヘッド",
+    "sector": "企業・団体"
+  },
+  "title": "社内SNS基盤への不正アクセスで社員の情報などを含むファイルに漏えいのおそれ",
+  "summary": "外部の社内SNSサービスのパスワード再設定の不備などを突かれ、10月30日～11月4日に不正アクセスを受けた。2012～2019年に作成したファイルに、社員の氏名や部署名、取引先の企業名などが含まれていた。",
+  "published_on": "2026-11-24",
+  "first_published_on": "2026-11-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-30",
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "社員の氏名・部署名",
+    "取引先の企業名・案件名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.crosshead.co.jp/news/2026/11/24/security-notice/",
+      "type": "official",
+      "title": "社内SNSに利用している外部サービスへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

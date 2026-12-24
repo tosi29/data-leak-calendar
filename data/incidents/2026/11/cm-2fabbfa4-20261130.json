@@ -1,0 +1,46 @@
+{
+  "id": "cm-2fabbfa4-20261130",
+  "organization": {
+    "name": "守口市（市民まつり実行委員）",
+    "sector": "自治体"
+  },
+  "title": "市民まつりの実行委員へのメールを宛先が見える状態で送信、メールアドレス11件が漏えい",
+  "summary": "11月25日、市民まつりの実行委員へのメールをBCCではなくCCで送り、受信者同士でメールアドレスが見える状態になった。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-11-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先をCCに入れて一斉送信した。"
+  },
+  "impact": [
+    {
+      "count": 11,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "実行委員"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kikakuzaiseibu/miryokusouzouhasshin/houdouhappyou/21609.html",
+      "type": "official",
+      "title": "【令和8年11月30日】 委員情報（電子メールアドレス）の流出について／守口市ホームページ",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

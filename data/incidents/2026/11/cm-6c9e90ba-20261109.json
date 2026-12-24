@@ -1,0 +1,51 @@
+{
+  "id": "cm-6c9e90ba-20261109",
+  "organization": {
+    "name": "明治屋食品（明治屋ジャンボ市・MJカード）",
+    "sector": "企業・団体"
+  },
+  "title": "委託先グリーンスタンプのシステムへの不正アクセスでポイントカードの新規会員518人の情報に漏えいの可能性",
+  "summary": "委託先グリーンスタンプのシステムが不正アクセスを受け、ポイントカードの新規会員の情報が漏えいした可能性がある。",
+  "published_on": "2026-11-09",
+  "first_published_on": "2026-11-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-09",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先グリーンスタンプのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 518,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ポイントカードの新規会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会員番号",
+    "生年月日"
+  ],
+  "related_vendor": "グリーンスタンプ",
+  "sources": [
+    {
+      "url": "https://www.meijiya-jumbo.jp/common/img/pointcard/20261109.pdf",
+      "type": "official",
+      "title": "委託先グリーンスタンプのシステムへの不正アクセスでポイントカードの新規会員518人の情報に漏えいの可能性",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

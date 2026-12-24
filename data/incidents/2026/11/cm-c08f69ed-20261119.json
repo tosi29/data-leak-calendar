@@ -1,0 +1,46 @@
+{
+  "id": "cm-c08f69ed-20261119",
+  "organization": {
+    "name": "高槻市（学びup↑講座）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで家庭学習支援事業の講座の申込者のメールアドレスが漏えい",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、家庭学習支援事業の講座の申込者のメールアドレスが漏えいした。対象の件数は公表されていない。",
+  "published_on": "2026-11-19",
+  "first_published_on": "2026-11-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "イング・アララ",
+  "sources": [
+    {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/69/190203.html",
+      "type": "official",
+      "title": "高槻市立小中学校家庭学習支援事業「学びｕｐ↑講座」委託事業者で導入している外部メール送信サービスへの不正アクセスに伴うメールアドレス漏えいについて",
+      "published_on": "2026-11-19",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

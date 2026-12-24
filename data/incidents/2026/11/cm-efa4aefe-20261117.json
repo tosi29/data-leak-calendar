@@ -1,0 +1,46 @@
+{
+  "id": "cm-efa4aefe-20261117",
+  "organization": {
+    "name": "学研ロジスティクス",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「アララメッセージ」への不正アクセスで営業メールなどの配信先のメールアドレス4,172件が漏えい",
+  "summary": "メール配信に使う「アララメッセージ」が不正アクセスを受け、営業メールなどの配信先のメールアドレスが漏えいした。内訳は営業メール4,022件、定期誌の配送報告メール150件。",
+  "published_on": "2026-11-17",
+  "first_published_on": "2026-11-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「アララメッセージ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4172,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "営業メールなどの配信先"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ",
+  "sources": [
+    {
+      "url": "https://www.glg.co.jp/2026/11/17/news-442/",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
