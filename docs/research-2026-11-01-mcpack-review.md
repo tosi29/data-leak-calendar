@@ -12,7 +12,7 @@
 | 2026-06-02 | [ランサムウェア被害の発生および対応状況について（第2報）（公式PDF保存版）](https://web.archive.org/web/20260604230055id_/http://www.mcpack.co.jp/news/file/97ccc7231e5e5a757a5da0e9ba15c6e74dc39545.pdf) | サーバー内の一部情報が外部送信され漏えいしたことを確認。対象・範囲は調査中。 |
 | 2026-09-24 | [サイバー攻撃による情報漏えいのおそれに関する調査結果および今後の対応について（公式PDF保存版）](https://web.archive.org/web/20261009160559id_/http://www.mcpack.co.jp/news/file/64ef5c4b14c0e7c2fb2e3d03823d13a74a2f9df1.pdf) | 一部データの持ち出し・公開との報告を受領。元株主等・採用応募者・従業員と退職者の個人データに漏えいのおそれ。対象人数・件数は未公表。 |
 
-[掲載データ](../data/incidents/mcpack-ransom-investigation-20260924.json)。カレンダーは個人データの対象を具体化した9月24日、初報日は5月13日として区別。
+[掲載データ](../data/incidents/2026/09/mcpack-ransom-investigation-20260924.json)。カレンダーは個人データの対象を具体化した9月24日、初報日は5月13日として区別。
 
 ## 取得方法と判定
 

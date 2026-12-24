@@ -16,40 +16,40 @@
 
 | 公表日 | 組織 | 掲載記録 |
 | --- | --- | --- |
-| 2026-10-22 | 株式会社KOMOJU | [決済システムとCRMの問い合わせ記録から個人データが漏えい](../data/incidents/komoju-systems-20261022.json) |
-| 2026-10-23 | 株式会社セルズ | [メール配信先情報への影響を調査、26日時点で確認対象外](../data/incidents/cells-blastmail-20261023.json) |
-| 2026-10-26 | FTF株式会社 | [受注管理サービスへの侵害で注文情報に漏えいのおそれ](../data/incidents/ftf-wasabi-20261026.json) |
-| 2026-10-26 | MMDLabo株式会社 | [MMD研究所メルマガ登録者の情報漏えいを確認](../data/incidents/mmdlabo-blastmail-20261026.json) |
-| 2026-10-26 | サイボウズ株式会社 | [各種お知らせの配信先アドレス等に漏えいのおそれ](../data/incidents/cybozu-cuenote-20261026.json) |
-| 2026-10-26 | トライシクル株式会社 | [受注管理サービスへの侵害で注文情報に漏えいのおそれ](../data/incidents/tricycle-wasabi-20261026.json) |
-| 2026-10-26 | バリューコマース株式会社 | [メール配信先のアドレス帳情報が流出した可能性](../data/incidents/valuecommerce-cuenote-20261026.json) |
-| 2026-10-26 | マネーフォワードおよびグループ4社 | [5社の問い合わせフォーム計8,109件に漏えいのおそれ](../data/incidents/moneyforward-group-studio-20261026.json) |
-| 2026-10-26 | 京都文教大学 | [AI採点サービスへの侵害で教員18名・学生197名に漏えいのおそれ](../data/incidents/kyoto-bunkyo-airscorer-20261026.json) |
-| 2026-10-26 | 公益財団法人せんだい男女共同参画財団 | [メルマガ配信先への影響を調査、現時点の漏えい対象には含まれず](../data/incidents/sendai-gender-blastmail-20261026.json) |
-| 2026-10-26 | 大和町 | [縁結び事業61人・観光バスツアー29人の申込情報に漏えいのおそれ](../data/incidents/taiwa-living-20261026.json) |
-| 2026-10-26 | 大阪市西淀川区 | [学習支援の実施報告書PDFの黒塗り不備で延べ81人の情報が漏えい](../data/incidents/osaka-nishiyodogawa-redaction-20261026.json) |
-| 2026-10-26 | 広島県教育委員会 | [家庭教育支援資料のモニター申込情報65件に漏えいのおそれ](../data/incidents/hiroshima-education-living-20261026.json) |
-| 2026-10-26 | 東京都水道局 | [委託先社員が家屋調査84軒分の書類を電車内に置き忘れ紛失](../data/incidents/tokyo-water-survey-bag-20261026.json) |
-| 2026-10-26 | 東松島市 | [婚活イベント申込者47人の情報に漏えいのおそれ](../data/incidents/higashimatsushima-living-20261026.json) |
-| 2026-10-26 | 株式会社GoWebクラウド | [入居申込サービスへのSQLインジェクションで個人情報に影響のおそれ](../data/incidents/goweb-sql-injection-20261026.json) |
-| 2026-10-26 | 株式会社Gunosy | [取引先25名・役職員等107名の情報が流出](../data/incidents/gunosy-business-accounts-20261026.json) |
-| 2026-10-26 | 株式会社cotta | [オンラインショップへの不審なアクセスと個人情報への影響を調査](../data/incidents/cotta-investigation-20261026.json) |
-| 2026-10-26 | 株式会社アスマーク | [顧客・取引先・アンケートモニターの配信先情報に漏えいのおそれ](../data/incidents/asmarq-cuenote-20261026.json) |
-| 2026-10-26 | 株式会社ソニックムーブ | [COMSBIエンタープライズ基盤から管理者・利用者情報が漏えい](../data/incidents/sonicmoov-comsbi-20261026.json) |
-| 2026-10-26 | 株式会社ドトールコーヒー | [4店舗の従業員・退職者951名の情報が流出した可能性](../data/incidents/doutor-employees-20261026.json) |
-| 2026-10-26 | 株式会社徳間書店 | [GoodsPress Webのテスト環境で取引先103件に漏えいのおそれ](../data/incidents/tokuma-goodspress-20261026.json) |
-| 2026-10-26 | 株式会社朝日新聞社 | [イベント等のメール配信先情報が流出したおそれ](../data/incidents/asahi-cuenote-20261026.json) |
-| 2026-10-26 | 株式会社読宣（読宣WEST四国支社） | [ヨミポスト利用者少なくとも1,700人の情報に流出のおそれ](../data/incidents/yomisen-west-20261026.json) |
-| 2026-10-27 | どう出版 | [メールマガジン登録者の氏名・アドレスに漏えいのおそれ](../data/incidents/dou-shuppan-ymail-20261027.json) |
-| 2026-10-27 | りそな銀行・埼玉りそな銀行・関西みらい銀行 | [メール配信委託先への侵害で3行の顧客情報に漏えいのおそれ](../data/incidents/resona-group-cuenote-20261027.json) |
-| 2026-10-27 | ソニーネットワークコミュニケーションズ株式会社 | [So-net会員データベースから会員情報・一部認証情報が漏えい](../data/incidents/sonet-database-20261027.json) |
-| 2026-10-27 | 千歳市 | [市の情報配信メール登録者1,141件のアドレスが漏えい](../data/incidents/chitose-blastmail-20261027.json) |
-| 2026-10-27 | 東京都環境局 | [食品ロス調査の参加者向けメールを宛先欄で誤送信](../data/incidents/tokyo-foodloss-mail-20261027.json) |
-| 2026-10-27 | 株式会社インプレス | [メール配信サービス経由で登録情報が漏えいした可能性](../data/incidents/impress-cuenote-20261027.json) |
-| 2026-10-27 | 株式会社ベーシック | [ferret Oneで顧客のログイン用メールアドレスに漏えいのおそれ](../data/incidents/basic-ferret-one-20261027.json) |
-| 2026-10-27 | 株式会社宣伝会議 | [メールマガジンの登録情報が流出したおそれ](../data/incidents/sendenkaigi-cuenote-20261027.json) |
-| 2026-10-27 | 株式会社遊技通信社 | [法人会員メルマガの登録情報に漏えいのおそれ](../data/incidents/yugitsushin-blastmail-20261027.json) |
-| 2026-10-27 | 犬猫生活株式会社 | [往診クリニックの問い合わせフォーム148件に漏えいのおそれ](../data/incidents/inuneko-studio-20261027.json) |
+| 2026-10-22 | 株式会社KOMOJU | [決済システムとCRMの問い合わせ記録から個人データが漏えい](../data/incidents/2026/10/komoju-systems-20261022.json) |
+| 2026-10-23 | 株式会社セルズ | [メール配信先情報への影響を調査、26日時点で確認対象外](../data/incidents/2026/10/cells-blastmail-20261023.json) |
+| 2026-10-26 | FTF株式会社 | [受注管理サービスへの侵害で注文情報に漏えいのおそれ](../data/incidents/2026/10/ftf-wasabi-20261026.json) |
+| 2026-10-26 | MMDLabo株式会社 | [MMD研究所メルマガ登録者の情報漏えいを確認](../data/incidents/2026/10/mmdlabo-blastmail-20261026.json) |
+| 2026-10-26 | サイボウズ株式会社 | [各種お知らせの配信先アドレス等に漏えいのおそれ](../data/incidents/2026/10/cybozu-cuenote-20261026.json) |
+| 2026-10-26 | トライシクル株式会社 | [受注管理サービスへの侵害で注文情報に漏えいのおそれ](../data/incidents/2026/10/tricycle-wasabi-20261026.json) |
+| 2026-10-26 | バリューコマース株式会社 | [メール配信先のアドレス帳情報が流出した可能性](../data/incidents/2026/10/valuecommerce-cuenote-20261026.json) |
+| 2026-10-26 | マネーフォワードおよびグループ4社 | [5社の問い合わせフォーム計8,109件に漏えいのおそれ](../data/incidents/2026/10/moneyforward-group-studio-20261026.json) |
+| 2026-10-26 | 京都文教大学 | [AI採点サービスへの侵害で教員18名・学生197名に漏えいのおそれ](../data/incidents/2026/10/kyoto-bunkyo-airscorer-20261026.json) |
+| 2026-10-26 | 公益財団法人せんだい男女共同参画財団 | [メルマガ配信先への影響を調査、現時点の漏えい対象には含まれず](../data/incidents/2026/10/sendai-gender-blastmail-20261026.json) |
+| 2026-10-26 | 大和町 | [縁結び事業61人・観光バスツアー29人の申込情報に漏えいのおそれ](../data/incidents/2026/10/taiwa-living-20261026.json) |
+| 2026-10-26 | 大阪市西淀川区 | [学習支援の実施報告書PDFの黒塗り不備で延べ81人の情報が漏えい](../data/incidents/2026/10/osaka-nishiyodogawa-redaction-20261026.json) |
+| 2026-10-26 | 広島県教育委員会 | [家庭教育支援資料のモニター申込情報65件に漏えいのおそれ](../data/incidents/2026/10/hiroshima-education-living-20261026.json) |
+| 2026-10-26 | 東京都水道局 | [委託先社員が家屋調査84軒分の書類を電車内に置き忘れ紛失](../data/incidents/2026/10/tokyo-water-survey-bag-20261026.json) |
+| 2026-10-26 | 東松島市 | [婚活イベント申込者47人の情報に漏えいのおそれ](../data/incidents/2026/10/higashimatsushima-living-20261026.json) |
+| 2026-10-26 | 株式会社GoWebクラウド | [入居申込サービスへのSQLインジェクションで個人情報に影響のおそれ](../data/incidents/2026/10/goweb-sql-injection-20261026.json) |
+| 2026-10-26 | 株式会社Gunosy | [取引先25名・役職員等107名の情報が流出](../data/incidents/2026/10/gunosy-business-accounts-20261026.json) |
+| 2026-10-26 | 株式会社cotta | [オンラインショップへの不審なアクセスと個人情報への影響を調査](../data/incidents/2026/10/cotta-investigation-20261026.json) |
+| 2026-10-26 | 株式会社アスマーク | [顧客・取引先・アンケートモニターの配信先情報に漏えいのおそれ](../data/incidents/2026/10/asmarq-cuenote-20261026.json) |
+| 2026-10-26 | 株式会社ソニックムーブ | [COMSBIエンタープライズ基盤から管理者・利用者情報が漏えい](../data/incidents/2026/10/sonicmoov-comsbi-20261026.json) |
+| 2026-10-26 | 株式会社ドトールコーヒー | [4店舗の従業員・退職者951名の情報が流出した可能性](../data/incidents/2026/10/doutor-employees-20261026.json) |
+| 2026-10-26 | 株式会社徳間書店 | [GoodsPress Webのテスト環境で取引先103件に漏えいのおそれ](../data/incidents/2026/10/tokuma-goodspress-20261026.json) |
+| 2026-10-26 | 株式会社朝日新聞社 | [イベント等のメール配信先情報が流出したおそれ](../data/incidents/2026/10/asahi-cuenote-20261026.json) |
+| 2026-10-26 | 株式会社読宣（読宣WEST四国支社） | [ヨミポスト利用者少なくとも1,700人の情報に流出のおそれ](../data/incidents/2026/10/yomisen-west-20261026.json) |
+| 2026-10-27 | どう出版 | [メールマガジン登録者の氏名・アドレスに漏えいのおそれ](../data/incidents/2026/10/dou-shuppan-ymail-20261027.json) |
+| 2026-10-27 | りそな銀行・埼玉りそな銀行・関西みらい銀行 | [メール配信委託先への侵害で3行の顧客情報に漏えいのおそれ](../data/incidents/2026/10/resona-group-cuenote-20261027.json) |
+| 2026-10-27 | ソニーネットワークコミュニケーションズ株式会社 | [So-net会員データベースから会員情報・一部認証情報が漏えい](../data/incidents/2026/10/sonet-database-20261027.json) |
+| 2026-10-27 | 千歳市 | [市の情報配信メール登録者1,141件のアドレスが漏えい](../data/incidents/2026/10/chitose-blastmail-20261027.json) |
+| 2026-10-27 | 東京都環境局 | [食品ロス調査の参加者向けメールを宛先欄で誤送信](../data/incidents/2026/10/tokyo-foodloss-mail-20261027.json) |
+| 2026-10-27 | 株式会社インプレス | [メール配信サービス経由で登録情報が漏えいした可能性](../data/incidents/2026/10/impress-cuenote-20261027.json) |
+| 2026-10-27 | 株式会社ベーシック | [ferret Oneで顧客のログイン用メールアドレスに漏えいのおそれ](../data/incidents/2026/10/basic-ferret-one-20261027.json) |
+| 2026-10-27 | 株式会社宣伝会議 | [メールマガジンの登録情報が流出したおそれ](../data/incidents/2026/10/sendenkaigi-cuenote-20261027.json) |
+| 2026-10-27 | 株式会社遊技通信社 | [法人会員メルマガの登録情報に漏えいのおそれ](../data/incidents/2026/10/yugitsushin-blastmail-20261027.json) |
+| 2026-10-27 | 犬猫生活株式会社 | [往診クリニックの問い合わせフォーム148件に漏えいのおそれ](../data/incidents/2026/10/inuneko-studio-20261027.json) |
 
 ## 照合と保留
 

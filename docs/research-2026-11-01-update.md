@@ -13,31 +13,31 @@
 
 | 組織 | カレンダー公表日 | 記録 |
 | --- | --- | --- |
-| 近鉄グループホールディングス | 2026-10-31 | [社債購入者情報2,678件に漏えいのおそれ](../data/incidents/kintetsu-bond-platform-20261031.json) |
-| クラブツーリズム | 2026-10-31 | [予約システムのインターネット会員情報約432万件に流出のおそれ](../data/incidents/club-tourism-reservations-20261031.json) |
-| 楽天証券 | 2026-10-31 | [デジタル特典付き社債の顧客情報延べ362件に漏えいのおそれ](../data/incidents/rakuten-sec-bond-platform-20261031.json) |
-| 野村證券 | 2026-10-31 | [デジタル特典付き社債の顧客情報への影響を調査](../data/incidents/nomura-bond-platform-20261031.json) |
-| NTTデータ | 2026-10-31 | [STdirectServicesの委託先SaaSから個人情報漏えいのおそれ](../data/incidents/nttdata-stdirect-20261031.json) |
-| 三菱UFJモルガン・スタンレー証券 | 2026-10-31 | [近鉄社債の購入顧客95名に情報漏えいのおそれ](../data/incidents/mufg-ms-bond-platform-20261031.json) |
-| 西日本旅客鉄道 | 2026-10-31 | [第80回社債の購入者情報2件に漏えいのおそれ](../data/incidents/jrwest-bond-platform-20261031.json) |
-| カゴメ | 2026-10-31 | [デジタル特典付き社債の購入者109名に情報漏えいのおそれ](../data/incidents/kagome-bond-platform-20261031.json) |
-| クレディセゾン | 2026-10-31 | [セゾンのスマート不動産投資の会員情報1,889名分が漏えい](../data/incidents/saison-realestate-platform-20261031.json) |
-| 緑和堂 | 2026-10-31 | [ECサイト受注情報の漏えいを確認し最大351名の対象範囲を公表](../data/incidents/ryokuwado-wasabi-20261031.json) |
-| 羅針（GINZA RASIN） | 2026-10-21 | [公式通販・モール店舗の注文情報386件の流出を確認](../data/incidents/rasin-wasabi-20261021.json) |
-| イグレックス | 2026-10-24 | [ワイメールの契約者配信環境で宛先情報が閲覧された可能性](../data/incidents/igreks-wymail-20261024.json) |
-| シュッピン | 2026-10-27 | [マップカメラのメール配信登録情報77,204件の流出を報告](../data/incidents/syuppin-cuenote-20261027.json) |
-| シュッピン | 2026-10-24 | [外部モールの注文情報2,269件と管理アカウント31件が流出](../data/incidents/syuppin-wasabi-20261024.json) |
-| 熊本市 | 2026-10-30 | [ARスタンプラリー参加者1,084名分の情報が漏えい](../data/incidents/kumamoto-ar-palan-20261030.json) |
+| 近鉄グループホールディングス | 2026-10-31 | [社債購入者情報2,678件に漏えいのおそれ](../data/incidents/2026/10/kintetsu-bond-platform-20261031.json) |
+| クラブツーリズム | 2026-10-31 | [予約システムのインターネット会員情報約432万件に流出のおそれ](../data/incidents/2026/10/club-tourism-reservations-20261031.json) |
+| 楽天証券 | 2026-10-31 | [デジタル特典付き社債の顧客情報延べ362件に漏えいのおそれ](../data/incidents/2026/10/rakuten-sec-bond-platform-20261031.json) |
+| 野村證券 | 2026-10-31 | [デジタル特典付き社債の顧客情報への影響を調査](../data/incidents/2026/10/nomura-bond-platform-20261031.json) |
+| NTTデータ | 2026-10-31 | [STdirectServicesの委託先SaaSから個人情報漏えいのおそれ](../data/incidents/2026/10/nttdata-stdirect-20261031.json) |
+| 三菱UFJモルガン・スタンレー証券 | 2026-10-31 | [近鉄社債の購入顧客95名に情報漏えいのおそれ](../data/incidents/2026/10/mufg-ms-bond-platform-20261031.json) |
+| 西日本旅客鉄道 | 2026-10-31 | [第80回社債の購入者情報2件に漏えいのおそれ](../data/incidents/2026/10/jrwest-bond-platform-20261031.json) |
+| カゴメ | 2026-10-31 | [デジタル特典付き社債の購入者109名に情報漏えいのおそれ](../data/incidents/2026/10/kagome-bond-platform-20261031.json) |
+| クレディセゾン | 2026-10-31 | [セゾンのスマート不動産投資の会員情報1,889名分が漏えい](../data/incidents/2026/10/saison-realestate-platform-20261031.json) |
+| 緑和堂 | 2026-10-31 | [ECサイト受注情報の漏えいを確認し最大351名の対象範囲を公表](../data/incidents/2026/10/ryokuwado-wasabi-20261031.json) |
+| 羅針（GINZA RASIN） | 2026-10-21 | [公式通販・モール店舗の注文情報386件の流出を確認](../data/incidents/2026/10/rasin-wasabi-20261021.json) |
+| イグレックス | 2026-10-24 | [ワイメールの契約者配信環境で宛先情報が閲覧された可能性](../data/incidents/2026/10/igreks-wymail-20261024.json) |
+| シュッピン | 2026-10-27 | [マップカメラのメール配信登録情報77,204件の流出を報告](../data/incidents/2026/10/syuppin-cuenote-20261027.json) |
+| シュッピン | 2026-10-24 | [外部モールの注文情報2,269件と管理アカウント31件が流出](../data/incidents/2026/10/syuppin-wasabi-20261024.json) |
+| 熊本市 | 2026-10-30 | [ARスタンプラリー参加者1,084名分の情報が漏えい](../data/incidents/2026/10/kumamoto-ar-palan-20261030.json) |
 
 シュッピンのWASABI SWITCH事案は24日掲載・28日更新の本文を確認したが、本文が言及するそれ以前の公表日を特定できず、初報日不明の続報として記録した。
 
 ## 既存記録の更新
 
-- [ラクスライトクラウド（ブラストメール）](../data/incidents/rakus-blastmail-20261021.json)：11月1日12時更新：新たな漏えい判明はなく345契約で変動なし。11月11日頃の再開目標は継続、OEM版は未定。次回は2日中の予定。
-- [全日本空輸（ANA）](../data/incidents/ana-amadeus-20261029.json)：30日続報で対象約37,800名と情報項目を公表。
-- [ゲームトレード](../data/incidents/gametrade-20261028.json)：第3報：データ持ち出しを確認し、メール・ハッシュ化パスワード・電話・口座の件数を公表。生年月日・本人確認氏名・登録住所の持ち出しを否定。
-- [クリプトン・フューチャー・メディア（SONICWIRE・D2R）](../data/incidents/crypton-sonicwire-20261019.json)：30日更新：SONICWIRE・D2Rを再開。未使用アクティベートコード808本の漏えいを確認し無効化・再発行。
-- [沖縄県](../data/incidents/okinawa-mice-blastmail-20261030.json)：30日付公表（31日ページ更新）を補完。県民の森に加え中城公園の利用者もなっぷの漏えい対象に含まれる可能性を調査。
+- [ラクスライトクラウド（ブラストメール）](../data/incidents/2026/10/rakus-blastmail-20261021.json)：11月1日12時更新：新たな漏えい判明はなく345契約で変動なし。11月11日頃の再開目標は継続、OEM版は未定。次回は2日中の予定。
+- [全日本空輸（ANA）](../data/incidents/2026/10/ana-amadeus-20261029.json)：30日続報で対象約37,800名と情報項目を公表。
+- [ゲームトレード](../data/incidents/2026/10/gametrade-20261028.json)：第3報：データ持ち出しを確認し、メール・ハッシュ化パスワード・電話・口座の件数を公表。生年月日・本人確認氏名・登録住所の持ち出しを否定。
+- [クリプトン・フューチャー・メディア（SONICWIRE・D2R）](../data/incidents/2026/10/crypton-sonicwire-20261019.json)：30日更新：SONICWIRE・D2Rを再開。未使用アクティベートコード808本の漏えいを確認し無効化・再発行。
+- [沖縄県](../data/incidents/2026/10/okinawa-mice-blastmail-20261030.json)：30日付公表（31日ページ更新）を補完。県民の森に加え中城公園の利用者もなっぷの漏えい対象に含まれる可能性を調査。
 
 ## 対象・単位の整理
 

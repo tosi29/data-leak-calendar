@@ -13,43 +13,43 @@
 
 | 組織 | 初公表日 | 記録 |
 | --- | --- | --- |
-| カンム | 2026-10-29 | [分析委託先への顧客情報の誤送信](../data/incidents/kanmu-vandle-analysis-20261029.json) |
-| NEL | 2026-10-29 | [osina会員・取引先担当者等の情報漏えい](../data/incidents/nel-osina-20261029.json) |
-| 中国電力 | 2026-10-29 | [ポイント交換商品の配送先情報に漏えいのおそれ](../data/incidents/energia-sagawa-20261029.json) |
-| 長岡市 | 2026-10-29 | [指定管理スポーツ施設の問い合わせ情報に漏えいのおそれ](../data/incidents/nagaoka-sports-studio-20261029.json) |
-| モイ | 2026-10-28 | [ツイキャスの個人情報7件への外部アクセス](../data/incidents/moi-twitcasting-20261028.json) |
-| ENEOS Power | 2026-10-28 | [電力サービス利用者57名の個人情報漏えい](../data/incidents/eneos-power-denki-20261028.json) |
-| ソニー生命保険 | 2026-10-28 | [代理店システムへの不正アクセスによる保険契約情報漏えい](../data/incidents/sonylife-medicare-20261028.json) |
-| メディケア生命保険 | 2026-10-28 | [代理店システムへの不正アクセスによる保険契約情報漏えい](../data/incidents/medicarelife-sonylife-20261028.json) |
-| アララ（ペイクラウドホールディングス） | 2026-10-28 | [アララ メッセージの宛先メールアドレス約301万件流出](../data/incidents/arara-message-20261028.json) |
-| STORiiY | 2026-10-28 | [配送委託先の倉庫管理システムから顧客情報漏えいのおそれ](../data/incidents/storiiy-warehouse-20261028.json) |
-| アニメイト | 2026-10-28 | [通販・ポケドラのメルマガ登録情報漏えい](../data/incidents/animate-cuenote-20261028.json) |
-| ライフカード | 2026-10-28 | [メール配信先339,610契約の情報漏えいのおそれ](../data/incidents/lifecard-cuenote-20261028.json) |
-| 埼玉県立川越高等学校 | 2026-10-28 | [文化祭問い合わせフォームの39名分に漏えいのおそれ](../data/incidents/kawagoe-school-studio-20261028.json) |
-| 宮城県 | 2026-10-28 | [離島キャンペーンのフォトコンテスト申込者情報に漏えいのおそれ](../data/incidents/miyagi-island-living-20261028.json) |
-| ゲームトレード | 2026-10-28 | [登録顧客情報の漏えいの可能性](../data/incidents/gametrade-20261028.json) |
-| 鹿児島銀行・南日本銀行・鹿児島相互信用金庫・鹿児島信用金庫 | 2026-10-28 | [Payどんのメール通知情報に漏えいのおそれ](../data/incidents/paydon-arara-20261028.json) |
-| 広島市 | 2026-10-28 | [児童館・放課後児童クラブの日誌の紛失と誤廃棄](../data/incidents/hiroshima-childcare-diaries-20261028.json) |
-| グッズ | 2026-10-29 | [旧通販サイト約19,000名分の情報漏えいのおそれ](../data/incidents/goods-oldshop-20261029.json) |
-| PIECE（PIECE HOSTEL SANJO） | 2026-10-29 | [宿泊予約・チェックイン情報に漏えいのおそれ](../data/incidents/piece-sanjo-wasimil-20261029.json) |
-| WOWOW | 2026-10-29 | [配送先200名の個人情報漏えいのおそれ](../data/incidents/wowow-sagawa-20261029.json) |
-| WATAMI FAST CASUAL MANAGEMENT（サブウェイ） | 2026-10-28 | [モバイルオーダー利用者7名の情報漏えいのおそれ](../data/incidents/subway-dirigio-20261028.json) |
-| TBSグロウディア（TBSショッピング） | 2026-10-28 | [会員メールアドレス等の流出](../data/incidents/tbs-shopping-mail-20261028.json) |
-| 全日本空輸（ANA） | 2026-10-29 | [委託先の予約情報に外部参照の形跡](../data/incidents/ana-amadeus-20261029.json) |
-| JFEケミカル | 2026-10-21 | [IT環境への侵入による取引先・社員等の個人情報漏えい](../data/incidents/jfe-chemical-20261021.json) |
-| ジーニー | 2026-10-21 | [Studioのフォーム送信情報に漏えいのおそれ](../data/incidents/geniee-studio-20261021.json) |
-| ブロードリーフ | 2026-10-23 | [ものづくりドットコムのメール配信先情報漏えい](../data/incidents/broadleaf-monodukuri-blastmail-20261023.json) |
-| 安芸市 | 2026-10-28 | [精密検査依頼文書の誤送付](../data/incidents/aki-health-misdelivery-20261028.json) |
+| カンム | 2026-10-29 | [分析委託先への顧客情報の誤送信](../data/incidents/2026/10/kanmu-vandle-analysis-20261029.json) |
+| NEL | 2026-10-29 | [osina会員・取引先担当者等の情報漏えい](../data/incidents/2026/10/nel-osina-20261029.json) |
+| 中国電力 | 2026-10-29 | [ポイント交換商品の配送先情報に漏えいのおそれ](../data/incidents/2026/10/energia-sagawa-20261029.json) |
+| 長岡市 | 2026-10-29 | [指定管理スポーツ施設の問い合わせ情報に漏えいのおそれ](../data/incidents/2026/10/nagaoka-sports-studio-20261029.json) |
+| モイ | 2026-10-28 | [ツイキャスの個人情報7件への外部アクセス](../data/incidents/2026/10/moi-twitcasting-20261028.json) |
+| ENEOS Power | 2026-10-28 | [電力サービス利用者57名の個人情報漏えい](../data/incidents/2026/10/eneos-power-denki-20261028.json) |
+| ソニー生命保険 | 2026-10-28 | [代理店システムへの不正アクセスによる保険契約情報漏えい](../data/incidents/2026/10/sonylife-medicare-20261028.json) |
+| メディケア生命保険 | 2026-10-28 | [代理店システムへの不正アクセスによる保険契約情報漏えい](../data/incidents/2026/10/medicarelife-sonylife-20261028.json) |
+| アララ（ペイクラウドホールディングス） | 2026-10-28 | [アララ メッセージの宛先メールアドレス約301万件流出](../data/incidents/2026/10/arara-message-20261028.json) |
+| STORiiY | 2026-10-28 | [配送委託先の倉庫管理システムから顧客情報漏えいのおそれ](../data/incidents/2026/10/storiiy-warehouse-20261028.json) |
+| アニメイト | 2026-10-28 | [通販・ポケドラのメルマガ登録情報漏えい](../data/incidents/2026/10/animate-cuenote-20261028.json) |
+| ライフカード | 2026-10-28 | [メール配信先339,610契約の情報漏えいのおそれ](../data/incidents/2026/10/lifecard-cuenote-20261028.json) |
+| 埼玉県立川越高等学校 | 2026-10-28 | [文化祭問い合わせフォームの39名分に漏えいのおそれ](../data/incidents/2026/10/kawagoe-school-studio-20261028.json) |
+| 宮城県 | 2026-10-28 | [離島キャンペーンのフォトコンテスト申込者情報に漏えいのおそれ](../data/incidents/2026/10/miyagi-island-living-20261028.json) |
+| ゲームトレード | 2026-10-28 | [登録顧客情報の漏えいの可能性](../data/incidents/2026/10/gametrade-20261028.json) |
+| 鹿児島銀行・南日本銀行・鹿児島相互信用金庫・鹿児島信用金庫 | 2026-10-28 | [Payどんのメール通知情報に漏えいのおそれ](../data/incidents/2026/10/paydon-arara-20261028.json) |
+| 広島市 | 2026-10-28 | [児童館・放課後児童クラブの日誌の紛失と誤廃棄](../data/incidents/2026/10/hiroshima-childcare-diaries-20261028.json) |
+| グッズ | 2026-10-29 | [旧通販サイト約19,000名分の情報漏えいのおそれ](../data/incidents/2026/10/goods-oldshop-20261029.json) |
+| PIECE（PIECE HOSTEL SANJO） | 2026-10-29 | [宿泊予約・チェックイン情報に漏えいのおそれ](../data/incidents/2026/10/piece-sanjo-wasimil-20261029.json) |
+| WOWOW | 2026-10-29 | [配送先200名の個人情報漏えいのおそれ](../data/incidents/2026/10/wowow-sagawa-20261029.json) |
+| WATAMI FAST CASUAL MANAGEMENT（サブウェイ） | 2026-10-28 | [モバイルオーダー利用者7名の情報漏えいのおそれ](../data/incidents/2026/10/subway-dirigio-20261028.json) |
+| TBSグロウディア（TBSショッピング） | 2026-10-28 | [会員メールアドレス等の流出](../data/incidents/2026/10/tbs-shopping-mail-20261028.json) |
+| 全日本空輸（ANA） | 2026-10-29 | [委託先の予約情報に外部参照の形跡](../data/incidents/2026/10/ana-amadeus-20261029.json) |
+| JFEケミカル | 2026-10-21 | [IT環境への侵入による取引先・社員等の個人情報漏えい](../data/incidents/2026/10/jfe-chemical-20261021.json) |
+| ジーニー | 2026-10-21 | [Studioのフォーム送信情報に漏えいのおそれ](../data/incidents/2026/10/geniee-studio-20261021.json) |
+| ブロードリーフ | 2026-10-23 | [ものづくりドットコムのメール配信先情報漏えい](../data/incidents/2026/10/broadleaf-monodukuri-blastmail-20261023.json) |
+| 安芸市 | 2026-10-28 | [精密検査依頼文書の誤送付](../data/incidents/2026/10/aki-health-misdelivery-20261028.json) |
 
 ## 続報
 
-- [株式会社朝日新聞社](../data/incidents/asahi-cuenote-20261026.json)：対象は延べ70,921件。9割超はメールアドレスのみで、一部に氏名・学校名等を含む。
-- [株式会社インプレス](../data/incidents/impress-cuenote-20261027.json)：第2報：DIGITAL X Newsの登録情報約58,000件の漏えいを確認。対策報告を受けメール配信を順次再開。
-- [グッドスマイルカンパニー](../data/incidents/sweep-7340c0fb3799-20261023.json)：第3報：決済ページの不正プログラムを確認し、カード全桁等の対象可能性を2,800名へ案内。注文情報202件の不正閲覧も確認。
-- [NTTソルマーレ（コミックシーモア）](../data/incidents/ntt-solmare-cmoa-20261016.json)：第5報：購入済み作品・読み放題のブラウザ閲覧、会員情報変更、月額・読み放題の解約を再開。購入・本棚アプリ等は未再開。
-- [GMOインターネット（お名前.com デスクトップクラウド）](../data/incidents/onamae-desktop-20261023.json)：第15報（12時40分）：犯人の特定につながると考える情報を得て警察へ提出したと報告。逮捕・犯人確定を示すものではない。
-- [ラクスライトクラウド（ブラストメール）](../data/incidents/rakus-blastmail-20261021.json)：29日更新：新たな漏えい判明はなく345契約のまま。総務省への報告・警視庁への通報と、自治体の個人情報保護委員会への代行報告受付を案内。
-- [資さん](../data/incidents/sukesan-attendance-20261027.json)：第2報：格納領域は別途認証が必要で自由な閲覧状態ではなかったと説明。退職理由は区分数字のみ。調査の技術的限界により漏えいの可能性は完全には否定せず。
+- [株式会社朝日新聞社](../data/incidents/2026/10/asahi-cuenote-20261026.json)：対象は延べ70,921件。9割超はメールアドレスのみで、一部に氏名・学校名等を含む。
+- [株式会社インプレス](../data/incidents/2026/10/impress-cuenote-20261027.json)：第2報：DIGITAL X Newsの登録情報約58,000件の漏えいを確認。対策報告を受けメール配信を順次再開。
+- [グッドスマイルカンパニー](../data/incidents/2026/10/sweep-7340c0fb3799-20261023.json)：第3報：決済ページの不正プログラムを確認し、カード全桁等の対象可能性を2,800名へ案内。注文情報202件の不正閲覧も確認。
+- [NTTソルマーレ（コミックシーモア）](../data/incidents/2026/10/ntt-solmare-cmoa-20261016.json)：第5報：購入済み作品・読み放題のブラウザ閲覧、会員情報変更、月額・読み放題の解約を再開。購入・本棚アプリ等は未再開。
+- [GMOインターネット（お名前.com デスクトップクラウド）](../data/incidents/2026/10/onamae-desktop-20261023.json)：第15報（12時40分）：犯人の特定につながると考える情報を得て警察へ提出したと報告。逮捕・犯人確定を示すものではない。
+- [ラクスライトクラウド（ブラストメール）](../data/incidents/2026/10/rakus-blastmail-20261021.json)：29日更新：新たな漏えい判明はなく345契約のまま。総務省への報告・警視庁への通報と、自治体の個人情報保護委員会への代行報告受付を案内。
+- [資さん](../data/incidents/2026/10/sukesan-attendance-20261027.json)：第2報：格納領域は別途認証が必要で自由な閲覧状態ではなかったと説明。退職理由は区分数字のみ。調査の技術的限界により漏えいの可能性は完全には否定せず。
 
 ## 保留の再確認
 
