@@ -1,0 +1,55 @@
+{
+  "id": "cm-7cc9b294-20261224",
+  "organization": {
+    "name": "久原本家グループ（久原醤油）",
+    "sector": "企業・団体"
+  },
+  "title": "LINEキャンペーンの委託先への不正アクセスで応募者2,397名の情報が漏えい",
+  "summary": "「北海道くばら」の2つのLINEキャンペーンに利用したマインドフリーのサービスが不正アクセスを受け、応募者2,397名のLINEユーザーID、表示名、アンケートの回答が取得された。レシートなどの画像31件も含み、うち2件には氏名と住所が写っていた。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "マインドフリーのフォーム作成機能にあった認証機能の脆弱性が悪用され、外部データベースの認証情報が取得された。"
+  },
+  "impact": [
+    {
+      "count": 2397,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "応募者"
+    },
+    {
+      "count": 31,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "レシートなどの画像"
+    }
+  ],
+  "data_types": [
+    "LINEユーザーID",
+    "LINE表示名",
+    "アンケート回答",
+    "レシート画像"
+  ],
+  "related_vendor": "マインドフリー",
+  "sources": [
+    {
+      "url": "https://kubarahonke.com/news/3749/",
+      "type": "official",
+      "title": "【久原醤油】業務委託先への不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

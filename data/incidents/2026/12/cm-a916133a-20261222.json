@@ -1,0 +1,48 @@
+{
+  "id": "cm-a916133a-20261222",
+  "organization": {
+    "name": "CELSYS（CLIPストア・まんが甲子園）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで商品の発送先など2,358件に流出の可能性",
+  "summary": "配送を委託する佐川急便のサイトが不正アクセスを受け、CLIPストアの購入者やまんが甲子園の関係者などへ発送した2,358件の情報が流出した可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2358,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となる可能性のある発送"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.celsys.com/topic/20261222",
+      "type": "official",
+      "title": "配送委託先における個人情報漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-112cd245-20261224",
+  "organization": {
+    "name": "協同乳業（ホームランバーのキャンペーン）",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンの委託先への不正アクセスで当選者536名の氏名・住所などが漏えい",
+  "summary": "「家族で楽しむワクワクプレゼント」の応募フォームを委託するマインドフリーのサービスが不正アクセスを受け、2025年と2026年の当選者536名の氏名、住所、電話番号、LINEのユーザーIDなどが取得された。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-20",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "マインドフリーのフォーム作成機能にあった認証機能の脆弱性が悪用され、外部データベースの認証情報が取得された。"
+  },
+  "impact": [
+    {
+      "count": 536,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "キャンペーンの当選者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "LINEユーザーID",
+    "LINE表示名"
+  ],
+  "related_vendor": "マインドフリー",
+  "sources": [
+    {
+      "url": "https://www.meito.co.jp/news/20261224.html",
+      "type": "official",
+      "title": "お客様の情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

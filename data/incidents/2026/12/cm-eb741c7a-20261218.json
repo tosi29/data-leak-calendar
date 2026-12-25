@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -24,8 +24,14 @@
     {
       "count": 21943,
       "unit": "records",
-      "qualifier": "maximum",
-      "description": "申込者の情報"
+      "qualifier": "exact",
+      "description": "申込者の情報（延べ）"
+    },
+    {
+      "count": 13390,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "重複を除いた申込者"
     }
   ],
   "data_types": [
@@ -43,8 +49,21 @@
       "title": "各種セミナー等の申込システムへの不正アクセスによる個人情報漏えいについて",
       "published_on": "2026-12-18",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access_2-3.pdf",
+      "type": "official",
+      "title": "各種セミナー等の申込システムへの不正アクセスによる個人情報漏えいについて（第2 報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "第2報を公表。延べ21,943件は、重複を除くと13,390名と判明。任意記載欄に要配慮個人情報の可能性がある記述が2件あった。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

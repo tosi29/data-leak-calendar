@@ -4,34 +4,44 @@
     "name": "アルファ（キャンペーンシステム）",
     "sector": "企業・団体"
   },
-  "title": "キャンペーンシステムへの不正アクセスで電子マネーのコードが窃取、応募者のLINE IDにも流出のおそれ",
+  "title": "キャンペーンシステムへの不正アクセスで応募者23,548名の個人情報と電子マネーのコードが漏えい",
   "summary": "キャンペーンシステムのサーバーが脆弱性を突いた不正アクセスを受け、当選者が未使用だった「QUOカードPay」のコードが窃取され、一部が不正使用された。応募者のLINE IDなどの流出のおそれも調査している。",
   "published_on": "2026-12-21",
   "first_published_on": "2026-12-21",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
     "certainty": "confirmed",
-    "detail": "サーバーの脆弱性を悪用した不正アクセス。"
+    "detail": "画像表示機能の脆弱性を悪用した不正アクセス。"
   },
   "impact": [
     {
-      "count": null,
+      "count": 23548,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "対象人数は調査中"
+      "qualifier": "exact",
+      "description": "247キャンペーンの応募・当選者の入力内容"
+    },
+    {
+      "count": 10000,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "特定の1キャンペーンの応募データ"
     }
   ],
   "data_types": [
     "LINEユーザーID",
     "QUOカードPayのコード",
-    "認証情報"
+    "認証情報",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
   ],
   "related_vendor": null,
   "sources": [
@@ -41,8 +51,21 @@
       "title": "【セキュリティ関連】不正アクセスに伴うサービス一時停止および情報流出に関するご報告（第一報）",
       "published_on": "2026-12-21",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.popalpha.co.jp/news/post-5335/",
+      "type": "official",
+      "title": "【セキュリティ関連】不正アクセスに伴うサービス一時停止および情報流出に関するご報告（第二報）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-26"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "第二報を公表。247キャンペーンの応募者など23,548名の個人情報と、特定の1キャンペーンの応募データ10,000件の流出を確認した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

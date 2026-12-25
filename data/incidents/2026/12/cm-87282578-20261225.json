@@ -1,0 +1,67 @@
+{
+  "id": "cm-87282578-20261225",
+  "organization": {
+    "name": "ゆうちょ銀行（ゆうちょの国際送金）",
+    "sector": "企業・団体"
+  },
+  "title": "「ゆうちょの国際送金」への不正アクセスで顧客情報が漏えい、送金側は約4.5万人に可能性",
+  "summary": "インターネットで国際送金を申し込む「ゆうちょの国際送金」が不正アクセスを受け、送金人379人と受取人360人の情報の漏えいが確認された。送金側は約4万5千人分に漏えいの可能性があり、受取側は調査中。サイトは12月24日から停止している。関連する口座からの不正送金は確認されていない。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-20",
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 379,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認した送金人"
+    },
+    {
+      "count": 360,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいを確認した受取人"
+    },
+    {
+      "count": 45000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "漏えいの可能性がある送金人"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "口座番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html",
+      "type": "official",
+      "title": "「ゆうちょの国際送金」における不正アクセスおよびお客さま情報の漏えいについて（お詫び）－ゆうちょ銀行",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/537bd686b7e883089930f9262a93a3603b305d05",
+      "type": "news",
+      "title": "ゆうちょ銀行、国際送金サイトを24日から停止 送金側で約4万5千人分漏えいの可能性（ビジネス＋IT） - Yahoo!ニュース",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": "件数は報道による。公式発表に件数の記載はない。"
+}

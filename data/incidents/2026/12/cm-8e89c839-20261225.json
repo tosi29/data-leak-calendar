@@ -1,0 +1,55 @@
+{
+  "id": "cm-8e89c839-20261225",
+  "organization": {
+    "name": "住友生命保険（Vitalityコイン）",
+    "sector": "企業・団体"
+  },
+  "title": "「Vitalityコイン」の専用サイトへの不正アクセスで約2.9万名の会員番号などが漏えい、約9千名のコインが不正交換",
+  "summary": "Vitalityコイン専用サイトのログイン認証機能が不正アクセスを受け、約2.9万名の会員番号、コイン残高、交換履歴が漏えいした。うち約9千名のコインが電子マネーギフトなどに不正に交換されたが、すべて原状回復した。氏名や住所は保有していない。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-20",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "専用サイトのログイン認証機能への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 29000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "情報が漏えいした顧客"
+    },
+    {
+      "count": 9000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "うちコインを不正に交換された顧客"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "コイン残高",
+    "交換履歴",
+    "ギフトコード"
+  ],
+  "related_vendor": "システム開発・保守の委託先",
+  "sources": [
+    {
+      "url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+      "type": "official",
+      "title": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

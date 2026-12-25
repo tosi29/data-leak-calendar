@@ -1,0 +1,51 @@
+{
+  "id": "cm-c49cab92-20261225",
+  "organization": {
+    "name": "埼玉県（介護人材に係る事業）",
+    "sector": "自治体"
+  },
+  "title": "研修の申込受付に使った「ペライチ」への不正アクセスで申込者約300件の情報に漏えいの可能性",
+  "summary": "2022年度と2023年度の介護人材の事業を委託したパソナライフケアが申込受付に使っていた「ペライチ」が不正アクセスを受け、申込者の氏名、連絡先、所属など約300件が漏えいした可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ホームページ作成サービス「ペライチ」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 300,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "事業の申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "所属法人名",
+    "事業所名",
+    "事業所住所"
+  ],
+  "related_vendor": "パソナライフケア・ラクスル（ペライチ）",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html",
+      "type": "official",
+      "title": "介護人材に係る事業で発生した不正アクセスに伴う 個人情報漏えいの可能性について - 埼玉県",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

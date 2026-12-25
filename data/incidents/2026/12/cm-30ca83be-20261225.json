@@ -1,0 +1,52 @@
+{
+  "id": "cm-30ca83be-20261225",
+  "organization": {
+    "name": "アイティクラウド（ITreview）",
+    "sector": "企業・団体"
+  },
+  "title": "「ITreview」の管理システムへの不正アクセスで最大379,510件の会員情報に漏えいの可能性",
+  "summary": "IT製品のレビューサイト「ITreview」の管理システムが脆弱性を突かれて不正アクセスを受け、12月11日から14日の間に最大379,510件の個人情報が閲覧・取得された可能性がある。件数には同一人物の重複を含む可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-11",
+  "detected_on": "2026-12-12",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "管理システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 379510,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "閲覧・取得された可能性がある個人情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ニックネーム",
+    "メールアドレス",
+    "電話番号",
+    "勤務先",
+    "部署",
+    "会員ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://itcrowd.co.jp/news/2242/",
+      "type": "official",
+      "title": "「ITreview」における不正アクセスについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

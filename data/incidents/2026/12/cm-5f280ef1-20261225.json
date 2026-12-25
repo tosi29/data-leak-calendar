@@ -1,0 +1,57 @@
+{
+  "id": "cm-5f280ef1-20261225",
+  "organization": {
+    "name": "白十字",
+    "sector": "企業・団体"
+  },
+  "title": "LINEキャンペーンの委託先への不正アクセスで応募者の氏名・住所など1,663件が漏えい",
+  "summary": "LINEを使ったキャンペーンの応募受付を委託するマインドフリーのサーバーが不正アクセスを受け、応募者の氏名、住所、電話番号、LINEユーザーIDなど1,663件とレシート画像5件の漏えいが確認された。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "マインドフリーのフォーム作成機能にあった認証機能の脆弱性が悪用され、外部データベースの認証情報が取得された。"
+  },
+  "impact": [
+    {
+      "count": 1663,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "応募者の情報"
+    },
+    {
+      "count": 5,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "レシート画像"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "フリガナ",
+    "住所",
+    "電話番号",
+    "LINEユーザーID",
+    "レシート画像"
+  ],
+  "related_vendor": "マインドフリー",
+  "sources": [
+    {
+      "url": "https://atsoho.com/blog/hakujuji-line-campaign-data-breach",
+      "type": "reference",
+      "title": "白十字の情報漏洩",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページ（https://www.hakujuji.co.jp/info/17099/）を開けず、公表日は解説記事の確認日による。"
+}

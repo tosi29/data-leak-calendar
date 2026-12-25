@@ -1,0 +1,48 @@
+{
+  "id": "cm-cf46a99f-20261224",
+  "organization": {
+    "name": "有隣堂（オンラインストア）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスでオンラインストアの送り状情報に流出の可能性",
+  "summary": "配送の一部を委託する佐川急便のサイトが不正アクセスを受け、6月21日から9月30日に発送した荷物の依頼主と届け先の氏名、住所、電話番号が流出した可能性がある。件数は特定中。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は特定中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://yurindo-store.jp/pages/20261223-oshirase",
+      "type": "official",
+      "title": "佐川急便株式会社への不正アクセスに伴う個人情報流出の可能性についてのお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-a65ad08a-20261224",
+  "organization": {
+    "name": "Ｊストリーム（Webinar Stream）",
+    "sector": "企業・団体"
+  },
+  "title": "「Webinar Stream」への不正アクセスで利用者情報やアンケート回答が流出",
+  "summary": "オンラインイベント管理システム「Webinar Stream」が12月21日夕方から不正アクセスを受け、サービス利用者の情報やアンケートの回答などが外部に送信された。項目、対象の顧客、件数は調査中。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-21",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-24",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は調査中"
+    }
+  ],
+  "data_types": [
+    "利用者情報",
+    "アンケート回答"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sbbit.jp/article/cont1/189677",
+      "type": "news",
+      "title": "Ｊストリーム、「Webinar Stream」へ不正アクセス 利用者情報とアンケート回答が流出",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

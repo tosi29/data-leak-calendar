@@ -1,0 +1,55 @@
+{
+  "id": "cm-908dd5fe-20261224",
+  "organization": {
+    "name": "ウェルファムフーズ（森林どり）",
+    "sector": "企業・団体"
+  },
+  "title": "LINEアンケートキャンペーンの委託先への不正アクセスで応募者の回答などが漏えい",
+  "summary": "「森林どり」のLINEアンケートキャンペーンの運営を委託するマインドフリーのサービスが不正アクセスを受け、応募者のアンケート回答、LINEのユーザーIDと表示名が取得された。氏名、住所、電話番号の項目は含まれない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "マインドフリーのフォーム作成機能にあった認証機能の脆弱性が悪用され、外部データベースの認証情報が取得された。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "アンケート回答",
+    "LINEユーザーID",
+    "LINE表示名"
+  ],
+  "related_vendor": "マインドフリー",
+  "sources": [
+    {
+      "url": "https://shinrindori.jp/news/2612",
+      "type": "official",
+      "title": "【重要】森林どりLINEアンケートキャンペーンにおける情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://atsoho.com/blog/wellfam-shinrindori-line-data-breach",
+      "type": "reference",
+      "title": "森林どりのLINEキャンペーンで情報漏洩",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

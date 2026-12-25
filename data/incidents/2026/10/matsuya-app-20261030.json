@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-28",
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,16 +22,22 @@
   },
   "impact": [
     {
-      "count": 3000,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "アプリ登録情報。2,000件の漏えいを確認し、最大3,000件となる可能性。"
-    },
-    {
-      "count": 2377127,
+      "count": 2000,
       "unit": "records",
       "qualifier": "exact",
-      "description": "松弁ネット・モバイルオーダー・松弁デリバリー利用者の会員ID、配送先住所、氏名、電話番号、ポイント。"
+      "description": "会員情報の全項目"
+    },
+    {
+      "count": 109241,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員番号・氏名・電話番号・届け先住所"
+    },
+    {
+      "count": 2234475,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員番号と氏名"
     }
   ],
   "data_types": [
@@ -59,6 +65,13 @@
       "title": "お客様情報の漏洩に関するお詫びと補償内容について",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-09"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261224502492.pdf",
+      "type": "official",
+      "title": "松屋公式アプリの管理システムに対する第三者からの不正アクセスによる個人情報漏えいに関するお知",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
     }
   ],
   "updates": [
@@ -66,6 +79,11 @@
       "date": "2026-11-06",
       "summary": "11月4日調査時点の内訳を公表。会員IDと氏名のみ約223万件、会員ID・氏名・電話番号・配達先住所約11万件、会員ID・氏名・電話番号・都道府県・生年月日・性別・メールアドレス・ポイント残高2,000件。対象者に11月4日付でメール送付。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "第2報で最終の調査結果を公表。会員情報の全項目2,000件、氏名・電話番号・配送先住所109,241件、会員番号と氏名2,234,475件の漏えいを確認した。",
+      "source_index": 2
     }
   ],
   "notes": "2区分を合算しない。パスワード等はアプリ登録情報区分。カード情報は保持していない。"

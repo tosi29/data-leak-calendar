@@ -1,0 +1,48 @@
+{
+  "id": "cm-965210a9-20261218",
+  "organization": {
+    "name": "関彰商事（Wash Pass）",
+    "sector": "企業・団体"
+  },
+  "title": "洗車アプリ「Wash Pass」の提供元への不正アクセスで顧客情報に漏えいの可能性",
+  "summary": "セキショウグループのサービスステーションで使う洗車サブスクリプションアプリ「Wash Pass」の提供元データバンクが不正アクセスを受け、顧客の氏名、電話番号、メールアドレスなどが漏えいした可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "データバンクへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "データバンク",
+  "sources": [
+    {
+      "url": "https://www.sekisho.co.jp/notice20261218",
+      "type": "official",
+      "title": "サービスステーション関連システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

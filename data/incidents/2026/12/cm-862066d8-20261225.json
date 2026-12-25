@@ -1,0 +1,68 @@
+{
+  "id": "cm-862066d8-20261225",
+  "organization": {
+    "name": "池上通信機",
+    "sector": "企業・団体"
+  },
+  "title": "ランサムウェア攻撃で取引先271件と従業員210件の個人情報に漏えいの可能性",
+  "summary": "9月に発覚した不正アクセスで一部サーバーの情報が暗号化され、保存していた情報の一部が外部に持ち出されたと推測される。10月には同社のものとみられる情報がダークウェブに公開されていた。取引先と従業員の個人情報が漏えいした可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "一部のネットワーク環境への不正アクセスとランサムウェアによる暗号化。侵入経路は完全には特定されていない。"
+  },
+  "impact": [
+    {
+      "count": 271,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客・取引先に関する個人情報"
+    },
+    {
+      "count": 210,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "従業員に関する個人情報"
+    }
+  ],
+  "data_types": [
+    "顧客・取引先の個人情報",
+    "従業員の個人情報",
+    "業務関連情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261223501541.pdf",
+      "type": "official",
+      "title": "当社に対するサイバー攻撃に関するお知らせ（最終報）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.ikegami.co.jp/news/detail/574/",
+      "type": "official",
+      "title": "当社に対するサイバー攻撃に関するお知らせ（第３報）",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.ikegami.co.jp/news/detail/573/",
+      "type": "official",
+      "title": "当社に対するサイバー攻撃に関するお知らせ",
+      "published_on": "2026-09-30",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": "公表日は、個人情報の件数を示した最終報の開示日。第1報は9月24日。"
+}

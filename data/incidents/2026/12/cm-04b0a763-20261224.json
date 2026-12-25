@@ -1,0 +1,47 @@
+{
+  "id": "cm-04b0a763-20261224",
+  "organization": {
+    "name": "大同生命保険（つながる手続）",
+    "sector": "企業・団体"
+  },
+  "title": "テレビ面接に使う「LiveCall」への不正アクセスで顧客情報約9,000件が漏えい",
+  "summary": "新契約の非対面手続「つながる手続」のテレビ面接に利用する「LiveCall」が不正アクセスを受け、2025年2月3日から2026年12月16日の通話履歴に含まれる手続実施者名、被保険者名、電話番号が漏えいした。映像・音声や告知内容は含まれない。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-16",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "スピンシェルが運営する「LiveCall」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "通話履歴の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": "スピンシェル",
+  "sources": [
+    {
+      "url": "https://www.daido-life.co.jp/company/important/pdf/261224_02_news.pdf",
+      "type": "official",
+      "title": "外部サービスへの不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,57 @@
+{
+  "id": "cm-27c7d840-20261225",
+  "organization": {
+    "name": "高齢者住宅協会（サービス付き高齢者向け住宅情報提供システム）",
+    "sector": "企業・団体"
+  },
+  "title": "サービス付き高齢者向け住宅の登録システムへの不正アクセスで事業者など62,202名の情報が漏えい",
+  "summary": "国土交通省の採択を受けて高齢者住宅協会が運営する登録システムが不正アクセスを受け、事業者など62,202名（速報値）と、登録を審査する自治体などの276名の情報が漏えいした。入居者の情報は扱っていない。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 62202,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "事業者など（速報値。役員36,821名を含む）"
+    },
+    {
+      "count": 276,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "自治体などの審査担当者（速報値）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "電話番号",
+    "役職",
+    "所属先住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.techno-edge.net/article/2026/12/25/6175.html",
+      "type": "news",
+      "title": "サービス付き高齢者向け住宅の登録システムに不正アクセス、事業者など6万2202名の情報が漏えい 全機能を停止中",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

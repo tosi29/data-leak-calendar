@@ -1,0 +1,49 @@
+{
+  "id": "cm-ecc1eaed-20261225",
+  "organization": {
+    "name": "TISI（Dialog Play）",
+    "sector": "企業・団体"
+  },
+  "title": "チャットボット作成サービス「Dialog Play」への不正アクセスで会話ログなど約1,500件が漏えい",
+  "summary": "チャットボット作成サービス「Dialog Play」が不正アクセスを受け、導入企業の担当者の氏名とメールアドレス、外部サービスの連携用APIキー、利用者との会話ログの一部が漏えいした。会話ログの一部には個人情報が含まれる。件数は調査中で、約1,500件と想定している。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1500,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "流出したと想定する情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "APIキー",
+    "会話ログ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.tis.co.jp/documents/jp/news/2026/tisi_info/20261225_1.pdf",
+      "type": "official",
+      "title": "情報漏えいのお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

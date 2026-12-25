@@ -1,0 +1,48 @@
+{
+  "id": "cm-82aadb9a-20261225",
+  "organization": {
+    "name": "日本野球機構（NPBオフィシャルオンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスでオンラインショップの届け先情報に漏えいの可能性",
+  "summary": "運営会社が配送を委託する佐川急便のサイトが不正アクセスを受け、6月21日から9月30日に発送した商品の届け先の氏名、住所、電話番号が漏えいした可能性がある。12月23日に対象に含まれると判明した。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://npb.jp/news/detail/20261225_01.html",
+      "type": "official",
+      "title": "【重要】NPBオフィシャルオンラインショップ配送会社（佐川急便株式会社）における不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

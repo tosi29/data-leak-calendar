@@ -1,0 +1,52 @@
+{
+  "id": "cm-f7ee3a27-20261225",
+  "organization": {
+    "name": "日本医療研究開発機構（AMED・ARS）",
+    "sector": "国・公的機関"
+  },
+  "title": "オンライン課題評価システムへの不正アクセスで研究開発提案書など約15.6万ファイルが漏えい",
+  "summary": "オンライン課題評価システム（ARS）が12月18日に不正アクセスを受け、申請者が提出した研究開発提案書や評価報告書など約15.6万ファイルが持ち出された。研究開発代表者や課題評価委員の氏名、所属、メールアドレスなども漏えいした可能性が極めて高い。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-18",
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 156000,
+      "unit": "documents",
+      "qualifier": "maximum_approximate",
+      "description": "申請者からの提出書類など"
+    }
+  ],
+  "data_types": [
+    "研究開発提案書",
+    "評価報告書",
+    "氏名",
+    "所属機関",
+    "メールアドレス",
+    "生年月日",
+    "性別"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.amed.go.jp/news/other/20261225.html",
+      "type": "official",
+      "title": "オンライン課題評価システム（ARS）への不正アクセスによる情報の漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

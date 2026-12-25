@@ -1,0 +1,55 @@
+{
+  "id": "cm-8c354633-20261225",
+  "organization": {
+    "name": "東京ガスネットワーク（自動検針・集中監視サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせ窓口の委託先が使うクラウドへのランサムウェア攻撃で利用事業者の従業員情報約4千件に流出の可能性",
+  "summary": "自動検針・集中監視サービスの問い合わせ窓口を委託する東京ガスファシリティサービスが利用するクラウドがランサムウェア攻撃を受け、サービスを利用する事業者の従業員情報約4千件が流出した可能性がある。問い合わせ対応履歴やメール送受信履歴約5.3万件に含まれる個人情報は調査中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-15",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "MITシステム研究所のクラウドサービスへのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": 4000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "利用事業者などの従業員情報"
+    },
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "問い合わせ対応履歴・メール送受信履歴に含まれる個人情報（調査中）"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "東京ガスファシリティサービス・MITシステム研究所",
+  "sources": [
+    {
+      "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html",
+      "type": "official",
+      "title": "業務委託先が利用する外部サービスへの不正アクセスによる個人情報流出の可能性について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

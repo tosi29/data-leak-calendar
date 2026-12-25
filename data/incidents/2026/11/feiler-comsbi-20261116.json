@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-16",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -23,15 +23,15 @@
   "impact": [
     {
       "count": 764429,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "抽選用LINEアカウントの友だち情報。"
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "抽選用LINEアカウントの友だち情報"
     },
     {
       "count": 147164,
       "unit": "people",
-      "qualifier": "maximum",
-      "description": "LINE抽選申込サービス登録者の氏名・電話番号・住所（友だち情報の内数）。"
+      "qualifier": "exact",
+      "description": "うち抽選申込者の氏名・住所・電話番号"
     }
   ],
   "data_types": [
@@ -50,8 +50,21 @@
       "title": "外部委託先への不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ",
       "published_on": "2026-11-16",
       "checked_on": "2026-11-18"
+    },
+    {
+      "url": "https://feiler-jp.com/information/detail/284",
+      "type": "official",
+      "title": "INFORMATION インフォメーション 記事ページ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "第2報を公表。友だち情報764,429名、うち抽選申込者147,164名の氏名・住所・電話番号の漏えいが確定した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

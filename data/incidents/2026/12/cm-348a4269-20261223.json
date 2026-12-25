@@ -1,0 +1,64 @@
+{
+  "id": "cm-348a4269-20261223",
+  "organization": {
+    "name": "アイエムジーフロー（IMGコネクション）",
+    "sector": "企業・団体"
+  },
+  "title": "「IMGコネクション」への不正アクセスで会員や問い合わせ者の情報520件が流出",
+  "summary": "サイトのプログラムの不備を突かれ、会員146件、問い合わせフォームの利用者362件、掲載依頼フォームの利用者12件の情報が12月13日にデータベースから取り出された。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サイトのプログラムの不備を突いた不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 146,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "会員"
+    },
+    {
+      "count": 362,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームの利用者"
+    },
+    {
+      "count": 12,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "掲載依頼フォームの利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "暗号化されたパスワード",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://img-connection.com/news-detail.php?id=1",
+      "type": "official",
+      "title": "不正アクセスによる個人情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

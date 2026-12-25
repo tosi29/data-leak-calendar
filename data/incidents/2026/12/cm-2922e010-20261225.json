@@ -1,0 +1,52 @@
+{
+  "id": "cm-2922e010-20261225",
+  "organization": {
+    "name": "レスキューナウ（顧客管理システム）",
+    "sector": "企業・団体"
+  },
+  "title": "「ferret One」から連携用の認証情報が取得され、取引先と従業員の情報が漏えい",
+  "summary": "ベーシックの「ferret One」から外部システムとの連携用APIキーが取得され、レスキューナウが業務で使う外部システムに登録していた取引先と従業員の情報、営業記録などが12月17日に読み取られた。同社が提供するサービスへの不正アクセスはない。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "「ferret One」から取得された連携用認証情報の不正利用。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "部署",
+    "役職",
+    "営業記録"
+  ],
+  "related_vendor": "ベーシック",
+  "sources": [
+    {
+      "url": "https://www.rescuenow.co.jp/release/20261225",
+      "type": "official",
+      "title": "【重要なお詫びとお知らせ】外部システムへの不正アクセスによる情報漏洩について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

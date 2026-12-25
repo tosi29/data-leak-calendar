@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-12-13",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-25",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -22,22 +22,28 @@
   },
   "impact": [
     {
-      "count": 6128,
+      "count": 6348,
       "unit": "records",
       "qualifier": "exact",
-      "description": "「Wantedly People」の勤務先・役職。うち氏名・メールアドレスは各5,469件。"
+      "description": "「Wantedly」ユーザーの氏名（うち一部はメールアドレス・勤務先など）"
+    },
+    {
+      "count": 1263,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「Wantedly People」ユーザーの氏名（うち一部は勤務先・電話番号など）"
     },
     {
       "count": 3540,
       "unit": "records",
       "qualifier": "exact",
-      "description": "「Wantedly Hire」の企業担当者のユーザー名（うちメールアドレス2,395件、電話番号129件）。"
+      "description": "「Wantedly Hire」の企業担当者のユーザーID（うちメールアドレス2,395件）"
     },
     {
       "count": 157,
       "unit": "records",
       "qualifier": "exact",
-      "description": "「Wantedly」の企業担当者の氏名・誕生日・職種など。"
+      "description": "「Wantedly」の企業担当者の氏名・誕生日・職種など"
     }
   ],
   "data_types": [
@@ -73,6 +79,13 @@
       "title": "弊社サービスへの不正アクセスに関するお知らせとお詫び（第4報）",
       "published_on": "2026-12-15",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261225503529.pdf",
+      "type": "official",
+      "title": "当社サービスへの不正アクセスに関するお知らせ（続報）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
     }
   ],
   "updates": [
@@ -85,6 +98,11 @@
       "date": "2026-12-15",
       "summary": "第4報で、取得された情報の件数を更新し、調査状況を公表。",
       "source_index": 2
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "「Wantedly」のユーザーの氏名6,348件、「Wantedly People」の氏名1,263件など、取得を確認した情報の内訳を公表。件数は今後の調査で変わる可能性がある。",
+      "source_index": 3
     }
   ],
   "notes": "件数は項目別のため合算しない。"

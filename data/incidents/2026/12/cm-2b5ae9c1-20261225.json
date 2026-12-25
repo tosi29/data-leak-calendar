@@ -1,0 +1,56 @@
+{
+  "id": "cm-2b5ae9c1-20261225",
+  "organization": {
+    "name": "秀英予備校（映像学習システム）",
+    "sector": "教育・研究"
+  },
+  "title": "映像学習システムの委託先への不正アクセスで9名の氏名・電話番号などが漏えい",
+  "summary": "映像学習システムを管理するデジタル・ナレッジの関連サーバーが不正アクセスを受け、9名の会員番号、氏名、電話番号、性別が12月20日に外部へ送信された。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-20",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "デジタル・ナレッジへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "漏えいした対象者"
+    }
+  ],
+  "data_types": [
+    "会員番号",
+    "氏名",
+    "電話番号",
+    "性別"
+  ],
+  "related_vendor": "デジタル・ナレッジ",
+  "sources": [
+    {
+      "url": "https://www.shuei-yobiko.co.jp/cms/files/shuei/shuei20/3100/nNFsjRy6.pdf",
+      "type": "official",
+      "title": "業務委託先における不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf",
+      "type": "official",
+      "title": "業務委託先における不正アクセスによる個人情報漏えいに関するお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

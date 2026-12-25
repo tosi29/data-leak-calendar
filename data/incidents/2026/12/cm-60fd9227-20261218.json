@@ -4,16 +4,16 @@
     "name": "MindFree（GEPPY）",
     "sector": "企業・団体"
   },
-  "title": "問い合わせ関連サービスへの不正アクセスで導入企業のフォーム入力内容に漏えいの可能性",
-  "summary": "「GEPPY」の問い合わせ関連サービスで、フォームの入力内容を保存するデータベースに侵入された。一部の導入企業のフォームに利用者が入力した内容（画像を含む）が漏えいした可能性がある。件数は特定中。",
+  "title": "「GEPPY」のフォームへの不正アクセスで導入企業23社の105,190名分のデータが取得",
+  "summary": "「GEPPY」の問い合わせ関連サービスで、認証機能の脆弱性を悪用されて外部データベースの認証情報が取得され、2026年12月13日から14日に導入企業23社のフォームの入力内容166,831件、105,190名分が第三者に取得された。氏名、住所、アンケートの回答、レシートなどの画像を含む。",
   "published_on": "2026-12-18",
   "first_published_on": "2026-12-18",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-24",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
@@ -22,14 +22,33 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 105190,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "フォームに入力した利用者（うち36,499名は氏名・住所などを含むフォーム）"
+    },
+    {
+      "count": 166831,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は特定中"
+      "qualifier": "exact",
+      "description": "取得を確認したデータ"
+    },
+    {
+      "count": 23,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "対象の導入企業"
     }
   ],
   "data_types": [
-    "フォームの入力内容"
+    "フォームの入力内容",
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日",
+    "アンケート回答",
+    "ギフトコード"
   ],
   "related_vendor": null,
   "sources": [
@@ -39,8 +58,21 @@
       "title": "【第一報】「お問い合わせ関連サービス」の一部への不正アクセスによる情報漏えいの可能性に関するお詫びとお知らせ",
       "published_on": "2026-12-18",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://mindfree.jp/news/98120/",
+      "type": "official",
+      "title": "【第二報】「お問い合わせ関連サービス」への不正アクセスによる 情報漏えいに関するお詫びとご報告 ‹ MindFree",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "第二報を公表。導入企業23社のフォームのデータ166,831件、105,190名分が第三者に取得されたことを確認した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

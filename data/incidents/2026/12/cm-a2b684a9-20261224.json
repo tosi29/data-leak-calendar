@@ -1,0 +1,74 @@
+{
+  "id": "cm-a2b684a9-20261224",
+  "organization": {
+    "name": "FIXER（cloud.config・GaiXer）",
+    "sector": "企業・団体"
+  },
+  "title": "運用レポート作成ツールと「GaiXer」の開発環境への不正アクセスで従業員情報などが取得",
+  "summary": "「cloud.config」の運用レポート作成ツールの設定不備により、第三者がレポートを取得した形跡がある。レポートには顧客のAzure環境の構成情報や担当者のメールアドレスが含まれる場合がある。「GaiXer」の開発環境からは、従業員のデータ84件を含むユーザー一覧1,002件などが取得された。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "運用レポートの参照に関する設定不備を突いた不正アクセス。GaiXerの経路は調査中。"
+  },
+  "impact": [
+    {
+      "count": 84,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "「GaiXer」開発環境のユーザー一覧のうち従業員のデータ"
+    },
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "運用レポートに含まれる顧客担当者などの情報（件数は精査中）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "顧客のAzure環境の構成・接続情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261225504065.pdf",
+      "type": "official",
+      "title": "クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf",
+      "type": "official",
+      "title": "クラウド版GaiXer への不正アクセスに関するお知らせ（第1 報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://fixer.co.jp/news/2026/12/2026_1224_001_information/",
+      "type": "official",
+      "title": "cloud.configの運用レポート作成ツールおよびクラウド版GaiXerへの不正アクセスに関するお知らせ（第1報） - 株式会社FIXER",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "summary": "第2報を公表。「GaiXer」開発環境のユーザー一覧1,002件のうち84件が従業員のデータと判明した。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cm-1e9f5043-20261202",
+  "organization": {
+    "name": "X Mile（クロスワーク）",
+    "sector": "企業・団体"
+  },
+  "title": "求人サービス「クロスワーク」の管理システムへの不正アクセスで登録者・応募者の情報に漏えいの可能性",
+  "summary": "求人サービス「クロスワーク」の管理システムが不正アクセスを受け、登録者や応募者の一部の氏名、連絡先、LINE ID、職歴、保有資格、応募先、応募書類の内容が漏えいした可能性がある。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-02",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "LINE ID",
+    "職歴",
+    "保有資格",
+    "応募書類"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://atsoho.com/blog/crosswork-data-breach",
+      "type": "reference",
+      "title": "クロスワークの情報漏洩の可能性",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.xmile.co.jp/news/release332",
+      "type": "official",
+      "title": "クロスワークをご利用のお客様へのお知らせとお問い合わせ窓口について │ニュース│X Mile株式会社(クロスマイル)",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

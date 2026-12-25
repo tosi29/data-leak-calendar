@@ -1,0 +1,54 @@
+{
+  "id": "cm-c5b6f0c2-20261216",
+  "organization": {
+    "name": "八峰町（モンベルふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "「モンベルふるさと納税」への不正アクセスで町への寄附者44人の情報に漏えいの可能性",
+  "summary": "ふるさと納税の受付に利用する「モンベルふるさと納税」が不正アクセスを受け、町へ寄附した44人の氏名、住所、電話番号などが漏えいした可能性がある。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-03",
+  "detected_on": "2026-12-07",
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ベルカディア（モンベル）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 44,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "町への寄附者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "性別",
+    "生年月日",
+    "メールアドレス",
+    "ログインID",
+    "暗号化されたパスワード",
+    "クレジットカード情報の一部"
+  ],
+  "related_vendor": "ベルカディア（モンベル）",
+  "sources": [
+    {
+      "url": "https://www.town.happo.lg.jp/archive/p20261216131034",
+      "type": "official",
+      "title": "ふるさと納税サイト「モンベルふるさと納税」における個人情報の流出及びサービスの一時停止について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

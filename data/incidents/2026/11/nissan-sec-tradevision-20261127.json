@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -32,6 +32,12 @@
       "unit": "people",
       "qualifier": "maximum",
       "description": "ログインID・パスワードの漏洩の可能性。"
+    },
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "12月13日に漏えいした口座情報の一部"
     }
   ],
   "data_types": [
@@ -53,6 +59,13 @@
       "title": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ",
       "published_on": "2026-12-09",
       "checked_on": "2026-12-11"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261224502419.pdf",
+      "type": "official",
+      "title": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
     }
   ],
   "updates": [
@@ -60,6 +73,11 @@
       "date": "2026-12-09",
       "summary": "経過開示で、注文情報の漏洩（93名、172件）に加え、スマートフォンアプリ利用者最大2名のログインID及びパスワードが漏洩した可能性があると公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "第三報を公表。ホームトレードシステムのセッション管理の脆弱性を突いた12月13日の不正アクセスで、1名の口座情報の一部（預り金等）の漏えいが新たに判明した。",
+      "source_index": 2
     }
   ],
   "notes": ""

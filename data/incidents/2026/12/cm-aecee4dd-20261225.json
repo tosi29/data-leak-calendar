@@ -1,0 +1,54 @@
+{
+  "id": "cm-aecee4dd-20261225",
+  "organization": {
+    "name": "関西テレビ放送",
+    "sector": "企業・団体"
+  },
+  "title": "番組宣伝システムへの不正アクセスで228人の情報が漏えい、社内業務システムも別に被害",
+  "summary": "メディア関係者向けの番組宣伝システム「ハチセン」が不正アクセスを受け、228人分の氏名、会社名、メールアドレスなどが漏えいした。別の事象として、社内業務システムも12月22日に不正アクセスが確認され、個人情報を含む情報の一部が漏えいしたおそれがある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 228,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "番組宣伝システムの登録者"
+    },
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "社内業務システムの情報（調査中）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ktv.jp/info/ktvinfo/2026/20261225/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

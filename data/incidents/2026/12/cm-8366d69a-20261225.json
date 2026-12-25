@@ -1,0 +1,63 @@
+{
+  "id": "cm-8366d69a-20261225",
+  "organization": {
+    "name": "デジタル庁（マイナポータルの電子申請・法人設立ワンストップサービス）",
+    "sector": "国・公的機関"
+  },
+  "title": "マイナポータルの電子申請システムへの不正アクセスで約30万人の情報に漏えいの可能性、一部にマイナンバーも",
+  "summary": "マイナポータルを利用した電子申請システムと法人設立等ワンストップサービスが不正アクセスを受け、申請を完了せず中断した際のデータなどの一部が漏えいした可能性がある。約0.9万人のマイナンバーと約1.1万人の口座番号を含む。12月19日に検知し、両サービスを停止した。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 300000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "氏名・住所などが含まれる対象者"
+    },
+    {
+      "count": 9000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "うちマイナンバー"
+    },
+    {
+      "count": 11000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "うち口座番号"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "マイナンバー",
+    "口座番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.digital.go.jp/press/20261225_01",
+      "type": "official",
+      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

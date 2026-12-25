@@ -1,0 +1,54 @@
+{
+  "id": "cm-87ffa83f-20261225",
+  "organization": {
+    "name": "姫路市（ひめじポイント）",
+    "sector": "自治体"
+  },
+  "title": "「ひめじポイント」への不正アクセスで利用者など5,751件の情報が流出、ポイントの不正交換も",
+  "summary": "xIDに運用を委託する「ひめじポイント」の管理システムに管理者アカウントが不正に作られ、利用者の氏名、住所、メールアドレスなど5,684件と問い合わせ者の情報67件が流出した。利用者2人のポイント1,009円分が不正に交換された。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "管理システムに管理者アカウントを不正に作成された。"
+  },
+  "impact": [
+    {
+      "count": 5684,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者の情報"
+    },
+    {
+      "count": 67,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせ者の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス"
+  ],
+  "related_vendor": "xID",
+  "sources": [
+    {
+      "url": "https://www.kobe-np.co.jp/news/himeji/202612/0021173343.shtml",
+      "type": "news",
+      "title": "「ひめじポイント」に不正アクセス、個人情報5684件流出 キャッシュレス決済ポイントへの交換も発表",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

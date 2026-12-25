@@ -1,0 +1,52 @@
+{
+  "id": "cm-8804810d-20261221",
+  "organization": {
+    "name": "ホテルテトラグループ",
+    "sector": "企業・団体"
+  },
+  "title": "従業員のメールアカウントを経由した予約管理システムへの不正ログインで予約情報が漏えい",
+  "summary": "従業員のメールアカウントへの不正アクセスに伴い、第三者が11月19日から20日に予約管理システムへ不正にログインし、宿泊者の氏名や予約内容、一部のメールアドレスや電話番号などを閲覧した、または閲覧した可能性がある。カード番号は保存していない。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-19",
+  "detected_on": "2026-11-20",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "従業員のメールアカウントへの不正アクセスに伴う、予約管理システムへの不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "宿泊日",
+    "宿泊施設",
+    "料金",
+    "メールアドレス",
+    "電話番号",
+    "会員番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://e-tetora.com/info/20261221_01.php",
+      "type": "official",
+      "title": "【重要】ご予約情報への不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,54 @@
+{
+  "id": "cm-53a7b01d-20261225",
+  "organization": {
+    "name": "日本ゴルフ協会",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページのサーバーへの不正アクセスでプロ・アマ選手約12,400人の情報が流出",
+  "summary": "公式ホームページのサーバーが不正アクセスを受け、競技運営システムに登録されたプロ・アマチュア選手約12,400人の情報が12月1日から2日にかけて取得された。一部の選手は賞金などの振込先口座情報も含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-01",
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 12400,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "競技運営システムに登録された選手"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "会員ID",
+    "ハンディキャップインデックス",
+    "振込先口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://egolf.jp/tournews/266449/",
+      "type": "news",
+      "title": "日本ゴルフ協会がプロ・アマ約1万2400人の個人情報流出を発表 住所や電話番号、一部選手の振込先口座情報も",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

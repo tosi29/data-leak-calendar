@@ -1,0 +1,53 @@
+{
+  "id": "cm-e819e0a9-20261225",
+  "organization": {
+    "name": "国土交通省（メールシステム）",
+    "sector": "国・公的機関"
+  },
+  "title": "メールシステムへの不正アクセスで職員のメールが閲覧され、個人情報に漏えいの可能性",
+  "summary": "国土交通省のメールシステムが不正アクセスを受け、職員のメールの一部が第三者に閲覧され、個人情報が漏えいした可能性がある。12月16日に判明した。対象の件数や項目は公表されていない。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-16",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールに含まれる個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://times.abema.tv/articles/-/10300794",
+      "type": "news",
+      "title": "国交省のメールシステムに不正アクセス 職員のメール閲覧され個人情報漏えいの可能性",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/aa348d52f6dcd78ad77c4afafc8ed1e6cd43b8b1",
+      "type": "news",
+      "title": "国交省、メール情報漏えいか 不正アクセス受け（共同通信） - Yahoo!ニュース",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cm-08cb966e-20261214",
+  "organization": {
+    "name": "データバンク",
+    "sector": "企業・団体"
+  },
+  "title": "顧客情報の連携システムへの不正アクセスで氏名や連絡先が取得された可能性",
+  "summary": "同社が運営する顧客情報の連携システムに第三者が不審なアクセスをし、氏名、生年月日、性別、電話番号、メールアドレスなどの一部が外部に取得された可能性がある。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-08",
+  "updated_on": "2026-12-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数は調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.databank-net.co.jp/notice-20261214.php",
+      "type": "official",
+      "title": "当社システムへの不審なアクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

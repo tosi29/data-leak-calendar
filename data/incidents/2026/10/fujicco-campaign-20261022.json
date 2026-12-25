@@ -4,16 +4,16 @@
     "name": "フジッコ",
     "sector": "企業・団体"
   },
-  "title": "キャンペーン応募情報に漏えいのおそれ、対象件数を14,594件へ訂正",
+  "title": "キャンペーンの委託先への不正アクセスで応募者14,330人の情報が漏えい",
   "summary": "非会員向けキャンペーン応募受付の委託先侵害について、11月2日の第2報で対象件数を訂正した。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-21",
-  "updated_on": "2026-11-02",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,16 +22,16 @@
   },
   "impact": [
     {
-      "count": 14594,
-      "unit": "records",
-      "qualifier": "exact",
-      "description": "第2報の訂正後件数。原文の単位は件。"
-    },
-    {
-      "count": 14848,
+      "count": 14330,
       "unit": "people",
       "qualifier": "exact",
-      "description": "同じ第2報の注記が両キャンペーン応募254人を合わせた合計として併記する人数。件数と合算しない。"
+      "description": "応募者（うち105人は取得されたおそれ）"
+    },
+    {
+      "count": 22003,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "応募の件数"
     }
   ],
   "data_types": [
@@ -67,6 +67,13 @@
       "title": "キャンペーン応募情報に関する第2報・件数訂正",
       "published_on": "2026-11-02",
       "checked_on": "2026-11-02"
+    },
+    {
+      "url": "https://www.fujicco.co.jp/upload/pr_261223.pdf",
+      "type": "official",
+      "title": "【第３報】不正アクセスによる個人情報漏えいに関する調査結果のお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-26"
     }
   ],
   "updates": [
@@ -79,6 +86,11 @@
       "date": "2026-11-02",
       "source_index": 2,
       "summary": "延べ約15,500件を14,594件へ訂正。同じ第2報は両キャンペーン応募254人を合わせた合計14,848人も併記しているため単位を区別。"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "第3報で調査結果を公表。応募情報が第三者に取得されたと判断し、対象を14,330人（22,003件）に改めた。レシート画像も対象に加えた。",
+      "source_index": 3
     }
   ],
   "notes": "対象は「もっと！とろぉ～もっちキャンペーン 第2弾」と「フジッコ大感謝祭キャンペーン」の非会員Web応募。会員応募・はがき・X応募は対象外。11月2日原文は訂正後14,594件と合計14,848人を併記しており、件数・人数の対応を独自の計算で補正しない。取得されたものとみなして対応しているが、実際の流出確定とは区別。委託先名は未公表。"

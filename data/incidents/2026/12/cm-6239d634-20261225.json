@@ -1,0 +1,54 @@
+{
+  "id": "cm-6239d634-20261225",
+  "organization": {
+    "name": "養老町（養老町図書館）",
+    "sector": "自治体"
+  },
+  "title": "図書館システムへの不正アクセスで利用者情報17,319件が漏えい",
+  "summary": "養老町図書館が使うリブネットの図書館システムが不正アクセスを受け、利用者17,319件の氏名、住所、電話番号、生年月日などと、蔵書検索サイトのログイン用パスワードが漏えいした。職員アカウントの情報も含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "リブネットへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17319,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "図書館の利用者情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "メールアドレス",
+    "利用者番号",
+    "勤務先・保護者名",
+    "パスワード"
+  ],
+  "related_vendor": "リブネット",
+  "sources": [
+    {
+      "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html",
+      "type": "official",
+      "title": "図書館システムへの不正アクセスによる個人情報漏えい事案の発生について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

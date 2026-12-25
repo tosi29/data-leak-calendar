@@ -1,0 +1,48 @@
+{
+  "id": "cm-acdf8a08-20261225",
+  "organization": {
+    "name": "埼玉県（社会生活基本調査）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで統計調査員281名の氏名・住所などに流出の可能性",
+  "summary": "社会生活基本調査の調査用物品の発送を依頼した佐川急便のサイトが不正アクセスを受け、統計調査員281名の氏名、住所、電話番号が流出した可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 281,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "統計調査員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html",
+      "type": "official",
+      "title": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

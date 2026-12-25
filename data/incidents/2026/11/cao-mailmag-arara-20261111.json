@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-11",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
@@ -25,7 +25,13 @@
       "count": 62863,
       "unit": "records",
       "qualifier": "exact",
-      "description": "14のメールマガジン等のメールアドレス（運用管理用テストデータ104件を含む）。重複を除くと61,751件。"
+      "description": "メールマガジンの利用者のメールアドレス（延べ）"
+    },
+    {
+      "count": 61751,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "うち重複を除いた件数"
     }
   ],
   "data_types": [
@@ -41,8 +47,21 @@
       "title": "内閣府が利用するメール配信サービスにおける個人情報漏えい及びメールマガジンの配信停止について",
       "published_on": "2026-11-11",
       "checked_on": "2026-11-12"
+    },
+    {
+      "url": "https://www.cao.go.jp/others/csi/security/20261224notice.pdf",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいについて【続報】",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-26"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "事業者の調査完了を受けた続報を公表。延べ62,863件は変わらず、重複を除くと61,751件。本人への通知を始めた。",
+      "source_index": 1
+    }
+  ],
   "notes": "メールマガジン登録時の氏名（ニックネーム）・性別・職業等は漏えいのおそれとしてアララが調査中。"
 }

@@ -1,0 +1,70 @@
+{
+  "id": "cm-ad4ad8bc-20261218",
+  "organization": {
+    "name": "アルソシア建設",
+    "sector": "企業・団体"
+  },
+  "title": "利用するMiletosのシステムへの不正アクセスで取引先情報823件が漏えい、15,839件にも可能性",
+  "summary": "自社と委託先が利用するMiletosのシステムが不正アクセスを受け、2026年9月に振込のあった取引先の名称、金額、振込日823件が取得された。取引先の住所、電話番号、振込先口座など15,839件も閲覧された可能性がある。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Miletosへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 823,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取得された振込情報"
+    },
+    {
+      "count": 15839,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧された可能性がある取引先情報"
+    }
+  ],
+  "data_types": [
+    "取引先名称",
+    "振込金額",
+    "振込日",
+    "住所",
+    "電話番号",
+    "振込先口座情報"
+  ],
+  "related_vendor": "Miletos",
+  "sources": [
+    {
+      "url": "https://www.arsocia.co.jp/topics/2026/12231500/",
+      "type": "official",
+      "title": "当社が利用するサービスへの不正アクセスによる情報漏洩に関するお知らせ（第2報）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "url": "https://www.arsocia.co.jp/topics/2026/12181700/",
+      "type": "official",
+      "title": "当社が利用するサービスへの不正アクセスによる情報漏洩に関するお知らせ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "第2報を公表。取得された823件と、閲覧された可能性がある15,839件を示した。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

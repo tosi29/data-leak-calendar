@@ -1,0 +1,47 @@
+{
+  "id": "cm-5fd71d70-20261225",
+  "organization": {
+    "name": "イケア・ジャパン",
+    "sector": "企業・団体"
+  },
+  "title": "商品レビューの委託先への不正アクセスで会員約288万人分の情報に漏えいの可能性",
+  "summary": "商品レビューの管理を委託する会社が不正アクセスを受け、会員の氏名やメールアドレスなど約288万人分の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "商品レビュー管理の委託先への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2880000,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "Yotpo",
+  "sources": [
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97901",
+      "type": "news",
+      "title": "イケア 外部委託先へ不正アクセス 個人情報288万人分漏えいか",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

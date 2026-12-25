@@ -1,0 +1,52 @@
+{
+  "id": "cm-fabff700-20261118",
+  "organization": {
+    "name": "ボナベンチュラ",
+    "sector": "企業・団体"
+  },
+  "title": "利用する「KARTE」への不正アクセスで顧客情報最大576,742件に漏えいのおそれ",
+  "summary": "ウェブサイトの分析と案内配信に利用するプレイドの「KARTE」が不正アクセスを受け、連携していた顧客の氏名、メールアドレス、電話番号、住所など最大576,742件が漏えいしたおそれがある。",
+  "published_on": "2026-11-18",
+  "first_published_on": "2026-11-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": "2026-11-15",
+  "updated_on": "2026-11-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "プレイドのサーバーの脆弱性を悪用した認証情報の窃取。"
+  },
+  "impact": [
+    {
+      "count": 576742,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "「KARTE」に連携していた顧客情報"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "電話番号",
+    "住所",
+    "年齢",
+    "誕生日",
+    "性別"
+  ],
+  "related_vendor": "プレイド",
+  "sources": [
+    {
+      "url": "https://jp.bonaventura.shop/blogs/news/security-notice-1",
+      "type": "official",
+      "title": "【重要】当社が利用する外部サービスへの不正アクセスに伴う、お客様情報漏洩に関するお知らせ",
+      "published_on": "2026-11-18",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

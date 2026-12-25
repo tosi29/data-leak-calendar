@@ -1,0 +1,62 @@
+{
+  "id": "cm-14bb978b-20261225",
+  "organization": {
+    "name": "フジッコ（通信販売サイト）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトへの不正アクセスで顧客情報2,434,597件が漏えい、カード情報の参照も150件確認",
+  "summary": "通信販売サイトのサーバーに不正なファイルが置かれ、基幹業務と共用するデータベースが操作された。氏名や住所など2,434,597件が漏えいしたと判断し、伏せ字にしたうえで暗号化したクレジットカード番号などの参照も150件確認した。件数はデータの数で、人数は確認中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-20",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サーバーに置かれた不正なファイルを経由したデータベースの操作。設置の経路は調査中。"
+  },
+  "impact": [
+    {
+      "count": 2434597,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "外部に漏えいしたと判断した情報（重複や贈答先を含む可能性）"
+    },
+    {
+      "count": 150,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "参照を確認したクレジットカード情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス",
+    "クレジットカード番号の一部",
+    "ログインID",
+    "パスワード（変換済み）",
+    "購入回数・金額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
+      "type": "official",
+      "title": "個人情報の漏えいに関するお知らせとお詫び",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
