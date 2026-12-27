@@ -1,0 +1,47 @@
+{
+  "id": "cm-5459bb4e-2026-12-25",
+  "organization": {
+    "name": "滋賀県（漏水リスク評価業務）",
+    "sector": "自治体"
+  },
+  "title": "委託先に不要な個人情報を提供し、そのサーバーへの不正アクセスで彦根市の住所・氏名に漏えいの可能性",
+  "summary": "漏水リスク評価業務の委託先の天地人へ、確認不足で彦根市の漏水修繕場所の住所と氏名を提供していた。天地人のサーバーが不正アクセスを受け、閲覧・取得された可能性を否定できない。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先の天地人のサーバーへの不正アクセス。県が業務に不要な個人情報を提供していた。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": "天地人",
+  "sources": [
+    {
+      "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
+      "type": "official",
+      "title": "令和8年度人工衛星画像を用いた漏水リスク評価業務にかかる受託事業者への不要な個人情報の提供および不正アクセスについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

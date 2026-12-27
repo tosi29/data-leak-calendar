@@ -1,0 +1,46 @@
+{
+  "id": "cm-be35a0ef-2026-12-24",
+  "organization": {
+    "name": "中日本ハイウェイ・メンテナンス北陸",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページの改ざん調査で元社員のメールアドレス1件の漏えいを確認",
+  "summary": "WordPressの脆弱性を突かれてホームページが改ざんされ、調査の結果、元社員のメールアドレス1件が漏えいしていた。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-08-04",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "WordPressの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "元社員のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://c-nexco-hmh.jp/news/1623/",
+      "type": "official",
+      "title": "弊社ホームページの再開について―不正アクセスによる弊社ホームページ改ざんに伴う閉鎖に関するお詫びとご報告―",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

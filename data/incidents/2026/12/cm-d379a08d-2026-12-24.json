@@ -1,0 +1,52 @@
+{
+  "id": "cm-d379a08d-2026-12-24",
+  "organization": {
+    "name": "静岡市（さとふる・Yahoo!ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "ふるさと納税のメール配信サービスへの不正アクセスでメールアドレス488件に漏えいの可能性",
+  "summary": "さとふるとYahoo!ふるさと納税のメール配信に使うユミルリンクのサービスが不正アクセスを受け、市への寄附者のメールアドレスに漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "さとふるが利用するユミルリンクのメール配信サービスへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 448,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "さとふる"
+    },
+    {
+      "count": 40,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "Yahoo!ふるさと納税"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "ユミルリンク",
+  "sources": [
+    {
+      "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいについて（第3報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

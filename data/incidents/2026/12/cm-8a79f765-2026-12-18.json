@@ -1,0 +1,60 @@
+{
+  "id": "cm-8a79f765-2026-12-18",
+  "organization": {
+    "name": "BuySell Technologies（佐川急便）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで通販と買取の荷物最大4万5千件余りの情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた通販と買取の荷物最大4万5千件余りの氏名・住所・電話番号に漏えいの可能性がある。グループのREGATE、日晃堂の荷物を含む。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 38922,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "EC販売サービス"
+    },
+    {
+      "count": 6589,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "買取サービス"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://buysell-technologies.com/announcement/202612245593/",
+      "type": "official",
+      "title": "【重要】佐川急便株式会社への不正アクセスによる、お客様情報漏えいの可能性についてのお知らせとお詫び",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "佐川急便から12月21日に、委託した荷物の情報も漏えいの可能性がある情報に含まれるとの通知を受けたと追記。対象の件数は特定できていない。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-e4ec5571-2026-12-25",
+  "organization": {
+    "name": "リブネット（図書館システム）",
+    "sector": "企業・団体"
+  },
+  "title": "養老町図書館に提供するシステムへの不正アクセスで利用者情報17,319件が漏えい",
+  "summary": "養老町図書館に提供する図書館システムの脆弱性を突かれ、利用者情報17,319件が漏えいした。職員のIDとパスワードも含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-12",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "図書館システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17319,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "養老町図書館の利用者情報"
+    }
+  ],
+  "data_types": [
+    "図書館の利用者情報",
+    "職員のID・パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.libnet.co.jp/news/entry-928.html",
+      "type": "official",
+      "title": "養老町図書館に提供する図書館システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "養老町も同じ件を公表している。"
+}

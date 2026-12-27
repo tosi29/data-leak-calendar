@@ -1,0 +1,48 @@
+{
+  "id": "cm-9ddd0030-2026-12-25",
+  "organization": {
+    "name": "愛知県（中小企業デジタル化実践人材育成事業）",
+    "sector": "自治体"
+  },
+  "title": "研修の委託先が使う「ferret One」への不正アクセスで申込者最大264名の情報に漏えいの可能性",
+  "summary": "研修を委託するdivが顧客管理に使う「ferret One」が不正アクセスを受け、研修などの申込者最大264名の氏名・メールアドレス・電話番号などに漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先divが利用するベーシックの「ferret One」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 264,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "研修などの申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号"
+  ],
+  "related_vendor": "div（ferret One）",
+  "sources": [
+    {
+      "url": "https://incidents.seory.co.jp/incidents/20261225-233c31/",
+      "type": "reference",
+      "title": "愛知県の不正アクセス・情報漏えい（公表資料の要約）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次資料に基づく。"
+}

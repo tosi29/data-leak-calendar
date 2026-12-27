@@ -1,0 +1,48 @@
+{
+  "id": "cm-07194955-2026-12-24",
+  "organization": {
+    "name": "静岡市（しずさんポ）",
+    "sector": "自治体"
+  },
+  "title": "健康アプリ「しずさんポ」への不正アクセスで2件のIDや健康情報が漏えい",
+  "summary": "健康アプリ「しずさんポ」を提供するべスプラが不正アクセスを受け、利用者2件のID・生年月日・健康情報が漏えいした。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受託者べスプラへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "アプリの利用者"
+    }
+  ],
+  "data_types": [
+    "ID",
+    "生年月日",
+    "健康情報"
+  ],
+  "related_vendor": "べスプラ",
+  "sources": [
+    {
+      "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいについて（第3報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-d119ecd4-2026-12-25",
+  "organization": {
+    "name": "サッポロビール（消費者キャンペーン）",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンの委託先アルファへの不正アクセスで応募者の氏名・住所などが漏えい",
+  "summary": "キャンペーン事務局を委託するアルファのシステムが不正アクセスを受け、「SORACHI1984」と「スタートレインデザイン缶」の2件のキャンペーンの応募者情報が漏えいした。対象の範囲は精査中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先アルファのキャンペーンシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象の範囲は精査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ふりがな",
+    "郵便番号",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "アルファ",
+  "sources": [
+    {
+      "url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+      "type": "official",
+      "title": "キャンペーン業務委託先への不正アクセスによるお客様の個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

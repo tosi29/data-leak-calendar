@@ -1,0 +1,49 @@
+{
+  "id": "cm-9313e2ac-2026-12-25",
+  "organization": {
+    "name": "富山県（道路維持管理クラウドサービス）",
+    "sector": "自治体"
+  },
+  "title": "道路維持管理システムの提供元への不正アクセスで利用者情報1,006件が漏えい",
+  "summary": "NiX JAPANが提供する道路維持管理クラウドサービスが不正アクセスを受け、利用者の氏名・メールアドレス・所属・パスワードなど1,006件が漏えいした。件数には重複を含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "提供元のNiX JAPANのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1006,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者情報（重複を含む）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "パスワード"
+  ],
+  "related_vendor": "NiX JAPAN",
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+      "type": "official",
+      "title": "「富山県道路維持管理クラウドサービス」に係る個人情報漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

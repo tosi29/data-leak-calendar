@@ -1,0 +1,48 @@
+{
+  "id": "cm-2cd5174e-2026-12-25",
+  "organization": {
+    "name": "ジャックス（リース見積システム）",
+    "sector": "企業・団体"
+  },
+  "title": "リース見積システムの不具合で販売担当者10名が権限外の顧客情報を閲覧可能に",
+  "summary": "輸入車ディーラー向けのリース見積システムの不具合で、販売担当者10名が本来権限のない見積の一覧を閲覧できた。11月26日時点の6,040件のうち1,413件に顧客の氏名が含まれていた。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-26",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "閲覧権限に関するプログラムの不具合。"
+  },
+  "impact": [
+    {
+      "count": 1413,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名を含む見積の一覧情報（11月26日時点の全6,040件のうち）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会員番号",
+    "車両情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.seory.co.jp/incidents/20261225-46c79b/",
+      "type": "reference",
+      "title": "株式会社ジャックスの情報漏えい（公表資料の要約）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次資料に基づく。"
+}

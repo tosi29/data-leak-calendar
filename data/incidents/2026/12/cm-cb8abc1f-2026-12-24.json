@@ -1,0 +1,47 @@
+{
+  "id": "cm-cb8abc1f-2026-12-24",
+  "organization": {
+    "name": "静岡市（清水病院の院内保育所）",
+    "sector": "自治体"
+  },
+  "title": "写真販売「ルクミーフォト」への不正アクセスで院内保育所の保護者など17件の情報が漏えい",
+  "summary": "清水病院の院内保育所が使う写真販売サービス「ルクミーフォト」が不正アクセスを受け、保護者のメールアドレスと子どもの生年月日17件が漏えいした。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-18",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ユニファの「ルクミーフォト」への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "院内保育所の保護者など"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "子どもの生年月日"
+  ],
+  "related_vendor": "ユニファ",
+  "sources": [
+    {
+      "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいについて（第3報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

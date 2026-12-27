@@ -1,0 +1,46 @@
+{
+  "id": "cm-a02471e4-2026-12-23",
+  "organization": {
+    "name": "コロナ（修理依頼サイト）",
+    "sector": "企業・団体"
+  },
+  "title": "修理依頼サイトのサーバーへの不正アクセスでメールアドレス84,038件に漏えいの可能性",
+  "summary": "クラウドサーバーが12月9日以降に複数回の不正アクセスを受け、修理依頼サイトの認証に使ったメールアドレス84,038件に漏えいの可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": ".NET Frameworkの脆弱性（CVE-2026-142748、NemesIIS）を悪用したものとみられる不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 84038,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.corona.co.jp/report/safety/post_155.html",
+      "type": "official",
+      "title": "当社が利用するクラウドサーバーへの不正アクセスによる情報漏えいの可能性について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページに日付の表示がなく、公表日は二次資料による。"
+}

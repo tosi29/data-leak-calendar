@@ -1,0 +1,48 @@
+{
+  "id": "cm-6dd51ca0-2026-12-24",
+  "organization": {
+    "name": "サンクゼール",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで商品の届け先の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた商品の届け先の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.stcousair.co.jp/company/news/37234",
+      "type": "official",
+      "title": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

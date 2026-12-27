@@ -1,0 +1,48 @@
+{
+  "id": "cm-dfa58520-2026-12-25",
+  "organization": {
+    "name": "TOTO（TOTOハイリビング）",
+    "sector": "企業・団体"
+  },
+  "title": "配送管理サーバーへの不正アクセスで届け先4,493名の氏名・住所などが漏えい",
+  "summary": "グループ会社のTOTOハイリビングが管理する配送サーバーの脆弱性を突かれ、2017年5月から2024年3月に手配したシステムキッチンなどの届け先の情報が漏えいした。共同配送の他の荷主の届け先も含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ソフトウェアの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4493,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "届け先（自社1,619名、他の荷主2,874名）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jp.toto.com/importantnews/info20261225_1/",
+      "type": "official",
+      "title": "弊社配送管理サーバーへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-a32e5e3e-2026-12-25",
+  "organization": {
+    "name": "富山県（北方領土返還要求運動富山県民会議）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで中学校4校への送付物の担当者の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた中学校4校への送付物の担当者の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "送付先の中学校"
+    }
+  ],
+  "data_types": [
+    "学校名",
+    "担当者氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/1002/press/20261225hoppou.html",
+      "type": "official",
+      "title": "運送業者への不正アクセスに伴う情報漏洩のおそれについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

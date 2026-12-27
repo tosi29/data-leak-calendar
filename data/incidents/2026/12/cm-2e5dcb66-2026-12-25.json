@@ -1,0 +1,52 @@
+{
+  "id": "cm-2e5dcb66-2026-12-25",
+  "organization": {
+    "name": "台東区（区立図書館の蔵書検索システム）",
+    "sector": "自治体"
+  },
+  "title": "図書館の蔵書検索システムへの不正アクセスで1,456名の貸出・読書記録などに漏えいのおそれ",
+  "summary": "区立図書館の蔵書検索システムの脆弱性を突いた不正アクセスで、1,456名の氏名・住所・勤務先や通学先・貸出や読書の記録などに漏えいのおそれがある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-20",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "蔵書検索システムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1456,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "図書館の利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "勤務先・通学先",
+    "貸出・予約・読書記録"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.taito.lg.jp/kusei/sanka/release/press0812/25.html",
+      "type": "official",
+      "title": "台東区立図書館の蔵書検索システムに対する不正アクセスによる個人情報の漏洩について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

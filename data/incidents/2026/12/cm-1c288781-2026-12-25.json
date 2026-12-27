@@ -1,0 +1,48 @@
+{
+  "id": "cm-1c288781-2026-12-25",
+  "organization": {
+    "name": "ベルーナ",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで通信販売や発送代行の荷物の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた通信販売や発送代行の荷物の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://incidents.seory.co.jp/incidents/20261225-903f9e/",
+      "type": "reference",
+      "title": "株式会社ベルーナの不正アクセス・情報漏えい（公表資料の要約）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次資料に基づく。"
+}

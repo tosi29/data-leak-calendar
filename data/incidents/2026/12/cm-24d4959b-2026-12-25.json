@@ -1,0 +1,50 @@
+{
+  "id": "cm-24d4959b-2026-12-25",
+  "organization": {
+    "name": "日本気象協会（熱中症ゼロへ）",
+    "sector": "企業・団体"
+  },
+  "title": "「熱中症ゼロへ」公式サイトへの不正アクセスで問い合わせ2,691件に漏えいの可能性",
+  "summary": "「熱中症ゼロへ」の公式サイトのWordPressに7月21日から24日に不正なアカウントが作られ、問い合わせ2,691件の氏名・連絡先・内容に漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-07-21",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "suspected",
+    "detail": "WordPressの脆弱性を悪用したとみられる攻撃による不正アカウントの作成。"
+  },
+  "impact": [
+    {
+      "count": 2691,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせ"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "会社名",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "ヒロモリ",
+  "sources": [
+    {
+      "url": "https://www.jwa.or.jp/news/2026/12/52452/",
+      "type": "official",
+      "title": "「熱中症ゼロへ」公式サイトへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

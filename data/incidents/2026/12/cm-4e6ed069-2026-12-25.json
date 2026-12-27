@@ -1,0 +1,49 @@
+{
+  "id": "cm-4e6ed069-2026-12-25",
+  "organization": {
+    "name": "新潟大学（スーパー英語 Academic Express 3）",
+    "sector": "教育・研究"
+  },
+  "title": "英語学習システムへの不正アクセスでアカウント25,027件の情報に漏えいのおそれ",
+  "summary": "エル・インターフェースが提供する英語学習システムの脆弱性を突かれ、ログインID・氏名・メールアドレス・所属を含むアカウント情報に漏えいのおそれがある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「スーパー英語 Academic Express 3」の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 25027,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "登録アカウント"
+    }
+  ],
+  "data_types": [
+    "ログインID",
+    "氏名",
+    "メールアドレス",
+    "所属"
+  ],
+  "related_vendor": "エル・インターフェース",
+  "sources": [
+    {
+      "url": "https://www.niigata-u.ac.jp/news/2026/1312237/",
+      "type": "official",
+      "title": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

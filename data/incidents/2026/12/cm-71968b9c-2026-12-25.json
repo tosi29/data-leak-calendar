@@ -1,0 +1,50 @@
+{
+  "id": "cm-71968b9c-2026-12-25",
+  "organization": {
+    "name": "群馬県（企業局）",
+    "sector": "自治体"
+  },
+  "title": "委託先フューチャーインへの不正アクセスで口座などの情報260件が漏えい、うち個人情報50件",
+  "summary": "委託先のフューチャーインが提供する「KeepMIRAI」が不正アクセスを受け、商号・氏名・住所・電話番号・口座など260件が漏えいした。うち50件が個人情報に当たる。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先フューチャーインの「KeepMIRAI」への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 260,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいした情報（うち個人情報50件）"
+    }
+  ],
+  "data_types": [
+    "商号・氏名",
+    "代表者名",
+    "住所",
+    "電話番号",
+    "口座情報"
+  ],
+  "related_vendor": "フューチャーイン",
+  "sources": [
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/788405.html",
+      "type": "official",
+      "title": "委託事業に係る不正アクセスによる情報漏えいについて（企業局総務課）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

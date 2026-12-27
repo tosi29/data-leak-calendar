@@ -1,0 +1,51 @@
+{
+  "id": "cm-0a9d2448-2026-12-24",
+  "organization": {
+    "name": "静岡市（まちは劇場 ON STAGE SHIZUOKA）",
+    "sector": "自治体"
+  },
+  "title": "イベントの登録フォームに使う「Studio」への不正アクセスで50件の情報に漏えいの可能性",
+  "summary": "後援イベントやキャストの登録フォームに使う「Studio」が不正アクセスを受け、氏名・団体名・連絡先など50件に漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-28",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 50,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "登録フォームの送信情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "団体名",
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容",
+    "イベント情報"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいについて（第3報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

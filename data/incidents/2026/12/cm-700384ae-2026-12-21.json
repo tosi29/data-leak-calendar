@@ -1,0 +1,63 @@
+{
+  "id": "cm-700384ae-2026-12-21",
+  "organization": {
+    "name": "コマースデザイン",
+    "sector": "企業・団体"
+  },
+  "title": "AWS環境への認証情報を悪用した不正アクセスで顧客4万件余りの情報に漏えいの可能性",
+  "summary": "AWS環境が認証情報を悪用した不正アクセスを受け、コンサルティングやサービスの利用者の氏名・連絡先・パスワード・口座情報などに漏えいの可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-17",
+  "detected_on": "2026-11-29",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "AWS環境の認証情報を悪用した不正アクセス。9月17日以降の操作を確認。"
+  },
+  "impact": [
+    {
+      "count": 780,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "コンサルティングの顧客"
+    },
+    {
+      "count": 3600,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "有料サービスの利用者"
+    },
+    {
+      "count": 39300,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "無料サービスの利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "住所",
+    "パスワード",
+    "口座情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.commerce-design.net/news/2026/1201-4/",
+      "type": "official",
+      "title": "当社AWS環境への不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

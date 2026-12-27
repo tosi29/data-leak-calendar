@@ -1,0 +1,49 @@
+{
+  "id": "cm-449ab3fb-2026-12-23",
+  "organization": {
+    "name": "エイチ・アイ・エス（フランス現地法人のホテル予約管理システム）",
+    "sector": "企業・団体"
+  },
+  "title": "フランス現地法人のホテル予約管理システムへの不正アクセスで最大約56万件に漏えいの可能性",
+  "summary": "フランス現地法人が使うホテル予約管理システムの委託先が不正アクセスを受け、データが暗号化された。ローマ字氏名・性別・年齢などを含む予約情報最大約56万件に漏えいの可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-12",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ホテル予約管理システムの開発・運営を行う外部事業者への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 560000,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "予約情報"
+    }
+  ],
+  "data_types": [
+    "氏名（ローマ字）",
+    "性別",
+    "年齢",
+    "予約時の特記事項"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.his.co.jp/assets/n_co_20261223.pdf",
+      "type": "official",
+      "title": "欧州におけるホテル予約管理システムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

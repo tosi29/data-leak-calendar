@@ -1,0 +1,61 @@
+{
+  "id": "cm-f8ad5fa3-2026-12-25",
+  "organization": {
+    "name": "USAEL（TRIPHOO）",
+    "sector": "企業・団体"
+  },
+  "title": "旅行会社向けの予約システム「TRIPHOO」への不正アクセスで予約約170万件などに漏えいのおそれ",
+  "summary": "旅行会社に提供する「TRIPHOO」の脆弱性を突かれ、旅行者の予約情報約170万件と顧客登録約65万件、旅行会社の担当者780名の情報に漏えいのおそれがある。旅券番号を含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-02",
+  "detected_on": "2026-12-06",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「TRIPHOO」のプログラムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1700000,
+      "unit": "bookings",
+      "qualifier": "approximate",
+      "description": "予約情報"
+    },
+    {
+      "count": 650000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "顧客登録情報"
+    },
+    {
+      "count": 780,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "旅行会社の担当者"
+    }
+  ],
+  "data_types": [
+    "旅行者の予約情報",
+    "顧客登録情報",
+    "旅券番号",
+    "旅行会社の担当者の情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.usael.co.jp/news/incident-202612/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

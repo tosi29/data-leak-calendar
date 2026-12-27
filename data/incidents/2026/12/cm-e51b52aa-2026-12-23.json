@@ -1,0 +1,54 @@
+{
+  "id": "cm-e51b52aa-2026-12-23",
+  "organization": {
+    "name": "テレビ新広島（TSSストアなど）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで通販の荷物104件の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた通販の荷物104件の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 93,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "TSSストア（速報値）"
+    },
+    {
+      "count": 11,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サンフレッチェ広島のモバイルサイト（速報値）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.tss-tv.co.jp/archives/001/202612/dae93744df41134243308e4a4a9b12f1a0d1aa6dd5b4ab33793c1b59211f46df.pdf",
+      "type": "official",
+      "title": "佐川急便株式会社への不正アクセスによるお客様情報流出に関するお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

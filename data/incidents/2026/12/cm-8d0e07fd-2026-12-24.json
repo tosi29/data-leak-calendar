@@ -1,0 +1,53 @@
+{
+  "id": "cm-8d0e07fd-2026-12-24",
+  "organization": {
+    "name": "ヒューマンリソシア（Daijob.com）",
+    "sector": "企業・団体"
+  },
+  "title": "「ferret One」から連携用の認証情報が取得され、取引先担当者と求職者の情報に漏えいのおそれ",
+  "summary": "転職サイト「Daijob.com」で使う「ferret One」から連携用の認証情報が取得され、顧客管理システム（Salesforce）に不正アクセスを受けた。取引先の担当者と求職者の一部の情報に漏えいのおそれがある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-27",
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "「ferret One」の不備を悪用して取得された、Salesforceとの連携用の認証情報の悪用。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は調査中"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "部署・役職",
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "所在地",
+    "商談・契約の記録",
+    "求職者の会員ID"
+  ],
+  "related_vendor": "ベーシック（ferret One）",
+  "sources": [
+    {
+      "url": "https://corporate.resocia.jp/info/news/20261224_info",
+      "type": "official",
+      "title": "外部サービスを経由した不正アクセスによる個人情報の漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "11月30日と12月11日に公表した「Daijob.com」の事案とは別。"
+}

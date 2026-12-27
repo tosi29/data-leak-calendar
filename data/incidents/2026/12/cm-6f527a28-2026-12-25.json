@@ -1,0 +1,48 @@
+{
+  "id": "cm-6f527a28-2026-12-25",
+  "organization": {
+    "name": "カゴメ・イオンコンパス（野菜の日キャンペーン）",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンの景品発送の委託先への攻撃で当選者200名の情報に漏えいの可能性",
+  "summary": "2023年に実施した野菜の日のキャンペーンで、景品発送に関わる委託先のシステムがサイバー攻撃を受け、当選者200名の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-02",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "景品発送に関わる委託先ビビッドガーデンのシステムへのサイバー攻撃。"
+  },
+  "impact": [
+    {
+      "count": 200,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "キャンペーンの当選者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "ビビッドガーデン",
+  "sources": [
+    {
+      "url": "https://www.kagome.co.jp/s3-contents/notification/20261225033143.pdf",
+      "type": "official",
+      "title": "キャンペーンの景品発送に関わる委託先システムへのサイバー攻撃に伴う個人情報漏えいの可能性と今後の対応について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

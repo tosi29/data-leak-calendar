@@ -1,0 +1,50 @@
+{
+  "id": "cm-6c0861e1-2026-12-25",
+  "organization": {
+    "name": "フジッコ（公式ホームページ）",
+    "sector": "企業・団体"
+  },
+  "title": "ホームページの脆弱性を突いた不正アクセスでキャンペーン応募者など約91,611人の情報に漏えいのおそれ",
+  "summary": "外部に管理を委託するホームページの一部ページの脆弱性を突かれ、2014年11月から2020年11月のキャンペーン応募者や社内検定の受検者などの情報が読み取られたおそれがある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-14",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ホームページの一部ページの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 91611,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "キャンペーン応募者・社内検定の受検者など（ブログのコメント投稿者を含まない）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://incidents.seory.co.jp/incidents/20261225-e529e9/",
+      "type": "reference",
+      "title": "フジッコ株式会社の不正アクセス・情報漏えい（公表資料の要約）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "同日に公表された通信販売サイトの事案とは別。公式資料の本文は確認できず、二次資料に基づく。"
+}

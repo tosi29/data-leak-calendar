@@ -1,0 +1,91 @@
+{
+  "id": "cm-7b3abbaf-2026-12-24",
+  "organization": {
+    "name": "射水ケーブルネットワーク",
+    "sector": "企業・団体"
+  },
+  "title": "サーバーへの不正アクセスで契約者32,905件の情報が流出、口座・カード情報も閲覧",
+  "summary": "サーバーが不正アクセスを受け、契約者32,905件の氏名・住所・電話番号・生年月日などが流出した。口座情報とカード番号、メールアドレスも閲覧され、ギフト26件329,000円の不正使用があった。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-15",
+  "detected_on": null,
+  "updated_on": "2026-12-26",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "自社サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 32905,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "流出した契約者情報"
+    },
+    {
+      "count": 3953,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "流出した顧客番号と姓"
+    },
+    {
+      "count": 26042,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧された口座情報"
+    },
+    {
+      "count": 4935,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧されたクレジットカード情報"
+    },
+    {
+      "count": 6355,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧されたメールアドレス"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "住所",
+    "性別",
+    "生年月日",
+    "顧客番号",
+    "口座情報",
+    "クレジットカード番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.canet.ne.jp/news_important/unauthorized_access/",
+      "type": "official",
+      "title": "弊社サーバへの不正アクセスによるお客様情報の流出について（第1報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://www.canet.ne.jp/wp-content/uploads/2026/12/20261226_unauthorized_access_report2.pdf",
+      "type": "official",
+      "title": "弊社サーバへの不正アクセスによるお客様情報の流出について（第2報）",
+      "published_on": "2026-12-26",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-26",
+      "summary": "第2報を公表。契約者32,905件の流出と、過去に預かった口座情報・カード情報・メールアドレスの閲覧が新たに判明した。",
+      "source_index": 1
+    }
+  ],
+  "notes": "カードのセキュリティコードは含まれない。"
+}

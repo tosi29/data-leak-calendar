@@ -1,0 +1,50 @@
+{
+  "id": "cm-d1a08af8-2026-12-27",
+  "organization": {
+    "name": "MBS（よんチャンネル）",
+    "sector": "企業・団体"
+  },
+  "title": "番組宣伝システムへの不正アクセスで利用者32名の氏名や申請理由などが漏えいした可能性",
+  "summary": "番組宣伝システム「よんチャンネル」への不正アクセスで、利用者32名の氏名・メールアドレス・会社名・媒体名・申請理由などが漏えいした可能性が高い。12月23日にシステムを停止した。",
+  "published_on": "2026-12-27",
+  "first_published_on": "2026-12-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "番組宣伝システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 32,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "利用者（速報値）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "会社名",
+    "媒体名",
+    "申請理由"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mbs.jp/kouhou/log/ff2b6324d430042a1ff7283ce1bb4e15c108a362.pdf",
+      "type": "official",
+      "title": "当社番組宣伝システムへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-27",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

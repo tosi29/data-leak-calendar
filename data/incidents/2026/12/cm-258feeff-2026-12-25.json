@@ -1,0 +1,46 @@
+{
+  "id": "cm-258feeff-2026-12-25",
+  "organization": {
+    "name": "新潟市（介護職員等処遇改善セミナー）",
+    "sector": "自治体"
+  },
+  "title": "セミナー申込に使う予約システム「リザエン」への不正アクセスで2件の情報が漏えい",
+  "summary": "介護職員等処遇改善セミナーを委託する介護労働安定センターの予約システム「リザエン」が不正アクセスを受け、受講申込の2件の情報が漏えいした。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Web予約システム「リザエン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "セミナーの受講申込"
+    }
+  ],
+  "data_types": [
+    "受講申込の個人情報"
+  ],
+  "related_vendor": "介護労働安定センター（リザエン）",
+  "sources": [
+    {
+      "url": "https://www.city.niigata.lg.jp/shisei/koho/houdou/202612.files/261225-1.pdf",
+      "type": "official",
+      "title": "不正アクセスに伴う個人情報等漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,14 +4,14 @@
     "name": "西日本三菱自動車販売",
     "sector": "企業・団体"
   },
-  "title": "社員メールへの不正ログインで顧客情報に流出のおそれ",
-  "summary": "社員メールへの不正ログインで顧客情報に流出のおそれ。",
+  "title": "社員メールへの不正ログインで顧客情報9,919件に流出のおそれ",
+  "summary": "社員メールへの不正ログインで、2026年3月から9月に取引した顧客9,919件の情報に流出のおそれがある。",
   "published_on": "2026-10-30",
   "first_published_on": "2026-10-30",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-31",
+  "updated_on": "2026-12-24",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,15 +22,17 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 9919,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "2026年3月から9月に取引した顧客"
     }
   ],
   "data_types": [
     "氏名",
     "住所",
+    "電話番号",
+    "車両登録番号",
     "車両情報",
     "過去のメール内容"
   ],
@@ -42,8 +44,21 @@
       "title": "社員メールへの不正ログインで顧客情報に流出のおそれ",
       "published_on": "2026-10-30",
       "checked_on": "2026-10-31"
+    },
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/25/000000_20",
+      "type": "news",
+      "title": "西日本三菱自動車販売、9,919件の個人情報漏洩の恐れ　Microsoft 365に不正アクセス、奈良中央でもメール流出",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
     }
   ],
-  "updates": [],
-  "notes": "全アカウントのパスワード変更後、新たな不正ログインは未確認。"
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "調査結果の公表。3月から9月に取引した顧客9,919件の氏名・住所・電話番号・車両登録番号などに漏えいの可能性がある。外部への持ち出しの記録は確認されていない。",
+      "source_index": 1
+    }
+  ],
+  "notes": "全アカウントのパスワード変更後、新たな不正ログインは未確認。 12月24日の調査結果は公式資料の本文を確認できず、二次資料に基づく。"
 }

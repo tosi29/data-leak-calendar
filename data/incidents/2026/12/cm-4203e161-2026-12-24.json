@@ -1,0 +1,52 @@
+{
+  "id": "cm-4203e161-2026-12-24",
+  "organization": {
+    "name": "静岡市国際交流協会",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせフォームに使う「Studio」への不正アクセスで約160件の情報に漏えいの可能性",
+  "summary": "協会のウェブサイトの問い合わせフォームに使う「Studio」が不正アクセスを受け、氏名・連絡先・言語資格など約160件に漏えいの可能性がある。静岡市が公表した。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-28",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 160,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "問い合わせフォームの送信情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "性別",
+    "生年月日",
+    "言語資格・スキル",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio",
+  "sources": [
+    {
+      "url": "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+      "type": "official",
+      "title": "委託先への不正アクセスによる個人情報漏えいについて（第3報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

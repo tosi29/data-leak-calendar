@@ -1,0 +1,49 @@
+{
+  "id": "cm-2b3d5b0a-2026-12-25",
+  "organization": {
+    "name": "トラストパーク",
+    "sector": "企業・団体"
+  },
+  "title": "駐車場管理の委託先コレカへの不正アクセスで免許証などの画像に漏えいのおそれ",
+  "summary": "駐車場の警備やコールセンターを委託するコレカが不正アクセスを受け、領収書や運転免許証、車検証、カードなどが写った画像に漏えいのおそれがある。件数は精査中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先コレカのサーバー監視システムへの不正ログインと、取得された認証情報によるクラウドへのアクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "images",
+      "qualifier": "unknown",
+      "description": "件数は精査中"
+    }
+  ],
+  "data_types": [
+    "領収書",
+    "運転免許証の画像",
+    "車検証の画像",
+    "クレジットカードの画像"
+  ],
+  "related_vendor": "コレカ",
+  "sources": [
+    {
+      "url": "https://www.trustpark.co.jp/news/2026/12/20261225/",
+      "type": "official",
+      "title": "業務委託先における不正アクセスに伴う個人情報漏えいのおそれについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

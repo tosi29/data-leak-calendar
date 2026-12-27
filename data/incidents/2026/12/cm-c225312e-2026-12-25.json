@@ -1,0 +1,48 @@
+{
+  "id": "cm-c225312e-2026-12-25",
+  "organization": {
+    "name": "オカムラ食品工業（株主優待）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで株主優待品の発送先の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた株主優待品の発送先の氏名・住所・電話番号に漏えいの可能性がある。9月に発送した優待品が対象。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://contents.xj-storage.jp/xcontents/AS06465/57177335/9c75/4760/adb1/88f9cb66c085/20261225100836534s.pdf",
+      "type": "official",
+      "title": "株主優待品の配送委託先における個人情報流出の可能性に関するお知らせとおわび",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-178bd227-2026-12-24",
+  "organization": {
+    "name": "奈良中央三菱自動車販売",
+    "sector": "企業・団体"
+  },
+  "title": "業務用メールへの不正アクセスで過去のメールが閲覧・ダウンロードされ外部に流出",
+  "summary": "販売会社の業務用メールアカウントが不正アクセスを受け、過去のメールの閲覧・ダウンロードと外部への流出、不審なメールの送信が確認された。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "業務用メールアカウントへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は確認できていない"
+    }
+  ],
+  "data_types": [
+    "過去のメール内容"
+  ],
+  "related_vendor": "Microsoft（Microsoft 365）",
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/25/000000_20",
+      "type": "news",
+      "title": "西日本三菱自動車販売、9,919件の個人情報漏洩の恐れ　Microsoft 365に不正アクセス、奈良中央でもメール流出",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次資料に基づく。"
+}

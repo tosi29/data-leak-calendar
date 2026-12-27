@@ -12,13 +12,13 @@
   "occurred_on": "2026-11-15",
   "detected_on": "2026-12-11",
   "updated_on": "2026-12-24",
-  "verification": "secondary",
+  "verification": "official",
   "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
-    "category": "unauthorized_access",
+    "category": "vulnerability",
     "certainty": "confirmed",
-    "detail": "申請関連の業務システムへの第三者による不正アクセス。"
+    "detail": "委託先が構築したプログラムの脆弱性を悪用した不正アクセス。"
   },
   "impact": [
     {
@@ -35,10 +35,23 @@
     }
   ],
   "data_types": [
-    "業務データの個人情報"
+    "氏名",
+    "メールアドレス",
+    "企業名",
+    "郵便番号",
+    "住所",
+    "部署名",
+    "電話番号"
   ],
   "related_vendor": null,
   "sources": [
+    {
+      "url": "https://www.bleague.jp/news_detail/id=669331",
+      "type": "official",
+      "title": "B.LEAGUEが運用する申請関連業務システムへの不正アクセスおよび情報流出について",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    },
     {
       "url": "https://basketballking.jp/news/japan/20261224/649691.html",
       "type": "news",

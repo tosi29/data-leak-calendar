@@ -1,0 +1,48 @@
+{
+  "id": "cm-7037d6d7-2026-12-25",
+  "organization": {
+    "name": "シャープ（COCORO STORE）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで商品の届け先など最大17,269件の情報に漏えいの可能性",
+  "summary": "佐川急便の「お荷物問い合わせサービス」への不正アクセスで、2026年6月21日から9月30日に取り扱われた商品の届け先など最大17,269件の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便の「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 17269,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "対象となる可能性がある配送の件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+      "type": "official",
+      "title": "佐川急便「お荷物問い合わせサービス」への不正アクセスに伴うお客様情報流出の可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

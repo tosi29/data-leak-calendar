@@ -1,0 +1,62 @@
+{
+  "id": "cm-f9031703-2026-12-23",
+  "organization": {
+    "name": "前田建設工業",
+    "sector": "企業・団体"
+  },
+  "title": "利用するMiletosのシステムへの不正アクセスで取引先情報9,629件が取得、27,389件にも可能性",
+  "summary": "Miletosのシステムへの不正アクセスで、取引先名称・振込金額・振込日を含む9,629件が第三者に取得された。取引先名称と口座名義を含む27,389件にも閲覧・取得の可能性がある。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "利用するMiletosのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 9629,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "取得が確認された取引先の情報"
+    },
+    {
+      "count": 27389,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "閲覧・取得の可能性がある取引先の情報"
+    }
+  ],
+  "data_types": [
+    "取引先名称",
+    "振込金額",
+    "振込日",
+    "口座名義"
+  ],
+  "related_vendor": "Miletos",
+  "sources": [
+    {
+      "url": "https://rocket-boys.co.jp/security-measures-lab/maeda-construction-miletos-data-breach-9629-202612/",
+      "type": "news",
+      "title": "前田建設工業、Miletosへのサイバー攻撃で取引先情報9,629件が漏洩",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/25/000000_28",
+      "type": "news",
+      "title": "前田建設工業、Miletosへのサイバー攻撃で取引先情報9,629件が漏洩",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": "公式資料の本文は確認できず、二次資料に基づく。区分間の重複の有無は不明。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cm-0edaace6-2026-12-24",
+  "organization": {
+    "name": "カゴメ（健康直送便）",
+    "sector": "企業・団体"
+  },
+  "title": "問い合わせに使う「ChatPlus」への不正アクセスで7,843名の情報に漏えいの可能性",
+  "summary": "通信販売「健康直送便」の問い合わせに使うチャットサービス「ChatPlus」が不正アクセスを受け、7,843名の氏名・メールアドレス・電話番号・注文IDなどに漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "チャットサービス「ChatPlus」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 7843,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "チャットサービスの利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "注文ID"
+  ],
+  "related_vendor": "ChatPlus",
+  "sources": [
+    {
+      "url": "https://www.kagome.co.jp/s3-contents/notification/20261224020004.pdf",
+      "type": "official",
+      "title": "カゴメ「健康直送便」のお問い合わせチャットサービス「ChatPlus」への不正アクセスに伴う個人情報漏えいの可能性と当社の対応について",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "cm-e0f0e96c-2026-12-25",
+  "organization": {
+    "name": "ワールドフィット（BEYONDなど）",
+    "sector": "企業・団体"
+  },
+  "title": "「BEYOND」などのサイトのサーバーへの不正アクセスで問い合わせ約372,000件に漏えいの可能性",
+  "summary": "パーソナルジム「BEYOND」などのサイトを管理するサーバーが不正アクセスを受け、問い合わせや申込約372,000件とメール約92,000通に漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-18",
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Webサイトを管理するサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 372000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "問い合わせ・申し込みなどの情報（重複や迷惑メールを含む）"
+    },
+    {
+      "count": 92000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "サーバーに保存されていた電子メール"
+    }
+  ],
+  "data_types": [
+    "問い合わせ・申し込みの情報",
+    "電子メール"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://beyond-gym.com/2026/12/25/%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e6%bc%8f%e3%81%88%e3%81%84%e3%81%ae%e5%8f%af%e8%83%bd%e6%80%a7%e3%81%ab%e9%96%a2/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

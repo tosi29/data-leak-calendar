@@ -1,0 +1,54 @@
+{
+  "id": "cm-bee3e9fc-2026-12-25",
+  "organization": {
+    "name": "グランビスタ ホテル＆リゾート（グランビレッジ）",
+    "sector": "企業・団体"
+  },
+  "title": "会員システムへの不正アクセスで会員92名の情報が漏えい",
+  "summary": "会員サービス「グランビレッジ」のシステムが不正アクセスを受け、会員92名の氏名・住所・ポイント残高・利用実績などが漏えいした。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-03",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "会員システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 92,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "会員ランク",
+    "ポイント残高",
+    "利用実績"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.granvista.co.jp/news/detail/1469",
+      "type": "official",
+      "title": "会員システムへの不正アクセスに伴う個人情報漏えいについてのお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

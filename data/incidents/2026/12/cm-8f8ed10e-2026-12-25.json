@@ -1,0 +1,46 @@
+{
+  "id": "cm-8f8ed10e-2026-12-25",
+  "organization": {
+    "name": "NiX JAPAN（自治体向けクラウドサービス）",
+    "sector": "企業・団体"
+  },
+  "title": "自治体などに提供するクラウドへの不正アクセスで利用者アカウント1,973件が漏えい",
+  "summary": "自治体などに提供するクラウドサービスが不正アクセスを受け、利用者アカウントの情報1,973件が漏えいした。件数にはテスト用と重複を含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-22",
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クラウドサービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1973,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "利用者アカウント（テスト用と重複を含む）"
+    }
+  ],
+  "data_types": [
+    "利用者アカウント情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://nix-japan.co.jp/news/20261225",
+      "type": "official",
+      "title": "当社システムへの不正アクセスによる情報漏えいについて（お詫びとご報告）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

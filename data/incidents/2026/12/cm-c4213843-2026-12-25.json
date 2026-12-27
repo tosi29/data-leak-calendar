@@ -1,0 +1,48 @@
+{
+  "id": "cm-c4213843-2026-12-25",
+  "organization": {
+    "name": "BuySell Technologies（旧レクストHDグループ）",
+    "sector": "企業・団体"
+  },
+  "title": "残っていた連携用の認証情報を悪用され従業員・退職者144名の情報が漏えい",
+  "summary": "旧レクストHDグループの従業員・退職者のうち、連絡先が分からない144名分の漏えいを公表した。うち1名は口座情報や基礎年金番号などを含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-12",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "残存していたシステム連携用の認証情報の悪用。"
+  },
+  "impact": [
+    {
+      "count": 144,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "連絡先が分からない従業員・退職者"
+    }
+  ],
+  "data_types": [
+    "従業員・退職者の情報",
+    "口座情報（1名）",
+    "基礎年金番号（1名）"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://buysell-technologies.com/announcement/202612255610/",
+      "type": "official",
+      "title": "【重要】旧レクストHDグループの従業員・退職者の個人情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

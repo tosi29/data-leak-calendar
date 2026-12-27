@@ -1,0 +1,46 @@
+{
+  "id": "cm-202172bc-2026-12-25",
+  "organization": {
+    "name": "商船三井クルーズ",
+    "sector": "企業・団体"
+  },
+  "title": "クルーズの予約システムへの不正アクセスで顧客情報に漏えいの可能性",
+  "summary": "予約システムへの不正アクセスで、顧客の個人情報の一部に漏えいの可能性がある。12月20日に決済代行会社から不正な決済操作の疑いを知らされ判明した。項目と件数は調査中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "利用する予約システムへの外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は調査中"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.mitsuioceancruises.com/news/20261225.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

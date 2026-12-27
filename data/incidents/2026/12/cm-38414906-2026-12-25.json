@@ -1,0 +1,50 @@
+{
+  "id": "cm-38414906-2026-12-25",
+  "organization": {
+    "name": "第一フロンティア生命保険（マイページ）",
+    "sector": "企業・団体"
+  },
+  "title": "マイページへの不正ログインなどで73件の契約者情報が漏えい",
+  "summary": "契約者向けのマイページが12月23日から24日に不正アクセスを受け、不正ログイン3件と帳票の取得70件で、氏名・証券番号・保障内容・受取人氏名などが漏えいした。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-23",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "マイページへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 73,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "契約単位の件数（不正ログイン3件、帳票の取得70件）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "証券番号",
+    "保障内容",
+    "受取人氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.d-frontier-life.co.jp/corporate/news/detail.html?id=481",
+      "type": "official",
+      "title": "第一フロンティア生命マイページへの不正アクセスに関するお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
