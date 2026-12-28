@@ -1,0 +1,52 @@
+{
+  "id": "cm-c00336a4-2026-02-06",
+  "organization": {
+    "name": "大阪府（文書検索システム・公金支出情報）",
+    "sector": "自治体"
+  },
+  "title": "文書題名に個人の氏名が残り、検索システムと公表サイトで閲覧できる状態に",
+  "summary": "文書を検索できる「ネットみる」と公金支出情報の公表サイトに載せた文書の題名に、個人の名字や氏名が含まれていた。旅費の支出や専門職への業務依頼などに関するもの。",
+  "published_on": "2026-02-06",
+  "first_published_on": "2026-02-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2025-11-18",
+  "updated_on": "2026-02-06",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開範囲や掲載内容の確認が不十分だったための誤公開。"
+  },
+  "impact": [
+    {
+      "count": 314,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "「ネットみる」に掲載"
+    },
+    {
+      "count": 155,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "公金支出情報の公表サイトに掲載"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o070060/prs_49618.html",
+      "type": "official",
+      "title": "文書情報検索・閲覧システム及び公金支出情報の公表サイトでの個人情報の漏えいについて",
+      "published_on": "2026-02-06",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

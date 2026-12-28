@@ -1,0 +1,50 @@
+{
+  "id": "cm-1f90d809-2026-12-28",
+  "organization": {
+    "name": "奈良県（道路維持管理クラウドサービス）",
+    "sector": "自治体"
+  },
+  "title": "提供元NiX JAPANへの不正アクセスで県職員など252件の情報が漏えい",
+  "summary": "奈良・中和・宇陀の土木事務所が道路パトロールなどに使うサービスから、県職員と委託職員のログインIDや氏名などが漏えいした。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クラウドサービスを提供するNiX JAPANのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 252,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "奈良118件、中和104件、宇陀30件の合計"
+    }
+  ],
+  "data_types": [
+    "ログインID",
+    "氏名",
+    "メールアドレス",
+    "所属",
+    "役職"
+  ],
+  "related_vendor": "NiX JAPAN株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+      "type": "official",
+      "title": "奈良県道路維持管理クラウドサービスの個人情報漏えいについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

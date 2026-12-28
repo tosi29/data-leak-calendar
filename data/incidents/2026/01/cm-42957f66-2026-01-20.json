@@ -1,0 +1,61 @@
+{
+  "id": "cm-42957f66-2026-01-20",
+  "organization": {
+    "name": "ジモティー（社内開発環境）",
+    "sector": "企業・団体"
+  },
+  "title": "開発環境への不正アクセスで問い合わせ実績の情報115,674件などが外部からアクセスされる",
+  "summary": "商品カテゴリーごとの問い合わせ実績の有無を示す情報115,674件と、従業員など101名分の氏名とメールアドレスに外部からのアクセスを確認した。",
+  "published_on": "2026-01-20",
+  "first_published_on": "2025-12-05",
+  "publication_kind": "followup",
+  "occurred_on": "2025-11-26",
+  "detected_on": "2025-11-26",
+  "updated_on": "2026-01-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "自動ビルド環境で使っていた外部プログラムに混入した不正なコードによる侵入。"
+  },
+  "impact": [
+    {
+      "count": 115674,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "カテゴリー別の問い合わせ実績の有無"
+    },
+    {
+      "count": 101,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "従業員、元従業員、社外協力者"
+    }
+  ],
+  "data_types": [
+    "問い合わせ実績の有無",
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jmty.co.jp/archives/24802/news_release/",
+      "type": "official",
+      "title": "弊社利用システムへの不正アクセスに関する調査結果のご報告",
+      "published_on": "2026-01-20",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/02/05/54566.html",
+      "type": "news",
+      "title": "ジモティーの社内開発環境に不正アクセス、外部プログラムへの不正なコード混入が原因（ScanNetSecurity）",
+      "published_on": "2026-02-05",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

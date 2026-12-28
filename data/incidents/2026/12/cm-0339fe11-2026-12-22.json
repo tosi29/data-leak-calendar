@@ -1,0 +1,51 @@
+{
+  "id": "cm-0339fe11-2026-12-22",
+  "organization": {
+    "name": "茨城県（外国人向け日本語学習支援eラーニング）",
+    "sector": "自治体"
+  },
+  "title": "日本語学習ツール「Japany」への不正アクセスで県事業の利用者最大2,298名に漏えいの可能性",
+  "summary": "県の委託先・明光キャリアパートナーズが提供する学習ツールへの不正アクセスで、利用者の氏名や学習履歴などが漏えいした可能性がある。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-09",
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "日本語学習ツール「Japany」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2298,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "県事業の利用者。全国では最大30,085名"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "学習計画・学習履歴",
+    "所属",
+    "ログインID",
+    "パスワード（ハッシュ化）"
+  ],
+  "related_vendor": "明光キャリアパートナーズ",
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261222roudouseisaku.pdf",
+      "type": "official",
+      "title": "茨城県外国人向け日本語学習支援eラーニングシステムに係る個人情報漏えいの可能性について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

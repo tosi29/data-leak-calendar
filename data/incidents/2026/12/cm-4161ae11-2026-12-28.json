@@ -1,0 +1,47 @@
+{
+  "id": "cm-4161ae11-2026-12-28",
+  "organization": {
+    "name": "生駒市（災救マップ）",
+    "sector": "自治体"
+  },
+  "title": "避難所情報アプリ「災救マップ」への不正アクセスで市職員160件の情報に漏えいのおそれ",
+  "summary": "避難所情報の閲覧・報告に使う「災救マップ」の開発委託先が不正アクセスを受け、登録した市職員の情報160件が漏えいしたおそれがある。市民の登録はない。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "災害救援マップを運用する地域情報共創センターの開発委託先への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 160,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "市職員のユーザー登録（過去の登録者を含む）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "一般社団法人地域情報共創センター",
+  "sources": [
+    {
+      "url": "https://www.city.ikoma.lg.jp/0000043500.html",
+      "type": "official",
+      "title": "避難所情報閲覧・報告Webアプリへの不正アクセスに伴う職員の個人情報漏洩の恐れについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

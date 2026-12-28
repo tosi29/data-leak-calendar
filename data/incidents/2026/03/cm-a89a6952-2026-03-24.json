@@ -1,0 +1,60 @@
+{
+  "id": "cm-a89a6952-2026-03-24",
+  "organization": {
+    "name": "福島大学",
+    "sector": "教育・研究"
+  },
+  "title": "公開した報告書に教員の年齢が残り、延べ394件が閲覧できる状態に",
+  "summary": "ホームページに載せた設置計画履行状況報告書の教員名簿から年齢を削除せずに公開していた。差し替え前のファイルもサーバーに残っていた。",
+  "published_on": "2026-03-24",
+  "first_published_on": "2026-03-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-03-24",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "公開範囲や掲載内容の確認が不十分だったための誤公開。"
+  },
+  "impact": [
+    {
+      "count": 20,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "掲載中の報告書"
+    },
+    {
+      "count": 394,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "差し替え前のファイル（延べ）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "年齢"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.fukushima-u.ac.jp/news/Files/2026/03/press_260324.pdf",
+      "type": "official",
+      "title": "本学教員に係る教員情報（年齢）の取扱いに関する不備について（お詫び）",
+      "published_on": "2026-03-24",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/08/55008.html",
+      "type": "news",
+      "title": "悪用された事実は確認されておらず ～ 大学教員の「年齢」が外部から参照可能に（ScanNetSecurity）",
+      "published_on": "2026-04-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

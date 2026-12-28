@@ -1,0 +1,64 @@
+{
+  "id": "cm-5e828e24-2026-02-16",
+  "organization": {
+    "name": "ソニー・ミュージックソリューションズ（Sony Music Shop）",
+    "sector": "企業・団体"
+  },
+  "title": "会員登録画面などで他の利用者の情報が表示され、計26名の情報が閲覧された可能性",
+  "summary": "新規会員登録の入力内容が他人の画面に表示された可能性のある人が21名、外部アカウント連携の誤りで会員情報にアクセスされた人が5名と、最終の調査結果を公表した。",
+  "published_on": "2026-02-16",
+  "first_published_on": "2025-02-21",
+  "publication_kind": "followup",
+  "occurred_on": "2025-02-13",
+  "detected_on": null,
+  "updated_on": "2026-02-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "アクセス集中対策として導入したキャッシュ機能の設計と事前確認の不備。"
+  },
+  "impact": [
+    {
+      "count": 21,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "登録画面の入力内容を閲覧された可能性"
+    },
+    {
+      "count": 5,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "会員情報に別の利用者がアクセス"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "性別",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sonymusicshop.jp/m/pageShw.php?site=S&ima=2510&cd=info_news20260216",
+      "type": "official",
+      "title": "個人情報流出に関するお詫びと最終のご報告",
+      "published_on": "2026-02-16",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/03/05/54765.html",
+      "type": "news",
+      "title": "システム改修時の担当者間の作業範囲や役割分担の認識にずれ ～ Sony Music Shopサイトで個人情報が閲覧可能に（ScanNetSecurity）",
+      "published_on": "2026-03-05",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

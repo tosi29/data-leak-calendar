@@ -1,0 +1,53 @@
+{
+  "id": "cm-7b0b56af-2026-12-08",
+  "organization": {
+    "name": "大洲市（健康アプリkencom）",
+    "sector": "自治体"
+  },
+  "title": "健康アプリ「kencom」への不正アクセスで利用者の会員IDに漏えいの可能性",
+  "summary": "デジタルヘルスケア事業に使う「kencom」が不正アクセスを受けた。愛媛県の利用者の会員ID193件が不正に取得されたと報告を受けたが、市の利用者の件数は示していない。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "DeSCヘルスケアが運営する健康アプリ「kencom」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "愛媛県全体では会員ID193件。市の件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "会員ID",
+    "ギフトコード"
+  ],
+  "related_vendor": "DeSCヘルスケア株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.ozu.ehime.jp/soshiki/kenkou/76611.html",
+      "type": "official",
+      "title": "健康アプリ「kencom」への不正アクセスについて",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "summary": "愛媛県の利用者の会員ID193件が不正に取得されたと公表した。氏名や健診結果などの取得は確認されなかった。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

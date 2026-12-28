@@ -1,0 +1,47 @@
+{
+  "id": "cm-17c015fb-2026-03-18",
+  "organization": {
+    "name": "福岡市（こども未来局運営支援課）",
+    "sector": "自治体"
+  },
+  "title": "保育料の催告書を別人の住所へ送付、最大45名分の氏名と滞納額が流出",
+  "summary": "保育料の未納者へ送る催告書の送付先リストを誤った住所で作成し、別人の住所へ送付した。",
+  "published_on": "2026-03-18",
+  "first_published_on": "2026-03-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-12",
+  "detected_on": "2026-03-17",
+  "updated_on": "2026-03-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "送付先リストの作成時に住所データを誤って対応付けた。"
+  },
+  "impact": [
+    {
+      "count": 45,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "未納の保育料の金額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2025/documents/20260318kojinjohoryusyutsu.pdf",
+      "type": "official",
+      "title": "個人情報の流出について（こども未来局運営支援課）",
+      "published_on": "2026-03-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

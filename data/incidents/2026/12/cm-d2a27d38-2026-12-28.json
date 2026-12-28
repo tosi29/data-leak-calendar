@@ -1,0 +1,48 @@
+{
+  "id": "cm-d2a27d38-2026-12-28",
+  "organization": {
+    "name": "山形市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスでふるさと納税の寄附者などの情報に漏えいのおそれ",
+  "summary": "返礼品の配送を担う佐川急便が不正アクセスを受けた。2026年6月21日〜9月30日に佐川急便が扱った返礼品の送り状データに含まれる依頼主と届け先の氏名、住所、電話番号が漏えいしたおそれがある。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数と範囲は確定していない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.city.yamagata-yamagata.lg.jp/jigyosya/miryoku/furusato/1020056.html",
+      "type": "official",
+      "title": "【ふるさと納税】佐川急便株式会社に対する不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

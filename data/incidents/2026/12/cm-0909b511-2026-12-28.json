@@ -1,0 +1,53 @@
+{
+  "id": "cm-0909b511-2026-12-28",
+  "organization": {
+    "name": "奈良県（障害福祉サービス人材育成研修）",
+    "sector": "自治体"
+  },
+  "title": "研修申込の管理システムへの不正ログインで受講者1,057件の情報に漏えいの可能性",
+  "summary": "委託先が使う「ペライチ」のアカウントに不正ログインがあり、2022年度の研修受講者の情報が漏えいした可能性がある。うち2名は病歴の記載を含む。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "委託先パソナライフケアの「ペライチ」アカウントへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 1057,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となる個人情報の件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "法人・事業所名",
+    "住所",
+    "電話番号",
+    "実務経験・保有資格",
+    "病歴（2名分）"
+  ],
+  "related_vendor": "株式会社パソナライフケア／ペライチ",
+  "sources": [
+    {
+      "url": "https://www.pref.nara.lg.jp/n067/p015064.html",
+      "type": "official",
+      "title": "県の委託事業で発生した不正ログインによる個人情報漏えいについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-1d4c7ee9-2026-12-24",
+  "organization": {
+    "name": "山口県（高齢者施設等の職員向け研修）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスで県の委託研修の申込情報約600件が漏えい",
+  "summary": "委託先の介護労働安定センターが使う予約システムへの不正アクセスで、2024〜2026年度の申込情報が漏えいした可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護労働安定センターが使う予約システム「リザエン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 600,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "氏名やメールアドレスなど項目ごとの合計数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "法人・事業所名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "役職・職種"
+  ],
+  "related_vendor": "介護労働安定センター（予約システム「リザエン」・鈴与シンワート）",
+  "sources": [
+    {
+      "url": "https://www.pref.yamaguchi.lg.jp/press/375146.html",
+      "type": "official",
+      "title": "委託事業（高齢者施設等の職員向け研修）に係る不正アクセスによる情報漏えいについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

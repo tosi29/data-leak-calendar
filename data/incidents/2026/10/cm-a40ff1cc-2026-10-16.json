@@ -1,0 +1,65 @@
+{
+  "id": "cm-a40ff1cc-2026-10-16",
+  "organization": {
+    "name": "光地区消防組合（NET119緊急通報システム）",
+    "sector": "自治体"
+  },
+  "title": "アルカディアへの不正アクセスでNET119の登録者15人の情報に漏えいの可能性",
+  "summary": "NET119緊急通報システムの登録者15人の氏名、住所、電話番号などに漏えいの可能性があると公表した。12月3日の最終報では、漏えいは確認されなかったとしている。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "情報配信・緊急通報サービスを運営するアルカディアのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "NET119の登録者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "FAX番号"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.hikari.lg.jp/material/files/group/1/20261016syoubou.pdf",
+      "type": "official",
+      "title": "NET119緊急通報システムの不正アクセスに伴う情報漏洩の可能性について（光地区消防組合）",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.city.hikari.lg.jp/material/files/group/1/20261203syoubouhonnbukikakuzaimuka.pdf",
+      "type": "official",
+      "title": "NET119緊急通報システムの不正アクセスに伴う情報漏洩の可能性について（最終報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "最終報で、個人情報の漏えいは確認されなかったと公表した。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

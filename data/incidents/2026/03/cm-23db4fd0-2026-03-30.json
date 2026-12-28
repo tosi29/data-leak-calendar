@@ -1,0 +1,59 @@
+{
+  "id": "cm-23db4fd0-2026-03-30",
+  "organization": {
+    "name": "全国木材組合連合会（木材産業特定技能1号測定試験）",
+    "sector": "企業・団体"
+  },
+  "title": "ジャカルタでの試験の合格者の連絡先が現地の送出機関関係者へ流出",
+  "summary": "2月11日の試験の受験者が申請フォームに入力した情報の一部が、受付業務の従事者からインドネシアの送出機関の関係者へ提供された。",
+  "published_on": "2026-03-30",
+  "first_published_on": "2026-03-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-11",
+  "detected_on": null,
+  "updated_on": "2026-03-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "再委託先から受付業務を請け負った現地財団の従事者が、業務で知った情報を外部へ提供した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "受験番号",
+    "氏名",
+    "生年月日",
+    "性別",
+    "身分証番号",
+    "住所",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ワールディング",
+  "sources": [
+    {
+      "url": "https://zenmokuren.jp/news/42_index_detail.php",
+      "type": "official",
+      "title": "個人情報の流出に関するお詫び",
+      "published_on": "2026-03-30",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/15/55062.html",
+      "type": "news",
+      "title": "林野庁の委託事業で個人情報流出、インドネシア側の送出機関の関係者に提供（ScanNetSecurity）",
+      "published_on": "2026-04-15",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cm-816e6fcd-2026-12-04",
+  "organization": {
+    "name": "大阪府（府営深北緑地）",
+    "sector": "自治体"
+  },
+  "title": "施設運営管理システムへの不正アクセスでイベント申込者30人の情報が漏えい",
+  "summary": "深北緑地の指定管理者が使う「BIZ MANAGER」への不正アクセスで、12月開催のイベントの申込者30人の情報が漏えいした。カード情報は保有していない。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-25",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "指定管理者の構成員が運用する施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ティラノサウルスレースとピックルボール交流会の申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "住所",
+    "メールアドレス",
+    "申込に関する情報"
+  ],
+  "related_vendor": "美津濃株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o130140/prs_50777.html",
+      "type": "official",
+      "title": "個人情報漏えいのおそれについて",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o130140/prs_50778.html",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "summary": "イベント申込者30人の情報の漏えいを確認したと公表。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

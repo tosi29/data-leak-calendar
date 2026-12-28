@@ -1,0 +1,52 @@
+{
+  "id": "cm-9e75157e-2026-10-22",
+  "organization": {
+    "name": "富山県（とやま出会い応援ポータル）",
+    "sector": "自治体"
+  },
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで会員601人などの情報に漏えいのおそれ",
+  "summary": "出会い応援ポータルの利用会員と登録事業者へのメール配信で、登録情報が漏えいしたおそれがある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 601,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "利用会員"
+    },
+    {
+      "count": 681,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "登録事業者"
+    }
+  ],
+  "data_types": [
+    "会員・事業者の登録情報"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/101721/20261022press.html",
+      "type": "official",
+      "title": "とやま出会い応援ポータルのメール配信に利用するシステムへの不正アクセスに伴う情報漏洩のおそれについて",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

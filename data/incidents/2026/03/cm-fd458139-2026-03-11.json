@@ -1,0 +1,53 @@
+{
+  "id": "cm-fd458139-2026-03-11",
+  "organization": {
+    "name": "国立国会図書館（館内サービスシステム開発）",
+    "sector": "国・公的機関"
+  },
+  "title": "開発中システムへの不正アクセスを調査し、個人情報の漏えいはなかったと公表",
+  "summary": "2025年11月に公表した開発環境への不正アクセスについて、専門業者の調査で個人情報の漏えいはなかったと第3報で公表した。",
+  "published_on": "2026-03-11",
+  "first_published_on": "2025-11-11",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-03-11",
+  "verification": "official",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "開発の再委託先ソリューション・ワンのネットワークへの侵入。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "漏えいはなかった"
+    }
+  ],
+  "data_types": [
+    "利用者情報"
+  ],
+  "related_vendor": "株式会社インターネットイニシアティブ／株式会社ソリューション・ワン",
+  "sources": [
+    {
+      "url": "https://www.ndl.go.jp/news/fy2025/260311_01",
+      "type": "official",
+      "title": "2026年3月11日 開発中のシステムに対する不正アクセスの発生について（第3報）",
+      "published_on": "2026-03-11",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/03/25/54900.html",
+      "type": "news",
+      "title": "個人情報の漏えいがなかったことが判明 ～ 国立国会図書館 開発中システム 再委託先への不正アクセス（ScanNetSecurity）",
+      "published_on": "2026-03-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

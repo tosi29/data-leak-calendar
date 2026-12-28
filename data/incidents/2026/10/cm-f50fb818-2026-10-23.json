@@ -1,0 +1,51 @@
+{
+  "id": "cm-f50fb818-2026-10-23",
+  "organization": {
+    "name": "赤井川村（ふるさとチョイス）",
+    "sector": "自治体"
+  },
+  "title": "「ふるさとチョイス」への不正アクセスで寄附者などの会員情報に漏えいの可能性",
+  "summary": "ふるさと納税の受付に使う「ふるさとチョイス」が不正アクセスを受け、会員情報が外部に流出したと運営会社から報告を受けた。自治体ごとの対象者数は示していない。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「ふるさとチョイス」を運営するトラストバンクへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "運営会社全体では4,454,097件。自治体分の件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "ハッシュ化されたパスワード",
+    "寄附控除試算額"
+  ],
+  "related_vendor": "株式会社トラストバンク",
+  "sources": [
+    {
+      "url": "https://www.akaigawa.com/info/%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e7%b4%8d%e7%a8%8e%e3%83%9d%e3%83%bc%e3%82%bf%e3%83%ab%e3%82%b5%e3%82%a4%e3%83%88%e3%80%8c%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e3%83%81%e3%83%a7%e3%82%a4%e3%82%b9/",
+      "type": "official",
+      "title": "ふるさと納税ポータルサイト「ふるさとチョイス」における不正アクセス事象について – 人と自然が育む美しい村 赤井川村",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

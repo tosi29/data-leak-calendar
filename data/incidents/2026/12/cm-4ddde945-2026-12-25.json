@@ -1,0 +1,47 @@
+{
+  "id": "cm-4ddde945-2026-12-25",
+  "organization": {
+    "name": "広島市（敬老記念品贈呈事業）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで百歳の敬老記念品の届け先最大510名に漏えいの可能性",
+  "summary": "今年度に百歳を迎える人や家族など、敬老記念品の配送先の氏名と住所が漏えいした可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 510,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1054810/1055992.html",
+      "type": "official",
+      "title": "敬老記念品配送事業者に対する不正アクセスに関するお知らせについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

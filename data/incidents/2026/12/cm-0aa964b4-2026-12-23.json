@@ -1,0 +1,52 @@
+{
+  "id": "cm-0aa964b4-2026-12-23",
+  "organization": {
+    "name": "湖西市（新居小学校放課後児童クラブ）",
+    "sector": "自治体"
+  },
+  "title": "放課後児童クラブが使う「Gakken ID」への不正アクセスで利用者の情報に漏えいの可能性",
+  "summary": "新居小学校放課後児童クラブの連絡アプリ「hugmo」に使う「Gakken ID」から、利用者の氏名、住所、電話番号などが漏えいした可能性がある。件数は確認中。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "連絡アプリの運営会社が管理する「Gakken ID」のポータルサイトへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は確認中"
+    }
+  ],
+  "data_types": [
+    "Gakken ID",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社Gakken SEED",
+  "sources": [
+    {
+      "url": "https://www.city.kosai.shizuoka.jp/material/files/group/1/20261223_kyouiku.pdf",
+      "type": "official",
+      "title": "新居小学校放課後児童クラブ用連絡アプリにおける個人情報漏えいの可能性について",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

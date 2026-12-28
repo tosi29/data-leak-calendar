@@ -1,0 +1,51 @@
+{
+  "id": "cm-c3c9530e-2026-07-21",
+  "organization": {
+    "name": "大阪府四條畷保健所（結核の病状報告依頼書）",
+    "sector": "自治体"
+  },
+  "title": "結核患者1人の病状報告依頼書を名称の似た医療機関へ誤送付",
+  "summary": "患者の氏名や受診日などが記載された依頼書を、本来と異なる医療機関へ発送した。",
+  "published_on": "2026-07-21",
+  "first_published_on": "2026-07-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-23",
+  "detected_on": "2026-06-26",
+  "updated_on": "2026-07-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先や受取人の確認が不十分だったための誤送付・誤送信。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "受診内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o100030/prs_51194.html",
+      "type": "official",
+      "title": "個人情報が記載された書類の誤送付について",
+      "published_on": "2026-07-21",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

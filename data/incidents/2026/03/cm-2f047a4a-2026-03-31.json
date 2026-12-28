@@ -1,0 +1,46 @@
+{
+  "id": "cm-2f047a4a-2026-03-31",
+  "organization": {
+    "name": "沖縄県（行政不服審査の裁決書）",
+    "sector": "自治体"
+  },
+  "title": "国のデータベースに載せた裁決書で39名の個人情報が漏えい",
+  "summary": "総務省の「行政不服審査裁決・答申検索データベース」に掲載した公表用の裁決書から、個人情報が漏えいした。",
+  "published_on": "2026-03-31",
+  "first_published_on": "2026-03-31",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-01-30",
+  "updated_on": "2026-03-31",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "redaction_error",
+    "certainty": "confirmed",
+    "detail": "公表用の裁決書の加工が不十分だった。"
+  },
+  "impact": [
+    {
+      "count": 39,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "公表用裁決書に関係する人数"
+    }
+  ],
+  "data_types": [
+    "裁決書内の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/16/55074.html",
+      "type": "news",
+      "title": "「行政不服審査裁決・答申検索データベース」に掲載していた沖縄県の公表用裁決書で個人情報漏えい、特別の操作を行うことで 39 名の姓名等が閲覧できる状態に（ScanNetSecurity）",
+      "published_on": "2026-03-31",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

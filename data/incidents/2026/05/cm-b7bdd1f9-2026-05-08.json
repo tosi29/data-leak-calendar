@@ -1,0 +1,46 @@
+{
+  "id": "cm-b7bdd1f9-2026-05-08",
+  "organization": {
+    "name": "山形県（県立病院課）",
+    "sector": "自治体"
+  },
+  "title": "説明会参加者44名へのメールで全員のアドレスが見える状態に",
+  "summary": "説明会の参加者44名へのメールで、全送信先のメールアドレスが分かる状態で送信した。",
+  "published_on": "2026-05-08",
+  "first_published_on": "2026-05-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-08",
+  "detected_on": "2026-05-08",
+  "updated_on": "2026-05-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "複数の宛先を「BCC」ではなく「宛先」または「CC」に入れて送信した。"
+  },
+  "impact": [
+    {
+      "count": 44,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.yamagata.jp/550001/20260508.html",
+      "type": "official",
+      "title": "メールの誤送信について",
+      "published_on": "2026-05-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

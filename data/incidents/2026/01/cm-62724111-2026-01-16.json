@@ -1,0 +1,52 @@
+{
+  "id": "cm-62724111-2026-01-16",
+  "organization": {
+    "name": "大阪府（地域保健課・指定難病受給者証 1月公表）",
+    "sector": "自治体"
+  },
+  "title": "指定難病の受給者証1人分を別の申請者へ誤送付",
+  "summary": "委託業者が送付先を別の申請者の欄に入力し、受給者証を別人へ郵送した。",
+  "published_on": "2026-01-16",
+  "first_published_on": "2026-01-16",
+  "publication_kind": "initial",
+  "occurred_on": "2025-10-27",
+  "detected_on": "2025-10-30",
+  "updated_on": "2026-01-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先や受取人の確認が不十分だったための誤送付・誤送信。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "公費負担者番号・受給者番号",
+    "住所",
+    "氏名",
+    "生年月日",
+    "医療保険の記号番号",
+    "疾病名",
+    "自己負担上限額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o100040/prs_51173.html",
+      "type": "official",
+      "title": "個人情報が記載された書類の誤送付について",
+      "published_on": "2026-01-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

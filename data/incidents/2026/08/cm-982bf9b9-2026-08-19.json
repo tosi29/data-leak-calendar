@@ -1,0 +1,80 @@
+{
+  "id": "cm-982bf9b9-2026-08-19",
+  "organization": {
+    "name": "サカタのタネ",
+    "sector": "企業・団体"
+  },
+  "title": "2025年の不正アクセスで取引先や応募者など約5万6,700件の情報に漏えいの可能性",
+  "summary": "2025年11月に確認した不正アクセスの調査結果を公表した。取引先約4万4,000件、企画の応募者約2,500件、採用応募者約5,000件、従業員約5,000件などが対象。",
+  "published_on": "2026-08-19",
+  "first_published_on": "2025-11-17",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-08-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "リモートアクセス用の公開サーバーを起点とした不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 44000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "卸売業務の顧客・取引先"
+    },
+    {
+      "count": 2500,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "プレゼント企画などの応募者"
+    },
+    {
+      "count": 5000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "採用試験の応募者・候補者"
+    },
+    {
+      "count": 5000,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "従業員・退職者など"
+    },
+    {
+      "count": 200,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "その他の取引先"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corporate.sakataseed.co.jp/news/2026/20260819.html",
+      "type": "official",
+      "title": "当社および米国連結子会社への不正アクセス に関するご報告（最終報）",
+      "published_on": "2026-08-19",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/08/56155.html",
+      "type": "news",
+      "title": "サカタのタネへの不正アクセス、調査結果を公表（ScanNetSecurity）",
+      "published_on": "2026-09-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-5efac23b-2026-09-18",
+  "organization": {
+    "name": "モンベル（モンベル・グローバルサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "海外向けサイトへの不正アクセスで最大15名の情報に漏えいの可能性",
+  "summary": "「モンベル・グローバルサイト」が不正アクセスを受け、一部の顧客の個人情報が漏えいした可能性がある。",
+  "published_on": "2026-09-18",
+  "first_published_on": "2026-09-18",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-12",
+  "updated_on": "2026-09-18",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "海外向けサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "グローバルサイトの顧客"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/29/56332.html",
+      "type": "news",
+      "title": "モンベル・グローバルサイトに不正アクセス、最大15名分の個人情報が第三者に不正に取得された可能性（ScanNetSecurity）",
+      "published_on": "2026-09-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

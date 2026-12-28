@@ -1,0 +1,59 @@
+{
+  "id": "cm-1d866c7c-2026-10-13",
+  "organization": {
+    "name": "稲沢市（住民記録システム）",
+    "sector": "自治体"
+  },
+  "title": "住民記録のテストデータを住基ネットに誤送信し、マイナンバーカード17件が失効",
+  "summary": "システム移行のテストデータ217件が住基ネットに誤って送られた。カード17件の失効や、他市町村への通知の誤送信25件が起きた。行政機関のシステム以外への流出は確認されていない。",
+  "published_on": "2026-10-13",
+  "first_published_on": "2026-10-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "連携テストに使ったデータの削除を委託事業者が忘れ、別のテストで送信した。"
+  },
+  "impact": [
+    {
+      "count": 217,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤送信したテストデータ（重複と影響のないデータを含む）"
+    },
+    {
+      "count": 25,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "他市町村へ誤送信した通知"
+    }
+  ],
+  "data_types": [
+    "住民記録の情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.inazawa.aichi.jp/0000006084.html",
+      "type": "official",
+      "title": "システム標準化移行作業に伴うテストデータの誤送信について（お詫び）",
+      "published_on": "2026-10-13",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/17/56801.html",
+      "type": "news",
+      "title": "住民記録システム移行作業でテストデータを誤送信しマイナンバーカード失効（ScanNetSecurity）",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

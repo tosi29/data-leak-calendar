@@ -1,0 +1,68 @@
+{
+  "id": "cm-4e2b0837-2026-01-13",
+  "organization": {
+    "name": "田中屋本店（田中屋本店オンラインショップ）",
+    "sector": "企業・団体"
+  },
+  "title": "オンラインショップへの不正アクセスでカード情報677名分と顧客5,610名の情報に漏えいの可能性",
+  "summary": "2025年3月14日から9月30日までにカード決済した人のカード情報と、同年8月12日以前に登録した人の情報が漏えいした可能性がある。カードは一部で不正利用の可能性も確認された。",
+  "published_on": "2026-01-13",
+  "first_published_on": "2025-09-25",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": "2025-08-12",
+  "updated_on": "2026-01-13",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "オンラインショップへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 677,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "カード情報"
+    },
+    {
+      "count": 5610,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "その他の個人情報"
+    }
+  ],
+  "data_types": [
+    "カード名義人名",
+    "カード番号",
+    "有効期限",
+    "セキュリティコード",
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://dangoya.com/html/user_data/customerdata.pdf",
+      "type": "official",
+      "title": "弊社が運営する「田中屋本店オンラインショップ」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-01-13",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/02/02/54527.html",
+      "type": "news",
+      "title": "笹だんご「田中屋本店」に不正アクセス 677 名のカード情報が漏えい（ScanNetSecurity）",
+      "published_on": "2026-02-02",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

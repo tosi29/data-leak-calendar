@@ -1,0 +1,48 @@
+{
+  "id": "cm-69f58df8-2026-03-19",
+  "organization": {
+    "name": "大阪府東大阪子ども家庭センター（診療明細書）",
+    "sector": "自治体"
+  },
+  "title": "児童1人の診療明細書を別の児童の保護者へ手渡し",
+  "summary": "医療機関から受け取った診療明細書を、別の児童の書類とともに保護者へ渡した。",
+  "published_on": "2026-03-19",
+  "first_published_on": "2026-03-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-03-19",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先や受取人の確認が不十分だったための誤送付・誤送信。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "受診した医療機関名",
+    "診療内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o090130/prs_51103.html",
+      "type": "official",
+      "title": "個人情報等の漏えいについて",
+      "published_on": "2026-03-19",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

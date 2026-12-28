@@ -1,0 +1,46 @@
+{
+  "id": "cm-df55d50b-2026-03-19",
+  "organization": {
+    "name": "中村学園大学・短期大学部",
+    "sector": "教育・研究"
+  },
+  "title": "2025年の不正アクセスの調査を終え、個人情報が漏えいした可能性は非常に低いと公表",
+  "summary": "2025年9月のネットワーク障害の終報で、情報漏えいを示す事実は確認されず、学生や教職員の個人情報が漏えいした可能性は非常に低いとした。",
+  "published_on": "2026-03-19",
+  "first_published_on": "2025-09-26",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-03-19",
+  "verification": "secondary",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "一部の利用者のパスワードを悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "漏えいを示す事実は確認されていない"
+    }
+  ],
+  "data_types": [
+    "学生・教職員の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/01/54953.html",
+      "type": "news",
+      "title": "ユーザのパスワード悪用による不正アクセスから ActiveDirectory を含むサーバが暗号化（ScanNetSecurity）",
+      "published_on": "2026-03-19",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

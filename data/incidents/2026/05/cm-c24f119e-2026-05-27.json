@@ -1,0 +1,54 @@
+{
+  "id": "cm-c24f119e-2026-05-27",
+  "organization": {
+    "name": "プリメディカ",
+    "sector": "企業・団体"
+  },
+  "title": "メールマガジンの本文に別の顧客の名前を表示して配信",
+  "summary": "5月27日に配信したメールマガジンで、一部の顧客に別の顧客の名前（ニックネームなど）が表示された。連絡先や検査結果は含まれていない。",
+  "published_on": "2026-05-27",
+  "first_published_on": "2026-05-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-27",
+  "detected_on": null,
+  "updated_on": "2026-05-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "メール配信時のデータ連携処理の不備。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "一部の顧客"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "ニックネーム"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.premedica.co.jp/info/6906/",
+      "type": "official",
+      "title": "メール配信におけるお名前誤表示に関するお詫び",
+      "published_on": "2026-05-27",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/06/08/55442.html",
+      "type": "news",
+      "title": "メール配信で名前に誤表示 データ連携処理に不備（ScanNetSecurity）",
+      "published_on": "2026-06-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

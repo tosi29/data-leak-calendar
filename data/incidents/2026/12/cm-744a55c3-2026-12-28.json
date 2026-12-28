@@ -1,0 +1,48 @@
+{
+  "id": "cm-744a55c3-2026-12-28",
+  "organization": {
+    "name": "愛媛県（老人週間事業）",
+    "sector": "自治体"
+  },
+  "title": "配送業者への不正アクセスで百歳を迎える高齢者349人の届け先情報に漏えいの可能性",
+  "summary": "祝状などの配送を委託した事業者のWebサイトが不正アクセスを受け、届け先の情報が漏えいした可能性がある。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-30",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "配送を委託した事業者のWebサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 349,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.ehime.jp/page/167737.html",
+      "type": "official",
+      "title": "老人週間事業における個人情報の漏えいの可能性に係るお知らせ",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "県は委託した事業者の名称を記載していない。"
+}

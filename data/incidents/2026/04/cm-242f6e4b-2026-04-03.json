@@ -1,0 +1,46 @@
+{
+  "id": "cm-242f6e4b-2026-04-03",
+  "organization": {
+    "name": "長野マラソン大会組織委員会",
+    "sector": "企業・団体"
+  },
+  "title": "ボランティアへのメールを「CC」で送り、アドレスが互いに見える状態に",
+  "summary": "給水担当の競技役員が、一部のボランティアへの業務連絡を複数の宛先を「CC」に入れて送信した。",
+  "published_on": "2026-04-03",
+  "first_published_on": "2026-04-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-04-03",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "複数の宛先を「BCC」ではなく「宛先」または「CC」に入れて送信した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/17/55084.html",
+      "type": "news",
+      "title": "長野マラソン実行委員の給水担当競技役員が複数の宛先を「CC」に設定し業務連絡メール送信（ScanNetSecurity）",
+      "published_on": "2026-04-03",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

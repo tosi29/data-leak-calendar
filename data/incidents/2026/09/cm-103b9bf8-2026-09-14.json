@@ -1,0 +1,48 @@
+{
+  "id": "cm-103b9bf8-2026-09-14",
+  "organization": {
+    "name": "千代田区教育委員会（児童・家庭支援センター）",
+    "sector": "自治体"
+  },
+  "title": "就学相談資料1名分を別の区民にメールで誤送信",
+  "summary": "就学相談の様式を送る際、別の区民1名の氏名、生年月日、相談内容を含む資料を誤って送った。",
+  "published_on": "2026-09-14",
+  "first_published_on": "2026-09-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-11",
+  "detected_on": "2026-09-14",
+  "updated_on": "2026-09-14",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールに別人の資料を添付した。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "就学相談の内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.chiyoda.lg.jp/koho/kuse/koho/pressrelease/r8/r809/20260914.html",
+      "type": "official",
+      "title": "千代田区ホームページ",
+      "published_on": "2026-09-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

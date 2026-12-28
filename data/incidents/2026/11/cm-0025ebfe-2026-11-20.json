@@ -1,0 +1,51 @@
+{
+  "id": "cm-0025ebfe-2026-11-20",
+  "organization": {
+    "name": "宮崎市",
+    "sector": "自治体"
+  },
+  "title": "重度心身障がい者医療費助成の文書に別人の文書を同封",
+  "summary": "高額療養費の確認文書を送る際に別人の文書を同封し、氏名、住所、受診医療機関などが漏えいした。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-20",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "発送前に文書と宛先の確認が不十分だった。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "同封された別人の文書"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "受診医療機関",
+    "保険記号番号",
+    "障がい情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.miyazaki.miyazaki.jp/city/public_relations/press_material/420575.html",
+      "type": "official",
+      "title": "重度心身障がい者医療費助成に係る文書の誤送付について",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

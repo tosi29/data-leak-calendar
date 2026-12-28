@@ -1,0 +1,48 @@
+{
+  "id": "cm-434231b6-2026-12-09",
+  "organization": {
+    "name": "周南市教育委員会（i-FILTER@Cloud）",
+    "sector": "自治体"
+  },
+  "title": "「i-FILTER@Cloud」の運営会社への不正アクセスで児童生徒約8,900人分の情報が閲覧され得る状態に",
+  "summary": "学習者用端末のフィルタリングサービスの認証情報が不正に取得され、小中学生約8,900人分の利用ログや設定情報、中学生のメールアドレスが閲覧され得る状態だった。漏えいは確認されていない。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「i-FILTER@Cloud」を運営するデジタルアーツの認証情報の不正取得。"
+  },
+  "impact": [
+    {
+      "count": 8900,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "小中学生"
+    }
+  ],
+  "data_types": [
+    "学習用メールアドレス",
+    "利用ログ",
+    "設定情報"
+  ],
+  "related_vendor": "デジタルアーツ株式会社",
+  "sources": [
+    {
+      "url": "https://www.city.shunan.lg.jp/soshiki/58/155938.html",
+      "type": "official",
+      "title": "小中学校の学習者用端末におけるWebフィルタリングサービスへの不正アクセス事案について",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

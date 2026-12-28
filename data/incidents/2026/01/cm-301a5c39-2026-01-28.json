@@ -1,0 +1,65 @@
+{
+  "id": "cm-301a5c39-2026-01-28",
+  "organization": {
+    "name": "山元紙包装社（パッケージショップJP）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトへの不正アクセスでカード情報1,395名分と顧客3,973名の情報に漏えいの可能性",
+  "summary": "カード決済の利用者のカード情報と、メールアドレスやパスワードなどが漏えいした可能性がある。カードは一部で不正利用の可能性も確認された。",
+  "published_on": "2026-01-28",
+  "first_published_on": "2026-01-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2025-09-05",
+  "updated_on": "2026-01-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "サイトの脆弱性を突いた不正アクセスによる、ペイメントアプリケーションの改ざん。"
+  },
+  "impact": [
+    {
+      "count": 1395,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "カード情報"
+    },
+    {
+      "count": 3973,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メールアドレスなど"
+    }
+  ],
+  "data_types": [
+    "カード名義人名",
+    "カード番号",
+    "有効期限",
+    "セキュリティコード",
+    "メールアドレス",
+    "パスワード",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.package-shop.jp/upload/pdf/regarding_personal_information_leakage.pdf",
+      "type": "official",
+      "title": "弊社が運営する「パッケージショップ JP」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-01-28",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/02/16/54630.html",
+      "type": "news",
+      "title": "パッケージショップ.jp への不正アクセス、1,395名のカード情報が漏えい（ScanNetSecurity）",
+      "published_on": "2026-02-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

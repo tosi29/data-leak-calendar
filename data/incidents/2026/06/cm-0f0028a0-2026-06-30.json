@@ -1,0 +1,47 @@
+{
+  "id": "cm-0f0028a0-2026-06-30",
+  "organization": {
+    "name": "済生会宇都宮病院",
+    "sector": "医療・福祉"
+  },
+  "title": "職員が患者の氏名と住所を使い、別の医療機関の開業案内を郵送",
+  "summary": "職員が患者の氏名、住所などを利用し、別の医療機関の開業案内を患者宛てに郵送していた。",
+  "published_on": "2026-06-30",
+  "first_published_on": "2026-06-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-06-30",
+  "verification": "secondary",
+  "leak_status": "improper_sharing",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "職員が患者の氏名と住所を業務外に利用した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象患者数を確認できていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/07/21/55740.html",
+      "type": "news",
+      "title": "患者の氏名・住所情報を利用し別の医療機関の開業案内を郵送（ScanNetSecurity）",
+      "published_on": "2026-06-30",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

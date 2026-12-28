@@ -1,0 +1,46 @@
+{
+  "id": "cm-e32850b3-2026-06-30",
+  "organization": {
+    "name": "大阪府四條畷保健所（感染症情報のメール）",
+    "sector": "自治体"
+  },
+  "title": "感染症情報の送信で関係機関37件のメールアドレスが互いに見える状態に",
+  "summary": "病院や医師会などへのメールを、アドレスを「宛先」欄に入れて一斉送信した。個人を識別できるアドレスは15件。",
+  "published_on": "2026-06-30",
+  "first_published_on": "2026-06-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-04",
+  "detected_on": "2026-06-04",
+  "updated_on": "2026-06-30",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "複数の宛先を「BCC」ではなく「宛先」または「CC」に入れて送信した。"
+  },
+  "impact": [
+    {
+      "count": 37,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "関係機関のアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o100030/prs_51186.html",
+      "type": "official",
+      "title": "個人情報（電子メールアドレス）の流出について",
+      "published_on": "2026-06-30",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

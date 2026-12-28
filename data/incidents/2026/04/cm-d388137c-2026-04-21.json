@@ -1,0 +1,52 @@
+{
+  "id": "cm-d388137c-2026-04-21",
+  "organization": {
+    "name": "伊丹市（介護保険課）",
+    "sector": "自治体"
+  },
+  "title": "事業所138か所へのメールに法人の応募書類を誤添付し、個人情報10件が漏えい",
+  "summary": "介護事業所138か所に送ったメールに、ある法人の応募書類を誤って添付した。代表者、担当者、従業員などの個人情報10件が含まれていた。",
+  "published_on": "2026-04-21",
+  "first_published_on": "2026-04-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-10",
+  "detected_on": null,
+  "updated_on": "2026-04-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "ファイル名の確認が不十分で、別の圧縮ファイルを添付した。"
+  },
+  "impact": [
+    {
+      "count": 10,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となる個人情報の件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "電話番号",
+    "メールアドレス",
+    "経歴",
+    "納税状況"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.itami.lg.jp/material/files/group/5/20260421press01.pdf",
+      "type": "official",
+      "title": "個人情報の漏洩について（介護保険課）",
+      "published_on": "2026-04-21",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

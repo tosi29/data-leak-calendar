@@ -1,0 +1,52 @@
+{
+  "id": "cm-0c4f0e14-2026-12-25",
+  "organization": {
+    "name": "茨城県立こども病院",
+    "sector": "医療・福祉"
+  },
+  "title": "患者1人の紹介状の返書を別の医療機関へ誤送付",
+  "summary": "医事業務の委託業者が、紹介元へ送る紹介状の返書1件を別の医療機関へ送付した。書類は回収済み。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先や受取人の確認が不十分だったための誤送付・誤送信。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "年齢",
+    "性別",
+    "住所",
+    "電話番号",
+    "疑い病名"
+  ],
+  "related_vendor": "ニチイ学館",
+  "sources": [
+    {
+      "url": "https://www.pref.ibaraki.jp/somu/hodo/hodo/pressrelease/hodohappyoushiryou/2203/documents/261225keieikanri.pdf",
+      "type": "official",
+      "title": "県立こども病院における個人情報の漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

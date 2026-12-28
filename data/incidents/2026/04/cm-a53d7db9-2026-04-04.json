@@ -1,0 +1,46 @@
+{
+  "id": "cm-a53d7db9-2026-04-04",
+  "organization": {
+    "name": "武蔵野徳洲会病院",
+    "sector": "医療・福祉"
+  },
+  "title": "職員がSNSに投稿した動画に患者の個人情報",
+  "summary": "職員がSNSに投稿した動画の中に、患者の個人情報が含まれていた。",
+  "published_on": "2026-04-04",
+  "first_published_on": "2026-04-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-04-04",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "職員が患者の情報を含む動画をSNSに投稿した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "患者の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/22/55114.html",
+      "type": "news",
+      "title": "蔵野徳洲会病院 職員、患者の個人情報が含まれる動画を SNS に投稿（ScanNetSecurity）",
+      "published_on": "2026-04-04",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

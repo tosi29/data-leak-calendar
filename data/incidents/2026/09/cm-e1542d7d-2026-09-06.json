@@ -1,0 +1,56 @@
+{
+  "id": "cm-e1542d7d-2026-09-06",
+  "organization": {
+    "name": "WEVERSE JAPAN（Weverse Shop）",
+    "sector": "企業・団体"
+  },
+  "title": "Weverseの脆弱性で422,584アカウントの内部識別情報と購入情報が流出",
+  "summary": "韓国インターネット振興院からの連絡で判明した。利用者の内部識別番号、決済手段、購入金額などが流出した。氏名や連絡先は含まないとしている。",
+  "published_on": "2026-09-06",
+  "first_published_on": "2026-09-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-03",
+  "updated_on": "2026-09-06",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "決済情報を処理するAPIのアクセス制御の脆弱性。"
+  },
+  "impact": [
+    {
+      "count": 422584,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "アカウントID単位"
+    }
+  ],
+  "data_types": [
+    "内部識別情報",
+    "決済手段",
+    "購入金額",
+    "購入日時"
+  ],
+  "related_vendor": "Weverse Company",
+  "sources": [
+    {
+      "url": "https://shop.weverse.io/ja/shop/JPY/artists/0/notices/14265",
+      "type": "official",
+      "title": "Weverseをご利用のお客様へ（重要なお知らせ）",
+      "published_on": "2026-09-06",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/14/56219.html",
+      "type": "news",
+      "title": "Weverseサービスにセキュリティ脆弱性、韓国インターネット振興院から連絡（ScanNetSecurity）",
+      "published_on": "2026-09-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

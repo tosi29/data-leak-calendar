@@ -1,0 +1,56 @@
+{
+  "id": "cm-7e8e8b4e-2026-01-16",
+  "organization": {
+    "name": "藤田観光（ホテルグレイスリー浅草）",
+    "sector": "企業・団体"
+  },
+  "title": "海外予約サイトへの不正ログインで宿泊予約者の氏名や電話番号などが漏えい",
+  "summary": "2024年11月19日から2025年11月20日に海外オンライン予約サイトから予約した人の情報が漏えいした、またはそのおそれがある。住所、メールアドレス、カード情報の漏えいはなかった。",
+  "published_on": "2026-01-16",
+  "first_published_on": "2025-11-25",
+  "publication_kind": "followup",
+  "occurred_on": "2025-11-21",
+  "detected_on": "2025-11-21",
+  "updated_on": "2026-01-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "海外オンライン予約サイトへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "国籍",
+    "予約関連情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://whg-hotels.jp/wp/wp-content/uploads/2026/01/20260116_notice.pdf",
+      "type": "official",
+      "title": "【お詫びとお知らせ】お客さま情報の漏えいに関しまして",
+      "published_on": "2026-01-16",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/02/03/54539.html",
+      "type": "news",
+      "title": "ホテルグレイスリー浅草が利用する一部の海外オンライン予約サイトへ不正アクセス、予約情報漏えい（ScanNetSecurity）",
+      "published_on": "2026-02-03",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

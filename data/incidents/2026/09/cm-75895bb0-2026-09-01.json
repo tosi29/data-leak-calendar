@@ -1,0 +1,57 @@
+{
+  "id": "cm-75895bb0-2026-09-01",
+  "organization": {
+    "name": "千葉県（生命のにぎわい調査団）",
+    "sector": "自治体"
+  },
+  "title": "生物多様性センターのサイトへの不正アクセスで団員1,963名の情報への影響を調査",
+  "summary": "「生命のにぎわい調査団」のページに不正な画面が差し込まれた。サーバーには団員1,963名の登録情報があり、約1,500名は氏名のみ。漏えいは確認されていない。",
+  "published_on": "2026-09-01",
+  "first_published_on": "2026-09-01",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-27",
+  "detected_on": "2026-08-27",
+  "updated_on": "2026-09-01",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ホームページへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1963,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "サーバーに登録情報のある団員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "所属団体"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.chiba.lg.jp/shizen/press/2026/260901hompageerror.html",
+      "type": "official",
+      "title": "生物多様性センターホームページへの不正アクセスについて",
+      "published_on": "2026-09-01",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/24/56289.html",
+      "type": "news",
+      "title": "千葉県運営の「生命のにぎわい調査団」ページに不正アクセス、千葉県警からの連絡で発覚（ScanNetSecurity）",
+      "published_on": "2026-09-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

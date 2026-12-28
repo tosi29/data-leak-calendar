@@ -1,0 +1,55 @@
+{
+  "id": "cm-50b94b7d-2026-10-20",
+  "organization": {
+    "name": "秩父別町（外部サービス）",
+    "sector": "自治体"
+  },
+  "title": "防災無線メールなど町が使う外部サービスへの不正アクセスで住民の情報に漏えいの可能性",
+  "summary": "日本郵便の「JP Business ToolBox」にある世帯主の氏名・住所と、アルカディアの防災無線メールの登録情報が漏えいした可能性がある。10月20日に「ふるさとチョイス」を追加したが、町の寄附者情報の漏えいはなかった。",
+  "published_on": "2026-10-20",
+  "first_published_on": null,
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "情報配信・緊急通報サービスを運営するアルカディアのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "居住エリア"
+  ],
+  "related_vendor": "株式会社アルカディア／日本郵便株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=town&content=660",
+      "type": "official",
+      "title": "町が利用する外部サービスにおける不正アクセス等について",
+      "published_on": "2026-10-20",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-16",
+      "summary": "「ふるさとチョイス」について、町の寄附者情報の漏えいはなかったと追記した。",
+      "source_index": 0
+    }
+  ],
+  "notes": "初回の掲載日は確認できず、本文の追加日を公表日とした。"
+}

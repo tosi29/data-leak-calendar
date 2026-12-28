@@ -1,0 +1,70 @@
+{
+  "id": "cm-c27a3a19-2026-10-14",
+  "organization": {
+    "name": "逗子市（防災・防犯情報サービス）",
+    "sector": "自治体"
+  },
+  "title": "配信委託先アルカディアへの不正アクセスでメール登録者19,378人などの情報に漏えいの可能性",
+  "summary": "防災・防犯情報サービスのメール登録者19,378人、電話登録者82人、FAX登録者19人のほか、職員参集システムに登録した市職員392人の情報が漏えいした可能性がある。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "情報配信・緊急通報サービスを運営するアルカディアのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 19378,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "メール配信登録者"
+    },
+    {
+      "count": 82,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "電話配信登録者"
+    },
+    {
+      "count": 19,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "FAX配信登録者"
+    },
+    {
+      "count": 392,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "職員参集・安否確認システムの市職員"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "性別",
+    "字・丁目",
+    "氏名",
+    "電話番号",
+    "FAX番号",
+    "所属名"
+  ],
+  "related_vendor": "株式会社アルカディア",
+  "sources": [
+    {
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/014/083/press-50.pdf",
+      "type": "official",
+      "title": "防災・防犯情報サービス委託事業者への不正アクセスについて",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

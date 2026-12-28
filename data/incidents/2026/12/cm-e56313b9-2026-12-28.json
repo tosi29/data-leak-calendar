@@ -1,0 +1,46 @@
+{
+  "id": "cm-e56313b9-2026-12-28",
+  "organization": {
+    "name": "流山市（プレおやこクラス）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで「プレおやこクラス」申込者の情報が流出",
+  "summary": "「アットリンク」から「プレおやこクラス」に申し込んだ人の情報が流出した。Googleフォームで申し込んだ人は対象外。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メドレーの予約システム「アットリンク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "申込者情報"
+  ],
+  "related_vendor": "株式会社メドレー",
+  "sources": [
+    {
+      "url": "https://www.city.nagareyama.chiba.jp/life/1000642/1000646/1056568.html",
+      "type": "official",
+      "title": "医療機関業務支援システム「@link ® 」における個人情報流出について",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

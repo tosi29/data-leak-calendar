@@ -1,0 +1,46 @@
+{
+  "id": "cm-ce9dea81-2026-03-13",
+  "organization": {
+    "name": "美濃加茂市（国民健康保険）",
+    "sector": "自治体"
+  },
+  "title": "医療費通知ハガキを5世帯に誤送付",
+  "summary": "複数枚になる世帯の医療費通知を封筒にまとめる際、宛名と違うハガキを入れた。5世帯に誤って届いた。",
+  "published_on": "2026-03-13",
+  "first_published_on": "2026-03-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-27",
+  "detected_on": "2026-03-03",
+  "updated_on": "2026-03-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "複数枚のハガキを封筒にまとめる際に宛名と異なるものを入れた。"
+  },
+  "impact": [
+    {
+      "count": 5,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "誤送付した世帯数"
+    }
+  ],
+  "data_types": [
+    "医療機関の受診履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/20157.pdf",
+      "type": "official",
+      "title": "国民健康保険医療費通知ハガキの誤送付について",
+      "published_on": "2026-03-13",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

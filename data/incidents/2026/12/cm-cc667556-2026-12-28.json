@@ -1,0 +1,50 @@
+{
+  "id": "cm-cc667556-2026-12-28",
+  "organization": {
+    "name": "東京都（PCR検査等の精度管理支援事業）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスで医療機関など約220件の担当者名に漏えいの可能性",
+  "summary": "精度管理支援事業の試料の配送先情報が対象に含まれると12月25日に連絡を受けた。医療機関971機関と検査機器メーカー15社への配送に関する担当者名約220件で、1件は管理者の自宅住所を含む。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 220,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "配送に関する担当者名"
+    }
+  ],
+  "data_types": [
+    "担当者名",
+    "医療機関名",
+    "部署名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801",
+      "type": "official",
+      "title": "佐川急便株式会社への不正アクセスによる個人情報流出の可能性について",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

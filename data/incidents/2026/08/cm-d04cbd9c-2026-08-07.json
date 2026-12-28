@@ -1,0 +1,54 @@
+{
+  "id": "cm-d04cbd9c-2026-08-07",
+  "organization": {
+    "name": "医薬品医療機器総合機構（PMDA）",
+    "sector": "国・公的機関"
+  },
+  "title": "企業担当者など286人分の情報を含む可能性のあるUSBメモリを紛失",
+  "summary": "職員が業務で使っていたUSBメモリを紛失した。学会講演の参照資料に、企業と機構の担当者286人分の所属と氏名、非開示情報が含まれていた可能性がある。",
+  "published_on": "2026-08-07",
+  "first_published_on": "2026-08-07",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-04-16",
+  "updated_on": "2026-08-07",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "業務で使っていたUSBメモリの所在が分からなくなった。"
+  },
+  "impact": [
+    {
+      "count": 286,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "企業および機構の担当者など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pmda.go.jp/about-pmda/news-release/0097.pdf",
+      "type": "official",
+      "title": "USBメモリの紛失に関する公表資料（表題未確認）",
+      "published_on": "2026-08-07",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/01/56088.html",
+      "type": "news",
+      "title": "独立行政法人医薬品医療機器総合機構で使用していたUSBメモリが紛失、今後は使用禁止に（ScanNetSecurity）",
+      "published_on": "2026-09-01",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

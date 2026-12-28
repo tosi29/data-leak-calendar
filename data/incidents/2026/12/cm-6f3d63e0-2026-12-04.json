@@ -1,0 +1,48 @@
+{
+  "id": "cm-6f3d63e0-2026-12-04",
+  "organization": {
+    "name": "江南市（古知野西保育園「ルクミー」）",
+    "sector": "自治体"
+  },
+  "title": "保育アプリ「ルクミー」が使う「KARTE」への不正アクセスで保護者の情報に漏えいの可能性",
+  "summary": "指定管理者が運営する古知野西保育園と一部の民間保育施設で使う「ルクミー」から、保護者の氏名とメールアドレス、子どもの生年月日などが漏えいした可能性があると報告を受けた。",
+  "published_on": "2026-12-04",
+  "first_published_on": "2026-12-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-13",
+  "detected_on": null,
+  "updated_on": "2026-12-04",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "マーケティング支援ツール「KARTE」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "子どもの生年月日"
+  ],
+  "related_vendor": "ユニファ株式会社／株式会社プレイド",
+  "sources": [
+    {
+      "url": "https://www.city.konan.lg.jp/kurashi/1009685/1011199/1003366/1020187.html",
+      "type": "official",
+      "title": "保育ICTサービス「ルクミー」への不正アクセスに関するお知らせ",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

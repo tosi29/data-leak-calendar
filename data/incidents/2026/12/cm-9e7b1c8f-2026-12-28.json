@@ -1,0 +1,53 @@
+{
+  "id": "cm-9e7b1c8f-2026-12-28",
+  "organization": {
+    "name": "日野町（滋賀県・ぐるりん日野ナビ）",
+    "sector": "自治体"
+  },
+  "title": "町のアプリ「ぐるりん日野ナビ」から利用者の情報を含むファイルが不正にダウンロードされた形跡",
+  "summary": "町内周遊アプリの利用者の情報を含むファイルが、外部から不正にダウンロードされた形跡が見つかった。氏名、住所、電話番号、アプリの利用記録などが漏えいした可能性がある。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-08",
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "運用を委託するエッグの調査で判明した、個人情報を含むファイルの不正なダウンロード。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "ニックネーム",
+    "性別",
+    "年代",
+    "アプリの利用記録"
+  ],
+  "related_vendor": "株式会社エッグ",
+  "sources": [
+    {
+      "url": "https://www.town.shiga-hino.lg.jp/0000009138.html",
+      "type": "official",
+      "title": "【重要】町内周遊促進アプリ「ぐるりん日野ナビ」における個人情報漏洩の可能性について",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

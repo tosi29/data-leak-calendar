@@ -1,0 +1,53 @@
+{
+  "id": "cm-335f624c-2026-12-25",
+  "organization": {
+    "name": "立川市（コンサート申込）",
+    "sector": "自治体"
+  },
+  "title": "電子チケット「teket」への不正アクセスで公演申込者の情報845件が漏えい",
+  "summary": "市が主催した2公演の申込者について、2024年9月の公演の氏名183件と、2025年9月の公演の氏名・メールアドレス662件が漏えいした。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電子チケットサービス「teket」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 183,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2024年9月26日の公演（氏名）"
+    },
+    {
+      "count": 662,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "2025年9月20日の公演（氏名、メールアドレス）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社teket",
+  "sources": [
+    {
+      "url": "https://www.city.tachikawa.lg.jp/kanko/bunka/1003079/1003105/1029000.html",
+      "type": "official",
+      "title": "市が利用した電子チケット販売・管理サービス「teket（テケト）」への不正アクセスに伴う情報漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

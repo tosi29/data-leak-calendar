@@ -1,0 +1,46 @@
+{
+  "id": "cm-b615a643-2026-12-28",
+  "organization": {
+    "name": "あま市民病院",
+    "sector": "医療・福祉"
+  },
+  "title": "病院のネットワークへの不正アクセスで患者情報への影響を調査",
+  "summary": "保守回線から第三者が接続し、設定情報を取得した記録を確認した。患者情報が漏えいした形跡や、電子カルテなどの区画に入られた形跡は確認されていない。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-25",
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ネットワーク機器の保守回線からの第三者による不正な接続。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "患者情報の漏えいの形跡は確認されていない"
+    }
+  ],
+  "data_types": [
+    "患者情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.ama.aichi.jp/kurashi/health/1006011/1012187.html",
+      "type": "official",
+      "title": "あま市民病院ネットワークへの不正アクセスについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

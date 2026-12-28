@@ -1,0 +1,46 @@
+{
+  "id": "cm-933f19e4-2026-12-15",
+  "organization": {
+    "name": "楢葉町（kencom）",
+    "sector": "自治体"
+  },
+  "title": "健康アプリ「kencom」への不正アクセスで町の利用者の会員IDは対象に含まれず",
+  "summary": "不正に取得された会員IDの中に、これまでの調査の範囲で町の利用者のものは含まれていなかったと報告を受けた。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "DeSCヘルスケアが運営する健康アプリ「kencom」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "町の利用者の会員IDは含まれていなかった"
+    }
+  ],
+  "data_types": [
+    "会員ID"
+  ],
+  "related_vendor": "DeSCヘルスケア株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.naraha.lg.jp//010117.html",
+      "type": "official",
+      "title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスについて（続報）",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

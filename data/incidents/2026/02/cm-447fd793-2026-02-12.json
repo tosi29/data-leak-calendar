@@ -1,0 +1,54 @@
+{
+  "id": "cm-447fd793-2026-02-12",
+  "organization": {
+    "name": "第一生命ホールディングス（保険代理店への出向者）",
+    "sector": "金融"
+  },
+  "title": "保険代理店28社の内部情報1,155件を出向者64名が無断で取得、顧客情報も確認",
+  "summary": "第一生命、第一フロンティア生命、ネオファースト生命の出向者が、代理店の営業実績や研修資料などを無断で取得していた。取得した情報の中に顧客情報も確認された。",
+  "published_on": "2026-02-12",
+  "first_published_on": "2026-02-12",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-02-12",
+  "verification": "official",
+  "leak_status": "improper_sharing",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "保険代理店への出向者が、代理店の了承を得ずに内部情報を取得した。"
+  },
+  "impact": [
+    {
+      "count": 1155,
+      "unit": "documents",
+      "qualifier": "exact",
+      "description": "無断で取得した情報の件数。顧客情報の件数は記載がない"
+    }
+  ],
+  "data_types": [
+    "代理店の営業情報",
+    "顧客情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.dai-ichi-life-hd.com/newsroom/newsrelease/2025/pdf/index_059.pdf",
+      "type": "official",
+      "title": "保険代理店への出向者からの不適切な情報取得について",
+      "published_on": "2026-02-12",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/03/04/54753.html",
+      "type": "news",
+      "title": "第一生命グループ 保険代理店 28 社から出向者 64 名が不適切な情報取得（ScanNetSecurity）",
+      "published_on": "2026-03-04",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

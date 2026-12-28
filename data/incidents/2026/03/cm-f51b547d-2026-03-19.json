@@ -1,0 +1,46 @@
+{
+  "id": "cm-f51b547d-2026-03-19",
+  "organization": {
+    "name": "福岡教育大学",
+    "sector": "教育・研究"
+  },
+  "title": "Googleグループの権限設定の不備で142名の情報が学内から閲覧できる状態に",
+  "summary": "大学のアカウントを持つ教職員、学生、附属学校の児童・生徒が、特定の操作をするとグループ内の情報を閲覧できる状態だった。",
+  "published_on": "2026-03-19",
+  "first_published_on": "2026-03-19",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-01-22",
+  "updated_on": "2026-03-19",
+  "verification": "secondary",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "教員が使う「Googleグループ」のアクセス権限の設定不備。"
+  },
+  "impact": [
+    {
+      "count": 142,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "グループ内の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/04/01/54956.html",
+      "type": "news",
+      "title": "福岡教育大学で Google グループのアクセス権限設定不備、計 142 名の個人情報が閲覧可能な状態に（ScanNetSecurity）",
+      "published_on": "2026-03-19",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

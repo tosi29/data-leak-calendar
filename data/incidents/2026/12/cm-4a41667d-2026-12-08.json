@@ -1,0 +1,71 @@
+{
+  "id": "cm-4a41667d-2026-12-08",
+  "organization": {
+    "name": "川俣町（かわまた健康ポイント事業）",
+    "sector": "自治体"
+  },
+  "title": "健康アプリ「kencom」への不正アクセスで影響を調査、町の事業に関する漏えいはなし",
+  "summary": "健康ポイント事業に使う「kencom」が不正アクセスを受けた。12月14日に町の利用者の会員ID数件が該当すると公表したが、17日に町の事業に関係する情報はなかったと訂正した。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "DeSCヘルスケアが運営する健康アプリ「kencom」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "町の事業に関係する情報の漏えいはなかった"
+    }
+  ],
+  "data_types": [
+    "会員ID"
+  ],
+  "related_vendor": "DeSCヘルスケア株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.kawamata.lg.jp/site/kosodate-iryo/kencom.html",
+      "type": "official",
+      "title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスとサービスの一時停止について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.town.kawamata.lg.jp/site/kosodate-iryo/kencomzokuhou.html",
+      "type": "official",
+      "title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスについて（続報）",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.town.kawamata.lg.jp/site/kosodate-iryo/kencomzokuzoku.html",
+      "type": "official",
+      "title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスについて（続々報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "summary": "町の利用者の会員ID数件が、ギフトコードと紐づいた状態で不正に取得されたと公表した。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "再調査の結果、不正に取得された情報に町の事業に関係するものはなかったと公表した。",
+      "source_index": 2
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-562c3646-2026-02-13",
+  "organization": {
+    "name": "共栄火災海上保険（奈良ダイハツ）",
+    "sector": "金融"
+  },
+  "title": "代理店に出向していた他社の社員が保険契約情報を出向元へ漏えい",
+  "summary": "2020年1月に、代理店の奈良ダイハツで契約した保険契約情報の一部が、出向元の損害保険会社へメールで送られていた。",
+  "published_on": "2026-02-13",
+  "first_published_on": "2026-02-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-02-13",
+  "verification": "secondary",
+  "leak_status": "improper_sharing",
+  "incident_type": "improper_handling",
+  "cause": {
+    "category": "improper_sharing",
+    "certainty": "confirmed",
+    "detail": "代理店へ出向していた他の損害保険会社の社員が、出向元へ顧客情報をメールで送付した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "証券番号",
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "車の登録番号"
+  ],
+  "related_vendor": "奈良ダイハツ株式会社",
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/03/03/54741.html",
+      "type": "news",
+      "title": "他の保険会社からの出向者、共栄火災海上保険の顧客情報を出向元にメール送信（ScanNetSecurity）",
+      "published_on": "2026-02-13",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

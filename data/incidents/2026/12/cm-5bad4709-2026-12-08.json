@@ -1,0 +1,46 @@
+{
+  "id": "cm-5bad4709-2026-12-08",
+  "organization": {
+    "name": "西宮市消防局（職員情報伝達メールシステム）",
+    "sector": "自治体"
+  },
+  "title": "情報伝達システムへの不正アクセスで消防職員・消防団員の情報に漏えいの可能性",
+  "summary": "消防職員と消防団員への情報伝達に使うシステムの運営事業者が不正アクセスを受けた。漏えいの可能性は残るが、社外へ持ち出された痕跡は確認されなかったとの調査結果を公表した。",
+  "published_on": "2026-12-08",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "情報配信・緊急通報サービスを運営するアルカディアのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "登録者情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nishi.or.jp/kurashi/anshin/shobokyoku/keibo/shobo/huseiakusesu.html",
+      "type": "official",
+      "title": "職員情報伝達メールシステムへの不正アクセスに伴う調査結果について",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "事業者名は公表文に記載がない。"
+}

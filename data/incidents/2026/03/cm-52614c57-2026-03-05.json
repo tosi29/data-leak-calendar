@@ -1,0 +1,48 @@
+{
+  "id": "cm-52614c57-2026-03-05",
+  "organization": {
+    "name": "郡山市（公有資産マネジメント課）",
+    "sector": "自治体"
+  },
+  "title": "地権者と代理人の氏名、土地代金を含むメールを誤ったアドレスに送信",
+  "summary": "土地契約の代理人宛てのメールを誤ったアドレスに送った。地権者と代理人の氏名、土地代金、入金予定日を含み、削除の確認はとれていない。",
+  "published_on": "2026-03-05",
+  "first_published_on": "2026-03-05",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-18",
+  "detected_on": "2026-03-03",
+  "updated_on": "2026-03-05",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "メールアドレスを手入力した際に誤った。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "地権者と代理人の情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "土地代金",
+    "入金予定日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117936.pdf",
+      "type": "official",
+      "title": "電子メールの誤送信について",
+      "published_on": "2026-03-05",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

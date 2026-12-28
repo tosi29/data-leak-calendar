@@ -1,0 +1,51 @@
+{
+  "id": "cm-27dff8d1-2026-07-01",
+  "organization": {
+    "name": "大阪府こころの健康総合センター（7月1日公表・受給者1人）",
+    "sector": "自治体"
+  },
+  "title": "自立支援医療の受給者証など1人分を別の医療機関へ誤送付",
+  "summary": "変更申請を認定した際に、委託業者が名称の似た医療機関を誤って入力し、2月と3月に別の医療機関へ受給者証などを送付した。",
+  "published_on": "2026-07-01",
+  "first_published_on": "2026-07-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-07-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "宛先や受取人の確認が不十分だったための誤送付・誤送信。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "受給者番号",
+    "指定医療機関名",
+    "医療保険の記号番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o100220/prs_50769.html",
+      "type": "official",
+      "title": "個人情報が記載された書類の誤送付について",
+      "published_on": "2026-07-01",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

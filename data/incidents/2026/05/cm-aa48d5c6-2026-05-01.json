@@ -1,0 +1,46 @@
+{
+  "id": "cm-aa48d5c6-2026-05-01",
+  "organization": {
+    "name": "東邦大学医療センター大森病院／エムシー",
+    "sector": "医療・福祉"
+  },
+  "title": "患者情報が残るペースメーカー診断機器を委託先が紛失",
+  "summary": "業務を委託する医療機器取扱業者エムシーが、ペースメーカーの診断用機器を紛失した。機器には患者の個人情報が保存されており、操作方法を知る第三者に見られる可能性がある。",
+  "published_on": "2026-05-01",
+  "first_published_on": "2026-05-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-05-01",
+  "verification": "secondary",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "医療機器取扱業者が管理する機器を紛失した。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象患者数を確認できていない"
+    }
+  ],
+  "data_types": [
+    "患者の個人情報"
+  ],
+  "related_vendor": "株式会社エムシー",
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/05/20/55309.html",
+      "type": "news",
+      "title": "東邦大学医療センター大森病院の業務委託先がペースメーカープログラマを紛失、個人情報が不正に閲覧される可能性が否定できない状況（ScanNetSecurity）",
+      "published_on": "2026-05-01",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cm-17072537-2026-09-08",
+  "organization": {
+    "name": "京都パープルサンガ",
+    "sector": "企業・団体"
+  },
+  "title": "ファンクラブ会員15,612人の情報を取引先へのメールに誤添付",
+  "summary": "取引先の担当者へのメールに、会員の氏名、住所、連絡先、生年月日などを載せたファイルを添付した。受信した11名のうち2名が開いた。",
+  "published_on": "2026-09-08",
+  "first_published_on": "2026-09-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-02",
+  "detected_on": null,
+  "updated_on": "2026-09-08",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "取引先へのメールに会員情報のファイルを誤って添付した。"
+  },
+  "impact": [
+    {
+      "count": 15612,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ファンクラブ会員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "メールアドレス",
+    "電話番号",
+    "生年月日",
+    "性別",
+    "会員情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sanga-fc.jp/news/detail/21401",
+      "type": "official",
+      "title": "ファンクラブ会員情報誤送信による個人情報の漏えいについて",
+      "published_on": "2026-09-08",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/25/56301.html",
+      "type": "news",
+      "title": "京都パープルサンガでメール誤送信、ファンクラブ会員情報1万5,612件が漏えい（ScanNetSecurity）",
+      "published_on": "2026-09-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

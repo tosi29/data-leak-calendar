@@ -1,0 +1,46 @@
+{
+  "id": "cm-dc193e1f-2026-11-25",
+  "organization": {
+    "name": "寒川町（さむかわPay）",
+    "sector": "自治体"
+  },
+  "title": "「さむかわPay」のメール配信サービスへの不正アクセスでメールアドレス8,015件が漏えい",
+  "summary": "寒川町商工会が運営する「さむかわPay」の利用者と加盟店のメールアドレス8,015件が、アララのメール配信サービスから漏えいした。",
+  "published_on": "2026-11-25",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-11-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アララのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8015,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "利用者と加盟店のメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.town.samukawa.kanagawa.jp/material/files/group/1/20261125_pressrelease.pdf",
+      "type": "official",
+      "title": "さむかわPay外部メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

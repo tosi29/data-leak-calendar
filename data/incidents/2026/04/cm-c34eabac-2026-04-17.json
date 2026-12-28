@@ -1,0 +1,46 @@
+{
+  "id": "cm-c34eabac-2026-04-17",
+  "organization": {
+    "name": "九電不動産",
+    "sector": "企業・団体"
+  },
+  "title": "住宅事業の再委託先の日本テレネットへの攻撃で顧客情報に漏えいの可能性",
+  "summary": "住宅事業の委託先ハウスプラス住宅保証が業務を再委託する日本テレネットがランサムウェア攻撃を受け、顧客の情報が漏えいした可能性がある。",
+  "published_on": "2026-04-17",
+  "first_published_on": "2026-04-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-04-14",
+  "updated_on": "2026-04-17",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "委託先ハウスプラス住宅保証の再委託先、日本テレネットへのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数を確認できていない"
+    }
+  ],
+  "data_types": [
+    "顧客情報"
+  ],
+  "related_vendor": "ハウスプラス住宅保証株式会社／日本テレネット株式会社",
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/05/08/55218.html",
+      "type": "news",
+      "title": "九電不動産 再委託先の日本テレネットにランサムウェア攻撃（ScanNetSecurity）",
+      "published_on": "2026-04-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

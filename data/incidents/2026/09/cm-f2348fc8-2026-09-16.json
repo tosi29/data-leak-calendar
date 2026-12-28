@@ -1,0 +1,53 @@
+{
+  "id": "cm-f2348fc8-2026-09-16",
+  "organization": {
+    "name": "KKR京都くに荘",
+    "sector": "企業・団体"
+  },
+  "title": "メールサーバーへの不正アクセスを調査し、顧客情報の漏えいは確認されず",
+  "summary": "8月25日に漏えいの可能性を公表していた。調査の結果、メールボックスへのアクセスや閲覧の記録はなく、漏えいの事実は確認されなかった。",
+  "published_on": "2026-09-16",
+  "first_published_on": "2026-08-25",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-16",
+  "verification": "official",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ホテルのメールサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "漏えいの事実は確認されなかった"
+    }
+  ],
+  "data_types": [
+    "メールの内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kkr.or.jp/hotel/news/2026/09/post-227.html",
+      "type": "official",
+      "title": "メールサーバ不正アクセスに伴う個人情報漏えいの可能性について【KKR京都くに荘】",
+      "published_on": "2026-09-16",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/10/07/56406.html",
+      "type": "news",
+      "title": "KKR京都くに荘のメールサーバに不正アクセス（ScanNetSecurity）",
+      "published_on": "2026-10-07",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,56 @@
+{
+  "id": "cm-8d3599e3-2026-08-27",
+  "organization": {
+    "name": "繋",
+    "sector": "企業・団体"
+  },
+  "title": "コーポレートサイトへの不正アクセスで問い合わせ157件の情報に漏えいの可能性",
+  "summary": "サイトに不正なアカウントとバックドアが作られていた。5月30日から6月29日までの問い合わせフォームへの投稿157件の情報が対象となり得る。",
+  "published_on": "2026-08-27",
+  "first_published_on": "2026-08-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-30",
+  "detected_on": "2026-06-29",
+  "updated_on": "2026-08-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "管理者権限のアカウントの不正な作成とバックドアの設置。"
+  },
+  "impact": [
+    {
+      "count": 157,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームへの投稿"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://tsng.co.jp/pdf/2026/20260827_01.pdf",
+      "type": "official",
+      "title": "当社システムに対する不正アクセスの発生および情報漏えいの可能性に関する調査結果と現時点で判明している事実に基づく対策について",
+      "published_on": "2026-08-27",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56271.html",
+      "type": "news",
+      "title": "サーバ上にバックドア等の不正プログラムを設置 ～ 繋が運営するコーポレートサイトに不正アクセス（ScanNetSecurity）",
+      "published_on": "2026-09-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

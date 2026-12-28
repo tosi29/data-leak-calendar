@@ -1,0 +1,47 @@
+{
+  "id": "cm-a64b8b39-2026-01-15",
+  "organization": {
+    "name": "ノースバイシクル北海道",
+    "sector": "企業・団体"
+  },
+  "title": "導入を見送ったアプリへの不正アクセスで顧客の氏名と電話番号が流出",
+  "summary": "導入を検討したが利用しなかったアプリに不正アクセスがあり、顧客の情報が流出した。",
+  "published_on": "2026-01-15",
+  "first_published_on": "2026-01-15",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-01-15",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "導入を検討したが利用しなかったアプリへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/02/02/54529.html",
+      "type": "news",
+      "title": "企業で検討したが正式導入しなかったアプリに不正アクセス、顧客の氏名と電話番号流出（ScanNetSecurity）",
+      "published_on": "2026-01-15",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}

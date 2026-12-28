@@ -1,0 +1,50 @@
+{
+  "id": "cm-5aebd305-2026-10-22",
+  "organization": {
+    "name": "広島県（スポーツ能力発見会）",
+    "sector": "自治体"
+  },
+  "title": "受託者サイトの「Studio」への不正アクセスで問い合わせ2件に流出の可能性",
+  "summary": "小学生向けスポーツ体験事業の受託者サイトから、問い合わせフォームの入力内容が流出した可能性がある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "県の事業分。受託者サイト全体では59件"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属",
+    "メールアドレス",
+    "電話番号",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/686793.pdf",
+      "type": "official",
+      "title": "「スポーツ能力発見会」委託業務におけるホームページ不正アクセスによる情報流出について",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

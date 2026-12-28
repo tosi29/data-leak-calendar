@@ -1,0 +1,54 @@
+{
+  "id": "cm-7915ce5a-2026-12-16",
+  "organization": {
+    "name": "日高川町（モンベルふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "「モンベルフレンドエリア ふるさと納税」への不正アクセスで寄附者の情報が漏えい",
+  "summary": "ふるさと納税の受付に使う「モンベルフレンドエリア ふるさと納税」が不正アクセスを受け、利用者の氏名、住所、暗号化されたパスワードなどが流出した。",
+  "published_on": "2026-12-16",
+  "first_published_on": "2026-12-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "モンベルが運営するふるさと納税サイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "町の件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "暗号化されたパスワード",
+    "お客様番号",
+    "保有ポイント数"
+  ],
+  "related_vendor": "株式会社モンベル",
+  "sources": [
+    {
+      "url": "https://www.town.hidakagawa.lg.jp/tyousei/furusato/fr261216.html",
+      "type": "official",
+      "title": "【重要】「モンベルフレンドエリア ふるさと納税」における個人情報の流出について",
+      "published_on": "2026-12-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

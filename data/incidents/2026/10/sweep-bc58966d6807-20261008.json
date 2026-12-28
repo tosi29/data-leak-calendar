@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-10-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -24,8 +24,8 @@
     {
       "count": 2950,
       "unit": "people",
-      "qualifier": "maximum",
-      "description": "公表された対象規模。漏えいの可能性を含む。"
+      "qualifier": "exact",
+      "description": "会員。登録者全体は15,847人"
     }
   ],
   "data_types": [
@@ -41,9 +41,22 @@
       "title": "公式コミュニティ会員最大2,950人の情報が漏えいした可能性",
       "published_on": "2026-10-08",
       "checked_on": "2026-10-27"
+    },
+    {
+      "url": "https://www.pref.aomori.lg.jp/release/2026/81570.html",
+      "type": "official",
+      "title": "青森県公式ファンコミュニティ「青森びいき」への不正アクセスによる会員情報の漏洩が確認されました",
+      "published_on": "2026-10-09",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-09",
+      "summary": "会員2,950人の情報の漏えいが判明。対象はメールアドレス、ニックネーム、アカウント名、居住都道府県など。",
+      "source_index": 1
+    }
+  ],
   "notes": "全会員15,847人を影響人数へ置き換えない。別事業のStudio関連事案とは区別。",
   "vendors": [
     {

@@ -1,0 +1,49 @@
+{
+  "id": "cm-43ea3a99-2026-12-25",
+  "organization": {
+    "name": "博多座（チケット配送）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスでチケットの届け先最大1,039件に漏えいの可能性",
+  "summary": "福岡市が設置する劇場の指定管理者が配送を委託したチケットで、届け先の氏名や住所などが漏えいした可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1039,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "対象となる個人情報の件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス（オンライン購入分）"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/261225haisoujigyousyahehuseiakusesukojinnjyouhou.pdf",
+      "type": "official",
+      "title": "配送事業者への不正アクセスによる個人情報漏えいの可能性について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

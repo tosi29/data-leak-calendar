@@ -1,0 +1,50 @@
+{
+  "id": "cm-ffdc3c5f-2026-12-21",
+  "organization": {
+    "name": "富山県（障害福祉サービス事業所向けセミナー）",
+    "sector": "自治体"
+  },
+  "title": "予約システム「リザエン」への不正アクセスでセミナー申込者延べ16人の情報が漏えい",
+  "summary": "県の委託先・介護労働安定センターが使う予約システムへの不正アクセスで、セミナー申込者の情報が漏えいした、またはそのおそれがある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "介護労働安定センターが使う予約システム「リザエン」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 16,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "延べ人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "法人・事業所名",
+    "役職",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "介護労働安定センター（予約システム「リザエン」・鈴与シンワート）",
+  "sources": [
+    {
+      "url": "https://www.pref.toyama.jp/1209/kensei/kouhou/houdou/20261221kojinjyouhourouei.html",
+      "type": "official",
+      "title": "障害福祉サービス事業所向けセミナー事業に係る個人情報漏洩について",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

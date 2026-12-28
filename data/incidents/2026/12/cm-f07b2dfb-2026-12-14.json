@@ -1,0 +1,59 @@
+{
+  "id": "cm-f07b2dfb-2026-12-14",
+  "organization": {
+    "name": "綾瀬市（企業版ふるさと納税「river」）",
+    "sector": "自治体"
+  },
+  "title": "「river」への不正アクセスで市の情報への影響を調査、漏えいは確認されず",
+  "summary": "委託先カルティブのサービスから情報が漏えいし、市の情報が含まれるかを調査していると公表した。12月22日に、市が預けた個人情報の漏えいは確認されていないと公表した。",
+  "published_on": "2026-12-14",
+  "first_published_on": "2026-12-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-12",
+  "detected_on": null,
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "企業版ふるさと納税の「river」「企ふるオンライン」を運営するカルティブへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "市の情報の漏えいは確認されていない"
+    }
+  ],
+  "data_types": [
+    "寄附に関する情報"
+  ],
+  "related_vendor": "株式会社カルティブ",
+  "sources": [
+    {
+      "url": "https://www.city.ayase.kanagawa.jp/soshiki/hishokohoka/pressrelease/press_50/25614.html",
+      "type": "official",
+      "title": "(令和8年12月14日発表)「river」及び「企ふるオンライン」への不正アクセスについて",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.city.ayase.kanagawa.jp/soshiki/hishokohoka/pressrelease/press_50/25620.html",
+      "type": "official",
+      "title": "(令和8年12月22日発表)「river」及び「企ふるオンライン」への不正アクセス事案の調査結果について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "市が取扱いを委託した個人情報の漏えいは確認されていないと公表した。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

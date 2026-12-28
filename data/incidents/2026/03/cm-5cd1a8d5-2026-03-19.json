@@ -1,0 +1,46 @@
+{
+  "id": "cm-5cd1a8d5-2026-03-19",
+  "organization": {
+    "name": "ネクサスエナジー",
+    "sector": "企業・団体"
+  },
+  "title": "ランサムウェア感染の調査結果を公表、給油所の顧客などの情報漏えいのおそれを否定できず",
+  "summary": "2025年4月14日にサーバーのデータが暗号化された。ガソリンスタンドの顧客の個人情報が漏えいしたおそれを否定できないとした。",
+  "published_on": "2026-03-19",
+  "first_published_on": "2025-07-31",
+  "publication_kind": "followup",
+  "occurred_on": "2025-04-14",
+  "detected_on": "2025-04-14",
+  "updated_on": "2026-03-19",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "サーバーなどへの第三者による不正アクセス（ランサムウェア攻撃）。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "顧客の個人情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/03/31/54941.html",
+      "type": "news",
+      "title": "ネクサスエナジーへのランサムウェア攻撃、ガソリンスタンド顧客の個人情報漏えいの恐れを否定できず（ScanNetSecurity）",
+      "published_on": "2026-03-19",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は調査時点で確認できず、ScanNetSecurityが発表日と内容を伝える記事を根拠とした。"
+}
