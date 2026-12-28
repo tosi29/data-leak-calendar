@@ -1,0 +1,48 @@
+{
+  "id": "cm-a13b12de-2026-12-25",
+  "organization": {
+    "name": "松田産業",
+    "sector": "企業・団体"
+  },
+  "title": "経費精算システム「SAPPHIRE」への不正アクセスで取引先担当者と退職者の情報が漏えい",
+  "summary": "グループが利用する経費精算システムから、取引先の社名・担当者氏名などと、グループ退職者の氏名が取得された。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "経費精算システム「SAPPHIRE」を提供するMiletosへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "部署・役職"
+  ],
+  "related_vendor": "Miletos株式会社",
+  "sources": [
+    {
+      "url": "https://www.matsuda-sangyo.co.jp/ja/news/news20261225/main/0/link/topics.pdf",
+      "type": "official",
+      "title": "当社グループが利用するサービス「SAPPHIRE」への不正アクセスによる情報漏洩に関するお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

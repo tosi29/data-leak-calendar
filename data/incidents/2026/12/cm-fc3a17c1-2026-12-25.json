@@ -1,0 +1,69 @@
+{
+  "id": "cm-fc3a17c1-2026-12-25",
+  "organization": {
+    "name": "トリドールホールディングス",
+    "sector": "企業・団体"
+  },
+  "title": "委託先から漏れた接続情報を使われ、グループの従業員・役員・退職者の情報が漏えい",
+  "summary": "業務委託先への不正アクセスで漏えいしたシステム接続情報が悪用され、従業員・役員・退職者の情報を含むファイルが取得された。最も多い区分は氏名や従業員番号など329,380名分。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "業務委託先への不正アクセスで漏えいしたシステム接続情報を使った不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 329380,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "氏名・従業員番号・部署名などの基本情報"
+    },
+    {
+      "count": 1327,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "基本情報と会社用メールアドレス"
+    },
+    {
+      "count": 2897,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "基本情報と会社用のメールアドレス・携帯電話番号"
+    },
+    {
+      "count": 12,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "基本情報と生年月日・私用連絡先など"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "従業員番号",
+    "所属",
+    "メールアドレス",
+    "電話番号",
+    "生年月日"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.toridoll.com/261225_important/",
+      "type": "official",
+      "title": "従業員の個人情報の漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式発表は重複を含む可能性があるとしており、区分ごとの人数は合算しない。"
+}

@@ -11,9 +11,9 @@
   "publication_kind": "initial",
   "occurred_on": "2026-10-29",
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 390,
+      "count": 399,
       "unit": "records",
-      "qualifier": "maximum_approximate",
-      "description": "ロードサービス利用者の情報。"
+      "qualifier": "exact",
+      "description": "ロードサービス利用者の情報"
     }
   ],
   "data_types": [
@@ -45,8 +45,21 @@
       "title": "ヤマダファイナンスサービス：委託先プレステージ・コアソリューションへの不正アクセスでロードサービス利用者の情報最大約390件に漏えいの可能性",
       "published_on": "2026-11-05",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.yamada-denki.jp/information/pdf/261223_1.pdf",
+      "type": "official",
+      "title": "ロードサービス委託先への不正アクセスに関する第2報（ヤマダホールディングス）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "summary": "第2報で、外部機関の調査により399件の漏えいを確認したと公表した。氏名と住所は紐づいていない。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。"
 }

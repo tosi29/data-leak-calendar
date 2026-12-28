@@ -1,0 +1,55 @@
+{
+  "id": "cm-762ed3cf-2026-11-13",
+  "organization": {
+    "name": "エデュケーショナルネットワーク（卒ナビ）",
+    "sector": "教育・研究"
+  },
+  "title": "卒業生名簿サービスの不備で最大672名の情報が他の利用者から閲覧可能に",
+  "summary": "卒業生名簿サービス「卒ナビ」で、2月27日から10月8日まで他の利用者の登録情報を取得できる状態だった。氏名、住所、学歴・職歴、保護者氏名など最大672名分が対象となる。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-27",
+  "detected_on": "2026-10-08",
+  "updated_on": "2026-11-13",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "システムのソースコードの不備で、通常と異なる操作により他の利用者の登録情報を取得できた。"
+  },
+  "impact": [
+    {
+      "count": 672,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "担任・保護者を含む"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "生年月日",
+    "メールアドレス",
+    "学歴",
+    "職歴",
+    "性別",
+    "仮ID",
+    "仮パスワード"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.e-network.jp/news/%e5%bd%93%e7%a4%be%e6%8f%90%e4%be%9b%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%80%8c%e5%8d%92%e3%83%8a%e3%83%93%e3%80%8d%e3%81%ae%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0%e4%b8%8d%e5%82%99%e3%81%ab/",
+      "type": "official",
+      "title": "当社提供サービス「卒ナビ」のプログラム不備による個人情報閲覧の可能性に関するお詫びとお知らせ（第一報）",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

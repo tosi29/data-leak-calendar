@@ -1,0 +1,62 @@
+{
+  "id": "cm-d3c7cead-2026-12-08",
+  "organization": {
+    "name": "カタログハウス（通販生活）",
+    "sector": "企業・団体"
+  },
+  "title": "通販サイトへの不正アクセスで顧客3,759人のカード番号などが漏えい",
+  "summary": "12月5日から8日にかけて「通販生活」のサイトに入力された顧客3,759人の住所、氏名、ログインパスワード、カード番号などが漏えいした。後日、従業員と委託先関係者の氏名10,823件の漏えいも公表した。",
+  "published_on": "2026-12-08",
+  "first_published_on": "2026-12-08",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-05",
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "通販サイトのWebシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 3759,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "サイトに情報を入力した顧客"
+    },
+    {
+      "count": 10823,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "従業員・委託先関係者の氏名（退職者を含む）"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "氏名",
+    "メールアドレス",
+    "パスワード",
+    "クレジットカード番号"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.cataloghouse.co.jp/information/apology.html",
+      "type": "official",
+      "title": "通販生活への不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "従業員と委託先関係者の氏名10,823件の漏えいを追加公表した。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

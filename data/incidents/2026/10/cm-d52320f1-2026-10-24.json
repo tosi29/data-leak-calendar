@@ -1,0 +1,49 @@
+{
+  "id": "cm-d52320f1-2026-10-24",
+  "organization": {
+    "name": "テラスマイル",
+    "sector": "企業・団体"
+  },
+  "title": "「Studio」への不正アクセスで問い合わせ1,473件に流出の可能性",
+  "summary": "公式サイトの問い合わせフォームから送信された1,473件の氏名、所属、メールアドレス、問い合わせ内容に流出の可能性がある。",
+  "published_on": "2026-10-24",
+  "first_published_on": "2026-10-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1473,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "同一人物の複数回の問い合わせを含む"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "所属",
+    "メールアドレス",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://terracemile.jp/news/9kGH_7cm",
+      "type": "official",
+      "title": "Studio株式会社で発生した不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "published_on": "2026-10-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

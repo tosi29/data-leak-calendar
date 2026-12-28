@@ -1,0 +1,49 @@
+{
+  "id": "cm-db184671-2026-12-03",
+  "organization": {
+    "name": "17LIVE（イベント賞品の発送）",
+    "sector": "企業・団体"
+  },
+  "title": "配送委託先オープンロジへの不正アクセスで賞品発送先の情報が漏えい",
+  "summary": "イベント賞品の出荷を依頼したデータに含まれる顧客の氏名、住所、電話番号、メールアドレスが漏えいした。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-08",
+  "detected_on": "2026-11-27",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "物流・出荷業務の委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://jp.17.live/news/54112",
+      "type": "official",
+      "title": "外部委託先への不正アクセスによるお客さまの個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

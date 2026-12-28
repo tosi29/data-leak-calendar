@@ -1,0 +1,47 @@
+{
+  "id": "cm-95828fa4-2026-12-11",
+  "organization": {
+    "name": "講談社（コミックDAYS）",
+    "sector": "企業・団体"
+  },
+  "title": "広告配信サービス「AppDriver」への不正なアクセスで管理番号と広告の記録6,214件が漏えい",
+  "summary": "アプリ版「コミックDAYS」の利用者の内部用管理番号と、広告のクリックや条件達成の記録が漏えいした。メールアドレスや決済情報は含まれない。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "広告配信サービス「AppDriver」の外部公開用サーバーにデータが置かれ、第三者がアクセスできる状態だった。"
+  },
+  "impact": [
+    {
+      "count": 6214,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となる個人情報の件数"
+    }
+  ],
+  "data_types": [
+    "利用者の管理番号",
+    "広告の利用記録"
+  ],
+  "related_vendor": "株式会社ADWAYS DEEE",
+  "sources": [
+    {
+      "url": "https://comic-days.com/info/entry/2026/12/11/180000",
+      "type": "official",
+      "title": "「コミックDAYS」が利用する外部サービスにおける情報漏えいに関するお詫びとお知らせ - コミックDAYS",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

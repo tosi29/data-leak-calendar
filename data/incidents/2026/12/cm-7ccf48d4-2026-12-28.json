@@ -1,0 +1,50 @@
+{
+  "id": "cm-7ccf48d4-2026-12-28",
+  "organization": {
+    "name": "石井食品",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーン委託先アルファへの不正アクセスでLINE応募の当選者情報に漏えいの可能性",
+  "summary": "「おつまみの流儀キャンペーン」にLINEで応募して当選した人の一部の氏名や住所などに漏えいの可能性がある。はがき応募は対象外。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "キャンペーンの運営を委託するアルファのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "当選者の一部。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "LINE連携の識別子"
+  ],
+  "related_vendor": "アルファ",
+  "sources": [
+    {
+      "url": "https://www.ishiifood.co.jp/news/p17655/",
+      "type": "official",
+      "title": "当社キャンペーン運営業務委託先における個人情報漏えいに関するお知らせとお詫び",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

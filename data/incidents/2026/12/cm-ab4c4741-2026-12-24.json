@@ -1,0 +1,48 @@
+{
+  "id": "cm-ab4c4741-2026-12-24",
+  "organization": {
+    "name": "ナガイレーベン",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで届け先情報に漏えいの可能性",
+  "summary": "6月21日から9月30日までに佐川急便で発送した荷物の届け先の氏名、住所、電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は佐川急便が調査中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.nagaileben.co.jp/wp-content/uploads/2026/12/76c23e738ffcba6cddee4191d2eccf47.pdf",
+      "type": "official",
+      "title": "佐川急便株式会社への不正アクセスに伴う、お届け先情報の流出の可能性について",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "cm-26e59122-2026-10-14",
+  "organization": {
+    "name": "ヨシックスホールディングス",
+    "sector": "企業・団体"
+  },
+  "title": "店舗アプリ「トイポ」への不正アクセスで最大151,243名の情報に漏えいの可能性",
+  "summary": "グループの飲食店で使う会員アプリの利用者のうち、最大151,243名の登録情報が対象となった可能性がある。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-04",
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "店舗アプリ「トイポ」のシステムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 151243,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "会員登録情報"
+  ],
+  "related_vendor": "株式会社トイポ",
+  "sources": [
+    {
+      "url": "http://yossix.co.jp/news/upload/79-0link_file.pdf",
+      "type": "official",
+      "title": "アプリプラットフォーム「トイポ」における不正アクセスおよび情報漏洩に関するお知らせとお詫び",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://leakmap.net/i/jp-3221-2026-10-14",
+      "type": "reference",
+      "title": "ヨシックスホールディングス アプリプラットフォーム「トイポ」における不正アクセスおよび情報漏洩に関するお知らせとお詫び - LEAKMAP",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で取得できず、表題と引用を集約サイトで確認した。"
+}

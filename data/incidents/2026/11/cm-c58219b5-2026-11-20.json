@@ -1,0 +1,48 @@
+{
+  "id": "cm-c58219b5-2026-11-20",
+  "organization": {
+    "name": "FUNDINNO",
+    "sector": "金融"
+  },
+  "title": "Notion AIの処理委託先への不正アクセスで投資家や従業員など107名の氏名が漏えい",
+  "summary": "Notion AIの対話履歴から、投資家22名、発行会社1名、取引先6名、従業員78名の氏名、一部は電話番号とメールアドレスが漏えいした。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-19",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理委託先Fireworks AIのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 107,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "投資家22名、発行会社1名、取引先6名、従業員78名の合計"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://note.com/fundinno/n/nedd6b4ea0eab",
+      "type": "official",
+      "title": "外部サービス「Notion」のAI機能において発生したセキュリティインシデントに関するお知らせ",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

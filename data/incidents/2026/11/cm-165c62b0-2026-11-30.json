@@ -1,0 +1,46 @@
+{
+  "id": "cm-165c62b0-2026-11-30",
+  "organization": {
+    "name": "大和アセットマネジメント",
+    "sector": "金融"
+  },
+  "title": "公式ウェブサイトに不正アクセスの形跡、登録メールアドレスへの影響を調査",
+  "summary": "10月30日に不正アクセスの形跡を確認してウェブサイトを停止した。基準価額のお知らせメールなどに登録されたメールアドレスを保有していたが、外部への流出は確認していないと説明している。",
+  "published_on": "2026-11-30",
+  "first_published_on": "2026-11-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-30",
+  "updated_on": "2026-11-30",
+  "verification": "secondary",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ウェブサイトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "基準価額お知らせメールなどの登録者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jouhourouei.clipmaster.jp/cases/9fa533f462bb4342",
+      "type": "news",
+      "title": "大和アセットマネジメント（ウェブサイト不正アクセス）の公表記録",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式の公表文は確認できず、公表記録の要約に基づく。"
+}

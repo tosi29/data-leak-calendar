@@ -1,0 +1,48 @@
+{
+  "id": "cm-a085d08f-2026-10-23",
+  "organization": {
+    "name": "草津商工会議所",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスで会員の担当者名とメールアドレスが漏えい",
+  "summary": "メール配信サービスに登録していた会員の事業所名、担当者名、メールアドレスのすべてが漏えいしたと、運営会社から報告を受けた。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-22",
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "登録会員。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "事業所名",
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.kstcci.or.jp/notice/post9120",
+      "type": "official",
+      "title": "【お詫びとお知らせ】株式会社ラクスライトクラウドへの不正アクセスに伴う 当所会員の個人情報漏えいについて | 草津商工会議所",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

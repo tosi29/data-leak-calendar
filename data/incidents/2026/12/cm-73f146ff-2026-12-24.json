@@ -1,0 +1,53 @@
+{
+  "id": "cm-73f146ff-2026-12-24",
+  "organization": {
+    "name": "文溪堂",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで発送先の情報に漏えいの可能性",
+  "summary": "6月21日から9月30日までに委託先経由を含めて佐川急便で発送した荷物の送り状データに漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "同社分の件数は未確認"
+    }
+  ],
+  "data_types": [
+    "送り状データ"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "http://www.bunkei.co.jp/company/20261224notice.html",
+      "type": "official",
+      "title": "佐川急便「お荷物問い合わせサービス」への不正アクセスによるお客様の個人情報流出の可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://leakmap.net/i/jp-9471-2026-12-24",
+      "type": "reference",
+      "title": "文溪堂 佐川急便「お荷物問い合わせサービス」への不正アクセスによるお客様の個人情報流出の可能性に関するお知らせとお詫び - LEAKMAP",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で取得できず、表題と引用を集約サイトで確認した。"
+}

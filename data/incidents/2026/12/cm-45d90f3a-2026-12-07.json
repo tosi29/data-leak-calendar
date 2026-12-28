@@ -1,0 +1,53 @@
+{
+  "id": "cm-45d90f3a-2026-12-07",
+  "organization": {
+    "name": "富津市総合社会体育館",
+    "sector": "企業・団体"
+  },
+  "title": "施設の運営管理に使う「BIZ MANAGER」への不正アクセスで59件に漏えいの可能性",
+  "summary": "会員、団体の代表者、イベント申込者などの登録情報59件が漏えいしたか、漏えいした可能性がある。",
+  "published_on": "2026-12-07",
+  "first_published_on": "2026-12-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-25",
+  "detected_on": null,
+  "updated_on": "2026-12-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ミズノの施設運営管理システム「BIZ MANAGER」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 59,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "漏えいまたはその可能性がある情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "住所",
+    "メールアドレス",
+    "保護者氏名",
+    "利用料金・契約情報"
+  ],
+  "related_vendor": "ミズノ株式会社",
+  "sources": [
+    {
+      "url": "https://shisetsu.mizuno.jp/m-7576/news/page/61644",
+      "type": "official",
+      "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ|富津市総合社会体育館|ミズノ",
+      "published_on": "2026-12-07",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

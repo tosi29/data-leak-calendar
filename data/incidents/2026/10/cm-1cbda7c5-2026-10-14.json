@@ -1,0 +1,46 @@
+{
+  "id": "cm-1cbda7c5-2026-10-14",
+  "organization": {
+    "name": "久保みずきレディースクリニック 菅原記念診療所",
+    "sector": "医療・福祉"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで患者の個人情報への影響を調査",
+  "summary": "予約に使うメドレーの「アットリンク」が不正アクセスを受け、サービスが停止した。患者の個人情報への影響の有無はメドレーが調査している。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "予約システム「アットリンク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "患者への影響は調査中"
+    }
+  ],
+  "data_types": [
+    "予約システムの登録情報"
+  ],
+  "related_vendor": "株式会社メドレー",
+  "sources": [
+    {
+      "url": "https://kubomizuki.or.jp/pages/189?b_id=3&detail=1&r_id=459",
+      "type": "official",
+      "title": "予約システムの一時利用停止について",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（medley-atlink-20261015）と対象が重複する。"
+}

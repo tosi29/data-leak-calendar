@@ -1,0 +1,70 @@
+{
+  "id": "cm-c640161d-2026-12-11",
+  "organization": {
+    "name": "戸田建設（作業所事務業務委託システム）",
+    "sector": "企業・団体"
+  },
+  "title": "業務委託システムへの不正アクセスで従業員や委託先社員6,063名の情報が漏えい",
+  "summary": "委託協力会社の社員89名と従業員など5,974名の氏名、連絡先、所属が漏えいした。294作業所の基本情報と、業務依頼12,413件の文章や添付ファイルも含まれる。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-01",
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "作業所の事務業務を委託するシステムへの外部の第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 6063,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "委託協力会社の社員89名、従業員など5,974名"
+    },
+    {
+      "count": 294,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "作業所の基本情報"
+    },
+    {
+      "count": 12413,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "業務依頼タスク"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "所属",
+    "工事情報",
+    "業務依頼の内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.toda.co.jp/news/20261211.html",
+      "type": "official",
+      "title": "公式の公表ページ（表題未確認）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://jouhourouei.clipmaster.jp/cases/09c3a2b2a34e65ba",
+      "type": "reference",
+      "title": "戸田建設（作業所事務業務委託システム不正アクセス） 作業所事務業務委託システム（公表情報の集約ページ）",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で本文を取得できず、内容は公表情報の集約サイトで確認した。"
+}

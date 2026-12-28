@@ -1,0 +1,46 @@
+{
+  "id": "cm-675759b8-2026-09-08",
+  "organization": {
+    "name": "サンメッセ（WEB発注システム）",
+    "sector": "企業・団体"
+  },
+  "title": "購買発注システムのサーバーへの攻撃でユーザー情報の一部に漏えいの可能性",
+  "summary": "購買発注に使う「WEB発注システム」のサーバーがサイバー攻撃を受け、一部のユーザー情報に漏えいの可能性がある。",
+  "published_on": "2026-09-08",
+  "first_published_on": "2026-09-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-08",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "運用を委託する購買発注システムのサーバーへのサイバー攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "ユーザー情報"
+  ],
+  "related_vendor": "運用委託会社（名称非公表）",
+  "sources": [
+    {
+      "url": "https://www.sunmesse.co.jp/news/file/20260908171625.pdf",
+      "type": "official",
+      "title": "購買発注システム『WEB発注システム』における サイバー攻撃被害の発生について（第一報）",
+      "published_on": "2026-09-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

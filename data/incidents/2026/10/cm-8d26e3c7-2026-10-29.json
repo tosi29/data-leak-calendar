@@ -1,0 +1,50 @@
+{
+  "id": "cm-8d26e3c7-2026-10-29",
+  "organization": {
+    "name": "買取王国（買取王国オンライン）",
+    "sector": "企業・団体"
+  },
+  "title": "「WASABI SWITCH」への不正アクセスで通販の取引251件の情報に漏えいの可能性",
+  "summary": "通販サイトの取引251件について、注文者の氏名、住所、連絡先、注文明細、届け先に漏えいの可能性がある。",
+  "published_on": "2026-10-29",
+  "first_published_on": "2026-10-29",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-19",
+  "updated_on": "2026-10-29",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "受注管理システム「WASABI SWITCH」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 251,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象取引"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "住所",
+    "注文情報"
+  ],
+  "related_vendor": "株式会社ワサビ",
+  "sources": [
+    {
+      "url": "https://okoku.co.jp/inc/news/601",
+      "type": "official",
+      "title": "【10/29更新 重要】外部サービス（委託先）への不正アクセスに対する対応について",
+      "published_on": "2026-10-29",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは10月29日の更新版。"
+}

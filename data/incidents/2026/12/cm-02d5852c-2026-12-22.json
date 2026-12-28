@@ -1,0 +1,50 @@
+{
+  "id": "cm-02d5852c-2026-12-22",
+  "organization": {
+    "name": "相鉄グランドフレッサ 台北西門",
+    "sector": "企業・団体"
+  },
+  "title": "台湾のホテル管理システムへの不正アクセスで宿泊客の身分証番号などが漏えい",
+  "summary": "業務委託先の客室管理システムを経由して、宿泊客の氏名、パスポートなどの身分証番号、連絡先、生年月日の一部または全部が漏えいした。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-24",
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ホテル管理システムの提供会社への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "身分証明書番号",
+    "電話番号",
+    "メールアドレス",
+    "生年月日"
+  ],
+  "related_vendor": "ホテル管理システムの提供会社（名称非公表）",
+  "sources": [
+    {
+      "url": "https://sotetsu-hotels.com/news/575/",
+      "type": "official",
+      "title": "【重要なお知らせ】相鉄グランドフレッサ 台北西門の業務委託先における個人情報漏洩に関するご報告とお詫び",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

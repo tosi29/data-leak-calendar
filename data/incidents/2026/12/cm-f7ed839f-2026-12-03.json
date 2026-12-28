@@ -1,0 +1,51 @@
+{
+  "id": "cm-f7ed839f-2026-12-03",
+  "organization": {
+    "name": "PRONI",
+    "sector": "企業・団体"
+  },
+  "title": "Notion AIの処理委託先への不正アクセスで取引先との商談情報に漏えいのおそれ",
+  "summary": "従業員がNotion AIを使った際の会話記録に含まれる氏名、会社名、連絡先、商談内容などが取得されたおそれがある。",
+  "published_on": "2026-12-03",
+  "first_published_on": "2026-12-03",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-10",
+  "updated_on": "2026-12-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理委託先Fireworks AIのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "部署・役職",
+    "メールアドレス",
+    "電話番号",
+    "商談内容"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://www.proni.co.jp/news/10189/",
+      "type": "official",
+      "title": "当社が利用するクラウドサービスの委託先における不正アクセスに関するお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

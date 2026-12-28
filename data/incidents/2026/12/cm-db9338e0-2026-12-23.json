@@ -1,0 +1,46 @@
+{
+  "id": "cm-db9338e0-2026-12-23",
+  "organization": {
+    "name": "マーソ（マーソギフト券）",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスでギフト券の購入者・届け先の情報に漏えいの可能性",
+  "summary": "「マーソギフト券」の購入者と届け先の個人情報に漏えいの可能性があると、配送を委託する佐川急便から連絡を受けた。健診の予約や結果は対象外。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "購入者・届け先の個人情報"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.mrso.co.jp/news/news20261223.html",
+      "type": "official",
+      "title": "マーソギフト券の配送委託先における個人情報漏えいの可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

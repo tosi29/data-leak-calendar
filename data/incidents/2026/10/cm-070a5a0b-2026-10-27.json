@@ -1,0 +1,46 @@
+{
+  "id": "cm-070a5a0b-2026-10-27",
+  "organization": {
+    "name": "日本大学（教員メールアカウント）",
+    "sector": "教育・研究"
+  },
+  "title": "教員5名のメールアカウントへの不正アクセスで不審メール1,333件を送信、閲覧の可能性も",
+  "summary": "教員5名のアカウントが不正に使われ、不審メール1,333件が送信された。アカウント内の一部データにアクセスされた可能性がある。",
+  "published_on": "2026-10-27",
+  "first_published_on": null,
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-07",
+  "detected_on": "2026-08-29",
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "教員5名のメールアカウントへの第三者による不正ログイン。"
+  },
+  "impact": [
+    {
+      "count": 5,
+      "unit": "accounts",
+      "qualifier": "exact",
+      "description": "不正利用されたメールアカウント"
+    }
+  ],
+  "data_types": [
+    "メールデータ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.nihon-u.ac.jp/hojin_news/others/20261027-282.html",
+      "type": "official",
+      "title": "不正アクセスによる迷惑メール発信に関するおわびと御報告（更新）",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは10月27日の更新版で、初回公表日は確認できていない。"
+}

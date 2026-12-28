@@ -1,0 +1,65 @@
+{
+  "id": "cm-411d83de-2026-12-09",
+  "organization": {
+    "name": "トリビュー（外部ツールへの送信）",
+    "sector": "企業・団体"
+  },
+  "title": "設定不備で利用者21,922人のアクセストークンなどが外部の計測ツールに送信",
+  "summary": "プロフィール画面が読み込まれた21,922人のアクセストークンが広告計測・分析ツールに送信されていた。別に最大206,285人の予約メッセージが分析ツールに記録された可能性がある。送信を止め、トークンを無効にした。",
+  "published_on": "2026-12-09",
+  "first_published_on": "2026-12-09",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-23",
+  "updated_on": "2026-12-09",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "設定の不備により、アクセストークンと予約メッセージが外部の広告計測・分析ツールに送信された。"
+  },
+  "impact": [
+    {
+      "count": 21922,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "プロフィール画面が読み込まれた利用者"
+    },
+    {
+      "count": 206285,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "予約メッセージが分析ツールに記録された可能性がある利用者"
+    }
+  ],
+  "data_types": [
+    "アクセストークン",
+    "生年月日",
+    "性別",
+    "電話番号",
+    "メールアドレス",
+    "美容医療経験の有無",
+    "予約メッセージ"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://corp.tribeau.jp/1365/",
+      "type": "official",
+      "title": "公式の公表ページ（表題未確認）",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://jouhourouei.clipmaster.jp/cases/6a41b43e2121d2b2",
+      "type": "reference",
+      "title": "トリビュー 美容医療の予約サービス「トリビュー」の公表記録",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -16,10 +16,10 @@
   "summary": "セイコーマートアプリの572,022人分の情報について、不正アクセスによる閲覧を確認。",
   "impact": [
     {
-      "count": 572022,
+      "count": 574647,
       "unit": "people",
       "qualifier": "exact",
-      "description": "対象人数"
+      "description": "10月5日の第四報時点"
     }
   ],
   "data_types": [],
@@ -36,10 +36,23 @@
       "title": "「セイコーマートアプリ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ（第三報）　-　セイコーマート公式通販",
       "published_on": "2026-09-30",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=122",
+      "type": "official",
+      "title": "セイコーマートアプリへの不正アクセスに関する第四報（本文は調査時点でメンテナンス中のため未確認）",
+      "published_on": "2026-10-05",
+      "checked_on": "2026-12-28"
     }
   ],
   "notes": "本文で確認した9月30日第三報を掲載日とする。候補の「可能性」から閲覧確認へ更新。",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-05",
+      "summary": "第四報で、閲覧を確認した対象を574,647人分に改めた。パスワードと購買履歴は含まない。",
+      "source_index": 1
+    }
+  ],
   "incident_type": "attack",
   "vendor_research": {
     "checked_on": "2026-10-15",
@@ -48,6 +61,10 @@
     "source_checks": [
       {
         "source_index": 0,
+        "status": "reviewed"
+      },
+      {
+        "source_index": 1,
         "status": "reviewed"
       }
     ]

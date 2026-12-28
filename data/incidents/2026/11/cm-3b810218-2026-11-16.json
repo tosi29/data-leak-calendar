@@ -1,0 +1,46 @@
+{
+  "id": "cm-3b810218-2026-11-16",
+  "organization": {
+    "name": "伊藤ハムフードソリューション（伊藤ハムマーケット）",
+    "sector": "企業・団体"
+  },
+  "title": "アララへの不正アクセスで従業員向け通販会員のメールアドレス1,599件が漏えい",
+  "summary": "グループ従業員などを対象とする非公開の通販サイトで、メール配信を許諾した会員のメールアドレス1,599件が漏えいした。",
+  "published_on": "2026-11-16",
+  "first_published_on": "2026-11-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": "2026-11-12",
+  "updated_on": "2026-11-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アララのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1599,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "GMOメイクショップ／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.itoham-yonekyu-holdings.com/whatsnews/?itemid=2238&dispmid=699",
+      "type": "official",
+      "title": "委託先のメール配信サービスへの不正アクセスによるメールアドレスの漏えいに関するお知らせとお詫び",
+      "published_on": "2026-11-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

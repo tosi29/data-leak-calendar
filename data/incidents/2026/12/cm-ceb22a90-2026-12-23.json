@@ -1,0 +1,49 @@
+{
+  "id": "cm-ceb22a90-2026-12-23",
+  "organization": {
+    "name": "羅針盤（Japan Wonder Travel）",
+    "sector": "企業・団体"
+  },
+  "title": "予約サイトのメールが6年間無関係のアドレスにも送信され約2,000名に影響",
+  "summary": "ツアー予約サイトから送るメールの写しが、構築時の仮アドレスへ2020年8月から送られ続けていた。予約者とガイドなど約2,000名の氏名やメールアドレス、ツアー情報が含まれる。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": "2020-08-23",
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "予約サイトのメール送信設定に、関係のない仮のアドレスがBCCとして残っていた。"
+  },
+  "impact": [
+    {
+      "count": 2000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "12月18日時点"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "予約情報",
+    "画像"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://compasscorp.jp/news/1350/",
+      "type": "official",
+      "title": "【重要】メール誤送信に関するお詫びとお知らせ",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

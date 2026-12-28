@@ -1,0 +1,46 @@
+{
+  "id": "cm-9ed35468-2026-10-23",
+  "organization": {
+    "name": "ACTO日吉",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスで会員・登録者のメールアドレスに流出の可能性",
+  "summary": "会員・登録者向けのメール配信に使うサービスが不正アクセスを受け、登録メールアドレスに流出の可能性がある。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://be-acto-hiyoshi.net/wordpress/wp-content/uploads/2026/10/261023_owabitooshirase-1.pdf",
+      "type": "official",
+      "title": "メール配信サービス「ブラストメール」への不正アクセスに伴うメールアドレス漏洩の可能性のご報告",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

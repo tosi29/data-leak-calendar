@@ -1,0 +1,51 @@
+{
+  "id": "cm-f9d2d841-2026-10-23",
+  "organization": {
+    "name": "Doomo",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスで交流会申込者の氏名や職業などが漏えい",
+  "summary": "交流会の申込者など、メール配信先として登録していた全員の氏名、メールアドレス、職業などが漏えいした。配信停止を設定していた人も含まれる。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "登録していた配信先の全員。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "職業",
+    "申込情報",
+    "性別",
+    "勤務先"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://doomo.jp/info/security-20261023",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスに伴う個人情報漏洩のお詫びとご報告",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

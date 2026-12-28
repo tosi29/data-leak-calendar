@@ -1,0 +1,46 @@
+{
+  "id": "cm-77fafe51-2026-09-30",
+  "organization": {
+    "name": "グリーンパル湯河原ほか（フォレストグループ）",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊者情報に漏えいの可能性",
+  "summary": "9月21日までに成立した予約の宿泊者情報が閲覧または取得された可能性がある。施設を装う不審なメッセージが予約者に送られている。",
+  "published_on": "2026-09-30",
+  "first_published_on": "2026-09-30",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-09-30",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "宿泊予約者。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://gp-yugawara.com/news/news-info/postid_265/",
+      "type": "official",
+      "title": "【重要】当館を装ったWhatsAPP等からの「なりすましメッセージ」にご注意ください | 新着情報 | 【公式】湯河原温泉 グリーンパル湯河原",
+      "published_on": "2026-09-30",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

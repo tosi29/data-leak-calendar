@@ -1,0 +1,51 @@
+{
+  "id": "cm-138bea73-2026-11-04",
+  "organization": {
+    "name": "石川酒造場（オリオンビールグループ）",
+    "sector": "企業・団体"
+  },
+  "title": "「ショップサーブ」への不正アクセスで通販購入者の情報が漏えい",
+  "summary": "5月21日から8月1日に、石川酒造場のオンラインショップの購入者の氏名、住所、連絡先、勤務先などが漏えいした。カード情報の漏えいはないとしている。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-21",
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ネットショップ構築サービス「ショップサーブ」のサーバーでの不正プログラム実行。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "FAX番号",
+    "メールアドレス",
+    "勤務先"
+  ],
+  "related_vendor": "株式会社Eストアー",
+  "sources": [
+    {
+      "url": "https://www.orionbeer.co.jp/utility/history/h2026/11041400.pdf",
+      "type": "official",
+      "title": "【重要】当社グループのオンラインショップにおける不正アクセスに関するお知らせ",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

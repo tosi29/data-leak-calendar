@@ -1,0 +1,55 @@
+{
+  "id": "cm-65f89467-2026-10-16",
+  "organization": {
+    "name": "ひろでんモビリティサービス",
+    "sector": "企業・団体"
+  },
+  "title": "「発車オーライネット」への不正アクセスで予約1件に流出の可能性",
+  "summary": "同社路線の予約1件について、予約名、電話番号、乗車日、路線などに流出の可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "高速バス予約サイト「発車オーライネット」の外部連携用サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "bookings",
+      "qualifier": "exact",
+      "description": "10月16日18時時点"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "予約情報"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "https://secure.j-bus.co.jp/hon/inquiry/InputForm",
+      "type": "official",
+      "title": "公式の公表ページ（表題未確認）",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://skikkh.github.io/jp-security-announcement/breaches.html",
+      "type": "reference",
+      "title": "ひろでんモビリティサービス（公表情報の集約ページ）",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で本文を取得できず、内容は公表情報の集約サイトで確認した。"
+}

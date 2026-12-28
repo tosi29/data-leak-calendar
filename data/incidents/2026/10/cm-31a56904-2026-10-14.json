@@ -1,0 +1,46 @@
+{
+  "id": "cm-31a56904-2026-10-14",
+  "organization": {
+    "name": "まつしま病院",
+    "sector": "医療・福祉"
+  },
+  "title": "予約システム「アットリンク」への不正アクセスで患者の個人情報への影響を調査",
+  "summary": "予約に使うメドレーの「アットリンク」が不正アクセスを受け、サービスが停止した。患者の個人情報への影響の有無はメドレーが調査している。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "予約システム「アットリンク」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "患者への影響は調査中"
+    }
+  ],
+  "data_types": [
+    "予約システムの登録情報"
+  ],
+  "related_vendor": "株式会社メドレー",
+  "sources": [
+    {
+      "url": "https://www.matsushima-wh.or.jp/2026/10/14/%E3%82%A2%E3%83%83%E3%83%88%E3%83%AA%E3%83%B3%E3%82%AF%E3%82%A2%E3%83%97%E3%83%AA%E3%80%81web%E4%BA%88%E7%B4%84%E3%82%B5%E3%82%A4%E3%83%88%E3%81%8A%E3%82%88%E3%81%B3%E5%91%A8%E8%BE%BA%E3%82%B5/",
+      "type": "official",
+      "title": "アットリンクアプリ、WEB予約サイトおよび周辺サービスの一時停止に関するお詫び – 江戸川区の産婦人科・小児科 – まつしま病院｜WEB予約が可能",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "提供元の事案（medley-atlink-20261015）と対象が重複する。"
+}

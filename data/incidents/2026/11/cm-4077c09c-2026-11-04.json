@@ -1,0 +1,46 @@
+{
+  "id": "cm-4077c09c-2026-11-04",
+  "organization": {
+    "name": "ボートレースからつ",
+    "sector": "自治体"
+  },
+  "title": "メール配信に使うアララへの不正アクセスでメールマガジン登録者最大101件のアドレスが漏えい",
+  "summary": "7月31日から10月31日までに公式メールマガジンを受信していたメールアドレスが漏えいしたと、日本レジャーチャンネルから報告を受けた。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-29",
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アララのメール配信サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 101,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社日本レジャーチャンネル／アララ株式会社",
+  "sources": [
+    {
+      "url": "https://www.boatrace-karatsu.jp/modules/news/?storyid=1540",
+      "type": "official",
+      "title": "公式メールマガジン配信サービスに対する不正アクセス及び情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

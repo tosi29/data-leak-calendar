@@ -1,0 +1,46 @@
+{
+  "id": "cm-546a5854-2026-12-18",
+  "organization": {
+    "name": "アプラス（My APLUS）",
+    "sector": "金融"
+  },
+  "title": "会員サイト「My APLUS」への不正アクセスで約8千名の情報に漏えいのおそれ",
+  "summary": "12月17日夕方の不正アクセスで、約8千名の氏名などが第三者に閲覧され、漏えいしたおそれがある。カード番号、口座情報、パスワードの漏えいは確認されていない。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "会員サイト「My APLUS」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://news.aplus.co.jp/notice/detail.html?id=10010916",
+      "type": "official",
+      "title": "「My APLUS」への不正アクセスによるお客さま情報の漏えいの可能性および... | アプラス SBI新生銀行グループ",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

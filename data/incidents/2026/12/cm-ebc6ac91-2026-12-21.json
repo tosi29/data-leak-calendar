@@ -1,0 +1,52 @@
+{
+  "id": "cm-ebc6ac91-2026-12-21",
+  "organization": {
+    "name": "シグマ光機",
+    "sector": "企業・団体"
+  },
+  "title": "製品情報サイトへの不正アクセスで会員など最大21,765件に漏えいのおそれ",
+  "summary": "国内向けとシンガポール向けの製品情報サイトに不正プログラムが設置され、フォーム入力者と会員の情報最大21,765件に漏えいのおそれがある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-02",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "製品情報サイトに第三者が不正プログラムを設置した。PHPの脆弱性に関する調査で判明した。"
+  },
+  "impact": [
+    {
+      "count": 21765,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "国内向け21,503件、シンガポール向け262件"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "団体名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "パスワード（暗号化）",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.sigma-koki.com/asset/data/20261221_notice_jp.pdf",
+      "type": "official",
+      "title": "弊社運営ウェブサイトへの不正アクセスに関するご報告",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

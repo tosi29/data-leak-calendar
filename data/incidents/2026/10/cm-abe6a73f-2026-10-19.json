@@ -1,0 +1,46 @@
+{
+  "id": "cm-abe6a73f-2026-10-19",
+  "organization": {
+    "name": "情報基盤開発",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスでストレスチェック関連の配送先情報への影響を調査",
+  "summary": "佐川急便で発送した荷物の情報が対象に含まれるかは確認できていないが、配送先の氏名や住所などが流出した可能性を否定できないとしている。",
+  "published_on": "2026-10-19",
+  "first_published_on": "2026-10-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-10-19",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "対象の有無は未確認"
+    }
+  ],
+  "data_types": [
+    "送り状データ"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://blog.altpaper.net/30298",
+      "type": "official",
+      "title": "委託先配送業者（佐川急便）における不正アクセスおよび個人情報流出の可能性に関するお知らせとお詫び",
+      "published_on": "2026-10-19",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

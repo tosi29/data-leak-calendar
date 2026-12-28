@@ -1,0 +1,48 @@
+{
+  "id": "cm-c51be1a8-2026-12-19",
+  "organization": {
+    "name": "K-ブランドオフ（RECLO）",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「MMDS」への不正アクセスで買取サイト利用者の情報に漏えいの可能性",
+  "summary": "宅配買取サイト「RECLO」の利用者のユーザー番号、氏名、メールアドレスに漏えいの可能性がある。提供元のNHNテコラスは漏えいしたものとして扱うとしている。",
+  "published_on": "2026-12-19",
+  "first_published_on": "2026-12-19",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-06",
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-19",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「MMDS」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "ユーザー番号",
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "NHNテコラス",
+  "sources": [
+    {
+      "url": "https://www.brandoff.co.jp/news/topic/19062.html",
+      "type": "official",
+      "title": "当社が利用するメール配信サービス（委託先「MMDS」）への不正アクセスによる個人情報漏洩の可能性に関するお知らせ",
+      "published_on": "2026-12-19",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,61 @@
+{
+  "id": "cm-9cf1b69d-2026-12-18",
+  "organization": {
+    "name": "TORICO（漫画全巻ドットコム）",
+    "sector": "企業・団体"
+  },
+  "title": "「ChatPlus」への不正アクセスで会員138,190件の情報に漏えいのおそれ",
+  "summary": "漫画全巻ドットコムにログインした状態で閲覧した会員の氏名、メールアドレス、通信情報などに漏えいのおそれがある。第二報で138,190件とした。",
+  "published_on": "2026-12-18",
+  "first_published_on": "2026-12-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-12",
+  "detected_on": "2026-12-17",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "チャットサービス「ChatPlus」のシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 138190,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "第二報の件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "IPアドレス"
+  ],
+  "related_vendor": "チャットプラス株式会社",
+  "sources": [
+    {
+      "url": "https://www.torico-corp.com/news/%E5%BD%93%E7%A4%BE%E3%81%8C%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3%E7%AC%AC%E4%B8%80%E5%A0%B1",
+      "type": "official",
+      "title": "当社が利用するチャットサービスへの不正アクセスに伴う、個人情報漏えいの可能性についてのお知らせとお詫び（第一報）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.torico-corp.com/news/%E5%BD%93%E7%A4%BE%E3%81%8C%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3%E7%AC%AC%E4%BA%8C%E5%A0%B1",
+      "type": "official",
+      "title": "当社が利用するチャットサービスへの不正アクセスに伴う、個人情報漏えいのおそれについてのお知らせとお詫び（第二報）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "summary": "第二報で対象を138,190件と公表した。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

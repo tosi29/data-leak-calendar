@@ -1,0 +1,49 @@
+{
+  "id": "cm-f1ef8c2a-2026-11-04",
+  "organization": {
+    "name": "オリエントコーポレーション（カード付帯ロードサービス）",
+    "sector": "金融"
+  },
+  "title": "ロードサービス委託先への不正アクセスでカード会員の利用情報が漏えい",
+  "summary": "カード付帯のロードサービスを利用した会員の一部について、氏名、利用場所の住所、車のナンバー、電話番号が漏えいした。",
+  "published_on": "2026-11-04",
+  "first_published_on": "2026-11-04",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-04",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "ロードサービス業務の委託先プレステージ・コアソリューションのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "車両ナンバー",
+    "電話番号"
+  ],
+  "related_vendor": "株式会社プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://ssl4.eir-parts.net/doc/8585/announcement4/125909/00.pdf",
+      "type": "official",
+      "title": "ロードサービスに関する業務委託先における個人情報の漏えいについて",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

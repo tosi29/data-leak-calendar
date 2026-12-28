@@ -1,0 +1,46 @@
+{
+  "id": "cm-95a968ef-2026-02-17",
+  "organization": {
+    "name": "ニチモウ",
+    "sector": "企業・団体"
+  },
+  "title": "メールサービスの機器への不正アクセスで顧客の個人情報が閲覧されたおそれ",
+  "summary": "利用するTOKAIコミュニケーションズのメールサービスが不正アクセスを受け、メールに含まれる顧客の個人情報が閲覧されたおそれがある。",
+  "published_on": "2026-02-17",
+  "first_published_on": "2026-02-17",
+  "publication_kind": "initial",
+  "occurred_on": "2025-12-07",
+  "detected_on": "2026-01-27",
+  "updated_on": "2026-02-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "TOKAIコミュニケーションズのメールサービスで使う機器の未公開の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "メールに含まれる個人情報"
+  ],
+  "related_vendor": "株式会社TOKAIコミュニケーションズ",
+  "sources": [
+    {
+      "url": "https://www.nichimo.co.jp/news/upload/350f94e99150a186eb2e61e862a16f6c743cc002.pdf",
+      "type": "official",
+      "title": "当社が利用するメールシステムへの不正アクセスに関するお知らせ",
+      "published_on": "2026-02-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

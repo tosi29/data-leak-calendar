@@ -1,0 +1,52 @@
+{
+  "id": "cm-6b0ae7d9-2026-12-17",
+  "organization": {
+    "name": "東真産業（WEB検針票）",
+    "sector": "企業・団体"
+  },
+  "title": "AQライフへの不正アクセスでガスのWEB検針票利用者の情報に流出の可能性",
+  "summary": "WEB検針票システムに登録した顧客の氏名、住所、電話番号、メールアドレス、ID、パスワードなどに流出の可能性がある。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "WEB検針票システムを提供するAQライフへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "得意先コード",
+    "メールアドレス",
+    "ID",
+    "パスワード"
+  ],
+  "related_vendor": "AQライフ",
+  "sources": [
+    {
+      "url": "https://www.toshin-net.com/2026/12/17/3786/",
+      "type": "official",
+      "title": "弊社が利用するシステムへの不正アクセスに関するお知らせとお詫び",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

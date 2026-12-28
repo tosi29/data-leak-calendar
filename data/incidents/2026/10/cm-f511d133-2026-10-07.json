@@ -1,0 +1,49 @@
+{
+  "id": "cm-f511d133-2026-10-07",
+  "organization": {
+    "name": "クリアルホテルズ（レイサースイート鎌倉）",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊者情報に漏えいの可能性",
+  "summary": "9月21日までに成立した予約の宿泊者情報が閲覧または取得された可能性がある。施設を装う不審なメッセージが予約者に送られている。",
+  "published_on": "2026-10-07",
+  "first_published_on": "2026-10-07",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-07",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "宿泊予約者。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://hotels.creal.jp/brands/lacer/lacersuiteskamakura/news/11",
+      "type": "official",
+      "title": "【重要なお知らせ】当社運営「レイサースイート鎌倉」が利用する予約管理システムへの不正アクセスに関するお詫びとお知らせ | 【公式】クリアルホテルズ（CREAL HOTELS）",
+      "published_on": "2026-10-07",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

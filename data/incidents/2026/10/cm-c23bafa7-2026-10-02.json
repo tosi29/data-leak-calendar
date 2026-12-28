@@ -1,0 +1,53 @@
+{
+  "id": "cm-c23bafa7-2026-10-02",
+  "organization": {
+    "name": "ゆと森倶楽部",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊者情報に漏えいの可能性",
+  "summary": "9月21日までに成立した予約の宿泊者情報が閲覧または取得された可能性がある。施設を装う不審なメッセージが予約者に送られている。",
+  "published_on": "2026-10-02",
+  "first_published_on": "2026-10-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-02",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "宿泊予約者。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://www.ichinobo.com/yutomori-club/news/detail/972/",
+      "type": "official",
+      "title": "公式の公表ページ（表題未確認）",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://jouhourouei.clipmaster.jp/cases/b3383329c75474e0",
+      "type": "reference",
+      "title": "ゆと森倶楽部（TEMAIRAZU不正アクセス） 予約管理システム「TEMAIRAZU」（公表情報の集約ページ）",
+      "published_on": "2026-10-02",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で本文を取得できず、内容は公表情報の集約サイトで確認した。"
+}

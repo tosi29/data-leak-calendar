@@ -1,0 +1,54 @@
+{
+  "id": "cm-f1339a7b-2026-12-18",
+  "organization": {
+    "name": "バリューデザイン（Value Card）",
+    "sector": "企業・団体"
+  },
+  "title": "電子マネー発行サービスへの不正アクセスでID・PIN・残高の情報約142万件が流出",
+  "summary": "ハウス電子マネー「Value Card」のID番号、PIN番号、残高の情報1,424,748件が流出した。別の専用サイトからはコード情報47,976件が流出した。いずれも個人情報には当たらないとしている。",
+  "published_on": "2026-12-18",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": "2026-10-19",
+  "detected_on": "2026-10-19",
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "電子マネー発行サービスのサーバーとアプリケーションの脆弱性を悪用した認証情報の取得と不正操作。"
+  },
+  "impact": [
+    {
+      "count": 1424748,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "ID番号・PIN番号・残高情報（発行済569,224件、未発行855,524件）"
+    },
+    {
+      "count": 47976,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "専用サイトのコード情報"
+    }
+  ],
+  "data_types": [
+    "電子マネーのID番号",
+    "PIN番号",
+    "残高情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261218599649.pdf",
+      "type": "official",
+      "title": "公式の公表ページ（表題未確認）",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

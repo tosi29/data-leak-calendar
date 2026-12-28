@@ -1,0 +1,48 @@
+{
+  "id": "cm-0f09b1ab-2026-10-16",
+  "organization": {
+    "name": "徳島バス・四国交通",
+    "sector": "企業・団体"
+  },
+  "title": "「発車オーライネット」への不正アクセスで高速バス予約614件に漏えいの可能性",
+  "summary": "徳島バス562件、四国交通52件の高速バス予約について、カタカナ氏名、電話番号、乗車情報に漏えいの可能性がある。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "高速バス予約サイト「発車オーライネット」の外部連携用サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 614,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "徳島バス562件、四国交通52件"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "予約情報"
+  ],
+  "related_vendor": "株式会社工房",
+  "sources": [
+    {
+      "url": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/10/2f296dff85d264cc835ab453e2b0b2d9.pdf",
+      "type": "official",
+      "title": "バスチケット予約ポータルサイト「発車オーライネット」における不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

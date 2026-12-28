@@ -1,0 +1,52 @@
+{
+  "id": "cm-a6387138-2026-10-14",
+  "organization": {
+    "name": "ロイヤルコントラクトサービス（ミセスエリザベスマフィン）",
+    "sector": "企業・団体"
+  },
+  "title": "店舗アプリ「トイポ」への不正アクセスで会員713名の情報に漏えいの可能性",
+  "summary": "博多駅と天神地下街の2店で会員登録した8,286名のうち713名の電話番号、氏名、生年月日、住所などに漏えいの可能性がある。",
+  "published_on": "2026-10-14",
+  "first_published_on": "2026-10-14",
+  "publication_kind": "initial",
+  "occurred_on": "2026-10-04",
+  "detected_on": null,
+  "updated_on": "2026-10-14",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "店舗アプリ「トイポ」のシステムの脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 713,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "電話番号",
+    "ユーザーID",
+    "氏名",
+    "メールアドレス",
+    "生年月日",
+    "性別",
+    "住所"
+  ],
+  "related_vendor": "株式会社トイポ",
+  "sources": [
+    {
+      "url": "https://www.royal-contract-service.co.jp/news/upfiles/news_20261014.pdf",
+      "type": "official",
+      "title": "会員アプリ「トイポ」への不正アクセスに伴う個人情報漏えいについて",
+      "published_on": "2026-10-14",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,57 @@
+{
+  "id": "cm-909a8977-2026-04-17",
+  "organization": {
+    "name": "ニッポンレンタカー（カーシェアリング）",
+    "sector": "企業・団体"
+  },
+  "title": "コールセンター再委託先へのランサムウェア攻撃でカーシェア会員の情報に漏えいのおそれ",
+  "summary": "2024年5月から2026年3月までにカーシェアの件でコールセンターに電話した会員の氏名、電話番号、利用状況、対応記録などに漏えいのおそれがある。",
+  "published_on": "2026-04-17",
+  "first_published_on": "2026-04-17",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-09",
+  "detected_on": "2026-04-13",
+  "updated_on": "2026-07-03",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "コールセンターやFAX送信の業務を受託する日本テレネットのサーバーへのランサムウェア攻撃。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "電話番号",
+    "利用状況",
+    "位置情報",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "ユーピーアール／日本テレネット",
+  "sources": [
+    {
+      "url": "https://www.nipponrentacar.co.jp/info/202604.html",
+      "type": "official",
+      "title": "個人データ漏えいの可能性についてのお知らせ",
+      "published_on": "2026-04-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-07-03",
+      "summary": "公表ページを更新し、対象項目を整理した。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

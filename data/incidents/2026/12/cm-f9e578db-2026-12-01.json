@@ -1,0 +1,55 @@
+{
+  "id": "cm-f9e578db-2026-12-01",
+  "organization": {
+    "name": "タクマ",
+    "sector": "企業・団体"
+  },
+  "title": "Notion AIの処理委託先への不正アクセスで取引先41名と従業員56名の情報が漏えい",
+  "summary": "従業員とNotion AIの対話履歴の一部から、取引先など41名とグループ従業員56名の氏名、会社名、連絡先などが漏えいした。",
+  "published_on": "2026-12-01",
+  "first_published_on": "2026-12-01",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-10",
+  "updated_on": "2026-12-01",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Notion AIの処理委託先Fireworks AIのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 41,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "取引先など"
+    },
+    {
+      "count": 56,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "グループ従業員"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "Notion Labs, Inc.（再委託先：Fireworks AI）",
+  "sources": [
+    {
+      "url": "https://www.takuma.co.jp/news/2026/pdf/20261201.pdf",
+      "type": "official",
+      "title": "外部クラウドツール「Notion」の委託先への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

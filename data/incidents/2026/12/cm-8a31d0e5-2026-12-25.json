@@ -1,0 +1,49 @@
+{
+  "id": "cm-8a31d0e5-2026-12-25",
+  "organization": {
+    "name": "フレスタ（LINEキャンペーン）",
+    "sector": "企業・団体"
+  },
+  "title": "LINEキャンペーン用ツールへの不正アクセスで参加者1,262件の情報が漏えい",
+  "summary": "2つのLINEキャンペーンの参加者1,262件について、LINEの表示名やユーザーID、メールアドレス、ハッシュ化されたパスワードが漏えいした。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-19",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "LINEキャンペーンに使うAsobicaの「coorum promotion」の管理機能への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1262,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "対象となる個人情報の件数"
+    }
+  ],
+  "data_types": [
+    "LINEユーザーID",
+    "LINE表示名",
+    "メールアドレス",
+    "パスワード（ハッシュ化）"
+  ],
+  "related_vendor": "株式会社Asobica",
+  "sources": [
+    {
+      "url": "https://www.fresta.co.jp/info/33329",
+      "type": "official",
+      "title": "当社LINEキャンペーンで利用する外部サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-e703961b-2026-09-28",
+  "organization": {
+    "name": "センチュリオンホテル＆スパ ヴィンテージ神戸",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊者情報に漏えいの可能性",
+  "summary": "予約管理システムの運営会社から、宿泊者情報の一部が閲覧または取得された可能性を否定できないと報告を受けた。",
+  "published_on": "2026-09-28",
+  "first_published_on": "2026-09-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-09-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "宿泊者情報",
+    "予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://www.centurion-hotel.com/v-kobe/news/detail/1316",
+      "type": "official",
+      "title": "不正アクセスによる情報流出の可能性についてのお知らせとお詫び",
+      "published_on": "2026-09-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

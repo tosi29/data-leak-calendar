@@ -1,0 +1,51 @@
+{
+  "id": "cm-9c23378f-2026-12-11",
+  "organization": {
+    "name": "GinLeaf",
+    "sector": "企業・団体"
+  },
+  "title": "「Studio」への不正アクセスで応募・問い合わせフォームの内容に流出の可能性",
+  "summary": "採用応募フォームと問い合わせフォームに送信された氏名、連絡先、志望動機などに流出の可能性がある。",
+  "published_on": "2026-12-11",
+  "first_published_on": "2026-12-11",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": null,
+  "updated_on": "2026-12-11",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "ウェブサイト制作サービス「Studio」の一部機能の脆弱性を悪用したクラウド環境への不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "メールアドレス",
+    "電話番号",
+    "応募内容",
+    "問い合わせ内容"
+  ],
+  "related_vendor": "Studio株式会社",
+  "sources": [
+    {
+      "url": "https://ginleaf.co.jp/news/8YpT7gpV",
+      "type": "official",
+      "title": "STUDIOへの不正アクセスに伴う、フォームの送信内容の流出の可能性に関するお知らせとお詫び",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは2026年12月11日に更新されている。初回掲載日は確認できていないため、確認できた日付を採用した。"
+}

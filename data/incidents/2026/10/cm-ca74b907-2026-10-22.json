@@ -1,0 +1,48 @@
+{
+  "id": "cm-ca74b907-2026-10-22",
+  "organization": {
+    "name": "君津商工会議所（きみつコネクト）",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスで情報配信の登録者に漏えいの可能性",
+  "summary": "情報配信「きみつコネクト」に登録した会社名、担当者名、メールアドレスに漏えいの可能性がある。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-21",
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "件数は調査中"
+    }
+  ],
+  "data_types": [
+    "会社名",
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.kimitsucci.or.jp/latest_information/2026102210903/",
+      "type": "official",
+      "title": "株式会社ラクスライトクラウドで発生した不正アクセスに伴う個人情報漏えいの可能性について - 君津商工会議所",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

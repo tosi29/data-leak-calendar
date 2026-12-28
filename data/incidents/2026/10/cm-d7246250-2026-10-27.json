@@ -1,0 +1,64 @@
+{
+  "id": "cm-d7246250-2026-10-27",
+  "organization": {
+    "name": "ノースモール",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスで顧客169,585名の情報が漏えい",
+  "summary": "メールマガジンの配信先として登録していた顧客169,585名のメールアドレスと、一部の氏名、生年月日、最終購入日などが漏えいした。",
+  "published_on": "2026-10-27",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 169585,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "生年月日",
+    "最終購入日",
+    "顧客区分"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.northmall.com/pages/contact",
+      "type": "official",
+      "title": "【続報】委託先メール配信サービスへの不正アクセスによる個人情報漏洩に関するお詫びとお知らせ",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://smartscope.blog/blog/northmall-169-585-customer-records-leaked-via-blastmail-2026/",
+      "type": "reference",
+      "title": "Northmall（ノースモール、旧Otto）の顧客169,585名の情報が流出：ブラストメールへの不正アクセス、自分は対象か - SmartScope",
+      "published_on": "2026-11-04",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://skikkh.github.io/jp-security-announcement/breaches.html",
+      "type": "reference",
+      "title": "ノースモール（Northmall）（公表情報の集約ページ）",
+      "published_on": "2026-10-27",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で本文を取得できず、内容は公表情報の集約サイトで確認した。"
+}

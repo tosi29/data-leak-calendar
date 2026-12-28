@@ -1,0 +1,49 @@
+{
+  "id": "cm-c3d8c1fe-2026-12-25",
+  "organization": {
+    "name": "ニップン",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーン委託先アルファへの不正アクセスで2企画の応募者・当選者情報が漏えい",
+  "summary": "ポケモングッズ企画のWEB応募者の一部と、オーマイプレミアム企画の当選者の一部で、氏名や住所などの漏えいを確認した。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "キャンペーンの運営を委託するアルファのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "応募者・当選者の一部。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "アルファ",
+  "sources": [
+    {
+      "url": "https://www.nippn.co.jp/topics/detail/__icsFiles/afieldfile/2026/12/25/ohmy-macaronicp.pdf",
+      "type": "official",
+      "title": "オーマイ マカロニを食べて 集めて ゲットしよう！ ポケモングッズプレゼントキャンペーン 業務委託先への不正アクセスに伴うサービス一時停止 および個人情報漏えい…",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

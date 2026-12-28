@@ -1,0 +1,52 @@
+{
+  "id": "cm-714b4c15-2026-12-24",
+  "organization": {
+    "name": "bridge（シースタイル子会社）",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーン応募システムへの不正アクセスで応募者の氏名や住所などが漏えい",
+  "summary": "2つのキャンペーンで使ったマインドフリーのサービスから、応募者の氏名、住所、電話番号、応募内容、LINEのユーザーIDなどが取得された。応募画像の取得は全体で11件確認した。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-13",
+  "detected_on": "2026-12-14",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "応募受付に使うマインドフリーのサービスの認証機能の脆弱性を悪用した不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "応募者の人数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "LINEユーザーID",
+    "LINE表示名",
+    "応募内容",
+    "画像"
+  ],
+  "related_vendor": "マインドフリー株式会社",
+  "sources": [
+    {
+      "url": "https://www.she-style.com/news/2026/news_20261224.html",
+      "type": "official",
+      "title": "お客様の情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

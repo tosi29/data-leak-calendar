@@ -1,0 +1,48 @@
+{
+  "id": "cm-5bb1f389-2026-12-21",
+  "organization": {
+    "name": "福祉医療機構（会計実務セミナー）",
+    "sector": "国・公的機関"
+  },
+  "title": "名鉄観光サービスへの不正アクセスでセミナー申込者最大200名程度に漏えいの可能性",
+  "summary": "12月11日開催とウェブ配信の社会福祉法人会計実務セミナーに申し込んだ人の氏名、住所、連絡先などに漏えいの可能性がある。",
+  "published_on": "2026-12-21",
+  "first_published_on": "2026-12-21",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-16",
+  "updated_on": "2026-12-21",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "セミナーの申込受付を委託する名鉄観光サービスのウェブサーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 200,
+      "unit": "people",
+      "qualifier": "maximum_approximate",
+      "description": "セミナーの申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "連絡先"
+  ],
+  "related_vendor": "名鉄観光サービス株式会社",
+  "sources": [
+    {
+      "url": "https://www.wam.go.jp/hp/osirase/%E5%90%8D%E9%89%84%E8%A6%B3%E5%85%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB/",
+      "type": "official",
+      "title": "名鉄観光サービス株式会社で発生した不正アクセスに伴う顧客情報漏えいの可能性について | WAM",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

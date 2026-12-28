@@ -1,0 +1,47 @@
+{
+  "id": "cm-fd781006-2026-12-17",
+  "organization": {
+    "name": "PHONE APPLI（PHONE APPLI PEOPLE）",
+    "sector": "企業・団体"
+  },
+  "title": "データ連携サービス「Qanat Universe」への不正アクセスで管理者のメールアドレス106件が漏えい",
+  "summary": "外部サービスとの接続情報と、管理者や通知先として登録されたメールアドレス106件が漏えいした。ユーザー情報や名刺情報は対象外。",
+  "published_on": "2026-12-17",
+  "first_published_on": "2026-12-17",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-09",
+  "updated_on": "2026-12-17",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "データ連携サービス「Qanat Universe」を提供するJBCCへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 106,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メーリングリストを含むメールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "認証情報"
+  ],
+  "related_vendor": "JBCC株式会社",
+  "sources": [
+    {
+      "url": "https://phoneappli.net/2026/12/20261217-news.html",
+      "type": "official",
+      "title": "外部委託先サービス「Qanat Universe」への不正アクセスによる情報漏えいおよび一部機能の停止について（第一報）",
+      "published_on": "2026-12-17",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

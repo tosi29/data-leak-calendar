@@ -1,0 +1,49 @@
+{
+  "id": "cm-3d2d4f1e-2026-12-02",
+  "organization": {
+    "name": "SVOLME（SVOLME TEAM ORDER）",
+    "sector": "企業・団体"
+  },
+  "title": "基幹システムへの不正アクセスでチームオーダー登録者の情報が漏えい",
+  "summary": "基幹システムに保管していたチームオーダーサイトの代表者・副代表者の氏名、住所、連絡先が漏えいした。",
+  "published_on": "2026-12-02",
+  "first_published_on": "2026-12-02",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-16",
+  "detected_on": "2026-11-16",
+  "updated_on": "2026-12-02",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "基幹システムの管理者用認証設定の不備を突かれ、不正なアカウントを作成された。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://team.svolme.net/unauthorized-access-information-leak/",
+      "type": "official",
+      "title": "【重要】弊社基幹システムへの不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

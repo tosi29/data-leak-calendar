@@ -1,0 +1,46 @@
+{
+  "id": "cm-05b5afd3-2026-10-01",
+  "organization": {
+    "name": "ブリティッシュヒルズ",
+    "sector": "企業・団体"
+  },
+  "title": "宿泊予約管理システム「TEMAIRAZU」への不正アクセスで宿泊者情報に漏えいの可能性",
+  "summary": "9月21日までに成立した予約の宿泊者情報が閲覧または取得された可能性がある。施設を装う不審なメッセージが予約者に送られている。",
+  "published_on": "2026-10-01",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": "2026-09-21",
+  "detected_on": null,
+  "updated_on": "2026-10-01",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "宿泊予約管理システム「TEMAIRAZU」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "宿泊予約者。件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "宿泊予約情報"
+  ],
+  "related_vendor": "手間いらず株式会社",
+  "sources": [
+    {
+      "url": "https://www.british-hills.co.jp/stay/news/567/",
+      "type": "official",
+      "title": "【重要】フィッシング詐欺と思われる不審な連絡にご注意ください（第2報） | ブリティッシュヒルズ",
+      "published_on": "2026-10-01",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

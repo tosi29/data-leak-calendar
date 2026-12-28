@@ -1,0 +1,53 @@
+{
+  "id": "cm-bc49580c-2026-12-25",
+  "organization": {
+    "name": "オーウエル",
+    "sector": "企業・団体"
+  },
+  "title": "佐川急便への不正アクセスで配送を依頼した荷物の情報に漏えいの可能性",
+  "summary": "依頼先を経由して配送を委託した荷物の情報が対象に含まれる可能性があると、佐川急便から連絡を受けた。依頼主と届け先の氏名などが対象になる。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-30",
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "同社分の件数は未確認"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.owell.co.jp/news/2026/12/post-1.html",
+      "type": "official",
+      "title": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://leakmap.net/i/jp-7670-2026-12-25",
+      "type": "reference",
+      "title": "オーウエル 佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について - LEAKMAP",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式ページは調査時点で404。公開時の表題と引用を集約サイトで確認した。"
+}

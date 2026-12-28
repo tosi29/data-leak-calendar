@@ -1,0 +1,47 @@
+{
+  "id": "cm-6e8721cc-2026-10-22",
+  "organization": {
+    "name": "ニッポン放送",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスでイベント参加者の情報に漏えいの可能性",
+  "summary": "イベントやセミナーの応募者・参加者の氏名とメールアドレスに漏えいの可能性があり、対象に含まれるかを確認している。",
+  "published_on": "2026-10-22",
+  "first_published_on": "2026-10-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-21",
+  "updated_on": "2026-10-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "有無・件数を確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.jolf.co.jp/company/info/20261022_01.pdf",
+      "type": "official",
+      "title": "当社が利用するメール配信サービスへの不正アクセスによる個人情報漏えいの可能性について（第1報）",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-6b14ccbc-2026-12-25",
+  "organization": {
+    "name": "日本学生支援機構（留学調査）",
+    "sector": "国・公的機関"
+  },
+  "title": "委託先コアソフトへの不正アクセスで留学調査などのメールアドレス21件が漏えい",
+  "summary": "留学に関する調査・アンケートやイベントで使われたメールアドレス21件が漏えいした。奨学金事業への影響はないとしている。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-11",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "システムの運営を委託するコアソフトへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 21,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "メールアドレス"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社コアソフト",
+  "sources": [
+    {
+      "url": "https://www.jasso.go.jp/news/1218777_1579.html",
+      "type": "official",
+      "title": "不正アクセスによる個人情報の漏えいについて（2026年12月）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

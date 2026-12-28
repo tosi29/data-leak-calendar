@@ -1,0 +1,48 @@
+{
+  "id": "cm-cfb242c5-2026-10-23",
+  "organization": {
+    "name": "琉球放送（はじめてばこ）",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスで「はじめてばこ」登録者への影響を調査",
+  "summary": "子育て世帯向け「はじめてばこ」のメールマガジンに登録した人の名字、メールアドレス、登録年度について、漏えいの有無を運営会社が調査している。",
+  "published_on": "2026-10-23",
+  "first_published_on": "2026-10-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-10-23",
+  "verification": "official",
+  "leak_status": "investigating",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信サービス「ブラストメール」のクラウド環境への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数の記載はない"
+    }
+  ],
+  "data_types": [
+    "名字",
+    "メールアドレス",
+    "登録年度"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.rbc.co.jp/assets/pdf/info/hajimetebako.pdf",
+      "type": "official",
+      "title": "「はじめてばこ」メールマガジン配信一時停止について 使用システムの不正アクセスに伴うメールアドレス等漏洩可能性",
+      "published_on": "2026-10-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}
