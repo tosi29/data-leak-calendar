@@ -1,0 +1,49 @@
+{
+  "id": "cm-ad699a15-2026-12-23",
+  "organization": {
+    "name": "大阪市立自然史博物館",
+    "sector": "国・公的機関"
+  },
+  "title": "団体見学の申込フォームの設定誤りで50件の連絡先が閲覧可能に",
+  "summary": "Googleフォームの設定誤りで、団体見学の申込50件（うち6件は重複）の団体名・引率者の氏名・電話番号・メールアドレスが、ほかの申込者から閲覧できる状態だった。1名が閲覧した。",
+  "published_on": "2026-12-23",
+  "first_published_on": "2026-12-23",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-23",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "Googleフォームの設定誤り。"
+  },
+  "impact": [
+    {
+      "count": 50,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "団体見学の申込。うち6件は重複"
+    }
+  ],
+  "data_types": [
+    "団体名",
+    "氏名",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000695312.html",
+      "type": "official",
+      "title": "大阪市立自然史博物館における個人情報の漏えいについて",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

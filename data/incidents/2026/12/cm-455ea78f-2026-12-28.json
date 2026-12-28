@@ -1,0 +1,48 @@
+{
+  "id": "cm-455ea78f-2026-12-28",
+  "organization": {
+    "name": "山口県（移住PR配信のプレゼント）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスでプレゼント当選者5人の情報に漏えいの可能性",
+  "summary": "移住促進のYouTube配信のアンケートで当選し、地場産品を佐川急便で送った5人の氏名・住所・電話番号に漏えいの可能性がある。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 5,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "当選者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/6744ca0472035b03046f26f9e84dfec0a3293394",
+      "type": "news",
+      "title": "地場産品プレゼント当選者5人の個人情報が漏えい～配送業者が不正アクセスうけ（KRY山口放送）",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

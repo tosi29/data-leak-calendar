@@ -11,8 +11,8 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-23",
-  "verification": "secondary",
+  "updated_on": "2026-12-24",
+  "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
@@ -23,9 +23,15 @@
   "impact": [
     {
       "count": 11200,
-      "unit": "people",
+      "unit": "records",
       "qualifier": "maximum_approximate",
       "description": "商品券の現物支給の申請者"
+    },
+    {
+      "count": 8800,
+      "unit": "records",
+      "qualifier": "maximum_approximate",
+      "description": "スターターキットの送付先の参加店舗"
     }
   ],
   "data_types": [
@@ -48,8 +54,21 @@
       "title": "京都市のポイント事業 現物支給の市民の情報、漏洩の恐れ 1万件超, 京都府, 京都市 Beloud",
       "published_on": "2026-12-23",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000361222.html",
+      "type": "official",
+      "title": "不正アクセスによる京都ポイントの現物支給品の配送等に係る個人情報漏えいの可能性",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "市の公式発表で、商品券の申請者最大約11,200件に加え、参加店舗最大約8,800件も対象と確認。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

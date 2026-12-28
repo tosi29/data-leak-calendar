@@ -1,0 +1,57 @@
+{
+  "id": "cm-eecc0c85-2026-12-25",
+  "organization": {
+    "name": "エディオン（リフォーム見積・案件管理）",
+    "sector": "企業・団体"
+  },
+  "title": "リフォームの業務システムへの不正アクセスで顧客3万人余りと従業員などの情報が漏えい",
+  "summary": "リフォームの見積作成と案件管理に使う業務システムが不正アクセスを受け、顧客30,267名の氏名などと、従業員・取引先担当者最大135,862名の氏名・メールアドレスなどが漏えいした。住所・電話番号・見積金額を含む顧客は89名。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "リフォーム見積・案件管理の業務システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 30267,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客。うち30,177名は氏名のみ"
+    },
+    {
+      "count": 135862,
+      "unit": "people",
+      "qualifier": "maximum",
+      "description": "退職者の一部を含む従業員と取引先担当者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "見積金額",
+    "メールアドレス",
+    "所属"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://jouhourouei.clipmaster.jp/cases/1756a4d2e268171a",
+      "type": "reference",
+      "title": "エディオン（リフォーム見積・案件管理システム）の情報漏洩",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "公式PDFは取得できず、内容は索引サイトの要約による。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cm-ac936b43-2026-12-28",
+  "organization": {
+    "name": "ボーンデジタル（CGWORLD.jp）",
+    "sector": "企業・団体"
+  },
+  "title": "「CGWORLD.jp」への不正アクセスで会員7,197名の情報に漏えいの可能性",
+  "summary": "「CGWORLD.jp」のサーバーで8月に設置された不審なファイルが見つかり、「マイページ」の利用者7,197名の氏名とメールアドレスに漏えいの可能性がある。サーバーの記録の一部は削除されていた。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-23",
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "Webサーバーへの第三者による不正アクセス。侵入の経路は調査中。"
+  },
+  "impact": [
+    {
+      "count": 7197,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "「マイページ」の利用者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "お気に入り記事の保存件数"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://cgworld.jp/flashnews/2612-information.html",
+      "type": "official",
+      "title": "「CGWORLD.jp」への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ（第一報）",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

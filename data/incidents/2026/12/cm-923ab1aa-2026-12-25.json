@@ -1,0 +1,62 @@
+{
+  "id": "cm-923ab1aa-2026-12-25",
+  "organization": {
+    "name": "明治安田生命保険（経費精算）",
+    "sector": "企業・団体"
+  },
+  "title": "経費精算の委託先Miletosへの不正アクセスで顧客約2,700名などの情報が漏えい",
+  "summary": "職員の経費精算を委託するMiletosが不正アクセスを受け、営業拠点の職員と接点のあった顧客約2,700名の氏名・会社名・役職と、約800名の氏名・会社名・住所が漏えいした。一部を伏せた経費送金先の口座情報約1,700件も含む。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "経費精算を委託するMiletosのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 2700,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "氏名・会社名・役職"
+    },
+    {
+      "count": 800,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "氏名・会社名・住所"
+    },
+    {
+      "count": 1700,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "経費送金先の口座情報（口座番号の一部は伏せ字）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "会社名",
+    "役職",
+    "住所",
+    "口座情報（一部）"
+  ],
+  "related_vendor": "Miletos",
+  "sources": [
+    {
+      "url": "https://www.meijiyasuda.co.jp/profile/news/release/2026/pdf/20261225_02.pdf",
+      "type": "official",
+      "title": "当社の業務委託先への不正アクセスによる情報の漏えいについて",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

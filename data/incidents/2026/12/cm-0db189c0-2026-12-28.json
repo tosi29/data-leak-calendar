@@ -1,0 +1,48 @@
+{
+  "id": "cm-0db189c0-2026-12-28",
+  "organization": {
+    "name": "利府町（mobi）",
+    "sector": "自治体"
+  },
+  "title": "「mobiシステム」への不正アクセスで町の利用者1件の情報が漏えい",
+  "summary": "町のオンデマンド交通で使うWILLERSの「mobiシステム」が不正アクセスを受け、利用者1件のメールアドレス・ユーザーID・プラン種別が漏えいした。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "WILLERSが運営する「mobiシステム」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "町の利用者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "ユーザーID",
+    "プラン種別"
+  ],
+  "related_vendor": "WILLERS",
+  "sources": [
+    {
+      "url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html",
+      "type": "official",
+      "title": "WILLERS社提供「mobiシステム」に対する不正アクセスによる個人情報漏えいについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cm-34684e53-2026-12-22",
+  "organization": {
+    "name": "東京福祉専門学校（海外研修）",
+    "sector": "教育・研究"
+  },
+  "title": "名鉄観光サービスへの不正アクセスで海外研修の参加者の情報に漏えいの可能性",
+  "summary": "研修の手配を依頼する名鉄観光サービスのWebサーバーが不正アクセスを受け、2008年以降の海外研修の参加学生・引率者などの氏名・住所・連絡先に漏えいの可能性がある。2026年以降の渡航者はパスポート番号も含む。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-10",
+  "updated_on": "2026-12-22",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "名鉄観光サービスが管理するWebサーバーへの外部からの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数の記載なし"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "連絡先",
+    "パスポート番号"
+  ],
+  "related_vendor": "名鉄観光サービス",
+  "sources": [
+    {
+      "url": "https://www.tcw.ac.jp/news/22869",
+      "type": "official",
+      "title": "名鉄観光サービス株式会社のシステムへの不正アクセスに伴う個人情報漏えいの可能性について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

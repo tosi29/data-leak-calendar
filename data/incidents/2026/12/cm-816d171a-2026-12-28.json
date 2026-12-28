@@ -1,0 +1,47 @@
+{
+  "id": "cm-816d171a-2026-12-28",
+  "organization": {
+    "name": "福島市（上下水道局）",
+    "sector": "自治体"
+  },
+  "title": "漏水調査の委託先への不正アクセスで水道使用者最大延べ129,055件に漏えいの可能性",
+  "summary": "衛星画像を使う漏水リスク評価を委託する天地人のクラウドストレージが不正アクセスを受け、2025年4月時点の水道使用者の氏名・住所など最大延べ129,055件に漏えいの可能性がある。口座振替の情報は含まない。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-28",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "天地人のクラウドストレージへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 129055,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "延べ件数。うち水道使用者の氏名・住所など128,758件"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所"
+  ],
+  "related_vendor": "天地人",
+  "sources": [
+    {
+      "url": "https://news.yahoo.co.jp/articles/9acf01734bbb390c1db27d392401717389c12117",
+      "type": "news",
+      "title": "水道使用者の個人情報 最大約13万件漏えいのおそれ 委託業者に不正アクセス 福島市（テレビユー福島）",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cm-0e3a915f-2026-12-26",
+  "organization": {
+    "name": "武蔵野短期大学・武蔵野学院大学",
+    "sector": "教育・研究"
+  },
+  "title": "情報システムへの不正アクセスで学生と教職員の氏名などに漏えいの可能性",
+  "summary": "大学が管理するサーバーへの侵入と不正な操作を確認し、12月17日に運用を停止した。学生と教職員の氏名・メールアドレスなどに漏えいの可能性がある。",
+  "published_on": "2026-12-26",
+  "first_published_on": null,
+  "publication_kind": "followup",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "大学が管理する情報システムへの第三者による侵入。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数の記載なし"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.musashino.ac.jp/mjc/news/12136/",
+      "type": "official",
+      "title": "不正アクセスの最新の調査状況について（第4報）",
+      "published_on": "2026-12-26",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "第4報をもとに掲載。第1～3報の公表日は未確認。"
+}

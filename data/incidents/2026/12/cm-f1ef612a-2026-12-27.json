@@ -1,0 +1,70 @@
+{
+  "id": "cm-f1ef612a-2026-12-27",
+  "organization": {
+    "name": "クレディセゾン（システム監視）",
+    "sector": "企業・団体"
+  },
+  "title": "社内の監視システムへの不正アクセスで顧客識別番号1,562名分などに漏えいの可能性",
+  "summary": "システムの稼働状況を監視する社内向けシステムが不正アクセスを受け、ログデータなどが取得された。顧客識別番号1,562名分、認証トークンなど5,919件、暗号化されたメールアドレス172名分などに漏えいの可能性がある。カード番号や暗証番号の漏えいは確認されていない。",
+  "published_on": "2026-12-27",
+  "first_published_on": "2026-12-27",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-28",
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "suspected",
+    "detail": "無効化が完全ではなかった組み込みIDが利用され、内部の監視システムに侵入されたと推定。"
+  },
+  "impact": [
+    {
+      "count": 1562,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "顧客識別番号"
+    },
+    {
+      "count": 5919,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サービスやシステムのトークンなど"
+    },
+    {
+      "count": 172,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "暗号化されたメールアドレス"
+    },
+    {
+      "count": 147,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "暗号化された住所"
+    }
+  ],
+  "data_types": [
+    "顧客識別番号",
+    "認証トークン",
+    "メールアドレス",
+    "住所",
+    "氏名",
+    "生年月日",
+    "ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.saisoncard.co.jp/customer-support/information/20261227/",
+      "type": "official",
+      "title": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び",
+      "published_on": "2026-12-27",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "件数は項目別で重複があり得るため合算しない。"
+}

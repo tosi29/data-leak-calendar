@@ -1,0 +1,44 @@
+{
+  "id": "cm-a33f6e4f-2026-12-24",
+  "organization": {
+    "name": "Dataiku（Dataiku Cloud）",
+    "sector": "企業・団体"
+  },
+  "title": "「Dataiku Cloud」への不正アクセスで一部顧客の環境のデータに第三者がアクセス",
+  "summary": "データ分析のクラウドサービス「Dataiku Cloud」の問題が悪用され、一部の顧客の利用環境に不正アクセスがあった。環境内のデータの一部に第三者がアクセスした。対象の情報と件数は顧客ごとに異なる。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-18",
+  "detected_on": "2026-12-18",
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Dataiku Cloud」の問題を悪用した第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "records",
+      "qualifier": "unknown",
+      "description": "顧客ごとに異なるとして非公表"
+    }
+  ],
+  "data_types": [],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224",
+      "type": "official",
+      "title": "Dataiku Cloudへの不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

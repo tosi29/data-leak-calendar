@@ -1,0 +1,58 @@
+{
+  "id": "cm-2fc5bd90-2026-12-28",
+  "organization": {
+    "name": "鹿屋市（災救マップ）",
+    "sector": "自治体"
+  },
+  "title": "避難所受付システムの開発委託先への不正アクセスで473件の情報に漏えいの可能性",
+  "summary": "市が使う「災救マップ」と避難所受付システムの開発委託先が不正アクセスを受け、氏名・メールアドレス・住所などの378件と、氏名・住所・生年月日などの95件に漏えいの可能性がある。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "システムの開発委託先ネオジニアへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 378,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名・メールアドレス・住所・電話番号・部署など"
+    },
+    {
+      "count": 95,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名・住所・電話番号・生年月日"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "住所",
+    "電話番号",
+    "部署",
+    "パスワード（ハッシュ化）",
+    "生年月日"
+  ],
+  "related_vendor": "ネオジニア",
+  "sources": [
+    {
+      "url": "https://www.city.kanoya.lg.jp/anzen/bosai/bosai/map/saikyuu.html",
+      "type": "official",
+      "title": "不正アクセスによる「災救マップ及び避難所受付システム」の個人情報漏えいの可能性について",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cm-ced15a6e-2026-12-27",
+  "organization": {
+    "name": "ユーシーカード",
+    "sector": "企業・団体"
+  },
+  "title": "クレディセゾンの監視システムへの不正アクセスで社内用の顧客番号15件に漏えいの可能性",
+  "summary": "業務を委託するクレディセゾンの社内向け監視システムが不正アクセスを受け、ユーシーカードの社内用お客さま番号15件に漏えいの可能性がある。",
+  "published_on": "2026-12-27",
+  "first_published_on": "2026-12-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-24",
+  "updated_on": "2026-12-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クレディセゾンの内部向け監視システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 15,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "社内用お客さま番号"
+    }
+  ],
+  "data_types": [
+    "顧客識別番号"
+  ],
+  "related_vendor": "クレディセゾン",
+  "sources": [
+    {
+      "url": "https://www2.uccard.co.jp/important/pop/20261227_uc.html",
+      "type": "official",
+      "title": "委託先システムへの不正アクセスに伴う情報漏えいの可能性についてのお知らせとお詫び",
+      "published_on": "2026-12-27",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

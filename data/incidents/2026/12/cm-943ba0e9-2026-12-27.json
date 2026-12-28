@@ -1,0 +1,53 @@
+{
+  "id": "cm-943ba0e9-2026-12-27",
+  "organization": {
+    "name": "高島屋（タカシマヤセゾンカード）",
+    "sector": "企業・団体"
+  },
+  "title": "クレディセゾンへの不正アクセスで提携カード会員27人の顧客識別番号に漏えいの可能性",
+  "summary": "「タカシマヤセゾンカード」と「ジェイアール東海タカシマヤセゾンカード」の会員27人の顧客識別番号に漏えいの可能性がある。両カードを発行するクレディセゾンのシステムが不正アクセスを受けた。",
+  "published_on": "2026-12-27",
+  "first_published_on": "2026-12-27",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-27",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "クレディセゾンが運用するシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 27,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "報道による現時点の対象者数"
+    }
+  ],
+  "data_types": [
+    "顧客識別番号"
+  ],
+  "related_vendor": "クレディセゾン",
+  "sources": [
+    {
+      "url": "https://www.takashimaya.co.jp/aboutinfo/excuse/top/info_detail.html?id=6541",
+      "type": "official",
+      "title": "タカシマヤセゾンカードの一部会員情報漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-27",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOUC2822U0Y6A221C2000000/",
+      "type": "news",
+      "title": "高島屋、一部顧客の情報漏洩の疑い クレディセゾンに不正アクセス",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

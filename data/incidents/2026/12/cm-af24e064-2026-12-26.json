@@ -1,0 +1,71 @@
+{
+  "id": "cm-af24e064-2026-12-26",
+  "organization": {
+    "name": "ビタブリッドジャパン（アクルの転売防止サービス）",
+    "sector": "企業・団体"
+  },
+  "title": "アクルの分析システムへの不正アクセスで顧客延べ約1万2千件の情報に漏えいの可能性",
+  "summary": "過去に使っていたアクルの転売防止サービスで、分析用のMetabaseが不正アクセスを受けた。2023年9月から2024年8月の顧客の氏名11,978件、住所12,037件などに漏えいの可能性がある。カード番号は一部の桁8,162件を含む。",
+  "published_on": "2026-12-26",
+  "first_published_on": "2026-12-26",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-26",
+  "updated_on": "2026-12-26",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "アクルがデータ分析に使うMetabaseへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 12361,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "IPアドレス"
+    },
+    {
+      "count": 12037,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "住所"
+    },
+    {
+      "count": 11978,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名"
+    },
+    {
+      "count": 8162,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "クレジットカード番号の一部"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "郵便番号",
+    "メールアドレス",
+    "IPアドレス",
+    "クレジットカード番号の一部",
+    "クレジットカードの有効期限"
+  ],
+  "related_vendor": "アクル",
+  "sources": [
+    {
+      "url": "https://vitabrid.co.jp/information/20261226_01/",
+      "type": "official",
+      "title": "外部サービス「転売防止サービス」に関連するシステムへの不正アクセスに伴うお客さま情報の漏えいのおそれに関するお詫びとお知らせ",
+      "published_on": "2026-12-26",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "件数は項目別の延べ数のため合算しない。"
+}

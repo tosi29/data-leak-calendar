@@ -1,0 +1,55 @@
+{
+  "id": "cm-96e1160f-2026-12-24",
+  "organization": {
+    "name": "玉野市（ふるさと納税・佐川急便）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスでふるさと納税の寄附者など約1,500件の情報に漏えいの可能性",
+  "summary": "2026年6月21日から9月30日に佐川急便で送った返礼品の送り状にある、寄附者と届け先の氏名・住所・電話番号約1,500件に漏えいの可能性がある。",
+  "published_on": "2026-12-24",
+  "first_published_on": "2026-12-24",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-24",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1500,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "報道による件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.city.tamano.lg.jp/site/furusatotax/60612.html",
+      "type": "official",
+      "title": "佐川急便株式会社に対する不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.sanyonews.jp/article/2044070",
+      "type": "news",
+      "title": "ふるさと納税者情報1600件漏えいか 玉野、備前市",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

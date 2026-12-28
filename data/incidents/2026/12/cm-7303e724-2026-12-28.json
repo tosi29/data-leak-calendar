@@ -1,0 +1,47 @@
+{
+  "id": "cm-7303e724-2026-12-28",
+  "organization": {
+    "name": "東邦ガス（問い合わせ用チャットボット）",
+    "sector": "企業・団体"
+  },
+  "title": "TISIのチャットボットへの不正アクセスで顧客情報261件が流出",
+  "summary": "LINEやホームページの問い合わせ用チャットボットで使うTISIのシステムが不正アクセスを受け、顧客の住所やLINEアカウントの氏名など261件が流出した。カード情報や公的証明書の情報は含まない。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-28",
+  "verification": "secondary",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "チャットボットに使うTISIのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 261,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "顧客情報"
+    }
+  ],
+  "data_types": [
+    "住所",
+    "LINEアカウントの氏名"
+  ],
+  "related_vendor": "TISI",
+  "sources": [
+    {
+      "url": "https://www.tokyo-np.co.jp/article/537978",
+      "type": "news",
+      "title": "東邦ガス、顧客情報流出 不正アクセスで261件",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

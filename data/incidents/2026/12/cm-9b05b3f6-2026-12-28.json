@@ -1,0 +1,49 @@
+{
+  "id": "cm-9b05b3f6-2026-12-28",
+  "organization": {
+    "name": "WILLERS（mobiシステム）",
+    "sector": "企業・団体"
+  },
+  "title": "オンデマンド交通「mobi」のシステムへの不正アクセスで利用者8件の情報が漏えい",
+  "summary": "オンデマンド交通システム「mobi」が不正アクセスを受け、利用者8件のアカウント情報や購入情報が漏えいした。ほかに漏えいがないか調査している。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "「mobiシステム」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 8,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "現時点で確認された件数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "ユーザーID",
+    "購入履歴"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.willer.co.jp/assets/img/page/top/mobi-news202612.pdf",
+      "type": "official",
+      "title": "「mobiシステム」への不正アクセスに関するお詫びとお知らせ",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

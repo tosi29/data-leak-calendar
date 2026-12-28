@@ -5,15 +5,15 @@
     "sector": "企業・団体"
   },
   "title": "メール配信の委託先NHNテコラスへの不正アクセスで購読者のメールアドレスが漏えいした可能性",
-  "summary": "「メンバーズニュース」の配信を委託するNHNテコラスが不正アクセスを受け、購読者のメールアドレスが漏えいした可能性がある。12月8日は漏えいを確認していないとしていたが、9日に訂正した。件数は精査中。",
+  "summary": "「メンバーズニュース」の配信を委託するNHNテコラスが不正アクセスを受け、2026年9月5日から12月7日にメールを配信した顧客408,249名のメールアドレスが漏えいした。氏名や住所は含まない。",
   "published_on": "2026-12-08",
   "first_published_on": "2026-12-08",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-21",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は精査中。"
+      "count": 408249,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "2026年9月5日から12月7日に会員向けメールを配信した顧客"
     }
   ],
   "data_types": [
@@ -39,6 +39,13 @@
       "title": "【重要なお知らせ】メール配信サービス委託先への不正アクセスによるメールマガジン停止とお客様情報漏洩の可能性について（お詫びとご報告）",
       "published_on": "2026-12-09",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://diskunion.net/news/detail/5153",
+      "type": "official",
+      "title": "メール配信サービス委託先への不正アクセスによるお客様情報漏洩についてのお詫びとご報告（第3報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-28"
     }
   ],
   "updates": [
@@ -46,6 +53,11 @@
       "date": "2026-12-09",
       "summary": "委託先の追加調査を受け、購読者のメールアドレスが漏えいした可能性があると訂正。",
       "source_index": 0
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "第3報。会員向けメールの配信先408,249名のメールアドレスの漏えいを確認。",
+      "source_index": 1
     }
   ],
   "notes": "提供元の事案（nhn-techorus-mmds-dc-20261207）と対象が重複する。"

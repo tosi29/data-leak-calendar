@@ -1,0 +1,46 @@
+{
+  "id": "cm-2fbe424c-2026-12-25",
+  "organization": {
+    "name": "井村屋",
+    "sector": "企業・団体"
+  },
+  "title": "キャンペーンの委託先への不正アクセスで応募者852件のメールアドレスが漏えい",
+  "summary": "「必勝祈願！あずきのチカラで応援キャンペーン」の委託先アルファが不正アクセスを受け、WEB応募者852件のメールアドレスが漏えいした。最終的な件数は調査中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-16",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "キャンペーンの運営を委託するアルファのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 852,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "現時点で確認された件数"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "アルファ",
+  "sources": [
+    {
+      "url": "https://www.imuraya.co.jp/news/2026/details515/",
+      "type": "official",
+      "title": "業務委託先への不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -1,0 +1,68 @@
+{
+  "id": "cm-f864e6cc-2026-12-22",
+  "organization": {
+    "name": "Polimill（QommonsAI・Surfvote）",
+    "sector": "企業・団体"
+  },
+  "title": "「Surfvote」の脆弱性を悪用した不正アクセスで「QommonsAI」利用者5,317人の情報が漏えい",
+  "summary": "「Surfvote」の脆弱性からクラウド環境に侵入され、行政向けAI「QommonsAI」の利用者5,317人の氏名・メールアドレス・電話番号・職員番号などが漏えいした。694人にも漏えいの可能性がある。AIとの会話や登録文書への影響は調査中。",
+  "published_on": "2026-12-22",
+  "first_published_on": "2026-12-22",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-17",
+  "detected_on": "2026-12-22",
+  "updated_on": "2026-12-27",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Surfvote」の脆弱性を悪用され、認証情報を使ってクラウド環境に侵入された。"
+  },
+  "impact": [
+    {
+      "count": 5317,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "「QommonsAI」の利用者。漏えいを確認"
+    },
+    {
+      "count": 694,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "「QommonsAI」の利用者。漏えいのおそれ"
+    },
+    {
+      "count": 2651,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "ログインIDのみ。うち2,647人は漏えいを確認"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "電話番号",
+    "職員番号",
+    "ログインID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://polimill.jp/261222-3/",
+      "type": "official",
+      "title": "QommonsAIおよびSurfvoteの緊急停止に関するお知らせ",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-27",
+      "summary": "第七報。利用者5,317人の漏えいと694人の漏えいのおそれを公表。第三報の8,271人は暫定集計だったとして見直した。",
+      "source_index": 0
+    }
+  ],
+  "notes": "最大10人が項目をまたいで重複する可能性があるため合算しない。"
+}

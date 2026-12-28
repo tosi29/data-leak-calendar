@@ -1,0 +1,48 @@
+{
+  "id": "cm-a27e27f7-2026-12-28",
+  "organization": {
+    "name": "北上市（ふるさと納税・佐川急便）",
+    "sector": "自治体"
+  },
+  "title": "佐川急便への不正アクセスでふるさと納税の寄附者など最大1,567件の情報に漏えいの可能性",
+  "summary": "2026年6月21日から9月30日に佐川急便で送った返礼品の送り状にある、依頼主と届け先の氏名・住所・電話番号最大1,567件に漏えいの可能性がある。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-25",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "佐川急便のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 1567,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "送り状データ"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "佐川急便",
+  "sources": [
+    {
+      "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/sangyokoyoshienka/sangyorenkeikakari/oshirase/30447.html",
+      "type": "official",
+      "title": "【ふるさと納税】佐川急便株式会社に対する不正アクセスによる個人情報漏えいのおそれについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

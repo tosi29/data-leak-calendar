@@ -1,0 +1,47 @@
+{
+  "id": "cm-eaa3ac3f-2026-12-28",
+  "organization": {
+    "name": "大林組（工事記録の業務システム）",
+    "sector": "企業・団体"
+  },
+  "title": "開発委託先マルティスープへの不正アクセスで発注者や職員の氏名などが漏えい",
+  "summary": "工事記録の確認などに使う業務システムの開発委託先マルティスープの開発サーバーが不正アクセスを受け、発注者の氏名と施工場所の住所、職員・退職者の氏名などが漏えいした。2013年ごろと2021年ごろに提供した情報だった。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-21",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "マルティスープが管理する開発サーバーへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象者を確認中"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "施工場所の住所"
+  ],
+  "related_vendor": "マルティスープ",
+  "sources": [
+    {
+      "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html",
+      "type": "official",
+      "title": "当社が利用する業務システムへの不正アクセスによる個人情報の漏えいについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

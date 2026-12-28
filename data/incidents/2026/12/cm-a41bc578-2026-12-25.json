@@ -1,0 +1,49 @@
+{
+  "id": "cm-a41bc578-2026-12-25",
+  "organization": {
+    "name": "HARIAS",
+    "sector": "企業・団体"
+  },
+  "title": "メール配信サービス「MMDS」への不正アクセスで通販会員約30万人の情報に漏えいの可能性",
+  "summary": "E-Grantの再委託先NHNテコラスの「MMDS」が不正アクセスを受け、9月から12月にメールを送った約30万人のメールアドレスや会員情報の一部に漏えいの可能性がある。人数は調査中。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-06",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "NHNテコラスのメール配信サービス「MMDS」への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 300000,
+      "unit": "people",
+      "qualifier": "approximate",
+      "description": "メールの送付先。調査中"
+    }
+  ],
+  "data_types": [
+    "メールアドレス",
+    "氏名",
+    "送信記録",
+    "メールの内容"
+  ],
+  "related_vendor": "E-Grant（NHNテコラス）",
+  "sources": [
+    {
+      "url": "https://harias.jp/info/info_20261225.html",
+      "type": "official",
+      "title": "メール配信委託先への不正アクセスによるお客様情報の漏えいについてのお詫びとお知らせ",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

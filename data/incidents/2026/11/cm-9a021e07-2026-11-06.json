@@ -1,0 +1,54 @@
+{
+  "id": "cm-9a021e07-2026-11-06",
+  "organization": {
+    "name": "BMWジャパン",
+    "sector": "企業・団体"
+  },
+  "title": "委託先プレステージ・コアソリューションへの不正アクセスで顧客の氏名・住所・電話番号が漏えい",
+  "summary": "ロード・アシスタンスなどを委託するプレステージ・コアソリューションの受付システムが不正アクセスを受け、顧客の氏名・住所・電話番号が漏えいした。対象者には12月28日から個別に連絡している。",
+  "published_on": "2026-11-06",
+  "first_published_on": "2026-11-06",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-10-29",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "プレステージ・コアソリューションの受付・手配システムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数の記載なし"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号"
+  ],
+  "related_vendor": "プレステージ・コアソリューション",
+  "sources": [
+    {
+      "url": "https://www.bmw.co.jp/ja/topics/announcement/202611-01.html",
+      "type": "official",
+      "title": "不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ",
+      "published_on": "2026-11-06",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "summary": "対象者と情報項目を特定し、氏名・住所・電話番号の漏えいを公表。12月28日から個別に連絡。",
+      "source_index": 0
+    }
+  ],
+  "notes": ""
+}

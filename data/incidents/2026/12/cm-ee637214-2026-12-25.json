@@ -1,0 +1,49 @@
+{
+  "id": "cm-ee637214-2026-12-25",
+  "organization": {
+    "name": "日本体操協会",
+    "sector": "企業・団体"
+  },
+  "title": "決済サービスの委託先への不正アクセスで71名の氏名や決済金額が漏えい",
+  "summary": "電子バーコード決済を委託する電算システムが不正アクセスを受け、71名（76件）の氏名・電話番号・注文番号・決済金額などが漏えいした。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-12-10",
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "電算システムの電子バーコード決済サービスへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 71,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "76件"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "電話番号",
+    "注文番号",
+    "決済金額"
+  ],
+  "related_vendor": "電算システム",
+  "sources": [
+    {
+      "url": "https://jpn-gym.or.jp/news/news-11664/",
+      "type": "official",
+      "title": "電子バーコード決済サービスにおける個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

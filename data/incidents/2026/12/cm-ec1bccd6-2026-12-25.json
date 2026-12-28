@@ -1,0 +1,50 @@
+{
+  "id": "cm-ec1bccd6-2026-12-25",
+  "organization": {
+    "name": "水俣市（ふるさと納税）",
+    "sector": "自治体"
+  },
+  "title": "サイバーレコードのChatworkへの不正アクセスで寄附者22,177人の情報に漏えいの可能性",
+  "summary": "ふるさと納税業務の委託先サイバーレコードのChatworkアカウントが不正アクセスを受け、寄附者22,177人の氏名のほか、住所20,858件・電話番号21,048件・メールアドレス16,930件などに漏えいの可能性がある。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-25",
+  "verification": "secondary",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "credentials",
+    "certainty": "confirmed",
+    "detail": "ふるさと納税業務の委託先サイバーレコードの従業員が使うChatworkアカウントへの不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": 22177,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "寄附者の氏名"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス",
+    "寄附番号"
+  ],
+  "related_vendor": "サイバーレコード",
+  "sources": [
+    {
+      "url": "https://incidents.hatenablog.com/entry/2026/12/27/000000_11",
+      "type": "reference",
+      "title": "水俣市、ふるさと納税の寄附者22,177人分の個人情報漏洩の恐れ（要約）",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": "市の公式発表の本文は未確認。項目別の件数は合算しない。"
+}
