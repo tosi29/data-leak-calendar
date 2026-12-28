@@ -1,0 +1,50 @@
+{
+  "id": "cm-234067be-2026-08-28",
+  "organization": {
+    "name": "大阪国際がんセンター（新規患者データ）",
+    "sector": "医療・福祉"
+  },
+  "title": "新規患者5,031人のデータを府内の医療機関向けサイトに誤って掲載",
+  "summary": "府内66の医療機関が見られるサイトに患者データを載せた。11施設がダウンロードしたが、通常の操作では解凍できず、閲覧は確認されていない。",
+  "published_on": "2026-08-28",
+  "first_published_on": "2026-08-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-05",
+  "detected_on": "2026-08-06",
+  "updated_on": "2026-08-28",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "アップロードするソフトウェアに患者データが混入したことに気付かなかった。"
+  },
+  "impact": [
+    {
+      "count": 5031,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "2025年に受診した新規患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "院内がん登録に関する情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://oici.jp/center/news/4954/",
+      "type": "official",
+      "title": "個人情報漏洩の可能性に関するお詫びとご報告",
+      "published_on": "2026-08-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

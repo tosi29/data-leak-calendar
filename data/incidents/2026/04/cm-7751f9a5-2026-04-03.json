@@ -1,0 +1,49 @@
+{
+  "id": "cm-7751f9a5-2026-04-03",
+  "organization": {
+    "name": "大阪はびきの医療センター（診療明細書）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の診療明細書を同封して交付",
+  "summary": "定期請求の書類に別の患者の診療明細書を同封して渡した。患者の申し出で当日に判明し、回収した。",
+  "published_on": "2026-04-03",
+  "first_published_on": "2026-04-03",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-12",
+  "detected_on": "2026-03-12",
+  "updated_on": "2026-04-03",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "委託職員が患者ごとの仕分けと封入を誤った。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "患者ID",
+    "診療情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2021/05/kojinjyouhou_20260403.pdf",
+      "type": "official",
+      "title": "個人情報を記載した診療明細書の誤交付について",
+      "published_on": "2026-04-03",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

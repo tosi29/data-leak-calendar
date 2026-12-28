@@ -4,16 +4,16 @@
     "name": "Solvvy",
     "sector": "企業・団体"
   },
-  "title": "見積もりサービス「ミツモア」への不正アクセスで同サービス経由の利用者の情報に漏えいの可能性",
-  "summary": "見積もりサービス「ミツモア」が不正アクセスを受け、同サービス経由の利用者の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "title": "見積もりサービス「ミツモア」への不正アクセスで同サービス経由の利用者の情報16件が漏えい",
+  "summary": "見積もりサービス「ミツモア」が不正アクセスを受け、同サービス経由の利用者の情報が漏えいした可能性がある。対象の件数は公表されていない。12月3日の続報では、個人情報の漏えいに当たるものは16件と確定した。",
   "published_on": "2026-11-18",
   "first_published_on": "2026-11-18",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない"
+      "count": 16,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "サービスを利用した顧客の情報"
     }
   ],
   "data_types": [],
@@ -37,8 +37,21 @@
       "title": "当社が利用する見積もりプラットフォームサービスにおける不正アクセス被害の可能性について（第一報）",
       "published_on": "2026-11-18",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://solvvy.co.jp/news/20261203-2/",
+      "type": "official",
+      "title": "当社が利用する見積もりプラットフォームサービスにおける不正アクセス被害の可能性について（最終報）",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "最終報。個人情報の漏えいに当たるものは16件と確定した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

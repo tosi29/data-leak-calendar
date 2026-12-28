@@ -1,0 +1,51 @@
+{
+  "id": "cm-5c982431-2026-12-28",
+  "organization": {
+    "name": "名古屋市（市立学校のMicrosoft Teams）",
+    "sector": "教育・研究"
+  },
+  "title": "Teamsの設定不備で児童生徒の情報を含む436件のデータが他校の生徒から閲覧可能に",
+  "summary": "市立高校と特別支援学校高等部の生徒が、所属しないチームのデータを見られる状態だった。成績、疾病、障害などの情報を含む436件を確認し、調査を続けている。",
+  "published_on": "2026-12-28",
+  "first_published_on": "2026-12-28",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-28",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "Teamsの一部のチームの公開範囲の設定が不適切だった。"
+  },
+  "impact": [
+    {
+      "count": 436,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "個人情報を含む電子データ（調査中）"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "成績",
+    "疾病・アレルギー",
+    "障害に関する情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003951/3006792.html",
+      "type": "official",
+      "title": "Microsoft Teamsの設定不備による個人情報の漏えいについて",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

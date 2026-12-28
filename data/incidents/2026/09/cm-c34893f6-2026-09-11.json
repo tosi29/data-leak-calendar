@@ -1,0 +1,48 @@
+{
+  "id": "cm-c34893f6-2026-09-11",
+  "organization": {
+    "name": "名古屋市（中区・市民税の納付書）",
+    "sector": "自治体"
+  },
+  "title": "市民税・県民税の納付書を別の人に誤配付",
+  "summary": "通達員が、市民税・県民税・森林環境税第2期分の納付書を別の人に配付した。",
+  "published_on": "2026-09-11",
+  "first_published_on": "2026-09-11",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-09-08",
+  "updated_on": "2026-09-11",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "通達員が配付時の住所と氏名の確認を怠った。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "税額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/press-naka/3004006/3005684.html",
+      "type": "official",
+      "title": "中区役所における文書の配付誤りについて（令和8年9月11日）",
+      "published_on": "2026-09-11",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

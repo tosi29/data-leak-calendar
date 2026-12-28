@@ -4,16 +4,16 @@
     "name": "雪印ビーンスターク",
     "sector": "企業・団体"
   },
-  "title": "GMOメイクショップ経由で使う「アララメッセージ」への不正アクセスで会員のメールアドレスに流出の可能性",
-  "summary": "GMOメイクショップ経由で使う「アララメッセージ」への不正アクセスで会員のメールアドレスに流出の可能性。",
+  "title": "GMOメイクショップ経由で使う「アララメッセージ」への不正アクセスで会員のメールアドレスが流出",
+  "summary": "GMOメイクショップ経由で使う「アララメッセージ」への不正アクセスで会員のメールアドレスに流出の可能性。11月12日の第2報では、会員と注文者のメールアドレス29,074件が流出したと公表した。",
   "published_on": "2026-11-06",
   "first_published_on": "2026-11-06",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-06",
+  "updated_on": "2026-11-17",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 29074,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "メールアドレス"
     }
   ],
   "data_types": [
@@ -39,8 +39,33 @@
       "title": "（第1報）雪印ビーンスタークonlineで使用しているメール配信サービスにおける個人情報の漏えいの可能性について",
       "published_on": "2026-11-06",
       "checked_on": "2026-11-13"
+    },
+    {
+      "url": "https://www.beanstalksnow.co.jp/news/8518/",
+      "type": "official",
+      "title": "（第2報）雪印ビーンスタークonlineで使用しているメール配信サービスにおける個人情報の流出について",
+      "published_on": "2026-11-12",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.beanstalksnow.co.jp/news/8537/",
+      "type": "official",
+      "title": "(第3報)【重要】雪印ビーンスタークonlineで使用するメール配信サービスへの不正アクセスによる情報流出に関しての個別のご連絡について",
+      "published_on": "2026-11-17",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-12",
+      "summary": "第2報。会員と注文者のメールアドレス29,074件が流出したと公表した。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-11-17",
+      "summary": "第3報。対象者への個別の連絡について公表した。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

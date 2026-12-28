@@ -1,0 +1,50 @@
+{
+  "id": "cm-1aa795bd-2026-10-16",
+  "organization": {
+    "name": "大阪はびきの医療センター（検査結果報告書 10月公表）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の検査結果報告書を誤って交付",
+  "summary": "別の患者の検査結果報告書がファイルに混ざったまま、患者に渡した。家族からの電話で判明し、回収した。",
+  "published_on": "2026-10-16",
+  "first_published_on": "2026-10-16",
+  "publication_kind": "initial",
+  "occurred_on": "2026-09-25",
+  "detected_on": "2026-09-25",
+  "updated_on": "2026-10-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "別の患者の書類をファイルに混ぜ、ダブルチェックを省いた。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "患者ID",
+    "診療情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2026/10/kojinjoho_20260925.pdf",
+      "type": "official",
+      "title": "個人情報を記載した検査結果報告書の誤交付について",
+      "published_on": "2026-10-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,16 +4,16 @@
     "name": "アイベックスエアラインズ",
     "sector": "企業・団体"
   },
-  "title": "Amadeusの旅客サービスシステムへの不正アクセスで旅客の予約情報に漏えいのおそれ",
-  "summary": "Amadeusの旅客サービスシステムが第三者による不正アクセスを受けた。旅客の予約情報が漏えいした可能性がある。",
+  "title": "Amadeusの旅客サービスシステムへの不正アクセスで旅客の予約情報に漏えいのおそれ、調査で漏えいは確認されず",
+  "summary": "Amadeusの旅客サービスシステムが第三者による不正アクセスを受けた。旅客の予約情報が漏えいした可能性がある。11月27日の続報では、同社から購入した顧客の情報は参照されていなかったと公表した。",
   "published_on": "2026-10-30",
   "first_published_on": "2026-10-30",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-30",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -39,8 +39,21 @@
       "title": "旅客サービスシステムへの不正アクセスに関するお知らせ",
       "published_on": "2026-10-30",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.ibexair.co.jp/information/20261127-info.html",
+      "type": "official",
+      "title": "【重要】Amadeus社が提供する旅客サービスシステムへの不正アクセスについて（最終報）",
+      "published_on": "2026-11-27",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "最終報。同社から購入した顧客の情報は参照されていなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の公表と対象が重複する。"
 }

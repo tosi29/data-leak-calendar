@@ -4,8 +4,8 @@
     "name": "杏林大学",
     "sector": "企業・団体"
   },
-  "title": "教員PCのサポート詐欺で情報漏えいのおそれ",
-  "summary": "教員が自宅で業務中に詐欺サイトをクリックし、外部からの遠隔操作を許した。PC内の学生・教員・学会員の個人情報に影響の可能性を公表した。",
+  "title": "教員PCのサポート詐欺で情報漏えいのおそれ、調査で漏えいは確認されず",
+  "summary": "教員が自宅で業務中に詐欺サイトをクリックし、外部からの遠隔操作を許した。PC内の学生・教員・学会員の個人情報に影響の可能性を公表した。9月25日の続報では、個人情報の流出はなかったと公表した。",
   "published_on": "2026-07-08",
   "first_published_on": "2026-07-08",
   "publication_kind": "initial",
@@ -13,7 +13,7 @@
   "detected_on": null,
   "updated_on": "2026-10-18",
   "incident_type": "attack",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "impact": [
     {
       "count": 2500,
@@ -38,10 +38,23 @@
       "type": "official",
       "published_on": "2026-07-08",
       "checked_on": "2026-10-18"
+    },
+    {
+      "url": "https://www.kyorin-u.ac.jp/univ/news/4593/",
+      "type": "official",
+      "title": "「サポート詐欺による情報漏えいのおそれがある事案」の調査結果について",
+      "published_on": "2026-09-25",
+      "checked_on": "2026-12-28"
     }
   ],
   "notes": "",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-09-25",
+      "summary": "調査の結果、個人情報の流出はなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "verification": "official",
   "related_vendor": null
 }

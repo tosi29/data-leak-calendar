@@ -1,0 +1,47 @@
+{
+  "id": "cm-05e01113-2026-01-13",
+  "organization": {
+    "name": "大阪はびきの医療センター（退院療養計画書）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の退院療養計画書を誤って交付",
+  "summary": "診察時に確認した患者の退院療養計画書を、別の患者の書類に混ぜて渡した。会計での申告で判明し、回収した。",
+  "published_on": "2026-01-13",
+  "first_published_on": "2026-01-13",
+  "publication_kind": "initial",
+  "occurred_on": "2025-12-22",
+  "detected_on": "2025-12-22",
+  "updated_on": "2026-01-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "確認のため預かった計画書を戻さず、別の患者の書類と一緒に保管した。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "診療情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2021/05/kojinnjouhourouei20251223.pdf",
+      "type": "official",
+      "title": "個人情報を記載した退院療養計画書の誤交付について",
+      "published_on": "2026-01-13",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

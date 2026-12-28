@@ -4,16 +4,16 @@
     "name": "京阪百貨店",
     "sector": "企業・団体"
   },
-  "title": "LINE公式アカウントの運営に使う「COMSBI」への不正アクセスで登録者の情報最大51,223件に漏えいの可能性",
-  "summary": "LINE公式アカウントの運営に使う「COMSBI」（ソニックムーブ）が第三者の不正アクセスを受け、登録者の情報最大51,223件が漏えいした可能性がある。",
+  "title": "LINE公式アカウントの運営に使う「COMSBI」への不正アクセスで登録者51,223名の情報が流出",
+  "summary": "LINE公式アカウントの運営に使う「COMSBI」（ソニックムーブ）が第三者の不正アクセスを受け、登録者の情報最大51,223件が漏えいした可能性がある。11月20日の続報では、51,223名の情報の流出を確認したと公表した。",
   "published_on": "2026-11-14",
   "first_published_on": "2026-11-14",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-14",
+  "updated_on": "2026-11-20",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -23,9 +23,9 @@
   "impact": [
     {
       "count": 51223,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "登録者の情報。"
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "LINE公式アカウントの利用者"
     }
   ],
   "data_types": [
@@ -47,8 +47,21 @@
       "title": "当社LINE公式アカウントで利用する外部サービスへの不正アクセスに伴うお客様情報流出の可能性について（お詫びとお知らせ）",
       "published_on": "2026-11-14",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.keihan-dept.co.jp/news/info20261119",
+      "type": "official",
+      "title": "【第2報】当社LINE公式アカウントで利用する外部サービスへの不正アクセスに伴うお客様情報流出について（お詫びとご報告）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "第2報。51,223名の情報の流出を確認したと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。"
 }

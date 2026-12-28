@@ -4,16 +4,16 @@
     "name": "スタークス",
     "sector": "企業・団体"
   },
-  "title": "クラウドロジ関連のMetabaseからAPIキーが漏えいし個人情報への影響も調査",
-  "summary": "クラウドロジ関連のMetabaseからAPIキーが漏えいし個人情報への影響も調査。",
+  "title": "クラウドロジ関連のMetabaseからAPIキーが漏えいし、顧客・配送先の情報も漏えい",
+  "summary": "クラウドロジ関連のMetabaseからAPIキーが漏えいし個人情報への影響も調査。12月21日の続報では、顧客・配送先の情報や注文・出荷の情報が漏えいしたものと判断したと公表した。",
   "published_on": "2026-10-26",
   "first_published_on": "2026-10-26",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-01",
+  "updated_on": "2026-12-21",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -47,6 +47,13 @@
       "title": "第2報でAPIキーの漏えいを確認。個人情報等の実際の漏えい有無・範囲は調査中。26日に個人情報保護委員会へ速報。",
       "published_on": "2026-10-28",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://starx.co.jp/news/1057.html",
+      "type": "official",
+      "title": "Metabaseへの不正アクセスに関するご報告および クラウドロジご利用に関するご案内（第四報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-28"
     }
   ],
   "updates": [
@@ -54,6 +61,11 @@
       "date": "2026-10-28",
       "summary": "第2報でAPIキーの漏えいを確認。個人情報等の実際の漏えい有無・範囲は調査中。26日に個人情報保護委員会へ速報。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "第四報。顧客・配送先の情報や注文・出荷の情報が漏えいしたものと判断したと公表した。",
+      "source_index": 2
     }
   ],
   "notes": "APIキーは漏えい確認、個人情報は漏えいの可能性を調査中と区別。本番環境への侵入は確認されていない。"

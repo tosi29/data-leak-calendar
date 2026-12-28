@@ -1,0 +1,62 @@
+{
+  "id": "cm-28cf0a85-2026-11-13",
+  "organization": {
+    "name": "日本BS放送（BS11SHOP）",
+    "sector": "企業・団体"
+  },
+  "title": "発送委託先オープンロジへの不正アクセスで通販の届け先の情報が流出",
+  "summary": "通販「BS11SHOP」の発送を委託するオープンロジが不正アクセスを受け、届け先の情報が持ち出された。12月18日の続報では、4月8日から11月8日までに利用した顧客の情報の流出を確認したと公表した。",
+  "published_on": "2026-11-13",
+  "first_published_on": "2026-11-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-12-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "発送委託先オープンロジのシステムへの第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社オープンロジ",
+  "sources": [
+    {
+      "url": "https://www.bs11.jp/info/202611.php",
+      "type": "official",
+      "title": "「BS11SHOP」商品の販売一時停止について",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.bs11.jp/info/202612.php",
+      "type": "official",
+      "title": "BS11SHOPにおける個人情報流出に関する続報とお詫び",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "4月8日から11月8日までに利用した顧客の氏名、住所、電話番号、メールアドレスなどの流出を確認したと公表した。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

@@ -4,16 +4,16 @@
     "name": "BONX",
     "sector": "企業・団体"
   },
-  "title": "保管・配送業務の委託先オープンロジへの不正アクセスで最大1,144件のお届け先情報に漏えいの可能性",
-  "summary": "保管・配送業務の委託先オープンロジへの不正アクセスで最大1,144件のお届け先情報に漏えいの可能性。",
+  "title": "保管・配送業務の委託先オープンロジへの不正アクセスで751件のお届け先情報が漏えい",
+  "summary": "保管・配送業務の委託先オープンロジへの不正アクセスで最大1,144件のお届け先情報に漏えいの可能性。12月21日の続報では、漏えいの対象は751件と公表した。",
   "published_on": "2026-11-11",
   "first_published_on": "2026-11-11",
   "publication_kind": "initial",
   "occurred_on": "2026-11-08",
   "detected_on": null,
-  "updated_on": "2026-11-11",
+  "updated_on": "2026-12-21",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 1144,
+      "count": 751,
       "unit": "records",
-      "qualifier": "maximum",
-      "description": "オープンロジに委託した出荷データのお届け先情報。"
+      "qualifier": "exact",
+      "description": "配送先情報"
     }
   ],
   "data_types": [
@@ -43,8 +43,21 @@
       "title": "【重要】業務委託先（株式会社オープンロジ）への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
       "published_on": "2026-11-11",
       "checked_on": "2026-11-12"
+    },
+    {
+      "url": "https://bonx.co/ja/news-release/20261221-2/",
+      "type": "official",
+      "title": "【重要】業務委託先（株式会社オープンロジ）への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第三報）",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-21",
+      "summary": "第三報。漏えいの対象は751件と公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "オープンロジの公表では2026年4月8日～11月8日に依頼された出荷データのお届け先情報が対象。クレジットカード情報は保有していない。 Amazon・楽天など外部ECサイトで購入が完結した客は対象外。"
 }

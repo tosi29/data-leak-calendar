@@ -1,0 +1,46 @@
+{
+  "id": "cm-ce380835-2026-01-16",
+  "organization": {
+    "name": "名古屋市（緑区徳重支所・障害児福祉手当）",
+    "sector": "自治体"
+  },
+  "title": "障害児福祉手当の通知に別の人の氏名を記載して送付",
+  "summary": "障害児福祉手当の更新決定の通知に、誤って別の受給者1人の氏名を載せて送った。",
+  "published_on": "2026-01-16",
+  "first_published_on": "2026-01-16",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-01-11",
+  "updated_on": "2026-01-16",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "過去の通知文のデータを流用し、氏名を直し忘れた。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/press-midori/3002784/3003747.html",
+      "type": "official",
+      "title": "徳重支所区民福祉課における個人情報が含まれる文書の誤送付について",
+      "published_on": "2026-01-16",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

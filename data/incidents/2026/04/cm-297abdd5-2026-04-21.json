@@ -1,0 +1,51 @@
+{
+  "id": "cm-297abdd5-2026-04-21",
+  "organization": {
+    "name": "大阪はびきの医療センター（退院書類 4月21日公表）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の退院書類をケアマネージャーに誤って交付",
+  "summary": "退院する患者のケアマネージャーに、別の患者の書類を渡した。連絡を受けて判明し、裁断されたことを確認した。",
+  "published_on": "2026-04-21",
+  "first_published_on": "2026-04-21",
+  "publication_kind": "initial",
+  "occurred_on": "2026-03-31",
+  "detected_on": null,
+  "updated_on": "2026-04-21",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "退院書類を渡す際に氏名の確認を怠った。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "患者ID",
+    "診療情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2021/05/kojinjyoho_20260428_1.pdf",
+      "type": "official",
+      "title": "個人情報を記載した書類の誤交付について",
+      "published_on": "2026-04-21",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

@@ -4,16 +4,16 @@
     "name": "PHONE APPLI",
     "sector": "企業・団体"
   },
-  "title": "カスタマーサイトを委託するRightTouchの「QANT Web」の基盤「KARTE」への不正アクセスで顧客の識別ID等約126,600件が漏えいした恐れ",
-  "summary": "カスタマーサイトを委託するRightTouchの「QANT Web」の基盤「KARTE」への不正アクセスで顧客の識別ID等約126,600件が漏えいした恐れ。",
+  "title": "カスタマーサイトを委託するRightTouchの「QANT Web」の基盤「KARTE」への不正アクセスでユーザー識別ID446件が漏えい",
+  "summary": "カスタマーサイトを委託するRightTouchの「QANT Web」の基盤「KARTE」への不正アクセスで顧客の識別ID等約126,600件が漏えいした恐れ。12月23日の続報では、対象はユーザー識別ID446件で確定したと公表した。",
   "published_on": "2026-11-20",
   "first_published_on": "2026-11-20",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 126600,
+      "count": 446,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "ユーザー識別ID、顧客管理番号、契約プラン・オプション、管理権限の有無など。"
+      "qualifier": "exact",
+      "description": "ユーザー識別ID（数字のみ）"
     }
   ],
   "data_types": [
@@ -41,8 +41,33 @@
       "title": "外部委託先への不正アクセスについて（初報）",
       "published_on": "2026-11-20",
       "checked_on": "2026-11-26"
+    },
+    {
+      "url": "https://phoneappli.net/2026/12/20261204-news.html",
+      "type": "official",
+      "title": "外部委託先への不正アクセスについて（第2報）",
+      "published_on": "2026-12-04",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://phoneappli.net/2026/12/20261223-news.html",
+      "type": "official",
+      "title": "外部委託先が利用する「KARTE」への不正アクセスについて（最終報）",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "summary": "漏えいした情報はユーザー識別ID（数字のみ）446件と判明した。氏名やメールアドレスは含まれない。",
+      "source_index": 1
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "最終報。対象はユーザー識別ID446件で確定したと公表した。",
+      "source_index": 2
+    }
+  ],
   "notes": ""
 }

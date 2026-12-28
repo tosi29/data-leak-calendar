@@ -1,0 +1,46 @@
+{
+  "id": "cm-0efc2ceb-2026-06-26",
+  "organization": {
+    "name": "宮城県教育委員会（石巻高等学校）",
+    "sector": "教育・研究"
+  },
+  "title": "生徒182名分の採点済み答案をグループウェアに誤って掲載",
+  "summary": "2年生の数学の定期考査で、生徒182名分の採点済み答案を学校のグループウェアに載せた。閲覧した生徒の指摘で、約2時間半後に非公開にした。",
+  "published_on": "2026-06-26",
+  "first_published_on": "2026-06-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-06-24",
+  "detected_on": "2026-06-24",
+  "updated_on": "2026-06-26",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "模範解答と一緒に、採点済み答案のデータを誤って掲載した。"
+  },
+  "impact": [
+    {
+      "count": 182,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "2年生の生徒"
+    }
+  ],
+  "data_types": [
+    "採点済み答案"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.pref.miyagi.jp/soshiki/kyou-kikaku/happyou260626.html",
+      "type": "official",
+      "title": "県立高等学校校内における生徒の個人情報流出について",
+      "published_on": "2026-06-26",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

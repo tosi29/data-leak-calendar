@@ -1,0 +1,46 @@
+{
+  "id": "cm-d46e495e-2026-02-20",
+  "organization": {
+    "name": "北九州市公営競技局（ひなまつりの体験教室）",
+    "sector": "自治体"
+  },
+  "title": "体験教室の当選者78名のメールアドレスを互いに見える状態で送信",
+  "summary": "委託先の北広が、当選者78名を8グループに分けて通知メールを送った際、同じグループの全員の宛先が見える状態だった。",
+  "published_on": "2026-02-20",
+  "first_published_on": "2026-02-20",
+  "publication_kind": "initial",
+  "occurred_on": "2026-02-18",
+  "detected_on": "2026-02-18",
+  "updated_on": "2026-02-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "BCCで送るべきメールをTOで送信した。"
+  },
+  "impact": [
+    {
+      "count": 78,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "体験教室の当選者"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社北広",
+  "sources": [
+    {
+      "url": "https://www.city.kitakyushu.lg.jp/files/001193559.pdf",
+      "type": "official",
+      "title": "北九州市公営競技局主催事業におけるメールの誤送信について",
+      "published_on": "2026-02-20",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

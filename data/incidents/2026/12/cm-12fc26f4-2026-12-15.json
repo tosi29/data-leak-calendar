@@ -1,0 +1,59 @@
+{
+  "id": "cm-12fc26f4-2026-12-15",
+  "organization": {
+    "name": "大阪国際がんセンター（診療書類の交付）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の診療書類を誤って交付",
+  "summary": "印刷時に混ざった別の患者の書類を患者に渡した。家族の申し出で判明し、回収した。",
+  "published_on": "2026-12-15",
+  "first_published_on": "2026-12-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-11-30",
+  "detected_on": "2026-12-03",
+  "updated_on": "2026-12-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "プリンターに残った別の患者の書類に気付かなかった。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "患者ID",
+    "病名",
+    "手術内容",
+    "入院期間"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://oici.jp/hospital/patient/261130-info01/",
+      "type": "official",
+      "title": "個人情報が記載された書類の誤交付について",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://oici.jp/center/news/5094/",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

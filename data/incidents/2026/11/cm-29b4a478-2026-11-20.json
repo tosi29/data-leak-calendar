@@ -1,0 +1,50 @@
+{
+  "id": "cm-29b4a478-2026-11-20",
+  "organization": {
+    "name": "名古屋市（千種区民生子ども課・生活保護）",
+    "sector": "自治体"
+  },
+  "title": "別の申請者の国民健康保険資格確認書を関係先に誤送付",
+  "summary": "生活保護申請者の書類を関係先に送った際、別の申請者1人の国民健康保険資格確認書の原本が混ざっていた。",
+  "published_on": "2026-11-20",
+  "first_published_on": "2026-11-20",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-11-17",
+  "updated_on": "2026-11-20",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "複数人の確認でも資格確認書の混入に気付かなかった。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別",
+    "医療費の負担割合"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/press-chikusa/3003994/3006422.html",
+      "type": "official",
+      "title": "千種区役所における個人情報が含まれる文書の誤送付について",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

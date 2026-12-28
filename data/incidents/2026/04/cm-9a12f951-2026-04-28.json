@@ -1,0 +1,47 @@
+{
+  "id": "cm-9a12f951-2026-04-28",
+  "organization": {
+    "name": "大阪はびきの医療センター（予約票 4月28日公表）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の予約票を誤って交付",
+  "summary": "退院する患者の書類に、プリンターに残っていた別の患者の予約票を混ぜて家族に渡した。翌日の電話で判明し、回収した。",
+  "published_on": "2026-04-28",
+  "first_published_on": "2026-04-28",
+  "publication_kind": "initial",
+  "occurred_on": "2026-04-10",
+  "detected_on": "2026-04-11",
+  "updated_on": "2026-04-28",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "プリンターに残った予約票を取り違え、照合を怠った。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "患者ID"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2021/05/kojinjyoho_20260501.pdf",
+      "type": "official",
+      "title": "個人情報を記載した書類の誤交付について",
+      "published_on": "2026-04-28",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

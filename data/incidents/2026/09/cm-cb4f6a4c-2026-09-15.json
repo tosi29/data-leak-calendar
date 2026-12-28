@@ -1,0 +1,48 @@
+{
+  "id": "cm-cb4f6a4c-2026-09-15",
+  "organization": {
+    "name": "大阪母子医療センター（手術説明書）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の手術説明書を誤って交付",
+  "summary": "外来で渡す書類に、同じ日に受診予定だった別の患者の手術説明書が混ざった。1週間後の受診時に判明し、回収した。",
+  "published_on": "2026-09-15",
+  "first_published_on": "2026-09-15",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-17",
+  "detected_on": "2026-08-24",
+  "updated_on": "2026-09-15",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "主治医が書類を渡す際の氏名の確認を怠った。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "患者ID",
+    "氏名",
+    "手術内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.wch.opho.jp/data/media/opho/page/news/notice/pdf/20260915.pdf",
+      "type": "official",
+      "title": "個人情報を記載した書類の誤交付について",
+      "published_on": "2026-09-15",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

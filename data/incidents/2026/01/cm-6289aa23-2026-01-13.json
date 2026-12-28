@@ -1,0 +1,51 @@
+{
+  "id": "cm-6289aa23-2026-01-13",
+  "organization": {
+    "name": "名古屋市（南区福祉課・介護保険資格者証）",
+    "sector": "自治体"
+  },
+  "title": "介護保険資格者証を別の人に誤交付",
+  "summary": "要介護認定の申請を受け付けた際、別の1人の介護保険資格者証を出力して申請者に渡した。翌日に回収した。",
+  "published_on": "2026-01-13",
+  "first_published_on": "2026-01-13",
+  "publication_kind": "initial",
+  "occurred_on": "2026-01-08",
+  "detected_on": "2026-01-09",
+  "updated_on": "2026-01-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "システムの対象者名を確認しないまま別の人の画面で入力した。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "対象となる人数"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "生年月日",
+    "性別",
+    "介護保険被保険者番号",
+    "要介護度"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.city.nagoya.jp/houdou/press-minami/3002780/3003719.html",
+      "type": "official",
+      "title": "南区役所における個人情報が含まれる文書の誤交付について",
+      "published_on": "2026-01-13",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

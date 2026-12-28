@@ -4,16 +4,16 @@
     "name": "宮崎液化ガス",
     "sector": "企業・団体"
   },
-  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報に漏えいの可能性",
-  "summary": "Web検針票に使う「EGG-NAVI」が不正アクセスを受け、顧客の情報が外部へ流出した可能性がある。",
+  "title": "ガスのWeb明細サービス「EGG-NAVI」への不正アクセスで利用者の情報が漏えい",
+  "summary": "Web検針票に使う「EGG-NAVI」が不正アクセスを受け、顧客の情報が外部へ流出した可能性がある。12月18日の続報では、氏名、住所、電話番号、メールアドレスなどが外部に流出したことを確認したと公表した。",
   "published_on": "2026-12-12",
   "first_published_on": "2026-12-12",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-18",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
@@ -44,8 +44,21 @@
       "title": "委託先におけるお客さま情報の漏えいの可能性について - 宮崎液化ガス株式会社",
       "published_on": "2026-12-12",
       "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://www.miyazaki-ekikagas.jp/topics/1470.html",
+      "type": "official",
+      "title": "（第3報）委託先におけるお客様情報の漏えいについて",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "第3報。氏名、住所、電話番号、メールアドレスなどが外部に流出したことを確認したと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

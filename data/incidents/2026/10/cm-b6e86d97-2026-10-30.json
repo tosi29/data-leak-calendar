@@ -1,0 +1,59 @@
+{
+  "id": "cm-b6e86d97-2026-10-30",
+  "organization": {
+    "name": "河合楽器製作所",
+    "sector": "企業・団体"
+  },
+  "title": "「ブラストメール」への不正アクセスでメール配信先への影響を調査、漏えいは確認されず",
+  "summary": "一部のメール配信に使う「ブラストメール」が不正アクセスを受け、配信先の顧客への影響を調べた。11月24日に、漏えいの対象ではないことを確認したと公表した。",
+  "published_on": "2026-10-30",
+  "first_published_on": "2026-10-30",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-11-24",
+  "verification": "official",
+  "leak_status": "ruled_out",
+  "incident_type": "attack",
+  "cause": {
+    "category": "unauthorized_access",
+    "certainty": "confirmed",
+    "detail": "メール配信に使う「ブラストメール」（ラクスライトクラウド）への第三者による不正アクセス。"
+  },
+  "impact": [
+    {
+      "count": null,
+      "unit": "people",
+      "qualifier": "unknown",
+      "description": "対象件数は公表されていない"
+    }
+  ],
+  "data_types": [
+    "メールアドレス"
+  ],
+  "related_vendor": "株式会社ラクスライトクラウド",
+  "sources": [
+    {
+      "url": "https://www.kawai.co.jp/news/20261030/",
+      "type": "official",
+      "title": "株式会社ラクスライトクラウドで発生した不正アクセスに関するお知らせと注意喚起",
+      "published_on": "2026-10-30",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://www.kawai.co.jp/news/20261124-2/",
+      "type": "official",
+      "title": "株式会社ラクスライトクラウドで発生した不正アクセスに関するお知らせ（第二報）",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-24",
+      "summary": "同社の配信先のメールアドレスなどは漏えいの対象ではないことを確認したと公表した。",
+      "source_index": 1
+    }
+  ],
+  "notes": ""
+}

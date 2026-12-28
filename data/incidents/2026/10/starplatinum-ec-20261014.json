@@ -4,16 +4,16 @@
     "name": "スタープラチナ",
     "sector": "企業・団体"
   },
-  "title": "テレビ壁掛けショップ本店の顧客情報への影響を調査",
-  "summary": "本店のシステム侵害に伴い顧客情報の流出が懸念され全ショップを停止。27日の第2報で、外部調査を28日から開始し12月中旬に最終報告をまとめる予定と公表。",
+  "title": "テレビ壁掛けショップ本店への不正アクセスで顧客情報最大230,145件の漏えいを確認",
+  "summary": "本店のシステム侵害に伴い顧客情報の流出が懸念され全ショップを停止。27日の第2報で、外部調査を28日から開始し12月中旬に最終報告をまとめる予定と公表。12月23日の続報では、漏えいを確認した件数は最大230,145件、おそれを含めると最大560,453件と公表した。",
   "published_on": "2026-10-14",
   "first_published_on": "2026-10-14",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-10-13",
-  "updated_on": "2026-10-28",
+  "updated_on": "2026-12-23",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 230145,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象情報。人数・件数の公表がない場合は不明。"
+      "qualifier": "maximum",
+      "description": "漏えいが確認された件数"
+    },
+    {
+      "count": 560453,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "漏えいのおそれを含めた件数"
     }
   ],
   "data_types": [
@@ -46,6 +52,13 @@
       "title": "外部調査の予定に関する第2報",
       "published_on": "2026-10-27",
       "checked_on": "2026-10-28"
+    },
+    {
+      "url": "https://starplatinum.co.jp/news/%e5%bc%8a%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e8%a9%ab%e3%81%b3%e3%81%a8-3/",
+      "type": "official",
+      "title": "弊社サーバーへの不正アクセスに関するお詫びとお知らせ[第三報]",
+      "published_on": "2026-12-23",
+      "checked_on": "2026-12-28"
     }
   ],
   "updates": [
@@ -53,6 +66,11 @@
       "date": "2026-10-27",
       "summary": "28日から詳細な外部調査に着手予定。最終報告の取りまとめは12月中旬の見込み。",
       "source_index": 1
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "第三報。漏えいを確認した件数は最大230,145件、おそれを含めると最大560,453件と公表した。",
+      "source_index": 2
     }
   ],
   "notes": "カード情報はデータベースに保有していない。10月11～13日の本店カード決済利用者への注意喚起は、カード流出確定の意味ではない。"

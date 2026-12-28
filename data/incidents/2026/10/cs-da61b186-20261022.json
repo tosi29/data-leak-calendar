@@ -4,16 +4,16 @@
     "name": "Being and Relation",
     "sector": "企業・団体"
   },
-  "title": "メール配信サービス「ブラストメール」への不正アクセスでメール配信先の情報に漏えいのおそれ",
-  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。メール配信先の情報が漏えいした可能性がある。対象は氏名、法人名・団体名、部署・役職、メールアドレス。",
+  "title": "メール配信サービス「ブラストメール」への不正アクセスでメール配信先の情報に漏えいのおそれ、調査で漏えいは確認されず",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。メール配信先の情報が漏えいした可能性がある。対象は氏名、法人名・団体名、部署・役職、メールアドレス。12月22日の続報では、運営会社の調査が完了し、登録者などの情報の漏えいは確認されなかったと公表した。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-22",
+  "updated_on": "2026-12-22",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -42,8 +42,21 @@
       "title": "弊社利用のメール配信サービスへの不正アクセスに伴う個人情報漏えいの可能性について",
       "published_on": "2026-10-22",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.being-relation.co.jp/news/%e3%80%90%e6%9c%80%e7%b5%82%e5%a0%b1%e5%91%8a%e3%80%91%e3%83%a1%e3%83%bc%e3%83%ab%e9%85%8d%e4%bf%a1%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/",
+      "type": "official",
+      "title": "【最終報告】メール配信サービスへの不正アクセスに関する調査結果について",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "運営会社の調査が完了し、登録者などの情報の漏えいは確認されなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
 }

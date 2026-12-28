@@ -4,16 +4,16 @@
     "name": "寺田倉庫",
     "sector": "企業・団体"
   },
-  "title": "メール配信に使うアララへの不正アクセスでTERRADA ID・minikura等の顧客情報に流出の可能性",
-  "summary": "メール配信に使うアララへの不正アクセスでTERRADA ID・minikura等の顧客情報に流出の可能性。",
+  "title": "メール配信に使うアララへの不正アクセスでTERRADA ID・minikura等の顧客情報が流出",
+  "summary": "メール配信に使うアララへの不正アクセスでTERRADA ID・minikura等の顧客情報に流出の可能性。11月10日の続報では、顧客のメールアドレス最大99,296件の流出を確認したと公表した。",
   "published_on": "2026-11-05",
   "first_published_on": "2026-11-05",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-05",
+  "updated_on": "2026-11-10",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は未公表。"
+      "count": 99296,
+      "unit": "records",
+      "qualifier": "maximum",
+      "description": "メールアドレス"
     }
   ],
   "data_types": [
@@ -49,6 +49,13 @@
       "title": "当社共同運営事業者の委託先のメール配信サービスにおける情報漏えいのおそれについて（日本郵便）",
       "published_on": "2026-11-05",
       "checked_on": "2026-11-08"
+    },
+    {
+      "url": "https://www.terrada.co.jp/ja/news/17133/",
+      "type": "official",
+      "title": "【重要なお知らせ】委託先（アララ株式会社）メール配信サービスへの不正アクセスに関するご報告",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-28"
     }
   ],
   "updates": [
@@ -56,6 +63,11 @@
       "date": "2026-11-05",
       "summary": "共同運営する日本郵便も防災ゆうストレージ利用者のメールアドレス・氏名・会員ID・メール件名・本文の漏えいのおそれを公表。",
       "source_index": 1
+    },
+    {
+      "date": "2026-11-10",
+      "summary": "顧客のメールアドレス最大99,296件の流出を確認したと公表した。",
+      "source_index": 2
     }
   ],
   "notes": "複数サービスの顧客を対象にセキュリティインシデントとして認定。保管品の入出庫情報・決済情報・住所は連携対象外。防災ゆうストレージは日本郵便との共同運営のため1記録にまとめた。"

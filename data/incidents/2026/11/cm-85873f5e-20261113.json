@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-12",
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-11-20",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 400,
+      "count": 346,
       "unit": "accounts",
-      "qualifier": "maximum",
-      "description": "利用者のアカウント"
+      "qualifier": "exact",
+      "description": "メールアドレスとパスワード"
     }
   ],
   "data_types": [
@@ -40,8 +40,21 @@
       "title": "サイバー攻撃によるメールアドレス・パスワード流出の可能性とお詫びについて",
       "published_on": "2026-11-13",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.tomakomai.or.jp/information/20261120-01.html",
+      "type": "official",
+      "title": "サイバー攻撃によるメールアドレス・パスワード流出の可能性とお詫びについて（第2報）",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "第2報。対象のメールアドレスとパスワードは346件と公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

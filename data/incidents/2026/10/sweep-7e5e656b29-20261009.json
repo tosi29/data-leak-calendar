@@ -4,16 +4,16 @@
     "name": "ユニファ（ルクミールーム）",
     "sector": "企業・団体"
   },
-  "title": "コミュニティサービス「Commune」への不正アクセスで1,450人分のコミュニティ会員情報に漏えいの可能性",
-  "summary": "利用するコミュニティサービス「Commune」が第三者による不正アクセスを受け、1,450人分のコミュニティ会員情報が漏えいした可能性がある。対象はメールアドレス・アカウント名・法人名・施設名。保育者向け「ルクミールーム」が対象で、保護者や園児の情報は含まれない。",
+  "title": "コミュニティサービス「Commune」への不正アクセスで会員1,449名の情報が閲覧・取得",
+  "summary": "利用するコミュニティサービス「Commune」が第三者による不正アクセスを受け、1,450人分のコミュニティ会員情報が漏えいした可能性がある。対象はメールアドレス・アカウント名・法人名・施設名。保育者向け「ルクミールーム」が対象で、保護者や園児の情報は含まれない。12月11日の続報では、会員1,449名の情報が閲覧・取得されたことを確認したと公表した。",
   "published_on": "2026-10-09",
   "first_published_on": "2026-10-09",
   "publication_kind": "initial",
   "occurred_on": "2026-10-05",
   "detected_on": null,
-  "updated_on": "2026-10-09",
+  "updated_on": "2026-12-11",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 1450,
+      "count": 1449,
       "unit": "people",
       "qualifier": "exact",
-      "description": "漏えいした可能性がある対象者。"
+      "description": "会員情報"
     }
   ],
   "data_types": [
@@ -42,8 +42,21 @@
       "title": "保育者向け情報WEBサイト「ルクミールーム」における外部委託先への不正アクセスに関するお知らせ",
       "published_on": "2026-10-09",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://unifa-e.com/news/info/20261211-info1211",
+      "type": "official",
+      "title": "【最終報告】保育者向け情報WEBサイト「ルクミールーム」における外部委託先への不正アクセスに関するご報告",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "summary": "最終報告。会員1,449名の情報が閲覧・取得されたことを確認したと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（commune-20261009）と対象が重複する。"
 }

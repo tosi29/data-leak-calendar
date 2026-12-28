@@ -22,10 +22,22 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 74224,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象件数は未公表。"
+      "qualifier": "exact",
+      "description": "サービスを利用する一般ユーザー"
+    },
+    {
+      "count": 21609,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "法人の担当者"
+    },
+    {
+      "count": 15672,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "グループの従業員"
     }
   ],
   "data_types": [
@@ -39,8 +51,21 @@
       "title": "株式会社マイナビの不正アクセス・情報漏えい（2026年2月12日）",
       "published_on": "2026-02-12",
       "checked_on": "2026-11-01"
+    },
+    {
+      "url": "https://www.mynavi.jp/json-topic/52681/",
+      "type": "official",
+      "title": "クラウドサービスへの不正アクセスに関する公表ページ（表題未確認）",
+      "published_on": "2026-03-31",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-03-31",
+      "summary": "流出の可能性がある情報は、一般利用者74,224件、法人担当者21,609件、グループ従業員15,672件と公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供サービスのサイト・データベース自体への不正アクセスではないと説明。 初報または明記した公表資料時点の記録。今回取得した後続資料をすべて精査したものではない。"
 }

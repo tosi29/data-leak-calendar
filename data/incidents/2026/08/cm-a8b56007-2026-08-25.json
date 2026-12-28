@@ -1,0 +1,51 @@
+{
+  "id": "cm-a8b56007-2026-08-25",
+  "organization": {
+    "name": "大阪はびきの医療センター（看護サマリー）",
+    "sector": "医療・福祉"
+  },
+  "title": "別の患者の看護サマリーを誤って交付",
+  "summary": "別の患者の看護サマリーが混ざったファイルを患者に渡した。受付での申し出で判明し、回収した。",
+  "published_on": "2026-08-25",
+  "first_published_on": "2026-08-25",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-03",
+  "detected_on": "2026-08-03",
+  "updated_on": "2026-08-25",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "ファイルの中身を確認せずに渡した。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "性別",
+    "住所",
+    "電話番号",
+    "患者ID",
+    "診療情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ra.opho.jp/wp-content/uploads/2026/08/kojinjyoho_20260825.pdf",
+      "type": "official",
+      "title": "個人情報を記載した看護サマリーの誤交付について",
+      "published_on": "2026-08-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

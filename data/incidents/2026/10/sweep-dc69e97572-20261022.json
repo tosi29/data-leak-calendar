@@ -4,16 +4,16 @@
     "name": "B.A.U.M. Consult Japan",
     "sector": "企業・団体"
   },
-  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
-  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象は氏名・メールアドレス・会社名・部署名。提供元が被害規模を調べている。",
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性、調査で漏えいは確認されず",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象は氏名・メールアドレス・会社名・部署名。提供元が被害規模を調べている。11月20日の続報では、運営会社の調査が完了し、登録者などの情報の漏えいは確認されなかったと公表した。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": "2026-10-21",
   "detected_on": null,
-  "updated_on": "2026-10-22",
+  "updated_on": "2026-11-20",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -42,8 +42,21 @@
       "title": "当社が利用するメール配信サービスへの不正アクセスに伴う個人情報流出の可能性について【第1報】",
       "published_on": "2026-10-22",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://baumconsult.co.jp/%e5%bd%93%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e3%83%a1%e3%83%bc%e3%83%ab%e9%85%8d%e4%bf%a1%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af-2/",
+      "type": "official",
+      "title": "当社が利用するメール配信サービスへの不正アクセスに関するお知らせ【第2報】～当社配信先の個人情報の流出は確認されませんでした～",
+      "published_on": "2026-11-20",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-20",
+      "summary": "運営会社の調査が完了し、登録者などの情報の漏えいは確認されなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
 }

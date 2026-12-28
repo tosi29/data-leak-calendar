@@ -4,16 +4,16 @@
     "name": "大和リース",
     "sector": "企業・団体"
   },
-  "title": "LINE連携サービス「COMSBI」への不正アクセスで5商業施設の顧客情報最大48,174件に漏えいのおそれ",
-  "summary": "BiVi・BRANCHの5施設で使う「COMSBI」が第三者の不正アクセスを受け、利用者のLINEの情報と、一部の施設では住所・氏名・電話番号や生年月日が漏えいした可能性がある。",
+  "title": "LINE連携サービス「COMSBI」への不正アクセスで5商業施設の顧客情報42,661件が漏えい",
+  "summary": "BiVi・BRANCHの5施設で使う「COMSBI」が第三者の不正アクセスを受け、利用者のLINEの情報と、一部の施設では住所・氏名・電話番号や生年月日が漏えいした可能性がある。11月25日の続報では、漏えいを確認し、5施設の計42,661件と確定したと公表した。",
   "published_on": "2026-11-16",
   "first_published_on": "2026-11-16",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": "2026-11-12",
-  "updated_on": "2026-11-16",
+  "updated_on": "2026-11-25",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": 48174,
+      "count": 42661,
       "unit": "records",
-      "qualifier": "maximum",
-      "description": "5施設の合計。施設間の重複を含み得る。"
+      "qualifier": "exact",
+      "description": "LINE連携サービスの利用者情報"
     }
   ],
   "data_types": [
@@ -46,8 +46,21 @@
       "title": "大和リース：LINE連携サービス「COMSBI」への不正アクセスで5商業施設の顧客情報最大48,174件に漏えいのおそれ",
       "published_on": "2026-11-16",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.daiwalease.co.jp/press/261116_2.pdf",
+      "type": "official",
+      "title": "お客様情報の漏えいに関するお詫びとご報告（第2報）",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "漏えいを確認し、5施設の計42,661件と確定したと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。"
 }

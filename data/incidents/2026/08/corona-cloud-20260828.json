@@ -4,22 +4,22 @@
     "name": "コロナ",
     "sector": "企業・団体"
   },
-  "title": "施工管理クラウドへの不正アクセス",
+  "title": "施工管理クラウドへの不正アクセスで顧客情報が漏えい、対象は約24,000名",
   "published_on": "2026-08-28",
   "first_published_on": "2026-08-28",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-15",
+  "updated_on": "2026-10-22",
   "incident_type": "attack",
-  "leak_status": "suspected",
-  "summary": "外部クラウドサービスに関する情報提供を受け、施工を請け負った顧客情報が不正に流出した可能性を確認した。",
+  "leak_status": "confirmed",
+  "summary": "外部クラウドサービスに関する情報提供を受け、施工を請け負った顧客情報が不正に流出した可能性を確認した。10月22日の続報では、保管していたファイルがインターネット上に掲載されていることを確認し、対象は約24,000名と公表した。",
   "impact": [
     {
-      "count": 35000,
+      "count": 24000,
       "unit": "people",
-      "qualifier": "maximum",
-      "description": "公表資料に記載された対象規模"
+      "qualifier": "approximate",
+      "description": "漏えいした、またはその可能性がある本人"
     }
   ],
   "data_types": [
@@ -39,10 +39,23 @@
       "title": "施工管理クラウドへの不正アクセス",
       "published_on": "2026-08-28",
       "checked_on": "2026-10-15"
+    },
+    {
+      "url": "https://www.corona.co.jp/news/ir/-2-2.html",
+      "type": "official",
+      "title": "当社が利用するクラウドサービスへの不正アクセスによる 個人情報漏えいの可能性に関するお知らせ（お詫び）【第2報】",
+      "published_on": "2026-10-22",
+      "checked_on": "2026-12-28"
     }
   ],
   "notes": "",
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-22",
+      "summary": "保管していたファイルがインターネット上に掲載されていることを確認し、対象は約24,000名と公表した。",
+      "source_index": 1
+    }
+  ],
   "verification": "official",
   "related_vendor": null
 }

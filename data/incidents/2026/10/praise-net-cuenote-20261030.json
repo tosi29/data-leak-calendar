@@ -4,16 +4,16 @@
     "name": "日本製薬団体連合会・日本製薬工業協会・東京医薬品工業協会・関西医薬品協会",
     "sector": "企業・団体"
   },
-  "title": "PRAISE-NETのメール配信先情報に漏えいのおそれ",
-  "summary": "PRAISE-NETのメール配信先情報に漏えいのおそれ。",
+  "title": "PRAISE-NETのメール配信先情報に漏えいのおそれ、調査で漏えいは確認されず",
+  "summary": "PRAISE-NETのメール配信先情報に漏えいのおそれ。11月24日の続報では、メールアドレスの漏えいはなかったと公表した。",
   "published_on": "2026-10-30",
   "first_published_on": "2026-10-30",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-31",
+  "updated_on": "2026-11-24",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -39,8 +39,21 @@
       "title": "PRAISE-NETのメール配信先情報に漏えいのおそれ",
       "published_on": "2026-10-30",
       "checked_on": "2026-10-31"
+    },
+    {
+      "url": "https://www.jpma.or.jp/news_room/release/2026/release_of_261124.html",
+      "type": "official",
+      "title": "メール配信委託先における不正アクセスに関する調査結果について —メールアドレスの漏えいはなかったことが確認されました—",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-24",
+      "summary": "調査の結果、メールアドレスの漏えいはなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "4団体の共同公表。29日確認時点の登録件数。PRAISE-NET本体の侵入ではなく、ID・氏名・会社名等は配信サービスに登録されていない。"
 }

@@ -1,0 +1,57 @@
+{
+  "id": "cm-ddca9977-2026-04-08",
+  "organization": {
+    "name": "東京都住宅政策本部（宅地建物取引業者の書類）",
+    "sector": "自治体"
+  },
+  "title": "宅建業者55者が提出した書類の一部が所在不明に",
+  "summary": "宅建業者55者が提出した始末書、業務報告書、従業者名簿などが見つからない。19者分の帳簿の写しには、契約733件の当事者の氏名や住所が載っていた。",
+  "published_on": "2026-04-08",
+  "first_published_on": "2026-04-08",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-01-30",
+  "updated_on": "2026-04-08",
+  "verification": "official",
+  "leak_status": "lost",
+  "incident_type": "accident",
+  "cause": {
+    "category": "loss",
+    "certainty": "confirmed",
+    "detail": "保存年限を過ぎた書類と一緒に誤って廃棄した可能性が高い。"
+  },
+  "impact": [
+    {
+      "count": 55,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "書類を提出した宅地建物取引業者"
+    },
+    {
+      "count": 733,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "帳簿の写しに記載された契約"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "住所",
+    "電話番号",
+    "顔写真",
+    "契約金額"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/04/2026040808",
+      "type": "official",
+      "title": "個人情報等を含む関係書類の紛失について",
+      "published_on": "2026-04-08",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

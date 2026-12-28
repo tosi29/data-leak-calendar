@@ -4,16 +4,16 @@
     "name": "テラス",
     "sector": "企業・団体"
   },
-  "title": "メール配信サービス「ブラストメール」への不正アクセスで15,963件のメール配信先の情報に漏えいのおそれ",
-  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。15,963件のメール配信先の情報が漏えいした可能性がある。対象は氏名、メールアドレス。",
+  "title": "メール配信サービス「ブラストメール」への不正アクセスで15,963件のメール配信先の情報に漏えいのおそれ、調査で漏えいは確認されず",
+  "summary": "メール配信サービス「ブラストメール」が第三者による不正アクセスを受けた。15,963件のメール配信先の情報が漏えいした可能性がある。対象は氏名、メールアドレス。11月13日の続報では、運営会社の調査が完了し、登録者などの情報の漏えいは確認されなかったと公表した。",
   "published_on": "2026-10-22",
   "first_published_on": "2026-10-22",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-22",
+  "updated_on": "2026-11-13",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -40,8 +40,21 @@
       "title": "当社顧客情報の漏洩のおそれに関するお知らせとお詫び",
       "published_on": "2026-10-22",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.teras2024.co.jp/post_news/%e3%80%90%e7%b6%9a%e5%a0%b1%e3%80%91%e5%bd%93%e7%a4%be%e9%a1%a7%e5%ae%a2%e6%83%85%e5%a0%b1%e3%81%ae%e6%bc%8f%e6%b4%a9%e3%81%ae%e3%81%8a%e3%81%9d%e3%82%8c%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e8%aa%bf/",
+      "type": "official",
+      "title": "【続報】当社顧客情報の漏洩のおそれに関する調査結果（漏洩なしの確認）のお知らせ」",
+      "published_on": "2026-11-13",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-13",
+      "summary": "運営会社の調査が完了し、登録者などの情報の漏えいは確認されなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
 }

@@ -4,16 +4,16 @@
     "name": "エース・オートリース",
     "sector": "企業・団体"
   },
-  "title": "ロードサービスなどの委託先プレステージ・コアソリューションのシステムへの不正アクセスでリース契約者の情報に漏えいの可能性",
-  "summary": "ロードサービスなどの委託先プレステージ・コアソリューションのシステムが第三者による不正アクセスを受け、リース契約者の情報が漏えいした可能性がある。対象の件数は公表されていない。",
+  "title": "ロードサービスなどの委託先プレステージ・コアソリューションのシステムへの不正アクセスでリース契約者の情報が漏えい",
+  "summary": "ロードサービスなどの委託先プレステージ・コアソリューションのシステムが第三者による不正アクセスを受け、リース契約者の情報が漏えいした可能性がある。対象の件数は公表されていない。11月30日の続報では、入電記録255件、契約に関する情報1,890件の計2,145件の漏えいを確認したと公表した。",
   "published_on": "2026-11-17",
   "first_published_on": "2026-11-17",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-17",
+  "updated_on": "2026-11-30",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない"
+      "count": 2145,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "入電記録と契約に関する情報"
     }
   ],
   "data_types": [],
@@ -37,8 +37,21 @@
       "title": "当社業務委託先の再委託先への不正アクセスに伴う情報漏えいの可能性について このたび、当",
       "published_on": "2026-11-17",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.aal-net.co.jp/news/pdf/PSC_20261130.pdf",
+      "type": "official",
+      "title": "当社業務委託先の再委託先への不正アクセスに伴う情報漏えいについて（第二報）",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "summary": "入電記録255件、契約に関する情報1,890件の計2,145件の漏えいを確認したと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

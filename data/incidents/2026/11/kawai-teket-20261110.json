@@ -4,16 +4,16 @@
     "name": "河合楽器製作所",
     "sector": "企業・団体"
   },
-  "title": "イベントのチケット販売に使う「teket」への不正アクセスによる個人情報流出で自社イベント購入者への影響を確認中",
-  "summary": "イベントのチケット販売に使う「teket」への不正アクセスによる個人情報流出で自社イベント購入者への影響を確認中。",
+  "title": "イベントのチケット販売に使う「teket」への不正アクセスで自社コンサートの購入者45名の情報が流出",
+  "summary": "イベントのチケット販売に使う「teket」への不正アクセスによる個人情報流出で自社イベント購入者への影響を確認中。12月24日の続報では、過去のコンサートの購入者・申込者45名の情報が流出の対象に含まれていたと公表した。",
   "published_on": "2026-11-10",
   "first_published_on": "2026-11-10",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-10",
+  "updated_on": "2026-12-24",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 45,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "teketで申込・購入した利用者。件数は未公表。"
+      "qualifier": "exact",
+      "description": "チケットの購入者・申込者"
     }
   ],
   "data_types": [
@@ -44,8 +44,21 @@
       "title": "電子チケット販売サービス「teket」における個人情報流出について（第一報）",
       "published_on": "2026-11-10",
       "checked_on": "2026-11-12"
+    },
+    {
+      "url": "https://www.kawai.co.jp/news/20261224/",
+      "type": "official",
+      "title": "電子チケット販売サービス「teket」における個人情報流出について（第二報）",
+      "published_on": "2026-12-24",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "第二報。過去のコンサートの購入者・申込者45名の情報が流出の対象に含まれていたと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "teketの公表では全会員の氏名・メールアドレスと、登録・購入状況に応じたその他の項目が流出対象。"
 }

@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-11-25",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -22,10 +22,16 @@
   },
   "impact": [
     {
-      "count": 857700,
+      "count": 911470,
       "unit": "records",
-      "qualifier": "approximate",
-      "description": "メール配信先"
+      "qualifier": "exact",
+      "description": "メール配信先の情報"
+    },
+    {
+      "count": 1757,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "氏名などを含む情報"
     }
   ],
   "data_types": [
@@ -39,8 +45,21 @@
       "title": "メール配信サービスへの不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
       "published_on": "2026-11-04",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://usamart-japan.co.jp/cat_news/974/",
+      "type": "official",
+      "title": "メール配信サービスへの不正アクセスによる個人情報漏えいの可能性に関するお知らせ（第3報）",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "第3報。対象にグループの1社を加え、件数は911,470件などと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

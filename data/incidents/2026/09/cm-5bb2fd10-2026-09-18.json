@@ -1,0 +1,58 @@
+{
+  "id": "cm-5bb2fd10-2026-09-18",
+  "organization": {
+    "name": "大阪国際がんセンター（ファックス送信）",
+    "sector": "医療・福祉"
+  },
+  "title": "患者の書類を名称の似た別の病院へファックスで誤送信",
+  "summary": "看護師が患者の書類を、名称の似た別の病院へファックスで送った。連絡を受けて判明し、破棄を確認した。",
+  "published_on": "2026-09-18",
+  "first_published_on": "2026-09-18",
+  "publication_kind": "initial",
+  "occurred_on": "2026-08-31",
+  "detected_on": "2026-08-31",
+  "updated_on": "2026-09-18",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "名称の似た病院を宛先にし、確認を怠った。"
+  },
+  "impact": [
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "患者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "生年月日",
+    "性別",
+    "住所",
+    "電話番号",
+    "診療情報"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://oici.jp/hospital/patient/260831-info01/",
+      "type": "official",
+      "title": "個人情報が記載された書類の誤送信",
+      "published_on": "2026-09-18",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "url": "https://oici.jp/center/news/4997/",
+      "type": "official",
+      "title": "個人情報の漏えいについて",
+      "published_on": "2026-09-18",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

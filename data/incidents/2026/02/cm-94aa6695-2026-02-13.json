@@ -1,0 +1,58 @@
+{
+  "id": "cm-94aa6695-2026-02-13",
+  "organization": {
+    "name": "香川労災病院",
+    "sector": "医療・福祉"
+  },
+  "title": "紹介患者連絡票の誤送付など3件で患者5人分の情報が漏えい",
+  "summary": "紹介患者連絡票を別の医療機関へ送る誤りが2件（計4人分）、検査結果を別の患者に渡す誤りが1件（1人分）あった。",
+  "published_on": "2026-02-13",
+  "first_published_on": "2026-02-13",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": null,
+  "updated_on": "2026-02-13",
+  "verification": "official",
+  "leak_status": "confirmed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "misdelivery",
+    "certainty": "confirmed",
+    "detail": "封入時や交付時のダブルチェックを怠った。"
+  },
+  "impact": [
+    {
+      "count": 4,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "紹介患者連絡票に記載された患者"
+    },
+    {
+      "count": 1,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "検査結果に記載された患者"
+    }
+  ],
+  "data_types": [
+    "患者ID",
+    "氏名",
+    "生年月日",
+    "年齢",
+    "性別",
+    "病名",
+    "採血結果"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.kagawah.johas.go.jp/wp-content/uploads/2026/02/d95285d3d6e7e246c9b60400202b8817.pdf",
+      "type": "official",
+      "title": "個人情報漏えいに関するお詫びとご報告",
+      "published_on": "2026-02-13",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

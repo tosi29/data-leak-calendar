@@ -4,16 +4,16 @@
     "name": "アース環境サービス",
     "sector": "企業・団体"
   },
-  "title": "委託先インフォネットのサーバーへの不正アクセスで問い合わせ情報など最大28,660件に流出のおそれ",
-  "summary": "共用サーバーを踏み台にデータベースの管理者権限を奪われ、サイトの問い合わせ情報などが持ち出されたおそれがある。",
+  "title": "委託先インフォネットのサーバーへの不正アクセスで問い合わせ情報など32,698件が流出",
+  "summary": "共用サーバーを踏み台にデータベースの管理者権限を奪われ、サイトの問い合わせ情報などが持ち出されたおそれがある。12月3日の続報では、流出した個人情報は32,698件と公表した。",
   "published_on": "2026-12-01",
   "first_published_on": "2026-12-01",
   "publication_kind": "initial",
   "occurred_on": "2026-11-21",
   "detected_on": "2026-11-30",
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-03",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,16 +22,10 @@
   },
   "impact": [
     {
-      "count": 6254,
+      "count": 32698,
       "unit": "records",
-      "qualifier": "maximum",
-      "description": "コーポレートサイトの問い合わせ・申し込み情報"
-    },
-    {
-      "count": 28660,
-      "unit": "records",
-      "qualifier": "maximum",
-      "description": "ID管理システムと仕入先My Pageの合計"
+      "qualifier": "exact",
+      "description": "重複を除いた個人情報"
     }
   ],
   "data_types": [
@@ -47,8 +41,21 @@
       "title": "弊社委託先サーバーへの不正アクセスによる情報流出のおそれに関するお詫びとお知らせ",
       "published_on": "2026-12-01",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.earth-kankyo.co.jp/Portals/0/images/company/News/【第二報】弊社委託先サーバーへの不正アクセスによる情報流出に関するお詫びとお知らせ（20261203）.pdf",
+      "type": "official",
+      "title": "【第二報】弊社委託先サーバーへの不正アクセスによる情報流出に関するお詫びとお知らせ",
+      "published_on": "2026-12-03",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "summary": "第二報。流出した個人情報は32,698件と公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

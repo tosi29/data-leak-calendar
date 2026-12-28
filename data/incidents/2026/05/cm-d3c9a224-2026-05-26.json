@@ -1,0 +1,49 @@
+{
+  "id": "cm-d3c9a224-2026-05-26",
+  "organization": {
+    "name": "おてらおやつクラブ／バリューブックス（ブックギフトプロジェクト）",
+    "sector": "企業・団体"
+  },
+  "title": "申込フォームで155名の氏名や住所などが閲覧可能に",
+  "summary": "「ブックギフトプロジェクト」の申込フォームで、別の申込者の回答が27分間見られる状態だった。項目ごとの表示で、個人ごとの一覧ではなかった。",
+  "published_on": "2026-05-26",
+  "first_published_on": "2026-05-26",
+  "publication_kind": "initial",
+  "occurred_on": "2026-05-19",
+  "detected_on": "2026-05-19",
+  "updated_on": "2026-05-26",
+  "verification": "official",
+  "leak_status": "exposed",
+  "incident_type": "accident",
+  "cause": {
+    "category": "configuration",
+    "certainty": "confirmed",
+    "detail": "申込フォームで「結果の概要を表示する」が有効になっていた。"
+  },
+  "impact": [
+    {
+      "count": 155,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "申込者"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "住所",
+    "電話番号",
+    "メールアドレス"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://otera-oyatsu.club/2026/05/notice-apology-2605/",
+      "type": "official",
+      "title": "【重要】個人情報が閲覧可能となる状態が生じましたことに関するご報告とお詫び",
+      "published_on": "2026-05-26",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

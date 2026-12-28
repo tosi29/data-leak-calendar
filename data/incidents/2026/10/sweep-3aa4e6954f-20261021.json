@@ -4,16 +4,16 @@
     "name": "日本BS放送（BS11）",
     "sector": "企業・団体"
   },
-  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性",
-  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象は配信先の登録情報。「BS11マガジン」の配信先が対象で、漏えいの有無は調査中。",
+  "title": "「ブラストメール」への不正アクセスでメール配信先情報に漏えいの可能性、調査で漏えいは確認されず",
+  "summary": "利用する「ブラストメール」が第三者による不正アクセスを受け、メール配信先情報が漏えいした可能性がある。対象は配信先の登録情報。「BS11マガジン」の配信先が対象で、漏えいの有無は調査中。11月10日の続報では、同社の利用環境で漏えいは確認されなかったと公表した。",
   "published_on": "2026-10-21",
   "first_published_on": "2026-10-21",
   "publication_kind": "initial",
   "occurred_on": "2026-10-21",
   "detected_on": null,
-  "updated_on": "2026-10-21",
+  "updated_on": "2026-11-10",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "ruled_out",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -39,8 +39,21 @@
       "title": "2026年10月のBS11からのお知らせ",
       "published_on": "2026-10-21",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.bs11.jp/info/202611.php",
+      "type": "official",
+      "title": "「BS11マガジン」配信システムへの不正アクセスに関するお知らせ（調査結果）",
+      "published_on": "2026-11-10",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-10",
+      "summary": "運営会社の調査で、同社の利用環境では個人情報の漏えいは確認されなかったと公表した。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（rakus-blastmail-20261021）と対象が重複する。"
 }
