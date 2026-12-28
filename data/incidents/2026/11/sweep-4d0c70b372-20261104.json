@@ -4,16 +4,16 @@
     "name": "笠間市",
     "sector": "自治体"
   },
-  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性",
-  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレスに漏えいの可能性。",
+  "title": "TKCのシステムのメール送信に使う「アララメッセージ」への不正アクセスで利用者のメールアドレス1,032件が漏えい",
+  "summary": "TKCのシステムのメール送信に使う「アララメッセージ」が不正アクセスを受けた。12月17日の続報で、メールアドレス1,032件の漏えいを確認したと公表した。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-12-17",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 1032,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "件数は未公表または調査中。"
+      "qualifier": "exact",
+      "description": "マイナンバーカードの受取を予約した人のメールアドレス"
     }
   ],
   "data_types": [
@@ -41,6 +41,12 @@
       "checked_on": "2026-11-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "続報で、メールアドレス1,032件の漏えいを確認したと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

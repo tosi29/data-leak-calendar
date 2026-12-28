@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-28",
+  "updated_on": "2026-11-19",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -29,16 +29,12 @@
     }
   ],
   "data_types": [
-    "氏名・フリガナ",
-    "性別",
-    "電話番号・FAX",
-    "メールアドレス",
-    "住所",
     "顧客番号",
-    "支払方法・金額・ポイント",
-    "購入明細・定期情報",
-    "自由項目",
-    "後払い取引ID・請求書情報"
+    "氏名・フリガナ",
+    "郵便番号・住所",
+    "電話番号",
+    "メールアドレス",
+    "生年月日（一部）"
   ],
   "related_vendor": null,
   "sources": [
@@ -50,6 +46,12 @@
       "checked_on": "2026-10-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-19",
+      "summary": "第二報で、漏えいした可能性がある項目を顧客番号・氏名・フリガナ・住所・電話番号・メールアドレスと一部の生年月日に更新。",
+      "source_index": 0
+    }
+  ],
   "notes": "配送・システム事業者名は公表本文にない。10月24日以降の初回利用者は対象外。パスワード・カード番号は現時点で対象として確認されていない。"
 }

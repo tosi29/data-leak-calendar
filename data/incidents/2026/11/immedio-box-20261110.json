@@ -5,13 +5,13 @@
     "sector": "企業・団体"
   },
   "title": "クラウドストレージの動画ファイル一覧が外部から取得され利用企業の動画に映る個人データに漏えいのおそれ",
-  "summary": "クラウドストレージの動画ファイル一覧が外部から取得され利用企業の動画に映る個人データに漏えいのおそれ。",
+  "summary": "クラウドストレージの動画ファイル一覧が外部から取得され利用企業の動画に映る個人データに漏えいのおそれ。11月25日の第二報で、ルーム用の画像81枚・16社分も対象に加わった。",
   "published_on": "2026-11-10",
   "first_published_on": "2026-11-10",
   "publication_kind": "initial",
   "occurred_on": "2026-11-05",
   "detected_on": "2026-11-05",
-  "updated_on": "2026-11-10",
+  "updated_on": "2026-11-25",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,11 +25,23 @@
       "count": null,
       "unit": "images",
       "qualifier": "unknown",
-      "description": "immedio Boxに保存された動画。約18時間閲覧可能な状態だった。"
+      "description": "動画に映る個人データ（件数は未公表）"
+    },
+    {
+      "count": 81,
+      "unit": "images",
+      "qualifier": "exact",
+      "description": "ルーム用の画像"
+    },
+    {
+      "count": 16,
+      "unit": "organizations",
+      "qualifier": "exact",
+      "description": "ルーム用の画像の対象企業"
     }
   ],
   "data_types": [
-    "動画に映る人物の容姿・音声",
+    "動画・画像に映る人物の容姿・音声",
     "氏名"
   ],
   "related_vendor": null,
@@ -40,8 +52,21 @@
       "title": "【第一報】immedio Boxにおける動画ファイルURL情報の取得に関するお知らせとお詫び",
       "published_on": "2026-11-10",
       "checked_on": "2026-11-12"
+    },
+    {
+      "url": "https://www.immedio.io/news/page-5163/",
+      "type": "official",
+      "title": "【第二報】immedio Boxにおけるルーム用画像の第三者閲覧のおそれに関するお知らせとお詫び｜商談獲得ツールならイメディオ",
+      "published_on": "2026-11-25",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "summary": "第二報で、ルーム用の画像81枚・16社分も第三者に閲覧されたおそれがあると公表。うち4社は新たに対象となった。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

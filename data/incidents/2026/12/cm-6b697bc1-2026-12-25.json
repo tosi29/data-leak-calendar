@@ -1,0 +1,49 @@
+{
+  "id": "cm-6b697bc1-2026-12-25",
+  "organization": {
+    "name": "笹川スポーツ財団（ウェブサイト）",
+    "sector": "企業・団体"
+  },
+  "title": "ウェブサイトへの不正アクセスで問い合わせ162件の情報に漏えいのおそれ",
+  "summary": "ウェブサイトの管理に使う「Movable Type」が不正アクセスを受け、問い合わせフォームに入力された162件の氏名・メールアドレス・所属先・問い合わせ内容が漏えいした可能性がある。サイトの公開を止めて調査している。",
+  "published_on": "2026-12-25",
+  "first_published_on": "2026-12-25",
+  "publication_kind": "initial",
+  "occurred_on": null,
+  "detected_on": "2026-12-23",
+  "updated_on": "2026-12-25",
+  "verification": "official",
+  "leak_status": "suspected",
+  "incident_type": "attack",
+  "cause": {
+    "category": "vulnerability",
+    "certainty": "confirmed",
+    "detail": "「Movable Type」の検索機能にデータベースを操作する命令を送られ、管理者アカウントのパスワードも再設定された。"
+  },
+  "impact": [
+    {
+      "count": 162,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "問い合わせフォームに入力された情報"
+    }
+  ],
+  "data_types": [
+    "氏名",
+    "メールアドレス",
+    "所属先",
+    "問い合わせ内容"
+  ],
+  "related_vendor": null,
+  "sources": [
+    {
+      "url": "https://www.ssf.or.jp/news/fy2026/016684.html",
+      "type": "official",
+      "title": "ウェブサイトの一時停止について",
+      "published_on": "2026-12-25",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "updates": [],
+  "notes": ""
+}

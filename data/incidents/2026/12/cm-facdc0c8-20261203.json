@@ -4,16 +4,16 @@
     "name": "会津若松市（ふるさと納税）",
     "sector": "自治体"
   },
-  "title": "ふるさと納税業務の受託業者サイバーレコードへの不正アクセスで寄附者情報への影響を調査",
-  "summary": "受託業者サイバーレコードの従業員のChatworkアカウントが不正アクセスを受け、チャットの内容と添付ファイルが第三者に閲覧できる状態になった。市の情報が含まれるかは調査中としている。",
+  "title": "ふるさと納税業務の受託業者サイバーレコードへの不正アクセスで寄附者103人の情報に閲覧のおそれ",
+  "summary": "受託業者サイバーレコードの従業員のChatworkアカウントが不正アクセスを受け、チャットの内容と添付ファイルが第三者に閲覧できる状態になった。12月25日の続報で、市への寄附者103人の氏名や住所、電話番号などが閲覧されたおそれがあると公表した。",
   "published_on": "2026-12-03",
   "first_published_on": "2026-12-03",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-25",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "suspected",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,20 +22,20 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 103,
       "unit": "people",
-      "qualifier": "unknown",
-      "description": "件数は公表されていない。"
+      "qualifier": "exact",
+      "description": "氏名が閲覧されたおそれのある人"
     }
   ],
   "data_types": [
     "氏名",
+    "郵便番号",
     "住所",
     "電話番号",
+    "寄附番号",
     "メールアドレス",
-    "生年月日",
-    "寄附金額",
-    "返礼品"
+    "生年月日"
   ],
   "related_vendor": "株式会社サイバーレコード",
   "sources": [
@@ -47,6 +47,12 @@
       "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "summary": "閲覧されたおそれがあるのは氏名103人、住所70件、電話番号73件、寄附番号101件、メールアドレス62件、生年月日41件などと公表。悪用は確認されていない。",
+      "source_index": 0
+    }
+  ],
   "notes": "提供元の事案と対象が重複する。"
 }

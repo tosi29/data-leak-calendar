@@ -4,16 +4,16 @@
     "name": "中央区",
     "sector": "自治体"
   },
-  "title": "チケット販売システム「GETTIIS」への不正アクセスでチケット購入者の会員情報に漏えいのおそれ",
-  "summary": "チケット販売システム「GETTIIS」が第三者による不正アクセスを受けた。チケット購入者の会員情報が漏えいした可能性がある。",
+  "title": "チケット販売システム「GETTIIS」への不正アクセスでチケット購入者538人の会員情報が漏えい",
+  "summary": "チケット販売システム「GETTIIS」が第三者による不正アクセスを受けた。11月27日の最終報で、538人の会員情報の漏えいを公表した。うち111人はカード関連の情報を含む。",
   "published_on": "2026-10-20",
   "first_published_on": "2026-10-20",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-10-20",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
@@ -22,14 +22,28 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象件数は公表資料に記載がない。"
+      "count": 538,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "チケットを購入した会員"
+    },
+    {
+      "count": 111,
+      "unit": "people",
+      "qualifier": "exact",
+      "description": "うちカード関連の情報を含む人"
     }
   ],
   "data_types": [
-    "会員情報"
+    "会員ID",
+    "氏名",
+    "電話番号",
+    "メールアドレス",
+    "ハッシュ化されたパスワード",
+    "クレジットカード関連情報",
+    "性別",
+    "誕生日",
+    "郵便番号"
   ],
   "related_vendor": "株式会社リンクステーション",
   "sources": [
@@ -41,6 +55,12 @@
       "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "最終報で、538人の会員情報が漏えいしたと公表。うち111人はカード関連の情報を含む。",
+      "source_index": 0
+    }
+  ],
   "notes": "提供元の事案（linkstation-gettiis-20261019）と対象が重複する。"
 }

@@ -4,14 +4,14 @@
     "name": "エフ・コード（hachidori basic）",
     "sector": "企業・団体"
   },
-  "title": "チャットボット「hachidori basic」への不正アクセスでメールアドレス約8,383件に漏えいのおそれ",
-  "summary": "サービスが不正アクセスを受けてデータが削除された。登録メールアドレスなどが漏えいしたおそれがあり、範囲を調べている。",
+  "title": "チャットボット「hachidori basic」への不正アクセスで利用者・問い合わせ者の情報約1万件に漏えいのおそれ",
+  "summary": "サービスが不正アクセスを受けてデータが削除された。登録メールアドレスなどが漏えいしたおそれがあり、範囲を調べている。12月28日の第2報で、エラー報告フォーム1,858件、旧問い合わせフォーム498件が加わった。",
   "published_on": "2026-12-23",
   "first_published_on": "2026-12-23",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-28",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -25,12 +25,28 @@
       "count": 8383,
       "unit": "records",
       "qualifier": "approximate",
-      "description": "登録メールアドレス（想定）"
+      "description": "hachidori basicの登録メールアドレス"
+    },
+    {
+      "count": 1858,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "エラー報告フォームの送信情報"
+    },
+    {
+      "count": 498,
+      "unit": "records",
+      "qualifier": "approximate",
+      "description": "旧問い合わせフォームの送信情報"
     }
   ],
   "data_types": [
     "メールアドレス",
-    "アップロードされたファイル"
+    "アップロードされたファイル",
+    "氏名",
+    "電話番号",
+    "所在地（都道府県）",
+    "問い合わせ内容"
   ],
   "related_vendor": null,
   "sources": [
@@ -40,8 +56,21 @@
       "title": "不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
       "published_on": "2026-12-23",
       "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://f-code.co.jp/news/news_2244/",
+      "type": "official",
+      "title": "不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ（第2報） | 株式会社エフ・コード",
+      "published_on": "2026-12-28",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-28",
+      "summary": "第2報で、エラー報告フォームの1,858件と旧問い合わせフォームの498件も漏えいしたおそれがあると公表。hachidori plusは8アカウントの画像データが閲覧された可能性がある。",
+      "source_index": 1
+    }
+  ],
   "notes": ""
 }

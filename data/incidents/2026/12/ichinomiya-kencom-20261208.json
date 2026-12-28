@@ -4,16 +4,16 @@
     "name": "一宮市（健康支援アプリkencom）",
     "sector": "自治体"
   },
-  "title": "健康支援アプリ「kencom」への不正アクセスでアプリ利用者の情報への影響を調査中",
-  "summary": "利用する健康支援アプリ「kencom」が第三者による不正アクセスを受け、アプリ利用者の情報に影響があるかを調査している。",
+  "title": "健康支援アプリ「kencom」への不正アクセスで市の利用者の会員ID1,009件が漏えい",
+  "summary": "利用する健康支援アプリ「kencom」が第三者による不正アクセスを受けた。12月15日の続報で、市の利用者の会員ID1,009件が取得されたと公表した。",
   "published_on": "2026-12-08",
   "first_published_on": "2026-12-08",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-15",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,13 +22,15 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "市民への影響は調査中。"
+      "count": 1009,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "市の利用者の会員ID"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "会員ID"
+  ],
   "related_vendor": "DeSCヘルスケア株式会社",
   "sources": [
     {
@@ -37,8 +39,21 @@
       "title": "健康支援アプリ「kencom」への不正アクセスとサービスの一時停止について",
       "published_on": "2026-12-08",
       "checked_on": "2026-12-13"
+    },
+    {
+      "url": "https://www.city.ichinomiya.aichi.jp/shisei/houdouhappyo/1068631/1076838/1077729.html",
+      "type": "official",
+      "title": "2026年12月15日報道発表　健康支援アプリ「kencom」への不正アクセスとサービスの一時停止について（続報）｜一宮市",
+      "published_on": "2026-12-15",
+      "checked_on": "2026-12-28"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "summary": "市の利用者の会員ID1,009件が不正に取得されたと公表。",
+      "source_index": 1
+    }
+  ],
   "notes": "提供元の事案（desc-kencom-giftcode-20261208）と対象が重複する。"
 }

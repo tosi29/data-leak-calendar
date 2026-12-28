@@ -11,7 +11,7 @@
   "publication_kind": "initial",
   "occurred_on": "2026-09-30",
   "detected_on": null,
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "verification": "official",
   "leak_status": "suspected",
   "incident_type": "attack",
@@ -44,6 +44,12 @@
       "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-10-20",
+      "summary": "フォームの送信内容は暗号化されていたが、復号に必要な鍵も読み出されたため、内容を知られた可能性があると公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "提供元の事案（studio-cloud-20261016）と対象が重複する。"
 }

@@ -4,16 +4,16 @@
     "name": "アイジーエー（axes femme）",
     "sector": "企業・団体"
   },
-  "title": "テスト環境への不正アクセスで会員情報約50万件に流出の可能性",
-  "summary": "通販サイトのシステムのテスト環境が第三者の不正アクセスを受けた。削除すべき2019年2月時点の会員情報のファイルが暗号化されないまま残っており、流出した可能性がある。カード情報は含まれない。",
+  "title": "テスト環境への不正アクセスで会員情報が流出、対象は約50万件を精査中",
+  "summary": "通販サイトのシステムのテスト環境が第三者の不正アクセスを受けた。削除すべき2019年2月時点の会員情報のファイルが暗号化されないまま残っていた。カード情報は含まれない。その後の公表で、このファイルがダウンロードされたことを確認したとしている。",
   "published_on": "2026-12-10",
   "first_published_on": "2026-12-10",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-17",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -48,6 +48,12 @@
       "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "Q&Aを公表。委託先の記録から、テスト環境に残っていた会員情報のファイルがダウンロードされたと確認した。",
+      "source_index": 0
+    }
+  ],
   "notes": ""
 }

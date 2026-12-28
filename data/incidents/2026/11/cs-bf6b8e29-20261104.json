@@ -4,16 +4,16 @@
     "name": "亀山市",
     "sector": "自治体"
   },
-  "title": "メール配信に使うアララのサービスへの不正アクセスでメール配信先の情報に漏えいのおそれ",
-  "summary": "メール配信に使うアララのサービスが第三者による不正アクセスを受けた。メール配信先の情報が漏えいした可能性がある。",
+  "title": "メール配信に使うアララのサービスへの不正アクセスでメールアドレス339件が漏えい",
+  "summary": "メール配信に使うアララのサービスが第三者による不正アクセスを受けた。11月27日の続報で、メールアドレス339件の漏えいを確認したと公表した。",
   "published_on": "2026-11-04",
   "first_published_on": "2026-11-04",
   "publication_kind": "initial",
   "occurred_on": null,
   "detected_on": null,
-  "updated_on": "2026-11-04",
+  "updated_on": "2026-11-27",
   "verification": "official",
-  "leak_status": "suspected",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "unauthorized_access",
@@ -22,10 +22,10 @@
   },
   "impact": [
     {
-      "count": null,
+      "count": 339,
       "unit": "records",
-      "qualifier": "unknown",
-      "description": "対象件数は公表資料に記載がない。"
+      "qualifier": "exact",
+      "description": "マイナンバーカードの受取を予約した人のメールアドレス"
     }
   ],
   "data_types": [
@@ -41,6 +41,12 @@
       "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-11-27",
+      "summary": "調査の結果、7月1日から10月31日までに予約した人のメールアドレス339件の漏えいを確認したと公表。",
+      "source_index": 0
+    }
+  ],
   "notes": "提供元の事案（arara-message-20261028）と対象が重複する。"
 }

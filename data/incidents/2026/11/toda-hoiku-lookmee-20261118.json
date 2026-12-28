@@ -4,16 +4,16 @@
     "name": "戸田市（市立保育園）",
     "sector": "自治体"
   },
-  "title": "保育支援アプリ「ルクミー」の提供元が使う「KARTE」への不正アクセスで保護者・園児の情報への影響を調査中",
-  "summary": "利用する保育支援アプリ「ルクミー」の提供元が使う「KARTE」が第三者による不正アクセスを受け、保護者・園児の情報に影響があるかを調査している。",
+  "title": "保育支援アプリ「ルクミー」の提供元が使う「KARTE」への不正アクセスで市立保育園の保護者・園児の情報1,221件が漏えい",
+  "summary": "利用する保育支援アプリ「ルクミー」の提供元が使う「KARTE」が第三者による不正アクセスを受けた。12月25日の追記で、保護者のメールアドレスと姓、園児の生年月日の計1,221件が漏えいしたと公表した。",
   "published_on": "2026-11-18",
   "first_published_on": "2026-11-18",
   "publication_kind": "initial",
   "occurred_on": "2026-11-13",
   "detected_on": null,
-  "updated_on": "2026-11-18",
+  "updated_on": "2026-12-25",
   "verification": "official",
-  "leak_status": "investigating",
+  "leak_status": "confirmed",
   "incident_type": "attack",
   "cause": {
     "category": "vulnerability",
@@ -22,13 +22,17 @@
   },
   "impact": [
     {
-      "count": null,
-      "unit": "people",
-      "qualifier": "unknown",
-      "description": "市の利用者への影響は確認中。"
+      "count": 1221,
+      "unit": "records",
+      "qualifier": "exact",
+      "description": "保護者・園児の情報"
     }
   ],
-  "data_types": [],
+  "data_types": [
+    "メールアドレス",
+    "保護者の姓",
+    "園児の生年月日"
+  ],
   "related_vendor": "ユニファ株式会社／株式会社プレイド",
   "sources": [
     {
@@ -39,6 +43,12 @@
       "checked_on": "2026-12-13"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "summary": "保護者のメールアドレスと姓、園児の生年月日の計1,221件が漏えいしたと公表。対象者へメールで通知する。",
+      "source_index": 0
+    }
+  ],
   "notes": "提供元の事案（unifa-lookmee-karte-20261117）と対象が重複する。"
 }
